@@ -6,4 +6,4 @@ __pycache__/
 *.pyc
 runs/
 .DS_Store
-node_modules
+proposal2agent_bench/
