@@ -1,0 +1,293 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Methods/2026_Heumos_Pertpy_an_end-to-end_framework_for_perturbation_analysis_10.1038_s41592-025-02909-7.pdf",
+  "sections": [
+    {
+      "heading": "Pertpy: an end-to-end framework for perturbation analysis",
+      "level": 1,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "Pertpy enables fast and scalable perturbation analyses",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "Learning and exploring perturbation representations with pertpy",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "Pertpy streamlines discovery for complex perturbation experiments",
+      "level": 2,
+      "page": 5,
+      "block_index": 5
+    },
+    {
+      "heading": "Pertpy enables deciphering effects of perturbations on cellular systems",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "Online content",
+      "level": 2,
+      "page": 8,
+      "block_index": 11
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 9,
+      "block_index": 3
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "Implementation of pertpy",
+      "level": 2,
+      "page": 11,
+      "block_index": 3
+    },
+    {
+      "heading": "• MSE",
+      "level": 2,
+      "page": 12,
+      "block_index": 21
+    },
+    {
+      "heading": "• Maximum mean discrepancy (MMD)",
+      "level": 2,
+      "page": 13,
+      "block_index": 2
+    },
+    {
+      "heading": "• Euclidean distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "• Energy distance<sup>11,43</sup>",
+      "level": 2,
+      "page": 13,
+      "block_index": 8
+    },
+    {
+      "heading": "• Kolmogorov−Smirnov test distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 14
+    },
+    {
+      "heading": "• Mean absolute error (MAE)",
+      "level": 2,
+      "page": 13,
+      "block_index": 18
+    },
+    {
+      "heading": "• Two-sided t-test statistic",
+      "level": 2,
+      "page": 13,
+      "block_index": 21
+    },
+    {
+      "heading": "• Cosine distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 24
+    },
+    {
+      "heading": "• Pearson’s distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 28
+    },
+    {
+      "heading": "• Coefficient of determination distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 31
+    },
+    {
+      "heading": "• Classifier control probability",
+      "level": 2,
+      "page": 13,
+      "block_index": 35
+    },
+    {
+      "heading": "• Kendallʼs tau distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 37
+    },
+    {
+      "heading": "• Spearman’s rank distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 40
+    },
+    {
+      "heading": "• Wasserstein distance",
+      "level": 2,
+      "page": 13,
+      "block_index": 44
+    },
+    {
+      "heading": "Symmetric Kullback−Leibler divergence",
+      "level": 2,
+      "page": 13,
+      "block_index": 47
+    },
+    {
+      "heading": "• Classifier class projection",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "• Negative binomial log likelihood",
+      "level": 2,
+      "page": 14,
+      "block_index": 8
+    },
+    {
+      "heading": "Use cases",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 17,
+      "block_index": 10
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 17,
+      "block_index": 12
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 17,
+      "block_index": 14
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 17,
+      "block_index": 16
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 18,
+      "block_index": 14
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 18,
+      "block_index": 17
+    },
+    {
+      "heading": "Funding",
+      "level": 2,
+      "page": 18,
+      "block_index": 19
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 18,
+      "block_index": 21
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 18,
+      "block_index": 23
+    },
+    {
+      "heading": "natureportfolio",
+      "level": 1,
+      "page": 28,
+      "block_index": 1
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 2,
+      "page": 28,
+      "block_index": 4
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 28,
+      "block_index": 6
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 28,
+      "block_index": 20
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 29,
+      "block_index": 0
+    },
+    {
+      "heading": "Research involving human participants, their data, or biological material",
+      "level": 2,
+      "page": 29,
+      "block_index": 7
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 29,
+      "block_index": 10
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 29,
+      "block_index": 15
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 29,
+      "block_index": 18
+    },
+    {
+      "heading": "Plants",
+      "level": 2,
+      "page": 30,
+      "block_index": 1
+    }
+  ]
+}

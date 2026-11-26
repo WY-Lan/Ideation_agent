@@ -1,0 +1,233 @@
+{
+  "source": "32104_Beyond_Selection_Token_P.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Nasir Ahmed, T. Natarajan, and Kamisetty R. Rao. Discrete cosine transform. IEEE Transactions on Computers, C-23(1):90–93, 1974. doi: 10.1109/T-C.1974.223784."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, Antoine Miech, Iain Barr, Yana Hasson, Karel Lenc, Arthur Mensch, Katherine Millican, Malcolm Reynolds, et al. Flamingo: A visual language model for few-shot learning. Advances in Neural Information Processing Systems, 35:23716–23736, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Saeed Ranjbar Alvar, Gursimran Singh, Mohammad Akbari, and Yong Zhang. DivPrune: Diversity-based visual token pruning for large multimodal models. In 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 9392–9401. IEEE, June 2025. doi: 10.1109/CVPR52734.2025.00877."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Shuai Bai, Yuxuan Cai, Ruizhe Chen, Keqin Chen, Xionghui Chen, Zesen Cheng, Lianghao Deng, Wei Ding, Chang Gao, Chunjiang Ge, Wenbin Ge, Zhifang Guo, Qidong Huang, Jie Huang, Fei Huang, Binyuan Hui, Shutong Jiang, Zhaohai Li, Mingsheng Li, Mei Li, Kaixin Li, Zicheng Lin, Junyang Lin, Xuejing Liu, Jiawei Liu, Chenglong Liu, Yang Liu, Dayiheng Liu, Shixuan Liu, Dunjie Lu, Ruilin Luo, Chenxu Lv, Rui Men, Lingchen Meng, Xuancheng Ren, Xingzhang Ren, Sibo Song, Yuchong Sun, Jun Tang, Jianhong Tu, Jianqiang Wan, Peng Wang, Pengfei Wang, Qiuyue Wang, Yuxuan Wang, Tianbao Xie, Yiheng Xu, Haiyang Xu, Jin Xu, Zhibo Yang, Mingkun Yang, Jianxin Yang, An Yang, Bowen Yu, Fei Zhang, Hang Zhang, Xi Zhang, Bo Zheng, Humen Zhong, Jingren Zhou, Fan Zhou, Jing Zhou, Yuanzhi Zhu, and Ke Zhu. Qwen3-VL technical report, 2025. URL [https://arxiv.org/abs/2511.21631](https://arxiv.org/abs/2511.21631). arXiv preprint arXiv:2511.21631."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Daniel Bolya, Cheng-Yang Fu, Xiaoliang Dai, Peizhao Zhang, Christoph Feichtenhofer, and Judy Hoffman. Token merging: Your ViT but faster. In International Conference on Learning Representations, 2023. URL [https://openreview.net/forum?id=JroZRaRw7Eu](https://openreview.net/forum?id=JroZRaRw7Eu)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Wei-Lin Chiang, Zhuohan Li, Zi Lin, Ying Sheng, Zhanghao Wu, Hao Zhang, Lianmin Zheng, Siyuan Zhuang, Yonghao Zhuang, Joseph E. Gonzalez, Ion Stoica, and Eric P. Xing. Vicuna: An open-source chatbot impressing GPT-4 with 90% ChatGPT quality. Blog post, March 2023. URL [https://lmsys.org/blog/2023-03-30-vicuna/](https://lmsys.org/blog/2023-03-30-vicuna/)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Samuel Felipe dos Santos, Nicu Sebe, and Jurandy Almeida. The good, the bad, and the ugly: Neural networks straight from JPEG. In 2020 IEEE International Conference on Image Processing (ICIP), pages 1896–1900. IEEE, 2020. doi: 10.1109/ICIP40778.2020.9190741. URL [https://doi.org/10.1109/ICIP40778.2020.9190741](https://doi.org/10.1109/ICIP40778.2020.9190741)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Hao Feng, Qi Liu, Hao Liu, Jingqun Tang, Wengang Zhou, Houqiang Li, and Can Huang. DocPedia: Unleashing the power of large multimodal model in the frequency domain for versatile document understanding. Science China Information Sciences, 67(12):220106, 2024. doi: 10.1007/s11432-024-4250-y. URL [https://doi.org/10.1007/s11432-024-4250-y](https://doi.org/10.1007/s11432-024-4250-y)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Chaoyou Fu, Peixian Chen, Yunhang Shen, Yulei Qin, Mengdan Zhang, Xu Lin, Jinrui Yang, Xiawu Zheng, Ke Li, Xing Sun, Yunsheng Wu, Rongrong Ji, Caifeng Shan, and Ran He. MME: A comprehensive evaluation benchmark for multimodal large language models, 2023. URL [https://arxiv.org/abs/2306.13394](https://arxiv.org/abs/2306.13394). arXiv preprint arXiv:2306.13394; NeurIPS Datasets and Benchmarks 2025 spotlight."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "GLM-V Team, Wenyi Hong, Wenmeng Yu, Xiaotao Gu, Guo Wang, Guobing Gan, Haomiao Tang, Jiale Cheng, Ji Qi, Junhui Ji, Lihang Pan, Shuaiqi Duan, Weihan Wang, Yan Wang, Yean Cheng, Zehai He, Zhe Su, Zhen Yang, Ziyang Pan, Aohan Zeng, Baoxu Wang, Bin Chen, Boyan Shi, Changyu Pang, Chenhui Zhang, Da Yin, Fan Yang, Guoqing Chen, Haochen Li, Jiale Zhu, Jiali Chen, Jiaxing Xu, Jiazheng Xu, Jing Chen, Jinghao Lin, Jinhao Chen, Jinjiang Wang, Junjie Chen, Leqi Lei, Letian Gong, Leyi Pan, Mingdao Liu, Mingde Xu, Mingzhi Zhang, Qinkai Zheng, Ruiliang Lyu, Shangqin Tu, Sheng Yang, Shengbiao Meng, Shi Zhong, Shiyu Huang, Shuyuan Zhao, Siyan Xue, Tianshu Zhang, Tianwei Luo, Tianxiang Hao, Tianyu Tong, Wei Jia, Wenkai Li, Xiao Liu, Xiaohan Zhang, Xin Lyu, Xinyu Zhang, Xinyue Fan, Xuancheng Huang, Yadong Xue, Yanfeng Wang, Yanling Wang, Yanzi Wang, Yifan An, Yifan Du, Yiheng Huang, Yilin Niu, Yiming Shi, Yu Wang, Yuan Wang, Yuanchang Yue, Yuchen Li, Yusen Liu, Yutao Zhang, Yuting Wang, Yuxuan Zhang, Zhao Xue, Zhengxiao Du, Zhenyu Hou, Zihan Wang, Peng Zhang, Debing Liu, Bin Xu, Juanzi Li, Minlie Huang, Yuxiao Dong, and Jie Tang. GLM-4.5V and GLM-4.1V-Thinking: Towards versatile multimodal reasoning with scalable reinforcement learning, 2025. URL [https://arxiv.org/abs/2507.01006](https://arxiv.org/abs/2507.01006). arXiv preprint arXiv:2507.01006; version 6 updated on 2026-01-01."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Wenbo Hu, Zi-Yi Dou, Liunian Li, Amita Kamath, Nanyun Peng, and Kai-Wei Chang. Matryoshka query transformer for large vision-language models. Advances in Neural Information Processing Systems, 37: 50168–50188, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Drew A. Hudson and Christopher D. Manning. GQA: A new dataset for real-world visual reasoning and compositional question answering. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 6700–6709, 2019. doi: 10.1109/CVPR.2019. 00686. URL [https://openaccess.thecvf.com/content\\_CVPR\\_2019/html/Hudson\\_GQA\\_A\\_New\\_Dataset\\_for\\_Real-World\\_Visual\\_Reasoning\\_and\\_Compositional\\_CVPR\\_2019\\_paper.html](https://openaccess.thecvf.com/content_CVPR_2019/html/Hudson_GQA_A_New_Dataset_for_Real-World_Visual_Reasoning_and_Compositional_CVPR_2019_paper.html)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Andrew Jaegle, Felix Gimeno, Andy Brock, Oriol Vinyals, Andrew Zisserman, and Joao Carreira. Perceiver: General perception with iterative attention. In International Conference on Machine Learning, pages 4651–4664. PMLR, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Sarthak Jain and Byron C. Wallace. Attention is not explanation. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pages 3543–3556, Minneapolis, Minnesota, 2019. Association for Computational Linguistics. doi: 10.18653/v1/N19-1357."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Bo Li, Yuanhan Zhang, Dong Guo, Renrui Zhang, Feng Li, Hao Zhang, Kaichen Zhang, Peiyuan Zhang, Yanwei Li, Ziwei Liu, and Chunyuan Li. LLaVA-OneVision: Easy visual task transfer, 2024. URL [https://arxiv.org/abs/2408.03326](https://arxiv.org/abs/2408.03326). arXiv preprint arXiv:2408.03326."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Junnan Li, Dongxu Li, Silvio Savarese, and Steven Hoi. BLIP-2: Bootstrapping language-image pre-training with frozen image encoders and large language models. In International Conference on Machine Learning, pages 19730–19742. PMLR, 2023a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Kevin Y. Li, Sachin Goyal, Joao D. Semedo, and J. Zico Kolter. Inference optimal VLMs need fewer visual tokens and more parameters. In International Conference on Learning Representations, 2025a. URL [https://openreview.net/forum?id=6VhDQP7WGX](https://openreview.net/forum?id=6VhDQP7WGX)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Wentong Li, Yuqian Yuan, Jian Liu, Dongqi Tang, Song Wang, Jie Qin, Jianke Zhu, and Lei Zhang. Token-Packer: Efficient visual projector for multimodal LLM. International Journal of Computer Vision, 133(10): 6794–6812, June 2025b. doi: 10.1007/s11263-025-02491-7."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yifan Li, Yifan Du, Kun Zhou, Jinpeng Wang, Xin Zhao, and Ji-Rong Wen. Evaluating object hallucination in large vision-language models. In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pages 292–305, Singapore, December 2023b. Association for Computational Linguistics. doi: 10.18653/v1/2023.emnlp-main.20. URL [https://aclanthology.org/2023.emnlp-main.20/](https://aclanthology.org/2023.emnlp-main.20/)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Youwei Liang, Chongjian Ge, Zhan Tong, Yibing Song, Jue Wang, and Pengtao Xie. EViT: Expediting vision transformers via token reorganizations. In International Conference on Learning Representations, 2022. URL [https://openreview.net/forum?id=BjyvwnXXVn\\_](https://openreview.net/forum?id=BjyvwnXXVn_)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Haotian Liu, Chunyuan Li, Yuheng Li, and Yong Jae Lee. Improved baselines with visual instruction tuning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 26296–26306, 2024a. URL [https://openaccess.thecvf.com/content/CVPR2024/html/Liu\\_Improved\\_Baselines\\_with\\_Visual\\_Instruction\\_Tuning\\_CVPR\\_2024\\_paper.html](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Improved_Baselines_with_Visual_Instruction_Tuning_CVPR_2024_paper.html)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yuan Liu, Haodong Duan, Yuanhan Zhang, Bo Li, Songyang Zhang, Wangbo Zhao, Yike Yuan, Jiaqi Wang, Conghui He, Ziwei Liu, Kai Chen, and Dahua Lin. MMBench: Is your multi-modal model an all-around player? In Computer Vision – ECCV 2024, volume 15064 of Lecture Notes in Computer Science, pages 216–233. Springer, 2024b. doi: 10.1007/978-3-031-72658-3\\_13. URL [https://doi.org/10.1007/978-3-031-72658-3\\_13](https://doi.org/10.1007/978-3-031-72658-3_13)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ziwei Liu, Ping Luo, Xiaogang Wang, and Xiaoou Tang. Deep learning face attributes in the wild. In Proceedings of the IEEE International Conference on Computer Vision (ICCV), pages 3730–3738, 2015. doi: 10.1109/ICCV.2015.425. URL [https://openaccess.thecvf.com/content\\_iccv\\_2015/html/Liu\\_Deep\\_Learning\\_Face\\_ICCV\\_2015\\_paper.html](https://openaccess.thecvf.com/content_iccv_2015/html/Liu_Deep_Learning_Face_ICCV_2015_paper.html)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Pan Lu, Swaroop Mishra, Tanglin Xia, Liang Qiu, Kai-Wei Chang, Song-Chun Zhu, Oyvind Tafjord, Peter Clark, and Ashwin Kalyan. Learn to explain: Multimodal reasoning via thought chains for science question answering. In Advances in Neural Information Processing Systems, volume 35, pages 2507–2521, 2022. URL [https://proceedings.neurips.cc/paper\\_files/paper/2022/hash/11332b6b6cf4485b84afadb1352d3a9a-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2022/hash/11332b6b6cf4485b84afadb1352d3a9a-Abstract-Conference.html)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Stephane G. Mallat. Multiresolution approximations and wavelet orthonormal bases of L<sup>2</sup>(R). Transactions of the American Mathematical Society, 315(1):69–87, 1989. doi: 10.1090/S0002-9947-1989-1008470-5. URL [https://doi.org/10.1090/S0002-9947-1989-1008470-5](https://doi.org/10.1090/S0002-9947-1989-1008470-5)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Andre Martins and Ramon Astudillo. From softmax to sparsemax: A sparse model of attention and multi-label classification. In Proceedings of the 33rd International Conference on Machine Learning, volume 48 of Proceedings of Machine Learning Research, pages 1614–1623, New York, New York, USA, 20–22 Jun 2016. PMLR. URL [https://proceedings.mlr.press/v48/martins16.html](https://proceedings.mlr.press/v48/martins16.html)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Minesh Mathew, Dimosthenis Karatzas, and C. V. Jawahar. DocVQA: A dataset for VQA on document images. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), pages 2200–2209, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zequn Qin, Pengyi Zhang, Fei Wu, and Xi Li. FcaNet: Frequency channel attention networks. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 763–772, 2021. doi: 10. 1109/ICCV48922.2021.00082. URL [https://openaccess.thecvf.com/content/ICCV2021/html/Qin\\_FcaNet\\_Frequency\\_Channel\\_Attention\\_Networks\\_ICCV\\_2021\\_paper.html](https://openaccess.thecvf.com/content/ICCV2021/html/Qin_FcaNet_Frequency_Channel_Attention_Networks_ICCV_2021_paper.html)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Yongming Rao, Wenliang Zhao, Benlin Liu, Jiwen Lu, Jie Zhou, and Cho-Jui Hsieh. DynamicViT: Efficient vision transformers with dynamic token sparsification. Advances in Neural Information Processing Systems, 34:13937–13949, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Michael Ryoo, A. J. Piergiovanni, Anurag Arnab, Mostafa Dehghani, and Anelia Angelova. TokenLearner: Adaptive space-time tokenization for videos. Advances in Neural Information Processing Systems, 34: 12786–12797, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Tim Salimans and Durk P. Kingma. Weight normalization: A simple reparameterization to accelerate training of deep neural networks. Advances in Neural Information Processing Systems, 29, 2016."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Yuzhang Shang, Mu Cai, Bingxin Xu, Yong Jae Lee, and Yan Yan. LLaVA-PruMerge: Adaptive token reduction for efficient large multimodal models. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 22857–22867, October 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Amanpreet Singh, Vivek Natarajan, Meet Shah, Yu Jiang, Xinlei Chen, Dhruv Batra, Devi Parikh, and Marcus Rohrbach. Towards VQA models that can read. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 8317–8326, 2019. doi: 10.1109/CVPR.2019. 00851. URL [https://openaccess.thecvf.com/content\\_CVPR\\_2019/html/Singh\\_Towards\\_VQA\\_Models\\_That\\_Can\\_Read\\_CVPR\\_2019\\_paper.html](https://openaccess.thecvf.com/content_CVPR_2019/html/Singh_Towards_VQA_Models_That_Can_Read_CVPR_2019_paper.html)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Gilbert W. Stewart. The efficient generation of random orthogonal matrices with an application to condition estimators. SIAM Journal on Numerical Analysis, 17(3):403–409, 1980. doi: 10.1137/0717034. URL [https://doi.org/10.1137/0717034](https://doi.org/10.1137/0717034)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Michael Tschannen, Alexey Gritsenko, Xiao Wang, Muhammad Ferjad Naeem, Ibrahim Alabdulmohsin, Nikhil Parthasarathy, Talfan Evans, Lucas Beyer, Ye Xia, Basil Mustafa, Olivier Hénaff, Jeremiah Harmsen, Andreas Steiner, and Xiaohua Zhai. SigLIP 2: Multilingual vision-language encoders with improved semantic understanding, localization, and dense features, 2025. URL [https://arxiv.org/abs/2502.14786](https://arxiv.org/abs/2502.14786).arXiv preprint arXiv:2502.14786."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Gregory K. Wallace. The JPEG still picture compression standard. Communications of the ACM, 34(4):30–44, 1991. doi: 10.1145/103085.103089. URL [https://doi.org/10.1145/103085.103089](https://doi.org/10.1145/103085.103089)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Huanyu Wang, Jushi Kai, Haoli Bai, Lu Hou, Bo Jiang, Ziwei He, and Zhouhan Lin. Fourier-VLM: Compressing vision tokens in the frequency domain for large vision-language models, 2025. URL [https://arxiv.org/abs/2508.06038](https://arxiv.org/abs/2508.06038). arXiv preprint arXiv:2508.06038."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zichen Wen, Yifeng Gao, Shaobo Wang, Junyuan Zhang, Qintong Zhang, Weijia Li, Conghui He, and Linfeng Zhang. Stop looking for important tokens in multimodal language models: Duplication matters more. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, pages 9961–9980, Suzhou, China, November 2025. Association for Computational Linguistics. doi: 10.18653/v1/2025. emnlp-main.505. URL [https://aclanthology.org/2025.emnlp-main.505/](https://aclanthology.org/2025.emnlp-main.505/)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zhiyu Wu, Xiaokang Chen, Zizheng Pan, Xingchao Liu, Wen Liu, Damai Dai, Huazuo Gao, Yiyang Ma, Chengyue Wu, Bingxuan Wang, et al. DeepSeek-VL2: Mixture-of-experts vision-language models for advanced multimodal understanding, 2024. URL [https://arxiv.org/abs/2412.10302](https://arxiv.org/abs/2412.10302). arXiv preprint arXiv:2412.10302."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "An Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chengyuan Li, Dayiheng Liu, Fei Huang, Haoran Wei, Huan Lin, Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin Yang, Jiaxi Yang, Jingren Zhou, Junyang Lin, Kai Dang, Keming Lu, Keqin Bao, Kexin Yang, Le Yu, Mei Li, Mingfeng Xue, Pei Zhang, Qin Zhu, Rui Men, Runji Lin, Tianhao Li, Tianyi Tang, Tingyu Xia, Xingzhang Ren, Xuancheng Ren, Yang Fan, Yang Su, Yichang Zhang, Yu Wan, Yuqiong Liu, Zeyu Cui, Zhenru Zhang, and Zihan Qiu. Qwen2.5 technical report, 2024. URL [https://arxiv.org/abs/2412.15115](https://arxiv.org/abs/2412.15115). arXiv preprint arXiv:2412.15115."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Weihao Yu, Zhengyuan Yang, Linjie Li, Jianfeng Wang, Kevin Lin, Zicheng Liu, Xinchao Wang, and Lijuan Wang. MM-vet: Evaluating large multimodal models for integrated capabilities. In Proceedings of the 41st International Conference on Machine Learning, volume 235 of Proceedings of Machine Learning Research, pages 57730–57754. PMLR, 2024. URL [https://proceedings.mlr.press/v235/yu24o.html](https://proceedings.mlr.press/v235/yu24o.html)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, and Lucas Beyer. Sigmoid loss for language image pre-training, 2023. URL [https://arxiv.org/abs/2303.15343](https://arxiv.org/abs/2303.15343). arXiv preprint arXiv:2303.15343."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Qizhe Zhang, Mengzhen Liu, Lichen Li, Ming Lu, Yuan Zhang, Junwen Pan, Qi She, and Shanghang Zhang. Beyond attention or similarity: Maximizing conditional diversity for token pruning in MLLMs. In Advances in Neural Information Processing Systems, 2025a. URL [https://openreview.net/forum?id=BLLixcuZgl](https://openreview.net/forum?id=BLLixcuZgl)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Shaolei Zhang, Qingkai Fang, Zhe Yang, and Yang Feng. LLaVA-Mini: Efficient image and video large multimodal models with one vision token. In International Conference on Learning Representations, 2025b. URL [https://openreview.net/forum?id=UQJ7CDW8nb](https://openreview.net/forum?id=UQJ7CDW8nb)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Jinguo Zhu, Weiyun Wang, Zhe Chen, Zhaoyang Liu, Shenglong Ye, Lixin Gu, Hao Tian, Yuchen Duan, Weijie Su, Jie Shao, et al. InternVL3: Exploring advanced training and test-time recipes for open-source multimodal models, 2025. URL [https://arxiv.org/abs/2504.10479](https://arxiv.org/abs/2504.10479). arXiv preprint arXiv:2504.10479."
+    }
+  ]
+}

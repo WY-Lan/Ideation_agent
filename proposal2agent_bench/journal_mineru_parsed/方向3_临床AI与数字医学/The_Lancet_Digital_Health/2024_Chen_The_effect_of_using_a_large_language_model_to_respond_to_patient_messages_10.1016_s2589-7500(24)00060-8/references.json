@@ -1,0 +1,63 @@
+{
+  "source": "方向3_临床AI与数字医学/The_Lancet_Digital_Health/2024_Chen_The_effect_of_using_a_large_language_model_to_respond_to_patient_messages_10.1016_s2589-7500(24)00060-8.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 5,
+      "type": "ref_text",
+      "text": "1. Adler-Milstein J, Zhao W, Willard-Grace R, Knox M, Grumbach K. Electronic health records and burnout: time spent on the electronic health record after hours and message volume associated with exhaustion but not with cynicism among primary care clinicians. J Am Med Inform Assoc 2020; 27: 531–38. [PubMed: 32016375]"
+    },
+    {
+      "page": 5,
+      "type": "ref_text",
+      "text": "2. Epic. Epic and Microsoft bring GPT-4 to EHRs. May 5, 2023. [https://www.epic.com/epic/post/epic-and-microsoft-bring-gpt-4-to-ehrs](https://www.epic.com/epic/post/epic-and-microsoft-bring-gpt-4-to-ehrs) (accessed March 1, 2024)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "3. Nath B, Williams B, Jeffery MM, et al. Trends in electronic health record inbox messaging during the COVID-19 pandemic in an ambulatory practice network in New England. JAMA Netw Open 2021; 4: e2131490. [PubMed: 34636917]"
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "4. Chen S, Kann BH, Foote MB, et al. Use of artificial intelligence chatbots for cancer treatment information. JAMA Oncol 2023; 9: 1459–62. [PubMed: 37615976]"
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "5. Singhal K, Azizi S, Tu T, et al. Large language models encode clinical knowledge. Nature 2023; 620: 172–80. [PubMed: 37438534]"
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "6. Ayers JW, Poliak A, Dredze M, et al. Comparing physician and artificial intelligence chatbot responses to patient questions posted to a public social media forum. JAMA Intern Med 2023; 183: 589–96. [PubMed: 37115527]"
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "7. Sujan M, Furniss D, Grundy K, et al. Human factors challenges for the safe use of artificial intelligence in patient care. BMJ Health Care Inform 2019; 26: e100081."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "8. Cabitza F, Rasoini R, Gensini GF. Unintended consequences of machine learning in medicine. JAMA 2017; 318: 517–18. [PubMed: 28727867]"
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "9. Bitterman DS, Aerts HJWL, Mak RH. Approaching autonomy in medical artificial intelligence. Lancet Digit Health 2020; 2: e447–49. [PubMed: 33328110]"
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "10. Meskó B, Topol EJ. The imperative for regulatory oversight of large language models (or generative AI) in healthcare. NPJ Digit Med 2023; 6: 120. [PubMed: 37414860]"
+    },
+    {
+      "page": 7,
+      "type": "text",
+      "text": "Total number of responses that included each content category for manual, LLM draft, and LLM-assisted responses. (A) The overall distribution of content categories present in each response type. Pairwise comparisons of the overall distributions according to response type were done using Mann–Whitney U tests. (B) Visualisation of the total count of each category for the three response types. LLM=large language model."
+    }
+  ]
+}

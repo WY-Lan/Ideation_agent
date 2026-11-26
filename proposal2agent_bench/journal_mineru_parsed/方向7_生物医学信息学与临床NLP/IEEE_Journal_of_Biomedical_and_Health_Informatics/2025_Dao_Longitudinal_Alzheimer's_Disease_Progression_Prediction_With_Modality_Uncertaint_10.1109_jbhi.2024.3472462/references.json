@@ -1,0 +1,238 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/IEEE_Journal_of_Biomedical_and_Health_Informatics/2025_Dao_Longitudinal_Alzheimer's_Disease_Progression_Prediction_With_Modality_Uncertaint_10.1109_jbhi.2024.3472462.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[1]. Li X, Feng X, Sun X, Hou N, Han F, and Liu Y, “Global, regional, and national burden of Alzheimer’s disease and other dementias, 1990–2019,” Front. Aging Neurosci, vol. 14, 2022, Art. no. 937486. [PubMed: 36299608]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[2]. Nichols E et al. , “Estimation of the global prevalence of dementia in 2019 and forecasted prevalence in 2050: An analysis for the global burden of disease study 2019,” Lancet Public Health, vol. 7, no. 2, pp. e105–e125, 2022. [PubMed: 34998485]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[3]. Gauthier S et al. , “Why has therapy development for dementia failed in the last two decades?,” Alzheimer’s Dement., vol. 12, no. 1, pp. 60–64, 2016. [PubMed: 26710325]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[4]. Livingston G et al. , “Dementia prevention, intervention, and care,” Lancet, vol. 390, no. 10113, pp. 2673–2734, 2017. [PubMed: 28735855]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[5]. Shi J, Zheng X, Li Y, Zhang Q, and Ying S, “Multimodal neuroimaging feature learning with multimodal stacked deep polynomial networks for diagnosis of Alzheimer’s disease,” IEEE J. Biomed. Health Inform, vol. 22, no. 1, pp. 173–183, Jan. 2018. [PubMed: 28113353]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[6]. Weiner M and Khachaturian Z, “The use of mri and pet for clinical diagnosis of dementia and investigation of cognitive impairment: A consensus report,” Alzheimer’s Assoc. Chicago, IL, vol. 1, pp. 1–15, 2005."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[7]. Iagaru A et al. PET/MRI in Oncology: Current Clinical Applications. Berlin, Germany: Springer, 2018."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[8]. Liedes J et al. , “Automatic segmentation of head and neck cancer from pet-MRI data using deep learning,” J. Med. Biol. Eng, vol. 43, no. 5, pp. 532–540, 2023."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[9]. Martens RM et al. , “Multiparametric functional MRI and 18 F-FDG-PET for survival prediction in patients with head and neck squamous cell carcinoma treated with (chemo) radiation,” Eur. Radiol, vol. 31, pp. 616–628, 2021. [PubMed: 32851444]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[10]. Martí-Juan G et al. , “MC-RVAE: Multi-channel recurrent variational autoencoder for multimodal alzheimer’s disease progression modelling,” NeuroImage, vol. 268, 2023, Art. no. 119892. [PubMed: 36682509]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[11]. Qiu S et al. , “Multimodal deep learning for Alzheimer’s disease dementia assessment,” Nature Commun, vol. 13, no. 1, 2022, Art. no. 3404. [PubMed: 35725739]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[12]. Mirabnahrazam G et al. , “Predicting time-to-conversion for dementia of Alzheimer’s type using multi-modal deep survival analysis,” Neurobiol. Aging, vol. 121, pp. 139–156, 2023. [PubMed: 36442416]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[13]. Rahim N, El-Sappagh S, Ali S, Muhammad K, Ser JD, and Abuhmed T, “Prediction of Alzheimer’s progression based on multimodal deep-learning-based fusion and visual explainability of time-series data,” Inf. Fusion, vol. 92, pp. 363–388, 2023."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[14]. Raza M, Awais M, Ellahi W, Aslam N, Nguyen HX, and Le-Minh H, “Diagnosis and monitoring of Alzheimer’s patients using classical and deep learning techniques,” Expert Syst. With Appl, vol. 136, pp. 353–364, 2019."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[15]. El-Sappagh S, Abuhmed T, Islam SR, and Kwak KS, “Multimodal multitask deep learning model for Alzheimer’s disease progression detection based on time series data,” Neurocomputing, vol. 412, pp. 197–215, 2020."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[16]. Hao X et al. , “Multi-modal neuroimaging feature selection with consistent metric constraint for diagnosis of alzheimer’s disease,” Med. Image Anal, vol. 60, 2020, Art. no. 101625. [PubMed: 31841947]"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[17]. Ning Z, Xiao Q, Feng Q, Chen W, and Zhang Y, “Relation-induced multi-modal shared representation learning for Alzheimer’s disease diagnosis,” IEEE Trans. Med. Imag, vol. 40, no. 6, pp. 1632–1645, Jun. 2021."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[18]. Odusami M, Maskeliūnas R, Damaševičius R, and Misra S, “Explainable deep-learning-based diagnosis of alzheimer’s disease using multimodal input fusion of pet and MRI images,” J. Med. Biol. Eng, vol. 43, no. 3, pp. 291–302, 2023."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[19]. Chen Y, Pan Y, Xia Y, and Yuan Y, “Disentangle first, then distill: A unified framework for missing modality imputation and Alzheimer’s disease diagnosis,” IEEE Trans. Med. Imag, vol. 42, no. 12, pp. 3566–3578, Dec. 2023."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "[20]. Zhou T, Liu M, Thung K-H, and Shen D, “Latent representation learning for Alzheimer’s disease diagnosis with incomplete multi-modality neuroimaging and genetic data,” IEEE Trans. Med. Imag, vol. 38, no. 10, pp. 2411–2422, Oct. 2019."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[21]. Gao X, Shi F, Shen D, and Liu M, “Task-induced pyramid and attention GAN for multimodal brain image imputation and classification in Alzheimer’s disease,” IEEE J. Biomed. Health Inform, vol. 26, no. 1, pp. 36–43, Jan. 2022. [PubMed: 34280112]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[22]. Gu A, Gulcehre C, Paine T, Hoffman M, and Pascanu R, “Improving the gating mechanism of recurrent neural networks,” in Proc. Int. Conf. Mach. Learn, PMLR, 2020, pp. 3800–3809."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[23]. Sukkar R, Katz E, Zhang Y, Raunig D, and Wyman BT, “Disease progression modeling using hidden markov models,” in Proc. Annu. Int. Conf. IEEE Eng. Med. Biol. Soc, 2012, pp. 2845–2848."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[24]. Doody RS, Pavlik V, Massman P, Rountree S, Darby E, and Chan W, “Predicting progression of Alzheimer’s disease,” Alzheimer’s Res. Ther, vol. 2, pp. 1–9, 2010. [PubMed: 20122289]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[25]. Dao D-P, Ho N-H, Kim J, and Yang H-J, “Improving recurrent gate mechanism for time-to-conversion prediction of Alzheimer’s disease,” in Proc. 9th Int. Conf. Smart Media Appl., 2020, pp. 66–71."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[26]. Ho N-H, Yang H-J, Kim J, Dao D-P, Park H-R, and Pant S, “Predicting progression of Alzheimer’s disease using forward-to-backward bidirectional network with integrative imputation,” Neural Netw., vol. 150, pp. 422–439, 2022. [PubMed: 35364417]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[27]. Cao W, Wang D, Li J, Zhou H, Li L, and Li Y, “Brits: Bidirectional recurrent imputation for time series,” in Proc. Adv. Neural Inf. Process. Syst, 2018, vol. 31, pp. 6776–6786."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[28]. Jung W et al. , “Deep recurrent model for individualized prediction of Alzheimer’s disease progression,” NeuroImage, vol. 237, 2021, Art. no. 118143. [PubMed: 33991694]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[29]. Che Z, Purushotham S, Cho K, Sontag D, and Liu Y, “Recurrent neural networks for multivariate time series with missing values,” Sci. Rep, vol. 8, no. 1, 2018, Art. no. 6085. [PubMed: 29666385]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[30]. Yoon J, Zame WR, and van der Schaar M, “Estimating missing data in temporal data streams using multi-directional recurrent neural networks,” IEEE Trans. Biomed. Eng, vol. 66, no. 5, pp. 1477–1490, May 2019. [PubMed: 30296210]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[31]. Luo Y et al. , “Multivariate time series imputation with generative adversarial networks,” in Proc. Adv. Neural Inf. Process. Syst, 2018, vol. 31, pp. 1603–1614."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[32]. Kachuee M, Karkkainen K, Goldstein O, Darabi S, and Sarrafzadeh M, “Generative imputation and stochastic prediction,” IEEE Trans. Pattern Anal. Mach. Intell, vol. 44, no. 3, pp. 1278–1288, Mar. 2022. [PubMed: 32894706]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[33]. Yang S, Dong M, Wang Y, and Xu C, “Adversarial recurrent time series imputation,” IEEE Trans. Neural Netw. Learn. Syst, vol. 34, no. 4, pp. 1639–1650, Apr. 2023. [PubMed: 32749970]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[34]. Lei B, Hou W, Zou W, Li X, Zhang C, and Wang T, “Longitudinal score prediction for Alzheimer’s disease based on ensemble correntropy and spatial–temporal constraint,” Brain Imag. Behav, vol. 13, pp. 126–137, 2019."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[35]. Ouyang J et al. , “Longitudinal pooling & consistency regularization to model disease progression from MRIS,” IEEE J. Biomed. Health Inf, vol. 25, no. 6, pp. 2082–2092, Jun. 2021."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[36]. Ho N-H, Jeong Y-H, and Kim J, “Multimodal multitask learning for predicting MCI to ad conversion using stacked polynomial attention network and adaptive exponential decay,” Sci. Rep, vol. 13, no. 1, 2023, Art. no. 11243. [PubMed: 37433809]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[37]. Xu L et al. , “Multi-modal sequence learning for Alzheimer’s disease progression prediction with incomplete variable-length longitudinal data,” Med. Image Anal, vol. 82, 2022, Art. no. 102643. [PubMed: 36208572]"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[38]. Wu M and Goodman N, “Multimodal generative models for scalable weakly-supervised learning,” in Proc. Adv. Neural Inf. Process. Syst, 2018, vol. 31, pp. 5580–5590."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[39]. Shi Y et al. , “Variational mixture-of-experts autoencoders for multi-modal deep generative models,” in Proc. Adv. Neural Inf. Process. Syst, 2019, vol. 32, pp. 15718–15729."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[40]. Cao Y and Fleet DJ, “Generalized product of experts for automatic and principled fusion of Gaussian process predictions,” 2014, arXiv:1410.7827"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "[41]. Bryant E, “Study reveals how apoe4 gene may increase risk for dementia,” Nat. Inst. Aging, 2021. [Online]. Available: [https://www.nia.nih.gov/news/study-reveals-how-apoe4-gene-may-increase-risk-dementia](https://www.nia.nih.gov/news/study-reveals-how-apoe4-gene-may-increase-risk-dementia)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "[42]. Zandifar A et al. , “MRI and cognitive scores complement each other to accurately predict Alzheimer’s dementia 2 to 7 years before clinical onset,” NeuroImage: Clin., vol. 25, 2020, Art. no. 102121. [PubMed: 31931400]"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "[43]. Fonov V et al. , “Unbiased average age-appropriate atlases for pediatric studies,” Neuroimage, vol. 54, no. 1, pp. 313–327, 2011. [PubMed: 20656036]"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "[44]. Fonov VS, Evans AC, McKinstry RC, Almli CR, and Collins D, “Unbiased nonlinear average age-appropriate brain templates from birth to adulthood,” NeuroImage, vol. 47, 2009, Art. no. S102."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "[46]. Nguyen M et al. , “Predicting Alzheimer’s disease progression using deep recurrent neural networks,” NeuroImage, vol. 222, 2020, Art. no. 117203. [PubMed: 32763427]"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "[45]. Kingma DP and Ba J, “Adam: A method for stochastic optimization,” 2014, arXiv:1412.6980"
+    }
+  ]
+}

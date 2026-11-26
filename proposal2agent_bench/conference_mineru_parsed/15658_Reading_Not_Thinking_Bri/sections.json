@@ -1,0 +1,359 @@
+{
+  "source": "15658_Reading_Not_Thinking_Bri.pdf",
+  "sections": [
+    {
+      "heading": "Reading, Not Thinking: Understanding and Bridging the Modality Gap When Text Becomes Pixels in Multimodal LLMs",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 1
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "3 Evaluation Setup",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "3.1 Datasets",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "3.2 Input Modalities",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "3.3 Models",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "4 Data Characteristics and Rendering Confounds",
+      "level": 2,
+      "page": 4,
+      "block_index": 11
+    },
+    {
+      "heading": "4.1 Modality Gap on Synthetic and Natural Images",
+      "level": 2,
+      "page": 4,
+      "block_index": 12
+    },
+    {
+      "heading": "4.2 Image Recognition Cannot Fully Explain the Modality Gap",
+      "level": 2,
+      "page": 6,
+      "block_index": 0
+    },
+    {
+      "heading": "4.3 Rendering Choices Confound Visual Evaluation",
+      "level": 2,
+      "page": 6,
+      "block_index": 4
+    },
+    {
+      "heading": "5 Error Analysis",
+      "level": 2,
+      "page": 7,
+      "block_index": 1
+    },
+    {
+      "heading": "5.1 Method",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "5.2 Error Taxonomy and Findings",
+      "level": 2,
+      "page": 7,
+      "block_index": 8
+    },
+    {
+      "heading": "6 Bridging the Modality Gap via Self-Distillation",
+      "level": 2,
+      "page": 8,
+      "block_index": 6
+    },
+    {
+      "heading": "6.1 Results",
+      "level": 2,
+      "page": 9,
+      "block_index": 1
+    },
+    {
+      "heading": "7 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 3
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 5
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 7
+    },
+    {
+      "heading": "A Realistic Data Preparation",
+      "level": 2,
+      "page": 13,
+      "block_index": 12
+    },
+    {
+      "heading": "B Detailed Input Settings",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "B.1 OCR Prompt",
+      "level": 2,
+      "page": 16,
+      "block_index": 4
+    },
+    {
+      "heading": "C Dataset Statistics",
+      "level": 2,
+      "page": 16,
+      "block_index": 6
+    },
+    {
+      "heading": "D Experiment Setting Details",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "E HumanEval Results",
+      "level": 2,
+      "page": 17,
+      "block_index": 4
+    },
+    {
+      "heading": "F Rendering Significance Tests",
+      "level": 2,
+      "page": 18,
+      "block_index": 3
+    },
+    {
+      "heading": "G Resolution Sensitivity",
+      "level": 2,
+      "page": 18,
+      "block_index": 5
+    },
+    {
+      "heading": "H Full Results Table",
+      "level": 2,
+      "page": 19,
+      "block_index": 5
+    },
+    {
+      "heading": "I Evaluation for QASPER and SQuAD v2.",
+      "level": 2,
+      "page": 23,
+      "block_index": 1
+    },
+    {
+      "heading": "J Compute Resources",
+      "level": 2,
+      "page": 23,
+      "block_index": 3
+    },
+    {
+      "heading": "K FLOPs Analysis",
+      "level": 2,
+      "page": 24,
+      "block_index": 1
+    },
+    {
+      "heading": "L OCR Quality and Task Accuracy",
+      "level": 2,
+      "page": 24,
+      "block_index": 4
+    },
+    {
+      "heading": "L.1 Handwriting Transcription Check",
+      "level": 2,
+      "page": 24,
+      "block_index": 7
+    },
+    {
+      "heading": "M Inference-Time CoT Prompting in Images",
+      "level": 2,
+      "page": 25,
+      "block_index": 4
+    },
+    {
+      "heading": "N Reasoning Collapse Example",
+      "level": 2,
+      "page": 26,
+      "block_index": 1
+    },
+    {
+      "heading": "O Human Annotation Details",
+      "level": 2,
+      "page": 26,
+      "block_index": 4
+    },
+    {
+      "heading": "P Limitations",
+      "level": 2,
+      "page": 27,
+      "block_index": 10
+    },
+    {
+      "heading": "Q Output Lengths by Correctness",
+      "level": 2,
+      "page": 30,
+      "block_index": 0
+    },
+    {
+      "heading": "R Significance Tests",
+      "level": 2,
+      "page": 31,
+      "block_index": 1
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 32,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 32,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 33,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 33,
+      "block_index": 4
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 33,
+      "block_index": 11
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 33,
+      "block_index": 15
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 34,
+      "block_index": 2
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 34,
+      "block_index": 15
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 35,
+      "block_index": 0
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 35,
+      "block_index": 13
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 35,
+      "block_index": 22
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 36,
+      "block_index": 3
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 36,
+      "block_index": 14
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 37,
+      "block_index": 1
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 37,
+      "block_index": 14
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 37,
+      "block_index": 23
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 38,
+      "block_index": 3
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 38,
+      "block_index": 12
+    }
+  ]
+}

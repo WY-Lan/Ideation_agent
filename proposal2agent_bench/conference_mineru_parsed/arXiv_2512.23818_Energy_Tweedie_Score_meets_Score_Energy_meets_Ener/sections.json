@@ -1,0 +1,461 @@
+{
+  "source": "arXiv_2512.23818_Energy_Tweedie_Score_meets_Score_Energy_meets_Ener.pdf",
+  "sections": [
+    {
+      "heading": "Energy-Tweedie: Score meets Score, Energy meets Energy",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "2 Background",
+      "level": 2,
+      "page": 2,
+      "block_index": 3
+    },
+    {
+      "heading": "2.1 Denoising, Tweedie’s Formula, and Score Matching",
+      "level": 2,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "2.2 Scoring Rules and the Energy Score",
+      "level": 2,
+      "page": 2,
+      "block_index": 16
+    },
+    {
+      "heading": "3 Tweedie-Like Formula for Gibbs Noise",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "Definition 3.1 (Noise potential and the Gibbs distribution)",
+      "level": 2,
+      "page": 3,
+      "block_index": 6
+    },
+    {
+      "heading": "Proposition 3.2 (Tweedie-Like Formula for Gibbs Noise)",
+      "level": 2,
+      "page": 3,
+      "block_index": 21
+    },
+    {
+      "heading": "3.1 Examples",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "Lemma 3.3",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "4 The Energy-Tweedie Identity",
+      "level": 2,
+      "page": 4,
+      "block_index": 13
+    },
+    {
+      "heading": "Theorem 4.1 (The Energy-Tweedie Identity)",
+      "level": 2,
+      "page": 4,
+      "block_index": 19
+    },
+    {
+      "heading": "Proposition 4.2 (Propriety of the Matched Kernel Score)",
+      "level": 2,
+      "page": 5,
+      "block_index": 1
+    },
+    {
+      "heading": "Corollary 4.4 (The Student-t case)",
+      "level": 2,
+      "page": 5,
+      "block_index": 16
+    },
+    {
+      "heading": "5 Applications and Empirical Consequences",
+      "level": 2,
+      "page": 6,
+      "block_index": 1
+    },
+    {
+      "heading": "5.1 Score Estimation",
+      "level": 2,
+      "page": 6,
+      "block_index": 3
+    },
+    {
+      "heading": "5.2 Noise Parameter Estimation",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "5.3 Energy-Tweedie Diffusion",
+      "level": 2,
+      "page": 8,
+      "block_index": 2
+    },
+    {
+      "heading": "6 Related Work",
+      "level": 2,
+      "page": 10,
+      "block_index": 1
+    },
+    {
+      "heading": "7 Discussion",
+      "level": 2,
+      "page": 10,
+      "block_index": 3
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "A Appendix",
+      "level": 2,
+      "page": 15,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Proofs of Section 2",
+      "level": 2,
+      "page": 15,
+      "block_index": 2
+    },
+    {
+      "heading": "A.1.1 Proof of the Generalized Tweedie Formula",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "ℓ(θ) the log-likelihood:",
+      "level": 2,
+      "page": 15,
+      "block_index": 8
+    },
+    {
+      "heading": "A.2 Proofs of Section 3",
+      "level": 2,
+      "page": 16,
+      "block_index": 15
+    },
+    {
+      "heading": "A.2.1 Proof of Proposition 3.2",
+      "level": 2,
+      "page": 16,
+      "block_index": 16
+    },
+    {
+      "heading": "A.2.2 Derivations for the Examples",
+      "level": 2,
+      "page": 16,
+      "block_index": 18
+    },
+    {
+      "heading": "A.2.3 Proof of Lemma 3.3",
+      "level": 2,
+      "page": 17,
+      "block_index": 7
+    },
+    {
+      "heading": "A.3 Proofs of Section 4",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    },
+    {
+      "heading": "A.3.1 Proof of Proposition 4.2",
+      "level": 2,
+      "page": 18,
+      "block_index": 1
+    },
+    {
+      "heading": "A.3.2 Proofs of Cors. 4.3 and 4.4",
+      "level": 2,
+      "page": 18,
+      "block_index": 13
+    },
+    {
+      "heading": "A.4 Appendix for Score Estimation",
+      "level": 2,
+      "page": 23,
+      "block_index": 0
+    },
+    {
+      "heading": "A.4.1 Bias-Variance decomposition of the Monte Carlo Score estimator",
+      "level": 2,
+      "page": 23,
+      "block_index": 1
+    },
+    {
+      "heading": "A.4.2 Empirical Score Comparisons",
+      "level": 2,
+      "page": 23,
+      "block_index": 15
+    },
+    {
+      "heading": "A.4.3 Derivations",
+      "level": 2,
+      "page": 29,
+      "block_index": 1
+    },
+    {
+      "heading": "A.5 Appendix for Parameter Estimation",
+      "level": 2,
+      "page": 33,
+      "block_index": 0
+    },
+    {
+      "heading": "A.5.1 Theoretical Appendix",
+      "level": 2,
+      "page": 33,
+      "block_index": 1
+    },
+    {
+      "heading": "Theorem A.1 (Oracle Identifiability of the Noise Parameters)",
+      "level": 2,
+      "page": 33,
+      "block_index": 11
+    },
+    {
+      "heading": "Proposition A.2 (Consistency of the Plug-in Estimator)",
+      "level": 2,
+      "page": 33,
+      "block_index": 23
+    },
+    {
+      "heading": "Corollary A.3 (λ Profile Closed-Form)",
+      "level": 2,
+      "page": 34,
+      "block_index": 16
+    },
+    {
+      "heading": "A.5.2 Extra Empirical Results",
+      "level": 2,
+      "page": 35,
+      "block_index": 1
+    },
+    {
+      "heading": "A.5.3 Proofs of Section 5.2",
+      "level": 2,
+      "page": 37,
+      "block_index": 0
+    },
+    {
+      "heading": "A.6 Appendix for Energy-Tweedie Diffusion",
+      "level": 2,
+      "page": 45,
+      "block_index": 0
+    },
+    {
+      "heading": "A.6.1 Diffusion Along Arbitrary Noise-Parameter Paths: Eight Gaussians",
+      "level": 2,
+      "page": 45,
+      "block_index": 1
+    },
+    {
+      "heading": "A.6.2 Energy-Tweedie Diffusion on MNIST",
+      "level": 2,
+      "page": 49,
+      "block_index": 1
+    },
+    {
+      "heading": "A.7 Further Connections",
+      "level": 2,
+      "page": 54,
+      "block_index": 0
+    },
+    {
+      "heading": "A.7.1 Connection Between the Noise Geometry and the Energy Score Loss",
+      "level": 2,
+      "page": 54,
+      "block_index": 2
+    },
+    {
+      "heading": "A.7.2 Denoising",
+      "level": 2,
+      "page": 54,
+      "block_index": 9
+    },
+    {
+      "heading": "A.8 Model Architectures and Training",
+      "level": 2,
+      "page": 55,
+      "block_index": 15
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 57,
+      "block_index": 0
+    },
+    {
+      "heading": "1) Claims",
+      "level": 2,
+      "page": 57,
+      "block_index": 1
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 57,
+      "block_index": 3
+    },
+    {
+      "heading": "2) Limitations",
+      "level": 2,
+      "page": 57,
+      "block_index": 5
+    },
+    {
+      "heading": "3) Theory assumptions and proofs",
+      "level": 2,
+      "page": 57,
+      "block_index": 9
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 57,
+      "block_index": 11
+    },
+    {
+      "heading": "4) Experimental result reproducibility",
+      "level": 2,
+      "page": 57,
+      "block_index": 13
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 57,
+      "block_index": 15
+    },
+    {
+      "heading": "5) Open access to data and code",
+      "level": 2,
+      "page": 57,
+      "block_index": 17
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 57,
+      "block_index": 19
+    },
+    {
+      "heading": "6) Experimental setting/details",
+      "level": 2,
+      "page": 57,
+      "block_index": 21
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 57,
+      "block_index": 23
+    },
+    {
+      "heading": "7) Experiment statistical significance",
+      "level": 2,
+      "page": 57,
+      "block_index": 25
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 57,
+      "block_index": 27
+    },
+    {
+      "heading": "8) Experiments compute resources",
+      "level": 2,
+      "page": 58,
+      "block_index": 0
+    },
+    {
+      "heading": "9) Code of ethics",
+      "level": 2,
+      "page": 58,
+      "block_index": 4
+    },
+    {
+      "heading": "10) Broader impacts",
+      "level": 2,
+      "page": 58,
+      "block_index": 8
+    },
+    {
+      "heading": "11) Safeguards",
+      "level": 2,
+      "page": 58,
+      "block_index": 12
+    },
+    {
+      "heading": "12) Licenses for existing assets",
+      "level": 2,
+      "page": 58,
+      "block_index": 16
+    },
+    {
+      "heading": "13) New assets",
+      "level": 2,
+      "page": 58,
+      "block_index": 20
+    },
+    {
+      "heading": "14) Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 58,
+      "block_index": 24
+    },
+    {
+      "heading": "15) Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 58,
+      "block_index": 28
+    },
+    {
+      "heading": "16) Declaration of LLM usage",
+      "level": 2,
+      "page": 59,
+      "block_index": 3
+    },
+    {
+      "heading": "Answer: [N/A]",
+      "level": 2,
+      "page": 59,
+      "block_index": 5
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "source": "6692_Geometry_Guided_Semantic_.pdf",
+  "sections": [
+    {
+      "heading": "Geometry-Guided Semantic Reconstruction for 3D Instance Segmentation",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "3 The Proposed Method",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "3.1 Overall Architecture",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "3.2 Geometry-Modulated Semantic Injection",
+      "level": 2,
+      "page": 3,
+      "block_index": 6
+    },
+    {
+      "heading": "3.3 Masked Semantic Reconstruction",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "3.4 Training Objective",
+      "level": 2,
+      "page": 5,
+      "block_index": 8
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 5,
+      "block_index": 13
+    },
+    {
+      "heading": "4.1 Experimental Setup",
+      "level": 2,
+      "page": 5,
+      "block_index": 14
+    },
+    {
+      "heading": "Efficiency o f Superpoint-Level Representation",
+      "level": 2,
+      "page": 6,
+      "block_index": 2
+    },
+    {
+      "heading": "4.2 Main Results",
+      "level": 2,
+      "page": 6,
+      "block_index": 7
+    },
+    {
+      "heading": "4.3 Ablation Studies",
+      "level": 2,
+      "page": 8,
+      "block_index": 1
+    },
+    {
+      "heading": "Reconstruction",
+      "level": 2,
+      "page": 9,
+      "block_index": 5
+    },
+    {
+      "heading": "5 Conclusion",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 0
+    },
+    {
+      "heading": "A Additional Experimental Results",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Generalization to ScanNet++",
+      "level": 2,
+      "page": 13,
+      "block_index": 1
+    },
+    {
+      "heading": "A.2 ScanNet200 Comparisons",
+      "level": 2,
+      "page": 13,
+      "block_index": 4
+    },
+    {
+      "heading": "A.3 Training Cost",
+      "level": 2,
+      "page": 14,
+      "block_index": 0
+    },
+    {
+      "heading": "A.4 Fusion Operator",
+      "level": 2,
+      "page": 14,
+      "block_index": 3
+    },
+    {
+      "heading": "A.5 Prior Robustness",
+      "level": 2,
+      "page": 14,
+      "block_index": 6
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 15,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 15,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 15,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 15,
+      "block_index": 23
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 16,
+      "block_index": 22
+    },
+    {
+      "heading": "Answer: [No]",
+      "level": 2,
+      "page": 17,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 17,
+      "block_index": 2
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 17,
+      "block_index": 11
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 17,
+      "block_index": 19
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 18,
+      "block_index": 4
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 18,
+      "block_index": 13
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 18,
+      "block_index": 21
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 19,
+      "block_index": 4
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 19,
+      "block_index": 13
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 20,
+      "block_index": 3
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 20,
+      "block_index": 11
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 20,
+      "block_index": 19
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 21,
+      "block_index": 2
+    }
+  ]
+}

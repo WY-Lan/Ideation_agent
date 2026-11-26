@@ -1,0 +1,288 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Tolle_Evolving_reservoir_computers_reveal_bidirectional_coupling_between_predictive_po_10.1016_j.patter.2025.101457.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "1. Jaeger, H. The‘‘ echo state’’ approach to analysing and training recurrent neural networks-with an erratum note’. Tech. Rep. 148 German National Research Center for Information Technology GMD Technical Report Bonn, Germany (2001). doi: [https://doi.org/10.24406/publica-fhg-291111](https://doi.org/10.24406/publica-fhg-291111)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "2. Maass, W., Natschlä ger, T., and Markram, H. (2002). Real-time computing without stable states: A new framework for neural computation based on perturbations. Neural Comput. 14, 2531–2560. [https://doi.org/10.1162/089976602760407955](https://doi.org/10.1162/089976602760407955)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "3. Buonomano, D.V., and Maass, W. (2009). State-dependent computations: spatiotemporal processing in cortical networks. Nat. Rev. Neurosci. 10, 113–125. [https://doi.org/10.1038/nrn2558](https://doi.org/10.1038/nrn2558)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "4. Yan, M., Huang, C., Bienstman, P., Tino, P., Lin, W., and Sun, J. (2024). Emerging opportunities and challenges for the future of reservoir computing. Nat. Commun. 15, 2056. [https://doi.org/10.1038/s41467-024-45187-1](https://doi.org/10.1038/s41467-024-45187-1)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "5. Suárez, L.E., Richards, B.A., Lajoie, G., and Mi�sic, � B. (2021). Learning function from structure in neuromorphic networks. Nat. Mach. Intell. 3, 771–786. [https://doi.org/10.1038/s42256-021-00376-1](https://doi.org/10.1038/s42256-021-00376-1)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "6. Suárez, L.E., Mihalik, Á ., Milisav, F., Marshall, K., Li, M., Vértes, P.E., Lajoie, G., and Mi�sic, � B. (2024). Connectome-based reservoir computing with the conn2res toolbox. Nat. Commun. 15, 656. [https://doi.org/10.1038/s41467-024-44900-4](https://doi.org/10.1038/s41467-024-44900-4)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "7. Damicelli, F., Hilgetag, C.C., and Goulas, A. (2022). Brain connectivity meets reservoir computing. PLoS Comput. Biol. 18, e1010639. [https://doi.org/10.1371/journal.pcbi.1010639](https://doi.org/10.1371/journal.pcbi.1010639)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "8. Luppi, A.I., Rosas, F.E., Mediano, P.A.M., Menon, D.K., and Stamatakis, E.A. (2024). Information decomposition and the informational architecture of the brain. Trends Cogn. Sci. 28, 352–368. [https://doi.org/10.1016/j.tics.2023.11.005](https://doi.org/10.1016/j.tics.2023.11.005)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "9. Feldman, J. (2013). The neural binding problem(s). Cogn. Neurodyn. 7, 1–11. [https://doi.org/10.1007/s11571-012-9219-8](https://doi.org/10.1007/s11571-012-9219-8)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "10. Bedau, M.A. (2008). Downward causation and autonomy in weak emergence. In Emergence: Contemporary Readings in Philosophy and Science, pp. 505–512. [https://doi.org/10.7551/mitpress/9780262026215.001.0001](https://doi.org/10.7551/mitpress/9780262026215.001.0001)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "11. Luppi, A.I., Mediano, P.A.M., Rosas, F.E., Allanson, J., Pickard, J.D., Williams, G.B., Craig, M.M., Finoia, P., Peattie, A.R.D., Coppola, P., et al. (2023). Reduced emergent character of neural dynamics in patients with a disrupted connectome. Neuroimage 269, 119926. [https://doi.org/10.1016/j.neuroimage.2023.119926](https://doi.org/10.1016/j.neuroimage.2023.119926)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "12. Barnett, L., and Seth, A.K. (2023). Dynamical independence: Discovering emergent macroscopic processes in complex dynamical systems. Phys. Rev. E 108, 014304. [https://doi.org/10.1103/PhysRevE.108.014304](https://doi.org/10.1103/PhysRevE.108.014304)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "13. Rosas, F.E., Mediano, P.A.M., Jensen, H.J., Seth, A.K., Barrett, A.B., Carhart-Harris, R.L., and Bor, D. (2020). Reconciling emergences: An information-theoretic approach to identify causal emergence in multivariate data. PLoS Comput. Biol. 16, e1008289. [https://doi.org/10.1371/journal.pcbi.1008289](https://doi.org/10.1371/journal.pcbi.1008289)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "14. Williams, P.L., and Beer, R.D. (2010). Nonnegative decomposition of multi-variate information. Preprint at arXiv. [https://doi.org/10.48550/arXiv.1004.2515](https://doi.org/10.48550/arXiv.1004.2515)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "15. Mediano, P.A.M., Rosas, F.E., Luppi, A.I., Jensen, H.J., Seth, A.K., Barrett, A.B., Carhart-Harris, R.L., and Bor, D. (2022). Greater than the parts: a review of the information decomposition approach to causal emergence. Philos. Trans. A Math. Phys. Eng. Sci. 380, 20210246. [https://doi.org/10.1098/rsta.2021.0246](https://doi.org/10.1098/rsta.2021.0246)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "16. Bressler, S.L., and Seth, A.K. (2011). Wiener–granger causality: A well established methodology. Neuroimage 58, 323–329. [https://doi.org/10.1016/j.neuroimage.2010.02.059](https://doi.org/10.1016/j.neuroimage.2010.02.059)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "17. Lorenz, E.N. (1963). Deterministic nonperiodic flow. J. Atmos. Sci. 20, 130–141. [https://doi.org/10.1175/1520-0469](https://doi.org/10.1175/1520-0469)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "18. Sprott, J.C. (1994). Some simple chaotic flows. Phys. Rev. E Stat. Phys. Plasmas Fluids Relat. Interdiscip. Topics 50, R647–R650. [https://doi.org/10.1103/PHYSREVE.50.R647](https://doi.org/10.1103/PHYSREVE.50.R647)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "19. Schaefer, A., Kong, R., Gordon, E.M., Laumann, T.O., Zuo, X.N., Holmes, A.J., Eickhoff, S.B., and Yeo, B.T.T. (2018). Local-global parcellation of the human cerebral cortex from intrinsic functional connectivity mri. Cereb. Cortex 28, 3095–3114. [https://doi.org/10.1093/cercor/bhx179](https://doi.org/10.1093/cercor/bhx179)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "20. Van Essen, D.C., Smith, S.M., Barch, D.M., Behrens, T.E.J., Yacoub, E., and Ugurbil, � K.; WU-Minn HCP Consortium (2013). The wu-minn human connectome project: An overview. Neuroimage 80, 62–79. [https://doi.org/10.1016/j.neuroimage.2013.05.041](https://doi.org/10.1016/j.neuroimage.2013.05.041)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "21. Harvey, I. (2011). The microbial genetic algorithm. In Advances in Artificial Life. Darwin Meets von Neumann (Springer Berlin Heidelberg), pp. 126–133. [https://doi.org/10.1007/978-3-642-21314-4\\_16](https://doi.org/10.1007/978-3-642-21314-4_16)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "22. Comolatti, R., and Hoel, E. (2025). Consilience in causation: Causal emergence is found across measures of causation. Entropy 27, 825. [https://doi.org/10.3390/e27080825](https://doi.org/10.3390/e27080825)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "23. Proca, A.M., Rosas, F.E., Luppi, A.I., Bor, D., Crosby, M., and Mediano, P.A.M. (2024). Synergistic information supports modality integration and flexible learning in neural networks solving multiple tasks. PLoS Comput. Biol. 20, e1012178. [https://doi.org/10.1371/journal.pcbi.1012178](https://doi.org/10.1371/journal.pcbi.1012178)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "24. Hoel, E.P., Albantakis, L., and Tononi, G. (2013). Quantifying causal emergence shows that macro can beat micro. Proc. Natl. Acad. Sci. USA 110, 19790–19795. [https://doi.org/10.1073/pnas.1314922110](https://doi.org/10.1073/pnas.1314922110)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "25. Hoel, E.P., Albantakis, L., Marshall, W., and Tononi, G. (2016). Can the macro beat the micro? integrated information across spatiotemporal scales. Neurosci. Conscious. 2016, niw012. [https://doi.org/10.1093/nc/niw012](https://doi.org/10.1093/nc/niw012)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "26. Pearl, J., and Mackenzie, D. (2018). The Book of Why: The New Science of Cause and Effect (Penguin Books). [https://books.google.co.uk/books?id=a3eFtAEACAAJ](https://books.google.co.uk/books?id=a3eFtAEACAAJ)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "27. Mediano, P.A.M., Rosas, F.E., Luppi, A.I., Carhart-Harris, R.L., Bor, D., Seth, A.K., and Barrett, A.B. (2025). Toward a unified taxonomy of information dynamics via integrated information decomposition. Proc. Natl. Acad. Sci. USA 122, e2423297122. [https://doi.org/10.1073/pnas.2423297122](https://doi.org/10.1073/pnas.2423297122)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "28. Luppi, A.I., Mediano, P.A.M., Rosas, F.E., Harrison, D.J., Carhart-Harris, R.L., Bor, D., and Stamatakis, E.A. (2021). What it is like to be a bit: an integrated information decomposition account of emergent mental phenomena. Neurosci. Conscious. 2021, niab027. [https://doi.org/10.1093/nc/niab027](https://doi.org/10.1093/nc/niab027)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "29. Albantakis, L., Hintze, A., Koch, C., Adami, C., and Tononi, G. (2014). Evolution of integrated causal structures in animats exposed to environments of increasing complexity. PLoS Comput. Biol. 10, e1003966. [https://doi.org/10.1371/journal.pcbi.1003966](https://doi.org/10.1371/journal.pcbi.1003966)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "30. Seth, A.K. (2005). Causal connectivity of evolved neural networks during behavior. Network 16, 35–54. [https://doi.org/10.1080/09548980500238756](https://doi.org/10.1080/09548980500238756)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "31. Varley, T.F., and Bongard, J. (2024). Evolving higher-order synergies reveals a trade-off between stability and information integration capacity in complex systems. Chaos 34, 063127. [https://doi.org/10.1063/5.0200425](https://doi.org/10.1063/5.0200425)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "32. Luppi, A.I., Mediano, P.A.M., Rosas, F.E., Holland, N., Fryer, T.D., O’Brien, J.T., Rowe, J.B., Menon, D.K., Bor, D., and Stamatakis, E.A. (2022). A synergistic core for human brain evolution and cognition. Nat. Neurosci. 25, 771–782. [https://doi.org/10.1038/s41593-022-01070-0](https://doi.org/10.1038/s41593-022-01070-0)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "33. Varley, T.F., Pope, M., Faskowitz, J., and Sporns, O. (2023). Multivariate information theory uncovers synergistic subsystems of the human cerebral cortex. Commun. Biol. 6, 451. [https://doi.org/10.1038/s42003-023-04843-w](https://doi.org/10.1038/s42003-023-04843-w)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "34. Gidon, A., Zolnik, T.A., Fidzinski, P., Bolduan, F., Papoutsi, A., Poirazi, P., Holtkamp, M., Vida, I., and Larkum, M.E. (2020). Dendritic action potentials and computation in human layer 2/3 cortical neurons. Science 367, 83–87. [https://doi.org/10.1126/science.aax6239](https://doi.org/10.1126/science.aax6239)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "35. Rosas, F.E., Mediano, P.A.M., Rassouli, B., and Barrett, A.B. (2020). An operational information decomposition via synergistic disclosure. J. Phys. A: Math. Theor. 53, 485001. [https://doi.org/10.1088/1751-8121](https://doi.org/10.1088/1751-8121)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "36. Luppi, A.I., Rosas, F.E., Noonan, M.P., Mediano, P.A.M., Kringelbach, M.L., Carhart-Harris, R.L., Stamatakis, E.A., Vernon, A.C., and Turkheimer, F.E. (2024). Oxygen and the spark of human brain evolution: Complex interactions of metabolism and cortical expansion across development and evolution. Neuroscientist 30, 173–198. [https://doi.org/10.1177/10738584221138032](https://doi.org/10.1177/10738584221138032)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "37. Bullmore, E., and Sporns, O. (2009). Complex brain networks: graph theoretical analysis of structural and functional systems. Nat. Rev. Neurosci. 10, 186–198. [https://doi.org/10.1038/nrn2575](https://doi.org/10.1038/nrn2575)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "38. Gatica, M., E Rosas, F., A M Mediano, P., Dı´ez, I., P Swinnen, S., Orio, P., Cofré , R., and M Cortes, J. (2022). High-order functional redundancy in ageing explained via alterations in the connectome in a whole-brain model. PLoS Comput. Biol. 18, e1010431. [https://doi.org/10.1371/jour-nal.pcbi.1010431](https://doi.org/10.1371/journal.pcbi.1010431)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "39. Farrell, M., Recanatesi, S., and Shea-Brown, E. (2023). From lazy to rich to exclusive task representations in neural networks and neural codes. Curr. Opin. Neurobiol. 83, 102780. [https://doi.org/10.1016/j.conb.2023.102780](https://doi.org/10.1016/j.conb.2023.102780)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "40. Tan, C., Sarlija, � M., and Kasabov, N. (2020). Spiking neural networks: Background, recent development and the neucube architecture. Neural Process. Lett. 52, 1675–1701. [https://doi.org/10.1007/s11063-020-10322-8](https://doi.org/10.1007/s11063-020-10322-8)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "41. Joshi, J., Rubart, M., and Zhu, W. (2019). Optogenetics: Background, methodological advances and potential applications for cardiovascular research and medicine. Front. Bioeng. Biotechnol. 7, 466. [https://doi.org/10.3389/fbioe.2019.00466](https://doi.org/10.3389/fbioe.2019.00466)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "42. Grienberger, C., Giovannucci, A., Zeiger, W., and Portera-Cailliau, C. (2022). Two-photon calcium imaging of neuronal activity. Nat. Rev. Methods Primers 2, 67. [https://doi.org/10.1038/s43586-022-00147-1](https://doi.org/10.1038/s43586-022-00147-1)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "43. Gutknecht, A.J., Makkeh, A., and Wibral, M. (2025). From babel to boole: The logical organization of information decompositions. Proc. R. Soc. A A. 481, 20240174. [https://doi.org/10.1098/rspa.2024.0174](https://doi.org/10.1098/rspa.2024.0174)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "44. Kay, J.W., Schulz, J.M., and Phillips, W.A. (2022). A comparison of partial information decompositions using data from real and simulated layer 5b pyramidal cells. Entropy 24, 1021. [https://doi.org/10.3390/e24081021](https://doi.org/10.3390/e24081021)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "45. Rosas, F.E., Geiger, B.C., Luppi, A.I., Seth, A.K., Polani, D., Gastpar, M., and Mediano, P.A.M. (2024). Software in the natural world: A computational approach to emergence in complex multi-level systems. Preprint at arXiv. [https://doi.org/10.1016/j.conb.2023.102780](https://doi.org/10.1016/j.conb.2023.102780)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "46. Brodu, N., and Crutchfield, J.P. (2022). Discovering causal structure with reproducing-kernel hilbert space ϵ-machines. Chaos 32, 023103. [https://doi.org/10.1063/5.0062829](https://doi.org/10.1063/5.0062829)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "47. Ugurbil, � K., Xu, J., Auerbach, E.J., Moeller, S., Vu, A.T., Duarte-Carvajalino, J.M., Lenglet, C., Wu, X., Schmitter, S., van de Moortele, P.F., et al. (2013). Pushing spatial and temporal resolution for functional and diffusion mri in the human connectome project. Neuroimage 80, 80–104. [https://doi.org/10.1016/j.neuroimage.2013.05.012](https://doi.org/10.1016/j.neuroimage.2013.05.012)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "48. Glasser, M.F., Sotiropoulos, S.N., Wilson, J.A., Coalson, T.S., Fischl, B., Andersson, J.L., Xu, J., Jbabdi, S., Webster, M., Polimeni, J.R., et al. (2013). The minimal preprocessing pipelines for the human connectome project. Neuroimage 80, 105–124. [https://doi.org/10.1016/j.neuroimage.2013.04.127](https://doi.org/10.1016/j.neuroimage.2013.04.127)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "49. Luppi, A.I., and Stamatakis, E.A. (2021). Combining network topology and information theory to construct representative brain networks. Netw. Neurosci. 5, 96–124. [https://doi.org/10.1162/netn\\_a\\_00170](https://doi.org/10.1162/netn_a_00170)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "50. Yeh, F.C. (2021). Dsi studio. Zenodo. [https://doi.org/10.5281/zenodo.4978980](https://doi.org/10.5281/zenodo.4978980)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "51. Yeh, F.C., Verstynen, T.D., Wang, Y., Ferná ndez-Miranda, J.C., and Tseng, W.Y.I. (2013). Deterministic diffusion fiber tracking improved by quantitative anisotropy. PLoS One 8, e80713. [https://doi.org/10.1371/journal.pone.0080713](https://doi.org/10.1371/journal.pone.0080713)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "52. Sporns, O., Tononi, G., and Kö tter, R. (2005). The human connectome: A structural description of the human brain. PLoS Comput. Biol. 1, e42. [https://doi.org/10.1371/journal.pcbi.0010042](https://doi.org/10.1371/journal.pcbi.0010042)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "53. Maier-Hein, K.H., Neher, P.F., Houde, J.C., Cô té , M.A., Garyfallidis, E., Zhong, J., Chamberland, M., Yeh, F.C., Lin, Y.C., Ji, Q., et al. (2017). The challenge of mapping the human connectome based on diffusion tractography. Nat. Commun. 8, 1349. [https://doi.org/10.1038/s41467-017-01285-x](https://doi.org/10.1038/s41467-017-01285-x)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "54. Platt, J.A., Wong, A., Clark, R., Penny, S.G., and Abarbanel, H.D.I. (2021). Robust forecasting using predictive generalized synchronization in reservoir computing. Chaos 31, 123118. [https://doi.org/10.1063/5.0066013](https://doi.org/10.1063/5.0066013)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "55. Yildiz, I.B., Jaeger, H., and Kiebel, S.J. (2012). Re-visiting the echo state property. Neural Netw. 35, 1–9. [https://doi.org/10.1016/j.neunet.2012.07.005](https://doi.org/10.1016/j.neunet.2012.07.005)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "56. Tolle, H. (2025). Code for the article ‘‘Evolving reservoir computers reveals bidirectional coupling between predictive power and emergent dynamics’’. Zenodo. [https://doi.org/10.5281/zenodo.17501267](https://doi.org/10.5281/zenodo.17501267)."
+    }
+  ]
+}

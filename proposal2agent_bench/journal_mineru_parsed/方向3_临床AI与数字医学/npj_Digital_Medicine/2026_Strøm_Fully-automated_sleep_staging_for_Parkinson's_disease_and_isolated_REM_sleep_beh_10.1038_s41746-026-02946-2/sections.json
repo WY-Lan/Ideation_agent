@@ -1,0 +1,143 @@
+{
+  "source": "方向3_临床AI与数字医学/npj_Digital_Medicine/2026_Strøm_Fully-automated_sleep_staging_for_Parkinson's_disease_and_isolated_REM_sleep_beh_10.1038_s41746-026-02946-2.pdf",
+  "sections": [
+    {
+      "heading": "Fully-automated sleep staging for Parkinson’s disease and isolated REM sleep behavior disorder",
+      "level": 1,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "Sleep staging performance",
+      "level": 2,
+      "page": 2,
+      "block_index": 11
+    },
+    {
+      "heading": "Latency and length of REM sleep and N2 periods",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "Explaining sleep staging performance",
+      "level": 2,
+      "page": 4,
+      "block_index": 11
+    },
+    {
+      "heading": "REM sleep staging using confidence-based thresholding",
+      "level": 2,
+      "page": 5,
+      "block_index": 11
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 6,
+      "block_index": 6
+    },
+    {
+      "heading": "Methods Datasets",
+      "level": 2,
+      "page": 10,
+      "block_index": 5
+    },
+    {
+      "heading": "Data preprocessing and Record rejection",
+      "level": 2,
+      "page": 10,
+      "block_index": 12
+    },
+    {
+      "heading": "Sleep staging",
+      "level": 2,
+      "page": 10,
+      "block_index": 15
+    },
+    {
+      "heading": "Sleep staging analysis",
+      "level": 2,
+      "page": 12,
+      "block_index": 10
+    },
+    {
+      "heading": "Interrater assessment",
+      "level": 2,
+      "page": 13,
+      "block_index": 3
+    },
+    {
+      "heading": "Confidence estimates",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "Linear Regression Model",
+      "level": 2,
+      "page": 13,
+      "block_index": 7
+    },
+    {
+      "heading": "Confidence and arousals",
+      "level": 2,
+      "page": 13,
+      "block_index": 12
+    },
+    {
+      "heading": "Confidence as a threshold for REM sleep classification",
+      "level": 2,
+      "page": 13,
+      "block_index": 16
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 13,
+      "block_index": 18
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 13,
+      "block_index": 20
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 13,
+      "block_index": 24
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 14,
+      "block_index": 32
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 14,
+      "block_index": 34
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 14,
+      "block_index": 36
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 14,
+      "block_index": 38
+    }
+  ]
+}

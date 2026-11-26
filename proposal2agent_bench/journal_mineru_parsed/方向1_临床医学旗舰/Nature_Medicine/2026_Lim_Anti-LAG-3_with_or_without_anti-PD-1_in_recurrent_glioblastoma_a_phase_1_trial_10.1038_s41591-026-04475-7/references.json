@@ -1,0 +1,213 @@
+{
+  "source": "方向1_临床医学旗舰/Nature_Medicine/2026_Lim_Anti-LAG-3_with_or_without_anti-PD-1_in_recurrent_glioblastoma_a_phase_1_trial_10.1038_s41591-026-04475-7.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "1. Stupp, R. et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. N. Engl. J. Med. 352, 987–996 (2005)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "2. Reardon, D. A. et al. Effect of nivolumab vs bevacizumab in patients with recurrent glioblastoma: the CheckMate 143 phase 3 randomized clinical trial. JAMA Oncol. 6, 1003–1010 (2020)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "3. Omuro, A. et al. Radiotherapy combined with nivolumab or temozolomide for newly diagnosed glioblastoma with unmethylated MGMT promoter: an international randomized phase III trial. Neuro Oncol. 25, 123–134 (2023)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "4. Lim, M. et al. Phase III trial of chemoradiotherapy with temozolomide plus nivolumab or placebo for newly diagnosed glioblastoma with methylated MGMT promoter. Neuro Oncol. 24, 1935–1949 (2022)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "5. Larkin, J. et al. Combined nivolumab and ipilimumab or monotherapy in untreated melanoma. N. Engl. J. Med. 373, 23–34 (2015)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "6. Garon, E. B. et al. Pembrolizumab for the treatment of non– small-cell lung cancer. N. Engl. J. Med. 372, 2018–2028 (2015)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "7. Jackson, C. M., Choi, J. & Lim, M. Mechanisms of immunotherapy resistance: lessons from glioblastoma. Nat. Immunol. 20, 1100–1109 (2019)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "8. Lim, M., Xia, Y., Bettegowda, C. & Weller, M. Current state of immunotherapy for glioblastoma. Nat. Rev. Clin. Oncol. 15, 422–442 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "9. Liu, Y., Zhou, F., Ali, H., Lathia, J. D. & Chen, P. Immunotherapy for glioblastoma: current state, challenges, and future perspectives. Cell. Mol. Immunol. 21, 1354–1375 (2024)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "10. Harris-Bookman, S. et al. Expression of LAG-3 and efficacy of combination treatment with anti-LAG-3 and anti-PD-1 monoclonal antibodies in glioblastoma. Int. J. Cancer 143, 3201–3208 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "11. Huo, J.-L., Wang, Y.-T., Fu, W.-J., Lu, N. & Liu, Z.-S. The promising immune checkpoint LAG-3 in cancer immunotherapy: from basic research to clinical application. Front. Immunol. 13, 956090 (2022)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "12. Shan, C., Li, X. & Zhang, J. Progress of immune checkpoint LAG-3 in immunotherapy. Oncol. Lett. 20, 207 (2020)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "13. Tawbi, H. A. et al. Relatlimab and nivolumab versus nivolumab in untreated advanced melanoma. N. Engl. J. Med. 386, 24–34 (2022)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "14. Ellingson, B. M., Wen, P. Y. & Cloughesy, T. F. Modified criteria for radiographic response assessment in glioblastoma clinical trials. Neurotherapeutics 14, 307–320 (2017)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "15. Panda, A., Rosenfeld, J. A., Singer, E. A., Bhanot, G. & Ganesan, S. Genomic and immunologic correlates of LAG-3 expression in cancer. Oncoimmunology 9, 1756116 (2020)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "16. Kaech, S. M. & Ahmed, R. Memory CD8+ T cell differentiation: initial antigen encounter triggers a developmental program in naïve cells. Nat. Immunol. 2, 415–422 (2001)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "17. Hou, D. et al. B-cells drive response to PD-1 blockade in glioblastoma upon neutralization of TGFβ-mediated immunosuppression. Preprint at Research Square [https://doi.org/10.21203/rs.3.rs-2399170/v1](https://doi.org/10.21203/rs.3.rs-2399170/v1) (2023)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "18. Mair, M. J. et al. LAG-3 expression in the inflammatory microenvironment of glioma. J. Neurooncol. 152, 533–539 (2021)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "19. Woroniecka, K. et al. T-cell exhaustion signatures vary with tumor type and are severe in glioblastoma. Clin. Cancer Res. 24, 4175–4186 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "20. Forde, P. M. et al. Neoadjuvant PD-1 blockade in resectable lung cancer. N. Engl. J. Med. 378, 1976–1986 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "21. Huang, A. C. et al. A single dose of neoadjuvant PD-1 blockade predicts clinical outcomes in resectable melanoma. Nat. Med. 25, 454–461 (2019)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "22. Schalper, K. A. et al. Neoadjuvant nivolumab modifies the tumor immune microenvironment in resectable glioblastoma. Nat. Med. 25, 470–476 (2019)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "23. Benguigui, M. et al. Interferon-stimulated neutrophils as a predictor of immunotherapy response. Cancer Cell 42, 253–265 (2024)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "24. Deng, H. et al. An IFN-γ-related signature predicts prognosis and immunotherapy response in bladder cancer: results from real-world cohorts. Front. Genet. 13, 1100317 (2023)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "25. Li, S. et al. A high interferon gamma signature of CD8+ T cells predicts response to neoadjuvant immunotherapy plus chemotherapy in gastric cancer. Front. Immunol. 13, 1056144 (2022)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "26. Reijers, I. L. M. et al. IFN-γ signature enables selection of neoadjuvant treatment in patients with stage III melanoma. J. Exp. Med. 220, e20221952 (2023)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "27. Jackson, C. et al. Distinct myeloid-derived suppressor cell populations in human glioblastoma. Science 387, eabm5214 (2025)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "28. Sloan, L. et al. Radiation immunodynamics in patients with glioblastoma receiving chemoradiation. Front. Immunol. 15, 1438044 (2024)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "29. Long, G. V. et al. Neoadjuvant triplet immune checkpoint blockade in newly diagnosed glioblastoma. Nat. Med. 31, 1557–1566 (2025)."
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "text": "**Publisher’s note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+    },
+    {
+      "page": 12,
+      "type": "text",
+      "text": "**Open Access** This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the"
+    },
+    {
+      "page": 12,
+      "type": "text",
+      "text": "article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit [http://creativecommons.org/licenses/by-nc-nd/4.0/](http://creativecommons.org/licenses/by-nc-nd/4.0/)."
+    },
+    {
+      "page": 12,
+      "type": "text",
+      "text": "© The Author(s) 2026"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "30. Ascierto, P. A. et al. Nivolumab and relatlimab in patients with advanced melanoma that had progressed on anti-programmed death-1/programmed death ligand 1 therapy: results from the phase I/IIa RELATIVITY-020 trial. J. Clin. Oncol. 41, 2724–2735 (2023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "31. Zhang, B. et al. Immune-related adverse events from combination immunotherapy in cancer patients: a comprehensive meta-analysis of randomized controlled trials. Int. Immunopharmacol. 63, 292–298 (2018)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "32. Expansion Cohorts: Use in First-in-Human Clinical Trials to Expedite Development of Oncology Drugs and Biologics: Guidance for Industry (US Food & Drug Administration, 2022); [https://www.fda.gov/regulatory-information/search-fda-guidance-documents/expansion-cohorts-use-first-human-clinical-trials-expedite-development-oncology-drugs-and-biologics](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/expansion-cohorts-use-first-human-clinical-trials-expedite-development-oncology-drugs-and-biologics)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "33. Van Gassen, S. et al. FlowSOM: using self-organizing maps for visualization and interpretation of cytometry data. Cytometry A 87, 636–645 (2015)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "34. Berry, S. et al. Analysis of multispectral imaging with the AstroPath platform informs efficacy of PD-1 blockade. Science 372, eaba2609 (2021)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "35. Greenwald, N. F. et al. Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning. Nat. Biotechnol. 40, 555–565 (2022)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "36. Liu, C. C. et al. Robust phenotyping of highly multiplexed tissue imaging data using pixel-level clustering. Nat. Commun. 14, 4618 (2023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "37. Monti, S., Tamayo, P., Mesirov, J. & Golub, T. Consensus clustering: a resampling-based method for class discovery and visualization of gene expression microarray data. Mach. Learn. 52, 91–118 (2003)."
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Methods/2026_Ahern_Atom-level_enzyme_active_site_scaffolding_using_RFdiffusion2_10.1038_s41592-025-02975-x.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "1. Lovelock, S. L. et al. The road to fully programmable protein catalysis. Nature 606, 49–58 (2022)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "2. Hossack, E. J., Hardy, F. J. & Green, A. P. Building enzymes through design and evolution. ACS Catalysis 13, 12436–12444 (2023)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "3. Yeh, A. H.-W. et al. De novo design of luciferases using deep learning. Nature 614, 774–780 (2023)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "4. Zanghellini, A. et al. New algorithms and an in silico benchmark for computational enzyme design. Protein Sci. 15, 2785–2794 (2006)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "5. Song, Y. et al. Score-based generative modeling through stochastic differential equations. In International Conference on Learning Representations (2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "6. Ho, J., Jain, A. & Abbeel, P. Denoising diffusion probabilistic models. Adv. Neural Inf. Proc. Syst. 33, 6840–6851 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "7. Lipman, Y., Chen, R. T., Ben-Hamu, H., Nickel, M. & Le, M. Flow matching for generative modeling. In International Conference on Learning Representations (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "8. Albergo, M. S., Boffi, N. M. & Vanden-Eijnden, E. Stochastic interpolants: a unifying framework for flows and diffusions. In International Conference on Learning Representations (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "9. Watson, J. L. et al. De novo design of protein structure and function with RFdiffusion. Nature 620, 1089–1100 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "10. Campbell, A., Yim, J., Barzilay, R., Rainforth, T. & Jaakkola, T. Generative flows on discrete state-spaces: enabling multimodal flows with applications to protein co-design. In Proceedings of the 41st International Conference on Machine Learning 5453–5512 (JMLR, 2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "11. Lin, Y., Lee, M., Zhang, Z. & AlQuraishi, M. Out of many, one: designing and scaffolding proteins at the scale of the structural universe with Genie 2. Preprint at [https://arxiv.org/abs/2405.15489](https://arxiv.org/abs/2405.15489)(2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "12. Huguet, G. et al. Sequence-augmented SE (3)-flow matching for conditional protein backbone generation. Adv. Neural Inf. Process. Syst. 38 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "13. Anna Lauko et al. Computational design of serine hydrolases. Science 388, eadu2454 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "14. Braun, M. et al. Computational design of highly active de novo enzymes. Preprint at bioRxiv [https://doi.org/10.1101/2024.08.02.606416](https://doi.org/10.1101/2024.08.02.606416) (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "15. Houk, K. & Liu, F. Holy grails for computational organic chemistry and biochemistry. Acc. Chem. Research 50, 539–543 (2017)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "16. Buller, R. et al. From nature to industry: harnessing enzymes for biocatalysis. Science 382, 8615 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "17. Reisenbauer, J. C., Sicinski, K. M. & Arnold, F. H. Catalyzing the future: recent advances in chemical synthesis using enzymes. Curr. Opin. Chem. Biol. 83, 102536 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "18. Krishna, R. et al. Generalized biomolecular modeling and design with RoseTTAFold All-Atom. Science 384, 2528 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "19. Chen, T., Zhang, R. & Hinton, G. Analog bits: generating discrete data using diffusion models with self-conditioning. In International Conference on Learning Representations (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "20. Esser, P. et al. Scaling rectified flow transformers for high-resolution image synthesis. In Proceedings of the 41st International Conference on Machine Learning 12606–12633 (JMLR, 2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "21. Ma, N. et al. SiT: exploring flow and diffusion-based generative models with scalable interpolant transformers. In European Conference on Computer Vision (eds Leonardis, A. et al.) 23-40 (Springer, Cham., 2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "22. Liu, X., Gong, C., Liu, Q. Flow straight and fast: learning to generate and transfer data with rectified flow. In International Conference on Learning Representations (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "23. Yim, J. et al. Fast protein backbone generation with SE(3) flow matching. Preprint at [https://arxiv.org/abs/2310.05297](https://arxiv.org/abs/2310.05297) (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "24. Yim, J. et al. Improved motif-scaffolding with SE(3) flow matching. Transactions on Machine Learning Research 2712 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "25. Chen, R. T. & Lipman, Y. Flow matching on general geometries. In International Conference on Learning Representations (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "26. Berman, H. M. et al. The Protein Data Bank. Nucleic Acids Res. 28, 235–242 (2000)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "27. Tien, M. Z., Meyer, A. G., Sydykova, D. K., Spielman, S. J. & Wilke, C. O. Maximum allowed solvent accessibilites of residues in proteins. PLoS ONE 8, 80635 (2013)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "28. Shrake, A. & Rupley, J. A. Environment and exposure to solvent of protein atoms. Lysozyme and insulin. J. Mol. Biol. 79, 351–371 (1973)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "29. Zheng, Z. et al. MotifBench: a standardized protein design benchmark for motif-scaffolding problems. Preprint at [https://arxiv.org/abs/2502.12479](https://arxiv.org/abs/2502.12479) (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "30. Ribeiro, A. J. M. et al. Mechanism and catalytic site atlas (M-CSA): a database of enzyme reaction mechanisms and active sites. Nucleic Acids Res. 46, 618–623 (2018)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "31. Tyzack, J. D., Fernando, L., Ribeiro, A. J., Borkakoti, N. & Thornton, J. M. Ranking enzyme structures in the PDB by bound ligand similarity to biological substrates. Structure 26, 565–571 (2018)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "32. Dauparas, J. et al. Atomic context-conditioned protein sequence design using ligandMPNN. Nat. Methods 22, 717–723 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "33. Discovery, C. et al. Chai-1: decoding the molecular interactions of life. Preprint at bioRxiv [https://doi.org/10.1101/2024.10.10.615955](https://doi.org/10.1101/2024.10.10.615955)(2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "34. Abramson, J. et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. Nature 630, 493–500 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "35. Jumper, J. et al. Highly accurate protein structure prediction with AlphaFold. Nature 596, 583–589 (2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "36. Jiang, L. et al. De novo computational design of retro-aldol enzymes. Science 319, 1387–1391 (2008)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "37. Van Kempen, M. et al. Fast and accurate protein structure search with foldseek. Nat. Biotechnol. 42, 243–246 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "38. Zhang, Y. & Skolnick, J. Scoring function for automated assessment of protein structure template quality. Proteins 57, 702–710 (2004)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "39. Obexer, R. et al. Emergence of a catalytic tetrad during evolution of a highly active artificial aldolase. Nat. Chem. 9, 50–56 (2017)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "40. Anishchenko, I. et al. Modeling protein-small molecule conformational ensembles with PLACER. Proc. Natl Acad. Sci.USA 122, e2427161122 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "41. Chapman, H. A., Riese, R. J. & Shi, G.-P. Emerging roles for cysteine proteases in human biology. Annu. Rev. Physiol. 59, 63–88 (1997)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "42. Panke, S., Held, M. & Wubbolts, M. Trends and innovations in industrial biocatalysis for the production of fine chemicals. Curr. Opin. Biotechnol. 15, 272–279 (2004)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "43. Hult, K. & Berglund, P. Engineered enzymes for improved organic synthesis. Curr. Opinion Biotechnol. 14, 395–400 (2003)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "44. Pickersgill, R., Harris, G. & Garman, E. Structure of monoclinic papain at 1.60 Å resolution. Struct. Sci. 48, 59–67 (1992)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "45. Buller, A. R. & Townsend, C. A. Intrinsic evolutionary constraints on protease structure, enzyme acylation, and the identity of the catalytic triad. Proc. Natl Acad. Sci. USA 110, 653–661 (2013)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "46. Richter, F. et al. Computational design of catalytic dyads and oxyanion holes for ester hydrolysis. J. Am. Chem. Soc. 134, 16197–16206 (2012)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "47. Ellis, L. D. et al. Chemical and biological catalysis for plastics recycling and upcycling. Nat. Catal. 4, 539–556 (2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "48. Chamas, A. et al. Degradation rates of plastics in the environment. ACS Sustain. Chem. Eng. 8, 3494–3511 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "49. Kim, D. et al. Computational design of metallohydrolases. Nature [https://doi.org/10.1038/s41586-025-09746-w](https://doi.org/10.1038/s41586-025-09746-w) (in the press)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "50. Hoffnagle, A. M. & Tezcan, F. A. Atomically accurate design of metalloproteins with predefined coordination geometries. J. Am. Chem. Soc. 145, 14208–14214 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "51. Der, B. S. et al. Metal-mediated affinity and orientation specificity in a computationally designed protein homodimer. J. Am. Chem. Soc. 134, 375–385 (2012)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "52. Peebles, W. & Xie, S. Scalable diffusion models with transformers. In Proc. IEEE/CVF International Conference on Computer Vision (ICCV) 4172–4182 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "53. Wohlwend, J. et al. Boltz-1 democratizing biomolecular interaction modeling. Preprint at bioRxiv [https://doi.org/10.1101/2024.11.19.624167](https://doi.org/10.1101/2024.11.19.624167) (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "54. ByteDance AML AI4Science Team; Chen, X. et al. Protenixadvancing structure prediction through a comprehensive AlphaFold3 reproduction. Preprint at bioRxiv [https://doi.org/10.1101/2025.01.08.631967](https://doi.org/10.1101/2025.01.08.631967) (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "55. Lin, Z. et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379, 1123–1130 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "56. Chu, A. E. et al. An all-atom protein generative model. Proc. Natl Acad. Sci. USA 121, 2311500121 (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "57. McGibbon, R. T. et al. MDTraj: a modern open library for the analysis of molecular dynamics trajectories. Biophys. J. 109, 1528–1532 (2015)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "58. Lipman, Y. et al. Flow matching guide and code. Preprint at [https://arxiv.org/abs/2412.06264](https://arxiv.org/abs/2412.06264) (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "59. Baek, M. et al. Efficient and accurate prediction of protein structure using RoseTTAFold2. Preprint at bioRxiv [https://doi.org/10.1101/2023.05.24.542179](https://doi.org/10.1101/2023.05.24.542179) (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "60. Kingma, D. P. & Ba, J. Adam: a method for stochastic optimization. In International Conference for Learning Representations (2015)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "61. Kipnis, Y. et al. Design and optimization of enzymatic activity in a de novo β-barrel scaffold. Protein Sci. 31, e4405 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "62. Althoff, E. A. et al. Robust design and optimization of retroaldol enzymes. Protein Sci. 21, 717–726 (2012)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "63. Tyka, M. D. et al. Alternate states of proteins revealed by detailed energy landscape mapping. J. Mol. Biol. 405, 607–618 (2011)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "64. Wicky, B. et al. Hallucinating symmetric protein assemblies. Science 378, 56–61 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "65. Studier, F. W. Protein production by auto-induction in high-density shaking cultures. Protein Expr. Purif. 41, 207–234 (2005)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "66. Wang, J. et al. Deep learning methods for designing proteins scaffolding functional sites. Science 377, 387–394 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "67. Leman, J. K. et al. Macromolecular modeling and design in rosetta: recent methods and frameworks. Nat. Methods 17, 665–680 (2020)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "68. Frisch, M. J. et al. Gaussian 16 Revision C 01. (Gaussian Inc., 2016)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "69. Grimme, S., Ehrlich, S. & Goerigk, L. Effect of the damping function in dispersion corrected density functional theory. J. Comput. Chem. 32, 1456–1465 (2011)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "70. Bannwarth, C. et al. Extended tight-binding quantum chemistry methods. Wiley Interdiscip. Rev. 11, 1493 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "71. Schmidt, T. G. & Skerra, A. The Strep-tag system for one-step purification and high-affinity detection or capturing of proteins. Nat. Protoc. 2, 1528–1535 (2007)."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "text": "**Publisher’s note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "text": "**Open Access** This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit [http://creativecommons.org/licenses/by-nc-nd/4.0/](http://creativecommons.org/licenses/by-nc-nd/4.0/)."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "text": "© The Author(s) 2025"
+    }
+  ]
+}

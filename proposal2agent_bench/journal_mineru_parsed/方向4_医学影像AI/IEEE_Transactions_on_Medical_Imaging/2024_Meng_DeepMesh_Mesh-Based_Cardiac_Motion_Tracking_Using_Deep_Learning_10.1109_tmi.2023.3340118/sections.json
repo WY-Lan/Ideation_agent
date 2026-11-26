@@ -1,0 +1,149 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Meng_DeepMesh_Mesh-Based_Cardiac_Motion_Tracking_Using_Deep_Learning_10.1109_tmi.2023.3340118.pdf",
+  "sections": [
+    {
+      "heading": "DeepMesh: Mesh-based Cardiac Motion Tracking using Deep Learning",
+      "level": 1,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 11
+    },
+    {
+      "heading": "Index Terms",
+      "level": 2,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "I Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "Contributions",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "II Related work",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "A Image-based motion estimation",
+      "level": 2,
+      "page": 3,
+      "block_index": 10
+    },
+    {
+      "heading": "B Mesh-based motion estimation",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "C Mesh reconstruction",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "III Method",
+      "level": 2,
+      "page": 5,
+      "block_index": 5
+    },
+    {
+      "heading": "A Mesh reconstruction",
+      "level": 2,
+      "page": 6,
+      "block_index": 4
+    },
+    {
+      "heading": "B Mesh motion estimation",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "C Differentiable mesh-to-image rasterizer",
+      "level": 2,
+      "page": 8,
+      "block_index": 13
+    },
+    {
+      "heading": "D Optimization",
+      "level": 2,
+      "page": 9,
+      "block_index": 12
+    },
+    {
+      "heading": "IV Experiments",
+      "level": 2,
+      "page": 10,
+      "block_index": 9
+    },
+    {
+      "heading": "A Experiment setups",
+      "level": 2,
+      "page": 10,
+      "block_index": 11
+    },
+    {
+      "heading": "B Mesh-based motion tracking",
+      "level": 2,
+      "page": 11,
+      "block_index": 8
+    },
+    {
+      "heading": "5 The influence of hyper-parameters—We evaluate the performance of mesh",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "V Discussion",
+      "level": 2,
+      "page": 13,
+      "block_index": 7
+    },
+    {
+      "heading": "VI Conclusion",
+      "level": 2,
+      "page": 14,
+      "block_index": 8
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 15,
+      "block_index": 5
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "3UNet Moion VV Meshtion VV",
+      "level": 1,
+      "page": 25,
+      "block_index": 4
+    },
+    {
+      "heading": "(a) Before pre-processing",
+      "level": 2,
+      "page": 28,
+      "block_index": 6
+    }
+  ]
+}

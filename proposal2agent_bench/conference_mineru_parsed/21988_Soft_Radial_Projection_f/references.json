@@ -1,0 +1,233 @@
+{
+  "source": "21988_Soft_Radial_Projection_f.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Lukas Brunke, Melissa Greeff, Adam W Hall, Zhaocong Yuan, Siqi Zhou, Jacopo Panerati, and Angela P Schoellig. [Safe learning in robotics: From learning-based control to safe reinforcement learning](https://doi.org/10.1146/annurev-control-042920-020211). Annual Review of Control, Robotics, and Autonomous Systems, 5(1):411–444, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Priya Donti, Brandon Amos, and J Zico Kolter. [Task-based end-to-end model learning in stochastic optimization](https://papers.nips.cc/paper_files/paper/2017/hash/3fc2c60b5782f641f76bcefc39fb2392-Abstract.html). In Advances in Neural Information Processing Systems, volume 30, pages 5490–5500. Curran Associates, Inc., 2017."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Adam N Elmachtoub and Paul Grigas. [Smart “predict, then optimize”](https://doi.org/10.1287/mnsc.2020.3922). Management Science, 68(1):9–26, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Yves Rychener, Daniel Kuhn, and Tobias Sutter. [End-to-end learning for stochastic optimization: A Bayesian perspective](https://proceedings.mlr.press/v202/rychener23a). In International Conference on Machine Learning, pages 29455–29472, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Abhilash Reddy Chenreddy and Erick Delage. [End-to-end conditional robust optimization](https://openreview.net/forum?id=Oe9ngGi8Gh). In Uncertainty in Artificial Intelligence, pages 736–748, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Daniel Tabas and Baosen Zhang. [Safe and efficient model predictive control using neural networks: An interior point approach](https://doi.org/10.1109/CDC51059.2022.9993046). In 2022 IEEE 61st Conference on Decision and Control (CDC), pages 1142–1147. IEEE, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Zakaria Mhammedi. [Efficient projection-free online convex optimization with membership oracle](https://proceedings.mlr.press/v178/mhammedi22a.html). In Conference on Learning Theory, pages 5314–5390, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Jesus Tordesillas, Jonathan P How, and Marco Hutter. [Rayen: Imposition of hard convex constraints on neural networks](https://arxiv.org/abs/2307.08336). arXiv preprint arXiv:2307.08336, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Javier Garcıa and Fernando Fernández. [A comprehensive survey on safe reinforcement learning](https://jmlr.org/papers/v16/garcia15a.html). Journal of Machine Learning Research, 16(42):1437–1480, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] James Kotary, Ferdinando Fioretto, Pascal Van Hentenryck, and Bryan Wilder. [End-to-end constrained optimization learning: A survey](https://doi.org/10.24963/ijcai.2021/610). In International Joint Conference on Artificial Intelligence, pages 4475–4482, 2021. Survey Track."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Brandon Amos and J Zico Kolter. [Optnet: Differentiable optimization as a layer in neural networks](https://proceedings.mlr.press/v70/amos17a.html). In International Conference on Machine Learning, pages 136–145. PMLR, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] A. Agrawal, B. Amos, S. Barratt, S. Boyd, S. Diamond, and Z. Kolter. [Differentiable convex optimization layers](https://papers.nips.cc/paper_files/paper/2019/hash/9ce3c52fc54362e22053399d3181c638-Abstract.html). In Advances in Neural Information Processing Systems, pages 9562–9574. Curran Associates, Inc., 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Priya L Donti, David Rolnick, and J Zico Kolter. [DC3: A learning method for optimization with hard constraints](https://openreview.net/forum?id=V1ZHVxJ6dSS). In International Conference on Learning Representations, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Andrei V Konstantinov and Lev V Utkin. [A new computationally simple approach for implementing neural networks with output hard constraints](https://doi.org/10.1134/S1064562423701077). In Doklady Mathematics, volume 108, pages S233–S241. Springer, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Enming Liang, Minghua Chen, and Steven H. Low. [Homeomorphic projection to ensure neural-network solution feasibility for constrained optimization](http://jmlr.org/papers/v25/23-1577.html). Journal of Machine Learning Research, 25(329):1–55, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Youngjae Min and Navid Azizan. [HardNet: Hard-constrained neural networks with universal approximation guarantees](https://arxiv.org/abs/2410.10807). arXiv preprint arXiv:2410.10807, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Herbert Federer. Geometric Measure Theory, volume 153 of Grundlehren der mathematischen Wissenschaften. Springer-Verlag, Berlin, Germany, 1969."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Damek Davis, Dmitriy Drusvyatskiy, Sham Kakade, and Jason D Lee. [Stochastic subgradient method converges on tame functions](https://doi.org/10.1007/s10208-018-09409-5). Foundations of Computational Mathematics, 20(1): 119–154, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Anastasis Kratsios, Behnoosh Zamanlooy, Tianlin Liu, and Ivan Dokmanic. [Universal approxi-](https://openreview.net/forum?id=JGO8CvG5S9) ´ [mation under constraints is possible with transformers](https://openreview.net/forum?id=JGO8CvG5S9). In International Conference on Learning Representations, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] George Cybenko. [Approximation by superpositions of a sigmoidal function](https://doi.org/10.1007/BF02551274). Mathematics of Control, Signals and Systems, 2(4):303–314, 1989."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Kurt Hornik. [Approximation capabilities of multilayer feedforward networks](https://doi.org/10.1016/0893-6080%2891%2990009-T). Neural Networks, 4(2):251–257, 1991."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Richard L Dykstra. [An algorithm for restricted least squares regression](https://doi.org/10.2307/2288193). Journal of the American Statistical Association, 78(384):837–842, 1983."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] James P. Boyle and Richard L. Dykstra. [A method for finding projections onto the intersection of convex sets in Hilbert spaces](https://doi.org/10.1007/978-1-4613-9940-7_3). In Richard Dykstra, Tim Robertson, and Farroll T. Wright, editors, Advances in Order Restricted Statistical Inference, pages 28–47, New York, NY, 1986. Springer New York."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Stephen Boyd, Neal Parikh, Eric Chu, Borja Peleato, and Jonathan Eckstein. Distributed optimization and statistical learning via the alternating direction method of multipliers. Foundations and Trends® in Machine Learning, 3(1):1–122, 2010."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Sepp Hochreiter and Jürgen Schmidhuber. [Long short-term memory](https://doi.org/10.1162/neco.1997.9.8.1735). Neural Computation, 9 (8):1735–1780, 1997."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Javier Alonso-Mora, Samitha Samaranayake, Alex Wallar, Emilio Frazzoli, and Daniela Rus. [On-demand high-capacity ride-sharing via dynamic trip-vehicle assignment](https://doi.org/10.1073/pnas.1611675114). Proceedings of the National Academy of Sciences, 114(3):462–467, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Gioele Zardini, Nicolas Lanzetti, Marco Pavone, and Emilio Frazzoli. [Analysis and control of autonomous mobility-on-demand systems](https://doi.org/10.1146/annurev-control-042920-012811). Annual Review of Control, Robotics, and Autonomous Systems, 5(1):633–658, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] R. Tyrrell Rockafellar and Roger J.-B. Wets. [Variational Analysis](https://doi.org/10.1007/978-3-642-02431-3). Springer, 2009."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Panagiotis D Grontas, Antonio Terpin, Efe C Balta, Raffaello D’Andrea, and John Lygeros. [Pinet: Optimizing hard-constrained neural networks with orthogonal projection layers](https://openreview.net/forum?id=EJ680UQeZG). In International Conference on Learning Representations, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Gonzalo E Constante-Flores, Hao Chen, and Can Li. [Enforcing Hard Linear Constraints in Deep Learning Models with Decision Rules](https://openreview.net/forum?id=gjiCml2CNG). In Advances in Neural Information Processing Systems, volume 38. Curran Associates, Inc., 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Ke Deng, Hanwen Zhang, Jin Lu, and Haijian Sun. [HoP: Homeomorphic polar learning for hard constrained optimization](https://arxiv.org/abs/2502.00304). arXiv preprint arXiv:2502.00304, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Pablo Márquez-Neila, Mathieu Salzmann, and Pascal Fua. [Imposing hard constraints on deep networks: Promises and limitations](https://infoscience.epfl.ch/entities/publication/e9a398fa-e422-4472-a028-94c90e25e061). arXiv preprint arXiv:1706.02025, 2017. CVPR 2017 Workshop on Negative Results in Computer Vision."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Ralph Tyrell Rockafellar. Convex Analysis. Princeton University Press, Princeton, NJ, 1970."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] L.E.J. Brouwer. Über Abbildung von Mannigfaltigkeiten. Mathematische Annalen, 71:97–115, 1912."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Saeed Ghadimi and Guanghui Lan. [Stochastic first-and zeroth-order methods for nonconvex stochastic programming](https://doi.org/10.1137/120880811). SIAM Journal on Optimization, 23(4):2341–2368, 2013."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Léon Bottou, Frank E. Curtis, and Jorge Nocedal. [Optimization methods for large-scale machine learning](https://doi.org/10.1137/16M1080173). SIAM Review, 60(2):223–311, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Frank H. Clarke. [Optimization and Nonsmooth Analysis](https://doi.org/10.1137/1.9781611971309.fmopen_in_new), volume 5 of Classics in Applied Mathematics. SIAM, Philadelphia, PA, 1990."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Zihao Zhang, Stefan Zohren, and Stephen Roberts. [Deep learning for portfolio optimization](https://doi.org/10.3905/jfds.2020.1.042). Journal of Financial Data Science, 2(4):8–20, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] Harry Markowitz. [Portfolio selection](https://doi.org/10.2307/2975974). Journal of Finance, 7(1):77–91, 1952."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Richard O Michaud. [The Markowitz optimization enigma: Is ‘optimized’ optimal?](https://doi.org/10.2469/faj.v45.n1.31) Financial Analysts Journal, 45(1):31–42, 1989."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] Joshua Brodie, Ingrid Daubechies, Christine De Mol, Domenico Giannone, and Ignace Loris. [Sparse and stable Markowitz portfolios](https://doi.org/10.1073/pnas.0904287106). Proceedings of the National Academy of Sciences, 106 (30):12267–12272, 2009."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] Mark HA Davis and Andrew R Norman. [Portfolio selection with transaction costs](https://doi.org/10.1287/moor.15.4.676). Mathematics of Operations Research, 15(4):676–713, 1990."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] Hongtai Zeng, Chao Yang, Yanzhen Zhou, Cheng Yang, and Qinglai Guo. [GLinSAT: The general linear satisfiability neural network layer by accelerated gradient descent](https://doi.org/10.52202/079017-3896). Advances in Neural Information Processing Systems, 37:122584–122615, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[44] Haoyu Zhu, Yao Zhang, Jiashen Ren, and Qingchun Hou. [T-SKM-Net: Trainable neural network framework for linear constraint satisfaction via sampling Kaczmarz-Motzkin method](https://doi.org/10.1609/aaai.v40i17.38459). Proceedings of the AAAI Conference on Artificial Intelligence, 40(17):14431–14439, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[45] Sogol Babaeinejadsarookolaee, Adam Birchfield, Richard D Christie, Carleton Coffrin, Christopher DeMarco, Ruisheng Diao, Michael Ferris, Stephane Fliscounakis, Scott Greene, Renke Huang, et al. [The power grid library for benchmarking AC optimal power flow algorithms](https://arxiv.org/abs/1908.02788). arXiv preprint arXiv:1908.02788, 2019."
+    }
+  ]
+}

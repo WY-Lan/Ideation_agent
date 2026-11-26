@@ -1,0 +1,313 @@
+{
+  "source": "26295_Beyond_Real_or_Fake_A_Du.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Björn Ommer. High-resolution image synthesis with latent diffusion models. CVPR, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Dustin Podell, Zion English, Kyle Lacey, Andreas Blattmann, Tim Dockhorn, Jonas Müller, Joe Penna, and Robin Rombach. SDXL: Improving latent diffusion models for high-resolution image synthesis. arXiv preprint arXiv:2307.01952, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Tim Brooks, Aleksander Holynski, and Alexei A Efros. InstructPix2Pix: Learning to follow image editing instructions. CVPR, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Black Forest Labs. FLUX.1: State-of-the-art text-to-image generation. [https://blackforestlabs.ai](https://blackforestlabs.ai), 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] Coalition for Content Provenance and Authenticity. C2PA Technical Specification. [https://c2pa.org](https://c2pa.org), 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Yue Wu, Wael AbdAlmageed, and Premkumar Natarajan. ManTra-Net: Manipulation tracing network for detection and localization of image forgeries with anomalous features. In CVPR, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Chengbo Dong, Xinru Chen, Ruohan Hu, Juan Cao, and Xirong Li. MVSS-Net: Multi-view multi-scale supervised networks for image manipulation detection. In IEEE TPAMI, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Fabrizio Guillaro, Davide Cozzolino, Avneesh Sud, Nicholas Dufour, and Luisa Verdoliva. TruFor: Leveraging all-round clues for trustworthy image forgery detection and localization. In CVPR, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Utkarsh Ojha, Yuheng Li, and Yong Jae Lee. Towards universal fake image detectors that generalize across generative models. In CVPR, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Sheng-Yu Wang, Oliver Wang, Richard Zhang, Andrew Owens, and Alexei A Efros. CNN-generated images are surprisingly easy to spot... for now. In CVPR, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Shilin Yan, Ouxiang Li, Jiayin Cai, Yanbin Hao, Xiaolong Jiang, Yao Hu, and Weidi Xie. A sanity check for AI-generated image detection. arXiv preprint arXiv:2406.19435, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Huan Liu, Zichang Tan, Chuangchuang Tan, Yunchao Wei, Jingdong Wang, and Yao Zhao. Forgery-aware adaptive transformer for generalizable synthetic image detection. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 10770–10780, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Haifeng Zhang, Qinghui He, Xiuli Bi, Weisheng Li, Bo Liu, and Bin Xiao. Towards universal AI-generated image detection by variational information bottleneck network. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 23828–23837, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Michael Tschannen, Alexey Gritsenko, Xiao Wang, Muhammad Ferjad Naeem, Ibrahim Alabdulmohsin, Nikhil Parthasarathy, Talfan Evans, Lucas Beyer, Ye Xia, Basil Mustafa, Olivier Hénaff, Jeremiah Harmsen, Andreas Steiner, and Xiaohua Zhai. SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features. arXiv preprint arXiv:2502.14786, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, et al. Self-Refine: Iterative refinement with self-feedback. Advances in Neural Information Processing Systems, 36, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Jan Lukas, Jessica Fridrich, and Miroslav Goljan. Digital camera identification from sensor pattern noise. IEEE TIFS, 1(2):205–214, 2006."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Mo Chen, Jessica Fridrich, Miroslav Goljan, and Jan Lukáš. Determining image origin and integrity using sensor noise. IEEE TIFS, 3(1):74–90, 2008."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Tiziano Bianchi and Alessandro Piva. Image forgery localization via block-grained analysis of JPEG artifacts. In IEEE TIFS, 2012."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Irene Amerini, Rudy Becarelli, Roberto Caldelli, and Andrea Del Mastio. Splicing forgeries localization through the use of first digit features. In IEEE WIFS, 2014."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Davide Cozzolino and Luisa Verdoliva. Noiseprint: A CNN-based camera model fingerprint. IEEE TIFS, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Chuangchuang Tan, Yao Zhao, Shikui Wei, Guanghua Gu, Ping Liu, and Yunchao Wei. Frequency-aware deepfake detection: Improving generalizability through frequency space domain learning. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 38, pages 5052–5060, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Yongqi Yang, Zhihao Qian, Ye Zhu, Olga Russakovsky, and Yu Wu. D<sup>3</sup>: scaling up deepfake detection by learning from discrepancy. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 23850–23859, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Fabrizio Guillaro, Giada Zingarini, Ben Usman, Avneesh Sud, Davide Cozzolino, and Luisa Verdoliva. A bias-free training paradigm for more general AI-generated image detection. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 18685–18694, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Baoying Chen, Jishen Zeng, Jianquan Yang, and Rui Yang. DRCT: Diffusion Reconstruction Contrastive Training towards Universal Detection of Diffusion Generated Images. In Proceedings of the 41st International Conference on Machine Learning, volume 235, pages 7621–7639, 2024. URL [https://proceedings.mlr.press/v235/chen24ay.html.](https://proceedings.mlr.press/v235/chen24ay.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Seunghyun Lee, Byoungkwon Kim, Jaehyun Nam, Kyungmin Lee, and Jinwoo Shin. SSAFE: Simple and Strong AI-Generated Image Detection via Frozen Vision Encoders. arXiv preprint arXiv:2606.08634, 2026. URL [https://arxiv.org/abs/2606.08634.](https://arxiv.org/abs/2606.08634)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Siwei Wen, Junyan Ye, Peilin Feng, Hengrui Kang, Zichen Wen, Yize Chen, Jiang Wu, Wenjun Wu, Conghui He, and Weijia Li. Spot the fake: Large multimodal model-based synthetic image detection with artifact explanation. arXiv preprint arXiv:2503.14905, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Zhipei Xu, Xuanyu Zhang, Runyi Li, Zecheng Tang, Qing Huang, and Jian Zhang. FakeShield: Explainable image forgery detection and localization via multi-modal large language models. arXiv preprint arXiv:2410.02761, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Jiawei Liu, Fanrui Zhang, Jiaying Zhu, Esther Sun, Qiang Zhang, and Zheng-Jun Zha. ForgeryGPT: Multimodal large language model for explainable image forgery detection and localization. arXiv preprint arXiv:2410.10238, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Zhenglin Huang, Jinwei Hu, Xiangtai Li, Yiwei He, Xingyu Zhao, Bei Peng, Baoyuan Wu, Xiaowei Huang, and Guangliang Cheng. SIDA: Social media image deepfake detection, localization and explanation with large multimodal model. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 28831–28841, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Huangsen Cao, Qin Mei, Zhiheng Li, Yuxi Li, Zhan Meng, Ying Zhang, Chen Li, Zhimeng Zhang, Xin Ding, Yongwei Wang, Jing Lyu, and Fei Wu. REVEAL: Reasoning-Enhanced Forensic Evidence Analysis for Explainable AI-Generated Image Detection. arXiv preprint arXiv:2511.23158, 2025. URL [https://arxiv.org/abs/2511.23158.](https://arxiv.org/abs/2511.23158)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Rajarshi Roy, Nasrin Imanpour, Ashhar Aziz, Shashwat Bajpai, Gurpreet Singh, Shwetangshu Biswas, Kapil Wanaskar, Parth Patwa, Subhankar Ghosh, Shreyas Dixit, et al. A Comprehensive Dataset for Human vs. AI Generated Image Detection. arXiv preprint arXiv:2601.00553, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Patrick Esser, Sumith Kulal, Andreas Blattmann, Rahim Entezari, Jonas Müller, Harry Saini, Yam Levi, Dominik Lorenz, Axel Sauer, Frederic Boesel, et al. Scaling rectified flow transformers for high-resolution image synthesis. In Forty-first international conference on machine learning, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Aditya Ramesh, Mikhail Pavlov, Gabriel Goh, Scott Gray, Chelsea Voss, Alec Radford, Mark Chen, and Ilya Sutskever. Zero-shot text-to-image generation. In International conference on machine learning, pages 8821–8831. PMLR, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Liting Huang, Zhihao Zhang, Yiran Zhang, Xiyue Zhou, and Shoujin Wang. RU-AI: A large multimodal dataset for machine-generated content detection. In Companion Proceedings of the ACM on Web Conference 2025, pages 733–736, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Yuxi Ren, Xin Xia, Yanzuo Lu, Jiacheng Zhang, Jie Wu, Pan Xie, Xing Wang, and Xuefeng Xiao. Hyper-SD: Trajectory segmented consistency model for efficient image synthesis. Advances in neural information processing systems, 37:117340–117362, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Paschalis Giakoumoglou, Dimitrios Karageorgiou, Symeon Papadopoulos, and Panagiotis C Petrantonakis. SAGI: Semantically Aligned and Uncertainty Guided AI Image Inpainting. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 16090–16101, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] Kai Zhang, Lingbo Mo, Wenhu Chen, Huan Sun, and Yu Su. MagicBrush: A manually annotated dataset for instruction-guided image editing. Advances in Neural Information Processing Systems, 36:31428–31449, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] Yu Yuan, Xijun Wang, Yichen Sheng, Prateek Chennuri, Xingguang Zhang, and Stanley Chan. Generative Photography: Scene-Consistent Camera Control for Realistic Text-to-Image Synthesis. CVPR, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Yuwei Guo, Ceyuan Yang, Anyi Rao, Zhengyang Liang, Yaohui Wang, Yu Qiao, Maneesh Agrawala, Dahua Lin, and Bo Dai. AnimateDiff: Animate your personalized text-to-image diffusion models without specific tuning. arXiv preprint arXiv:2307.04725, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Thomas Gloe and Rainer Böhme. The Dresden image database for benchmarking digital image forensics. In ACM SAC, 2010."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Dasara Shullani, Marco Fontani, Massimo Iuliani, Omar Al Shaya, and Alessandro Piva. VISION: A video and image dataset for source identification. EURASIP Journal on Information Security, 2017."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for image recognition. In CVPR, pages 770–778, 2016."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] Ouxiang Li, Jiayin Cai, Yanbin Hao, Xiaolong Jiang, Yao Hu, and Fuli Feng. Improving synthetic image detection towards generalization: An image transformation perspective. In Proceedings of the 31st ACM SIGKDD conference on knowledge discovery and data mining v. 1, pages 2405–2414, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Ziheng Qin, Yuheng Ji, Renshuai Tao, Yuxuan Tian, Yuyang Liu, Yipu Wang, and Xiaolong Zheng. Scaling up AI-generated image detection with generator-aware prototypes. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 43008–43017, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Josh Achiam, Steven Adler, Sandhini Agarwal, Lama Ahmad, Ilge Akkaya, Florencia Leoni Aleman, Diogo Almeida, Janko Altenschmidt, Sam Altman, Shyamal Anadkat, et al. GPT-4 technical report. arXiv preprint arXiv:2303.08774, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Gheorghe Comanici, Eric Bieber, Mike Schaekermann, Ice Pasupat, Noveen Sachdeva, Inderjit Dhillon, Marcel Blistein, Ori Ram, Dan Zhang, Evan Rosen, et al. Gemini 2.5: Pushing the frontier with advanced reasoning, multimodality, long context, and next generation agentic capabilities. arXiv preprint arXiv:2507.06261, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Yang Ye, Xianyi He, Zongjian Li, Bin Lin, Shenghai Yuan, Zhiyuan Yan, Bohan Hou, and Li Yuan. ImgEdit: A unified image editing dataset and benchmark. arXiv preprint arXiv:2505.20275, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Xu Zhang, Svebor Karaman, and Shih-Fu Chang. Detecting and simulating artifacts in GAN fake images. In IEEE WIFS, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] Joel Frank, Thorsten Eisenhofer, Lea Schönherr, Asja Fischer, Dorothea Kolossa, and Thorsten Holz. Leveraging frequency analysis for deep fake image recognition. In ICML, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Francesco Marra, Diego Gragnaniello, Luisa Verdoliva, and Giovanni Poggi. Do GANs leave artificial fingerprints? In IEEE MIPR, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] Ning Yu, Larry S Davis, and Mario Fritz. Attributing fake images to GANs: Learning and analyzing GAN fingerprints. In ICCV, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Zhendong Wang, Jianmin Bao, Wengang Zhou, Weilun Wang, Hezhen Hu, Hong Chen, and Houqiang Li. DIRE for diffusion-generated image detection. ICCV, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] Aparna Bharati, Richa Singh, Mayank Vatsa, and Kevin W Bowyer. Detecting facial retouching using supervised deep learning. IEEE TIFS, 11(9):1903–1913, 2016."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[54] Aparna Bharati, Mayank Vatsa, Richa Singh, Kevin W Bowyer, and Xin Tong. Demographybased facial retouching detection using subclass supervised sparse autoencoder. In IEEE IJCB, 2017."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[55] Qichao Ying, Jiaxin Liu, Sheng Li, Haisheng Xu, Zhenxing Qian, and Xinpeng Zhang. RetouchingFFHQ: A large-scale dataset for fine-grained face retouching detection. In Proceedings of the 31st ACM International Conference on Multimedia, pages 737–746, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[56] Fengchuang Xing, Xiaowen Shi, Yuan-Gen Wang, and Chunsheng Yang. FRRffusion: Unveiling Authenticity with Diffusion-Based Face Retouching Reversal. arXiv preprint arXiv:2405.07582, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[57] Nasir Ahmed, T. Natarajan, and Kamisetty R Rao. Discrete cosine transform. IEEE Transactions on Computers, C-23(1):90–93, 1974."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[58] Ilya Loshchilov and Frank Hutter. Decoupled weight decay regularization. In ICLR, 2019."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[59] Christoph Zauner. Implementation and benchmarking of perceptual image hash functions. Master’s thesis, Upper Austria University of Applied Sciences, Hagenberg Campus, 2010."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[60] Richard Zhang, Phillip Isola, Alexei A Efros, Eli Shechtman, and Oliver Wang. The unreasonable effectiveness of deep features as a perceptual metric. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 586–595, 2018."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[61] Keyan Ding, Kede Ma, Shiqi Wang, and Eero P Simoncelli. Image quality assessment: Unifying structure and texture similarity. IEEE transactions on pattern analysis and machine intelligence, 44(5):2567–2581, 2020."
+    }
+  ]
+}

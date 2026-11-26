@@ -1,0 +1,287 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Methods/2026_Lu_Assessment_of_computational_methods_in_predicting_TCR-epitope_binding_recognitio_10.1038_s41592-025-02910-0.pdf",
+  "sections": [
+    {
+      "heading": "Assessment of computational methods in predicting TCR–epitope binding recognition",
+      "level": 1,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "Data collection and study design",
+      "level": 2,
+      "page": 2,
+      "block_index": 8
+    },
+    {
+      "heading": "Building test sets to evaluate the original models",
+      "level": 2,
+      "page": 2,
+      "block_index": 15
+    },
+    {
+      "heading": "Performance of original models with CDR3β-only feature",
+      "level": 2,
+      "page": 2,
+      "block_index": 17
+    },
+    {
+      "heading": "Building standardized datasets to retrain the models",
+      "level": 2,
+      "page": 4,
+      "block_index": 14
+    },
+    {
+      "heading": "Performance of retrained models with only CDR3β feature",
+      "level": 2,
+      "page": 5,
+      "block_index": 2
+    },
+    {
+      "heading": "Performance of retrained models with CDR3β and other features",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "Source effects of negative TCR data on retrained models",
+      "level": 2,
+      "page": 5,
+      "block_index": 14
+    },
+    {
+      "heading": "Performance of retrained models with different positive-to-negative ratios",
+      "level": 2,
+      "page": 8,
+      "block_index": 9
+    },
+    {
+      "heading": "Comparison of computational efficiency of models",
+      "level": 2,
+      "page": 8,
+      "block_index": 13
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 9,
+      "block_index": 12
+    },
+    {
+      "heading": "Online content",
+      "level": 2,
+      "page": 11,
+      "block_index": 7
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 9
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 13,
+      "block_index": 2
+    },
+    {
+      "heading": "Workflow of model evaluation",
+      "level": 2,
+      "page": 13,
+      "block_index": 3
+    },
+    {
+      "heading": "Data collection of TCRs and epitopes for model evaluation",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "Model collection for TCR–epitope binding prediction",
+      "level": 2,
+      "page": 13,
+      "block_index": 7
+    },
+    {
+      "heading": "Preprocessing of TCR and epitope sequence data",
+      "level": 2,
+      "page": 13,
+      "block_index": 9
+    },
+    {
+      "heading": "Generation of negative data",
+      "level": 2,
+      "page": 13,
+      "block_index": 18
+    },
+    {
+      "heading": "Construction of consensus test sets for original model evaluation",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "Construction of training, test and independent sets for model retraining",
+      "level": 2,
+      "page": 14,
+      "block_index": 10
+    },
+    {
+      "heading": "Evaluation of the impact of cross-reactivity on model performance",
+      "level": 2,
+      "page": 14,
+      "block_index": 15
+    },
+    {
+      "heading": "Evaluation of AS TCR identification methods on retrained models",
+      "level": 2,
+      "page": 14,
+      "block_index": 18
+    },
+    {
+      "heading": "Evaluation of the size effects of TCR–epitope pairs in model retraining",
+      "level": 2,
+      "page": 15,
+      "block_index": 5
+    },
+    {
+      "heading": "Evaluation of the effects of P-to-N ratios in model retraining",
+      "level": 2,
+      "page": 15,
+      "block_index": 10
+    },
+    {
+      "heading": "Evaluation of time and resource consumption in model training and testing",
+      "level": 2,
+      "page": 15,
+      "block_index": 16
+    },
+    {
+      "heading": "Model preparation and tuning",
+      "level": 2,
+      "page": 15,
+      "block_index": 18
+    },
+    {
+      "heading": "Metrics for model evaluation",
+      "level": 2,
+      "page": 16,
+      "block_index": 4
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 16,
+      "block_index": 22
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 16,
+      "block_index": 24
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 16,
+      "block_index": 26
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 16,
+      "block_index": 28
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 17,
+      "block_index": 40
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 18,
+      "block_index": 2
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 18,
+      "block_index": 4
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    },
+    {
+      "heading": "natureportfolio",
+      "level": 1,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 2,
+      "page": 32,
+      "block_index": 3
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 32,
+      "block_index": 5
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 32,
+      "block_index": 7
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 33,
+      "block_index": 7
+    },
+    {
+      "heading": "Research involving human participants, their data, or biological material",
+      "level": 2,
+      "page": 33,
+      "block_index": 37
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 34,
+      "block_index": 1
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 34,
+      "block_index": 4
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 34,
+      "block_index": 7
+    },
+    {
+      "heading": "Plants",
+      "level": 2,
+      "page": 35,
+      "block_index": 0
+    }
+  ]
+}

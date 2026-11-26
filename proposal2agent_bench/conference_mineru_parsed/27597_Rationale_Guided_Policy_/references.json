@@ -1,0 +1,328 @@
+{
+  "source": "27597_Rationale_Guided_Policy_.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[1] OpenAI. Gpt-6 astra: A new generation of intelligence. [https://openai.com/index/gpt-6-astra/](https://openai.com/index/gpt-6-astra/), 2026. Accessed: 2026-10-04."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[2] Google DeepMind. Gemini 4 argon: Our next era of frontier intelligence, September 2026. Company announcement and technical overview accessed October 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] Anthropic. Claude opus 5.5 system card, September 2026. Technical report / system card released September 22, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] DeepSeek-AI. Deepseek-v4.1-flash: Pushing the limits of kv cache compression, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] Kimi Team, Tongtong Bai, Yifan Bai, Yiping Bao, Jianfeng Cai, Xinyuan Cai, Peizhou Cao, Yuxuan Cao, Ziwei Chai, Y Charles, et al. Kimi k3: Open frontier intelligence, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal policy optimization algorithms. CoRR, abs/1707.06347, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Mingchuan Zhang, Y. K. Li, Y. Wu, and Daya Guo. Deepseekmath: Pushing the limits of mathematical reasoning in open language models. CoRR, abs/2402.03300, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Jianhao Yan, Yafu Li, Zican Hu, Zhi Wang, Ganqu Cui, Xiaoye Qu, Yu Cheng, and Yue Zhang. Learning to reason under off-policy guidance. CoRR, abs/2504.14945, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Ziru Liu, Cheng Gong, Xinyu Fu, Yaofang Liu, Ran Chen, Shoubo Hu, Suiyun Zhang, Rui Liu, Qingfu Zhang, and Dandan Tu. GHPO: adaptive guidance for stable and efficient LLM reinforcement learning. CoRR, abs/2507.10628, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Xuechen Zhang, Zijian Huang, Yingcong Li, Chenshun Ni, Jiasi Chen, and Samet Oymak. Bread: Branched rollouts from expert anchors bridge sft & rl for reasoning. volume 38, pages 96726–96752, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Xinyi Wang, Jinyi Han, Zishang Jiang, Tingyun Li, Jiaqing Liang, Sihang Jiang, Zhaoqian Dai, Shuguang Ma, Fei Yu, and Yanghua Xiao. HINT: helping ineffective rollouts navigate towards effectiveness. CoRR, abs/2510.09388, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Tianzhe Chu, Yuexiang Zhai, Jihan Yang, Shengbang Tong, Saining Xie, Dale Schuurmans, Quoc V. Le, Sergey Levine, and Yi Ma. SFT memorizes, RL generalizes: A comparative study of foundation model post-training. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Manu Kapur. Productive failure. Cognition and instruction, 26(3):379–424, 2008."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Daniel L Schwartz and John D Bransford. A time for telling. Cognition and instruction, 16(4):475–5223, 1998."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Kenneth R Koedinger and Vincent Aleven. Exploring the assistance dilemma in experiments with cognitive tutors. Educational psychology review, 19(3):239–264, 2007."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] DeepSeek-AI. Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning. CoRR, abs/2501.12948, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Wenhao Zhang, Yuexiang Xie, Yuchang Sun, Yanxi Chen, Guoyin Wang, Yaliang Li, Bolin Ding, and Jingren Zhou. On-policy RL meets off-policy experts: Harmonizing supervised fine-tuning and reinforcement learning via dynamic weighting. CoRR, abs/2508.11408, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[18] Wei Xiong, Jiarui Yao, Yuhui Xu, Bo Pang, Lei Wang, Doyen Sahoo, Junnan Li, Nan Jiang, Tong Zhang, Caiming Xiong, and Hanze Dong. A minimalist approach to LLM reasoning: from rejection sampling to reinforce. CoRR, abs/2504.11343, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[19] Jiazheng Li, Hong Lu, Kaiyue Wen, Zaiwen Yang, Jiaxuan Gao, Hongzhou Lin, Yi Wu, and Jingzhao Zhang. Questa: Expanding reasoning capacity in llms via question augmentation. CoRR, abs/2507.13266, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] Henry L Roediger III and Jeffrey D Karpicke. Test-enhanced learning: Taking memory tests improves long-term retention. Psychological science, 17(3):249–255, 2006."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] Vincent Aleven, Bruce McLaren, Ido Roll, and Kenneth Koedinger. Toward tutoring help seeking: Applying cognitive modeling to meta-cognitive skills. In International conference on intelligent tutoring systems, pages 227–239. Springer, 2004."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] John Sweller and Graham A Cooper. The use of worked examples as a substitute for problem solving in learning algebra. Cognition and instruction, 2(1):59–89, 1985."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Michelene TH Chi, Miriam Bassok, Matthew W Lewis, Peter Reimann, and Robert Glaser. Self-explanations: How students study and use examples in learning to solve problems. Cognitive science, 13(2):145–182, 1989."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Robert K Atkinson, Alexander Renkl, and Mary Margaret Merrill. Transitioning from studying examples to solving problems: Effects of self-explanation prompts and fading worked-out steps. Journal of educational psychology, 95(4):774, 2003."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll L. Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, John Schulman, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda Askell, Peter Welinder, Paul F. Christiano, Jan Leike, and Ryan Lowe. Training language models to follow instructions with human feedback. CoRR, abs/2203.02155, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Huanjin Yao, Jiaxing Huang, Wenhao Wu, Jingyi Zhang, Yibo Wang, Shunyu Liu, Yingjie Wang, Yuxin Song, Haocheng Feng, Li Shen, and Dacheng Tao. Mulberry: Empowering MLLM with o1-like reasoning and reflection via collective monte carlo tree search. CoRR, abs/2412.18319, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Jian Hu, Jason Klein Liu, Haotian Xu, and Wei Shen. REINFORCE++: stabilizing critic-free policy optimization with global advantage normalization. CoRR, abs/2501.03262, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Jingcheng Hu, Yinmin Zhang, Qi Han, Daxin Jiang, Xiangyu Zhang, and Heung-Yeung Shum. Open-reasoner-zero: An open source approach to scaling up reinforcement learning on the base model. arXiv preprint arXiv:2503.24290, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Zhezheng Hao, Hong Wang, Haoyang Liu, Jian Luo, Jiarui Yu, Hande Dong, Qiang Lin, Can Wang, and Jiawei Chen. Rethinking entropy interventions in rlvr: An entropy change perspective. arXiv preprint arXiv:2510.10150, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Guangming Sheng, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng, Haibin Lin, and Chuan Wu. Hybridflow: A flexible and efficient RLHF framework. In Proceedings of the Twentieth European Conference on Computer Systems, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Qwen Team. Qwen2.5 technical report. CoRR, abs/2412.15115, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Qiying Yu, Zheng Zhang, Ruofei Zhu, Yufeng Yuan, Xiaochen Zuo, Yu Yue, Tiantian Fan, Gaohong Liu, Lingjun Liu, Xin Liu, Haibin Lin, Zhiqi Lin, Bole Ma, Guangming Sheng, Yuxuan Tong, Chi Zhang, Mofan Zhang, Wang Zhang, Hang Zhu, Jinhua Zhu, Jiaze Chen, Jiangjie Chen, Chengyi Wang, Hongli Yu, Weinan Dai, Yuxuan Song, Xiangpeng Wei, Hao Zhou, Jingjing Liu, Wei-Ying Ma, Ya-Qin Zhang, Lin Yan, Mu Qiao, Yonghui Wu, and Mingxuan Wang. DAPO: an open-source LLM reinforcement learning system at scale. CoRR, abs/2503.14476, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Ilya Loshchilov and Frank Hutter. Decoupled weight decay regularization. In International Conference on Learning Representations, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[34] Yanli Zhao, Andrew Gu, Rohan Varma, Liang Luo, Chien-Chin Huang, Min Xu, Less Wright, Hamid Shojanazeri, Myle Ott, Sam Shleifer, Alban Desmaison, Can Balioglu, Pritam Damania, Bernard Nguyen, Geeta Chauhan, Yuchen Hao, Ajit Mathews, and Shen Li. Pytorch FSDP: experiences on scaling fully sharded data parallel. Proc. VLDB Endow., 16(12):3848–3860, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[35] Dhiraj D. Kalamkar, Dheevatsa Mudigere, Naveen Mellempudi, Dipankar Das, Kunal Banerjee, Sasikanth Avancha, Dharma Teja Vooturi, Nataraj Jammalamadaka, Jianyu Huang, Hector Yuen, Jiyan Yang, Jongsoo Park, Alexander Heinecke, Evangelos Georganas, Sudarshan Srinivasan, Abhisek Kundu, Misha Smelyanskiy, Bharat Kaul, and Pradeep Dubey. A study of BFLOAT16 for deep learning training. CoRR, abs/1905.12322, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[36] Tianqi Chen, Bing Xu, Chiyuan Zhang, and Carlos Guestrin. Training deep nets with sublinear memory cost. CoRR, abs/1604.06174, 2016."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt. Measuring mathematical problem solving with the MATH dataset. In Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] Chaoqun He, Renjie Luo, Yuzhuo Bai, Shengding Hu, Zhen Leng Thai, Junhao Shen, Jinyi Hu, Xu Han, Yujie Huang, Yuxiang Zhang, Jie Liu, Lei Qi, Zhiyuan Liu, and Maosong Sun. Olympiadbench: A challenging benchmark for promoting AGI with olympiad-level bilingual multimodal scientific problems. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Aitor Lewkowycz, Anders Andreassen, David Dohan, Ethan Dyer, Henryk Michalewski, Vinay V. Ramasesh, Ambrose Slone, Cem Anil, Imanol Schlag, Theo Gutman-Solo, Yuhuai Wu, Behnam Neyshabur, Guy Gur-Ari, and Vedant Misra. Solving quantitative reasoning problems with language models. In Advances in Neural Information Processing Systems, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord. Think you have solved question answering? try arc, the AI2 reasoning challenge. CoRR, abs/1803.05457, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] David Rein, Betty Li Hou, Asa Cooper Stickland, Jackson Petty, Richard Yuanzhe Pang, Julien Dirani, Julian Michael, and Samuel R. Bowman. GPQA: A graduate-level google-proof q&a benchmark. CoRR, abs/2311.12022, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Yubo Wang, Xueguang Ma, Ge Zhang, Yuansheng Ni, Abhranil Chandra, Shiguang Guo, Weiming Ren, Aaran Arulraj, Xuan He, Ziyan Jiang, Tianle Li, Max Ku, Kai Wang, Alex Zhuang, Rongqi Fan, Xiang Yue, and Wenhu Chen. Mmlu-pro: A more robust and challenging multi-task language understanding benchmark. In Advances in Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] Xinyan Chen, Renrui Zhang, Dongzhi Jiang, Aojun Zhou, Shilin Yan, Weifeng Lin, and Hongsheng Li. Mint-cot: Enabling interleaved visual tokens in mathematical chain-of-thought reasoning. CoRR, abs/2506.05331, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Peng Wang, Shuai Bai, Sinan Tan, Shijie Wang, Zhihao Fan, Jinze Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Yang Fan, Kai Dang, Mengfei Du, Xuancheng Ren, Rui Men, Dayiheng Liu, Chang Zhou, Jingren Zhou, and Junyang Lin. Qwen2-vl: Enhancing visionlanguage model’s perception of the world at any resolution. CoRR, abs/2409.12191, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Pan Lu, Hritik Bansal, Tony Xia, Jiacheng Liu, Chunyuan Li, Hannaneh Hajishirzi, Hao Cheng, Kai-Wei Chang, Michel Galley, and Jianfeng Gao. Mathvista: Evaluating mathematical reasoning of foundation models in visual contexts. In International Conference on Learning Representations (ICLR), 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Lin Chen, Jinsong Li, Xiaoyi Dong, Pan Zhang, Yuhang Zang, Zehui Chen, Haodong Duan, Jiaqi Wang, Yu Qiao, Dahua Lin, and Feng Zhao. Are we on the right way for evaluating large vision-language models? In Advances in Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[47] Liang Chen, Lei Li, Haozhe Zhao, Yifan Song, and Vinci. R1-v: Reinforcing super generalization ability in vision-language models with less than \\$3. [https://github.com/Deep-Agent/R1-V](https://github.com/Deep-Agent/R1-V), 2025. Accessed: 2026-05-02."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[48] Jingyi Zhang, Jiaxing Huang, Huanjin Yao, Shunyu Liu, Xikun Zhang, Shijian Lu, and Dacheng Tao. R1-VL: learning to reason with multimodal large language models via step-wise group relative policy optimization. CoRR, abs/2503.12937, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[49] EvolvingLMMs-Lab. open-r1-multimodal: A fork to add multimodal model training to open-r1. [https://github.com/EvolvingLMMs-Lab/open-r1-multimodal](https://github.com/EvolvingLMMs-Lab/open-r1-multimodal), 2025. Accessed: 2026-05-2."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[50] Fanqing Meng, Lingxiao Du, Zongkai Liu, Zhixiang Zhou, Quanfeng Lu, Daocheng Fu, Botian Shi, Wenhai Wang, Junjun He, Kaipeng Zhang, Ping Luo, Yu Qiao, Qiaosheng Zhang, and Wenqi Shao. Mm-eureka: Exploring visual aha moment with rule-based large-scale reinforcement learning. CoRR, abs/2503.07365, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[51] Bo Li, Yuanhan Zhang, Dong Guo, Renrui Zhang, Feng Li, Hao Zhang, Kaichen Zhang, Peiyuan Zhang, Yanwei Li, Ziwei Liu, and Chunyuan Li. Llava-onevision: Easy visual task transfer. Trans. Mach. Learn. Res., 2025, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[52] Zhe Chen, Jiannan Wu, Wenhai Wang, Weijie Su, Guo Chen, Sen Xing, Muyan Zhong, Qinglong Zhang, Xizhou Zhu, Lewei Lu, Bin Li, Ping Luo, Tong Lu, Yu Qiao, and Jifeng Dai. Intern VL: scaling up vision foundation models and aligning for generic visual-linguistic tasks. In Conference on Computer Vision and Pattern Recognition, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[53] Weiyun Wang, Zhe Chen, Wenhai Wang, Yue Cao, Yangzhou Liu, Zhangwei Gao, Jinguo Zhu, Xizhou Zhu, Lewei Lu, Yu Qiao, and Jifeng Dai. Enhancing the reasoning ability of multimodal large language models via mixed preference optimization. CoRR, abs/2411.10442, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[54] Zhiyu Wu, Xiaokang Chen, Zizheng Pan, Xingchao Liu, Wen Liu, Damai Dai, Huazuo Gao, Yiyang Ma, Chengyue Wu, Bingxuan Wang, Zhenda Xie, Yu Wu, Kai Hu, Jiawei Wang, Yaofeng Sun, Yukun Li, Yishi Piao, Kang Guan, Aixin Liu, Xin Xie, Yuxiang You, Kai Dong, Xingkai Yu, Haowei Zhang, Liang Zhao, Yisong Wang, and Chong Ruan. Deepseek-vl2: Mixture-of-experts vision-language models for advanced multimodal understanding. CoRR, abs/2412.10302, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[55] Shuai Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Sibo Song, Kai Dang, Peng Wang, Shijie Wang, Jun Tang, Humen Zhong, Yuanzhi Zhu, Ming-Hsuan Yang, Zhaohai Li, Jianqiang Wan, Pengfei Wang, Wei Ding, Zheren Fu, Yiheng Xu, Jiabo Ye, Xi Zhang, Tianbao Xie, Zesen Cheng, Hang Zhang, Zhibo Yang, Haiyang Xu, and Junyang Lin. Qwen2.5-vl technical report. CoRR, abs/2502.13923, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[56] Peng Wang, Shuai Bai, Sinan Tan, Shijie Wang, Zhihao Fan, Jinze Bai, Keqin Chen, Xuejing Liu, Jialin Wang, Wenbin Ge, Yang Fan, Kai Dang, Mengfei Du, Xuancheng Ren, Rui Men, Dayiheng Liu, Chang Zhou, Jingren Zhou, and Junyang Lin. Qwen2-vl: Enhancing visionlanguage model’s perception of the world at any resolution. CoRR, abs/2409.12191, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[57] Xiangyu Zhao, Junming Lin, Tianhao Liang, Yifan Zhou, Wenhao Chai, Yuzhe Gu, Weiyun Wang, Kai Chen, Gen Luo, Wenwei Zhang, et al. Mm-helix: Boosting multimodal long-chain reflective reasoning with holistic platform and adaptive hybrid policy optimization. arXiv preprint arXiv:2510.08540, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[58] Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos Garea, Matthieu Geist, and Olivier Bachem. On-policy distillation of language models: Learning from self-generated mistakes. In International Conference on Learning Representations, volume 2024, pages 21246–21263, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[59] Siyan Zhao, Zhihui Xie, Mengchen Liu, Jing Huang, Guan Pang, Feiyu Chen, and Aditya Grover. Self-distilled reasoner: On-policy self-distillation for large language models. arXiv preprint arXiv:2601.18734, 2026."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[60] Idan Shenfeld, Mehul Damani, Jonas Hübotter, and Pulkit Agrawal. Self-distillation enables continual learning. arXiv preprint arXiv:2601.19897, 2026."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[61] Kai Sun, Yushi Bai, Ji Qi, Lei Hou, and Juanzi Li. Mm-math: Advancing multimodal math evaluation with process evaluation and fine-grained classification. In Findings of the Association for Computational Linguistics: EMNLP 2024, pages 1358–1375, 2024."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[62] Chenxu Yang, Chuanyu Qin, Qingyi Si, Minghui Chen, Naibin Gu, Dingyu Yao, Zheng Lin, Weiping Wang, Jiaqi Wang, and Nan Duan. Self-distilled rlvr. arXiv preprint arXiv:2604.03128, 2026."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[63] Shawn Li, Chenxiao Yu, Han Wang, Wei Yang, Ryan Rossi, Franck Dernoncourt, Xiyang Hu, Philip Yu, Chaowei Xiao, Huan Zhang, et al. Fortis: Benchmarking over-privilege in agent skills. arXiv preprint arXiv:2605.09163, 2026."
+    },
+    {
+      "page": 16,
+      "type": "text",
+      "text": "Due to space constraints, some implementation details, additional analyses, and supplementary results are omitted from the main paper. In this appendix, we provide a more complete description of the RGPO training procedure, including the prompt templates, algorithmic details, and hyperparameter settings. We also include additional experimental results and ablation studies to better understand the effects of rationale guidance, prompt format, and failure-conditioned hinting on model learning and final performance."
+    }
+  ]
+}

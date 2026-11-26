@@ -1,0 +1,113 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Li_Toward_Enabling_Cardiac_Digital_Twins_of_Myocardial_Infarction_Using_Deep_Comput_10.1109_tmi.2024.3367409.pdf",
+  "sections": [
+    {
+      "heading": "Toward Enabling Cardiac Digital Twins of Myocardial Infarction Using Deep Computational Models for Inverse Inference",
+      "level": 1,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "I. INTRODUCTION",
+      "level": 2,
+      "page": 1,
+      "block_index": 9
+    },
+    {
+      "heading": "II. RELATED WORK",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Myocardial Infarction Detection From MRI or ECG",
+      "level": 2,
+      "page": 2,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Integration of Cardiac Images With Non-Imaging Information",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "C. Solving the Electrocardiography Inverse Problem",
+      "level": 2,
+      "page": 3,
+      "block_index": 5
+    },
+    {
+      "heading": "III. METHODOLOGY",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Anatomical Twinning: Mesh Reconstruction",
+      "level": 2,
+      "page": 3,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Functional Twinning: Forward Electrophysiological Simulation",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "C. Functional Twinning: Inverse Inference of Post-MI Properties",
+      "level": 2,
+      "page": 4,
+      "block_index": 13
+    },
+    {
+      "heading": "IV. EXPERIMENTS AND RESULTS",
+      "level": 2,
+      "page": 6,
+      "block_index": 6
+    },
+    {
+      "heading": "A. Materials",
+      "level": 2,
+      "page": 6,
+      "block_index": 7
+    },
+    {
+      "heading": "B. Sensitivity Analysis of QRS for Different Post-MI Characteristics",
+      "level": 2,
+      "page": 7,
+      "block_index": 5
+    },
+    {
+      "heading": "C. Inference Accuracy of Post-MI Properties",
+      "level": 2,
+      "page": 8,
+      "block_index": 4
+    },
+    {
+      "heading": "D. Ablation Study",
+      "level": 2,
+      "page": 8,
+      "block_index": 8
+    },
+    {
+      "heading": "E. Extended Evaluation",
+      "level": 2,
+      "page": 9,
+      "block_index": 5
+    },
+    {
+      "heading": "V. DISCUSSION AND CONCLUSION",
+      "level": 2,
+      "page": 11,
+      "block_index": 3
+    },
+    {
+      "heading": "REFERENCES",
+      "level": 2,
+      "page": 12,
+      "block_index": 3
+    }
+  ]
+}

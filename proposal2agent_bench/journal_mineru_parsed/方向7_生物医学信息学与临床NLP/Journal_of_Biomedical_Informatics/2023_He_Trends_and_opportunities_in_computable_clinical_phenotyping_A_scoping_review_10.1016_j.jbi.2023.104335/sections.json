@@ -1,0 +1,125 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Journal_of_Biomedical_Informatics/2023_He_Trends_and_opportunities_in_computable_clinical_phenotyping_A_scoping_review_10.1016_j.jbi.2023.104335.pdf",
+  "sections": [
+    {
+      "heading": "Trends and opportunities in computable clinical phenotyping: A scoping review",
+      "level": 1,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 13
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "1. Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "2. Materials and methods",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "AND",
+      "level": 2,
+      "page": 5,
+      "block_index": 12
+    },
+    {
+      "heading": "3. Results",
+      "level": 2,
+      "page": 7,
+      "block_index": 13
+    },
+    {
+      "heading": "3.1. Use cases",
+      "level": 2,
+      "page": 8,
+      "block_index": 10
+    },
+    {
+      "heading": "3.2. Data-related topics",
+      "level": 2,
+      "page": 9,
+      "block_index": 8
+    },
+    {
+      "heading": "3.3. Computable phenotyping methods",
+      "level": 2,
+      "page": 11,
+      "block_index": 7
+    },
+    {
+      "heading": "3.4. Computable phenotyping evaluation",
+      "level": 2,
+      "page": 12,
+      "block_index": 9
+    },
+    {
+      "heading": "3.5. Portability of developed solutions",
+      "level": 2,
+      "page": 13,
+      "block_index": 9
+    },
+    {
+      "heading": "4. Discussion",
+      "level": 2,
+      "page": 14,
+      "block_index": 6
+    },
+    {
+      "heading": "5. Conclusions",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "Supplementary Material",
+      "level": 2,
+      "page": 17,
+      "block_index": 7
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 17,
+      "block_index": 9
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 17,
+      "block_index": 11
+    },
+    {
+      "heading": "Appendix A",
+      "level": 2,
+      "page": 17,
+      "block_index": 13
+    },
+    {
+      "heading": "Appendix B.: Supplementary material",
+      "level": 2,
+      "page": 19,
+      "block_index": 6
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 19,
+      "block_index": 8
+    }
+  ]
+}

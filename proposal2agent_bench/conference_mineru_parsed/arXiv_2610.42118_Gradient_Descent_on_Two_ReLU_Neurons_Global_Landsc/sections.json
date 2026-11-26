@@ -1,0 +1,437 @@
+{
+  "source": "arXiv_2610.42118_Gradient_Descent_on_Two_ReLU_Neurons_Global_Landsc.pdf",
+  "sections": [
+    {
+      "heading": "Gradient Descent on Two ReLU Neurons: Global Landscape and Bifurcation Dynamics",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "1.1 Our contributions",
+      "level": 2,
+      "page": 2,
+      "block_index": 1
+    },
+    {
+      "heading": "1.2 Further related work",
+      "level": 2,
+      "page": 3,
+      "block_index": 1
+    },
+    {
+      "heading": "2 Preliminary",
+      "level": 2,
+      "page": 3,
+      "block_index": 5
+    },
+    {
+      "heading": "2.1 Problem setup",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "2.2 Leap complexity of the teacher",
+      "level": 2,
+      "page": 4,
+      "block_index": 18
+    },
+    {
+      "heading": "3 Landscape analysis",
+      "level": 2,
+      "page": 5,
+      "block_index": 6
+    },
+    {
+      "heading": "3.1 Warm-up: landscape of the correlation loss",
+      "level": 2,
+      "page": 5,
+      "block_index": 8
+    },
+    {
+      "heading": "3.2 Landscape of the squared loss",
+      "level": 2,
+      "page": 6,
+      "block_index": 11
+    },
+    {
+      "heading": "3.2.1 Step 1: reduce to three dimensions",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "3.2.2 Step 2: reduce the nonplanar case to two dimensions",
+      "level": 2,
+      "page": 8,
+      "block_index": 7
+    },
+    {
+      "heading": "3.2.3 Step 3: solve the 2D cases",
+      "level": 2,
+      "page": 8,
+      "block_index": 11
+    },
+    {
+      "heading": "4 Training dynamics",
+      "level": 2,
+      "page": 9,
+      "block_index": 5
+    },
+    {
+      "heading": "4.1 Phase 1: alignment with the bisector",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "4.2 Phase 2: escape from the bisector saddle",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "4.2.1 Escape directions near the bisector saddle",
+      "level": 2,
+      "page": 11,
+      "block_index": 5
+    },
+    {
+      "heading": "4.2.2 Exclusion of out-of-plane saddles",
+      "level": 2,
+      "page": 12,
+      "block_index": 3
+    },
+    {
+      "heading": "4.2.3 Logarithmic escape under structured initialization",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "5 Conclusion",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 14,
+      "block_index": 7
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 15,
+      "block_index": 0
+    },
+    {
+      "heading": "Contents",
+      "level": 2,
+      "page": 19,
+      "block_index": 0
+    },
+    {
+      "heading": "A Technical lemmas",
+      "level": 2,
+      "page": 21,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Gaussian ReLU kernel",
+      "level": 2,
+      "page": 21,
+      "block_index": 2
+    },
+    {
+      "heading": "A.2 Closed-form loss and gradient flow",
+      "level": 2,
+      "page": 24,
+      "block_index": 7
+    },
+    {
+      "heading": "A.3 Hessian of the population loss",
+      "level": 2,
+      "page": 25,
+      "block_index": 13
+    },
+    {
+      "heading": "A.4 Proof of Proposition 2.1",
+      "level": 2,
+      "page": 26,
+      "block_index": 5
+    },
+    {
+      "heading": "B Correlation-loss landscape",
+      "level": 2,
+      "page": 27,
+      "block_index": 5
+    },
+    {
+      "heading": "B.1 Reduction to one student in span $\\{ v _ { 1 } , \\ldots , v _ { k } \\}$",
+      "level": 2,
+      "page": 27,
+      "block_index": 6
+    },
+    {
+      "heading": "B.2 The case $\\alpha \\leq \\pi / 2$",
+      "level": 2,
+      "page": 28,
+      "block_index": 6
+    },
+    {
+      "heading": "B.3 The case $k = 2$ and $\\alpha > \\pi / 2$",
+      "level": 2,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "B.4 Proof of Theorem 3.1",
+      "level": 2,
+      "page": 33,
+      "block_index": 0
+    },
+    {
+      "heading": "C Squared-loss landscape",
+      "level": 2,
+      "page": 33,
+      "block_index": 4
+    },
+    {
+      "heading": "C.1 Stationarity and dimension reduction",
+      "level": 2,
+      "page": 33,
+      "block_index": 5
+    },
+    {
+      "heading": "C.1.1 Stationary equations",
+      "level": 2,
+      "page": 33,
+      "block_index": 9
+    },
+    {
+      "heading": "C.1.2 Uniqueness of the out-of-plane root",
+      "level": 2,
+      "page": 33,
+      "block_index": 14
+    },
+    {
+      "heading": "C.1.3 Reduction to three dimensions",
+      "level": 2,
+      "page": 35,
+      "block_index": 0
+    },
+    {
+      "heading": "C.2 Three-dimensional symmetry reduction",
+      "level": 2,
+      "page": 35,
+      "block_index": 3
+    },
+    {
+      "heading": "C.2.1 The teacher force",
+      "level": 2,
+      "page": 35,
+      "block_index": 4
+    },
+    {
+      "heading": "C.2.2 Elimination of the splitting coordinate",
+      "level": 2,
+      "page": 36,
+      "block_index": 16
+    },
+    {
+      "heading": "C.3 Out-of-plane stationary points",
+      "level": 2,
+      "page": 37,
+      "block_index": 14
+    },
+    {
+      "heading": "C.3.1 A scalar inequality",
+      "level": 2,
+      "page": 38,
+      "block_index": 0
+    },
+    {
+      "heading": "C.3.2 Mirror symmetry",
+      "level": 2,
+      "page": 40,
+      "block_index": 10
+    },
+    {
+      "heading": "C.3.3 Exact scalar characterization",
+      "level": 2,
+      "page": 43,
+      "block_index": 8
+    },
+    {
+      "heading": "C.3.4 Negative curvature",
+      "level": 2,
+      "page": 44,
+      "block_index": 5
+    },
+    {
+      "heading": "C.4 In-plane stationary points",
+      "level": 2,
+      "page": 44,
+      "block_index": 14
+    },
+    {
+      "heading": "C.4.1 Coordinates in the teacher plane",
+      "level": 2,
+      "page": 44,
+      "block_index": 16
+    },
+    {
+      "heading": "C.4.2 Stationary points above the angle threshold",
+      "level": 2,
+      "page": 46,
+      "block_index": 9
+    },
+    {
+      "heading": "C.4.3 Classification up to the angle threshold",
+      "level": 2,
+      "page": 47,
+      "block_index": 1
+    },
+    {
+      "heading": "C.5 Completion of the squared-loss landscape theorem",
+      "level": 2,
+      "page": 52,
+      "block_index": 5
+    },
+    {
+      "heading": "D Global convergence and boundary avoidance",
+      "level": 2,
+      "page": 53,
+      "block_index": 0
+    },
+    {
+      "heading": "D.1 Almost-everywhere avoidance of zero weights",
+      "level": 2,
+      "page": 53,
+      "block_index": 4
+    },
+    {
+      "heading": "D.1.1 Polar coordinates near $\\{ w _ { 1 } = 0 \\}$",
+      "level": 2,
+      "page": 53,
+      "block_index": 10
+    },
+    {
+      "heading": "D.1.2 Equilibria of X with $r _ { 1 } = 0$",
+      "level": 2,
+      "page": 54,
+      "block_index": 7
+    },
+    {
+      "heading": "D.1.3 The equilibria $( 0 , - v _ { 1 } , v _ { 2 } )$ and $( 0 , - v _ { 2 } , v _ { 1 } )$",
+      "level": 2,
+      "page": 56,
+      "block_index": 9
+    },
+    {
+      "heading": "D.1.4 Avoidance of ∂Ω",
+      "level": 2,
+      "page": 62,
+      "block_index": 4
+    },
+    {
+      "heading": "D.2 Saddle avoidance and global convergence",
+      "level": 2,
+      "page": 63,
+      "block_index": 11
+    },
+    {
+      "heading": "E Approach to the bisector saddle",
+      "level": 2,
+      "page": 64,
+      "block_index": 3
+    },
+    {
+      "heading": "E.1 Norm bounds",
+      "level": 2,
+      "page": 64,
+      "block_index": 7
+    },
+    {
+      "heading": "E.2 Alignment with the bisector and balance of the norms",
+      "level": 2,
+      "page": 65,
+      "block_index": 0
+    },
+    {
+      "heading": "E.3 Proofs of Lemma 4.1 and Corollary 4.2",
+      "level": 2,
+      "page": 68,
+      "block_index": 12
+    },
+    {
+      "heading": "F Exclusion of saddles and global convergence",
+      "level": 2,
+      "page": 70,
+      "block_index": 0
+    },
+    {
+      "heading": "G Approach to the bisector saddle under structured initialization",
+      "level": 2,
+      "page": 72,
+      "block_index": 8
+    },
+    {
+      "heading": "G.1 Coordinates and estimates near the bisector",
+      "level": 2,
+      "page": 72,
+      "block_index": 10
+    },
+    {
+      "heading": "G.2 Alignment with the bisector",
+      "level": 2,
+      "page": 76,
+      "block_index": 9
+    },
+    {
+      "heading": "G.3 Growth of the bisector coordinates up to $r _ { s } / 2$",
+      "level": 2,
+      "page": 78,
+      "block_index": 0
+    },
+    {
+      "heading": "G.4 Entry into a neighborhood of the bisector saddle",
+      "level": 2,
+      "page": 79,
+      "block_index": 13
+    },
+    {
+      "heading": "H Logarithmic escape from the bisector saddle",
+      "level": 2,
+      "page": 82,
+      "block_index": 0
+    },
+    {
+      "heading": "H.1 Hessian at the bisector saddle",
+      "level": 2,
+      "page": 82,
+      "block_index": 1
+    },
+    {
+      "heading": "H.2 Proof of Theorem 4.8",
+      "level": 2,
+      "page": 82,
+      "block_index": 7
+    }
+  ]
+}

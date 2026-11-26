@@ -1,0 +1,251 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Isik_Multimodal_spatial_omics_From_data_acquisition_to_computational_integration_10.1016_j.patter.2026.101592.pdf",
+  "sections": [
+    {
+      "heading": "Multimodal spatial omics: From data acquisition to computational integration",
+      "level": 1,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "SUMMARY",
+      "level": 2,
+      "page": 1,
+      "block_index": 14
+    },
+    {
+      "heading": "INTRODUCTION",
+      "level": 2,
+      "page": 2,
+      "block_index": 2
+    },
+    {
+      "heading": "OVERVIEW OF SPATIAL MULTIMODAL ACQUISITION STRATEGIES",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "Measurements on adjacent tissue slices",
+      "level": 2,
+      "page": 2,
+      "block_index": 11
+    },
+    {
+      "heading": "Sequencing-based ST",
+      "level": 2,
+      "page": 2,
+      "block_index": 13
+    },
+    {
+      "heading": "Box 1. Key computational tasks",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "CO-REGISTRATION OF MODALITIES",
+      "level": 2,
+      "page": 4,
+      "block_index": 3
+    },
+    {
+      "heading": "DECONVOLUTION",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "SPATIAL DOMAIN IDENTIFICATION",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "PREDICTION OF OMICS FROM HISTOLOGY IMAGES",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "GENE IMPUTATION AND CROSS-MODAL TRANSLATION",
+      "level": 2,
+      "page": 4,
+      "block_index": 11
+    },
+    {
+      "heading": "Sequencing-based spatial epigenomics",
+      "level": 2,
+      "page": 4,
+      "block_index": 15
+    },
+    {
+      "heading": "Imaging-based ST",
+      "level": 2,
+      "page": 5,
+      "block_index": 4
+    },
+    {
+      "heading": "Imaging-based spatial epigenomics",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "Imaging-based spatial proteomics",
+      "level": 2,
+      "page": 5,
+      "block_index": 12
+    },
+    {
+      "heading": "Imaging-based spatial metabolomics",
+      "level": 2,
+      "page": 6,
+      "block_index": 11
+    },
+    {
+      "heading": "Simultaneous measurements on the same tissue section",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "ST and spatial proteomics",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "ST and spatial epigenomics",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "OVERVIEW OF MULTIMODAL SPATIAL OMICS DATA INTEGRATION STRATEGIES",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "COMPUTATIONAL FRAMEWORKS FOR MULTIMODAL SPATIAL OMICS INTEGRATION",
+      "level": 2,
+      "page": 9,
+      "block_index": 10
+    },
+    {
+      "heading": "Probabilistic and statistical inference methods",
+      "level": 2,
+      "page": 9,
+      "block_index": 13
+    },
+    {
+      "heading": "Matrix factorization and latent variable models",
+      "level": 2,
+      "page": 12,
+      "block_index": 10
+    },
+    {
+      "heading": "OT and geometric alignment",
+      "level": 2,
+      "page": 12,
+      "block_index": 17
+    },
+    {
+      "heading": "Deep learning and foundation models",
+      "level": 2,
+      "page": 14,
+      "block_index": 3
+    },
+    {
+      "heading": "CNN models",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "Graph-based models",
+      "level": 2,
+      "page": 15,
+      "block_index": 8
+    },
+    {
+      "heading": "Transformer-based models",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "Multimodal foundation models",
+      "level": 2,
+      "page": 17,
+      "block_index": 3
+    },
+    {
+      "heading": "Practical guidelines for method selection",
+      "level": 2,
+      "page": 17,
+      "block_index": 6
+    },
+    {
+      "heading": "CHALLENGES IN SPATIAL MULTIMODAL ACQUISITION AND INTEGRATION",
+      "level": 2,
+      "page": 17,
+      "block_index": 9
+    },
+    {
+      "heading": "Technical limitations and standardization",
+      "level": 2,
+      "page": 17,
+      "block_index": 11
+    },
+    {
+      "heading": "Computational complexity and data management",
+      "level": 2,
+      "page": 19,
+      "block_index": 5
+    },
+    {
+      "heading": "Integration validation and benchmarking",
+      "level": 2,
+      "page": 19,
+      "block_index": 11
+    },
+    {
+      "heading": "Biological interpretation and multi-scale integration",
+      "level": 2,
+      "page": 20,
+      "block_index": 7
+    },
+    {
+      "heading": "Future outlook",
+      "level": 2,
+      "page": 22,
+      "block_index": 5
+    },
+    {
+      "heading": "ACKNOWLEDGMENTS",
+      "level": 2,
+      "page": 23,
+      "block_index": 4
+    },
+    {
+      "heading": "AUTHOR CONTRIBUTIONS",
+      "level": 2,
+      "page": 23,
+      "block_index": 6
+    },
+    {
+      "heading": "DECLARATION OF INTERESTS",
+      "level": 2,
+      "page": 23,
+      "block_index": 8
+    },
+    {
+      "heading": "REFERENCES",
+      "level": 2,
+      "page": 23,
+      "block_index": 10
+    }
+  ]
+}

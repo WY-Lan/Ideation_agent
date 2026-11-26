@@ -1,0 +1,3 @@
+{
+  "research_goal": "Current reinforcement learning approaches for training large language models can eliminate the need for supervised reasoning traces but still rely on externally curated question-answer datasets.\n\nPropose a novel learning paradigm that eliminates this remaining data dependency while enabling continuous improvement in general reasoning capabilities.\n\nThe proposed method should be experimentally verifiable and demonstrate potential generalization across mathematical and coding reasoning tasks."
+}

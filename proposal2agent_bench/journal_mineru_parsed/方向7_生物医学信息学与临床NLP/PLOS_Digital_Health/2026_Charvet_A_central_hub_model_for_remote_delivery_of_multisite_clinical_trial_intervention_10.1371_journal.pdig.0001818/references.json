@@ -1,0 +1,78 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/PLOS_Digital_Health/2026_Charvet_A_central_hub_model_for_remote_delivery_of_multisite_clinical_trial_intervention_10.1371_journal.pdig.0001818.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Funding acquisition: Leigh Charvet, Giuseppina Pilloni, Jacqueline H Becker, Juan Wisnivesky, Alex D Federman, Deborah C Koltai, David S Knopman, Daniel T Laskowitz, Kanecia O Zimmerman."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Investigation: Leigh Charvet, Giuseppina Pilloni, Jacqueline H Becker, Juan Wisnivesky, Alex D Federman, Shayna Pehel, Timothy S Ko, Deborah C Koltai, David S Knopman, Daniel T Laskowitz."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Methodology: Leigh Charvet, Giuseppina Pilloni, Jacqueline H Becker, Juan Wisnivesky, Alex D Federman, Deborah C Koltai, David S Knopman, Daniel T Laskowitz, Kanecia O Zimmerman."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "1. Cummins MR, Soni H, Ivanova J, Ong T, Barrera J, Wilczewski H, et al. Narrative review of telemedicine applications in decentralized research. J Clin Transl Sci. 2024;8(1):e30. [https://doi.org/10.1017/cts.2024.3](https://doi.org/10.1017/cts.2024.3) PMID: [38384915](http://www.ncbi.nlm.nih.gov/pubmed/38384915)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "2. Kim B, Sullivan JL, Ritchie MJ, Connolly SL, Drummond KL, Miller CJ, et al. Comparing variations in implementation processes and influences across multiple sites: What works, for whom, and how?. Psychiatr Res. 2020;283:112520. [https://doi.org/10.1016/j.psychres.2019.112520](https://doi.org/10.1016/j.psychres.2019.112520)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "3. Charvet LE, Yang J, Shaw MT, Sherman K, Haider L, Xu J, et al. Cognitive function in multiple sclerosis improves with telerehabilitation: Results from a randomized controlled trial. PLoS One. 2017;12(5):e0177177. [https://doi.org/10.1371/journal.pone.0177177](https://doi.org/10.1371/journal.pone.0177177) PMID: [28493924](http://www.ncbi.nlm.nih.gov/pubmed/28493924)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "4. Jiao M, Ding Z, Huang C, Xu Y, Zhong B, Chen H. The Effects of Computerized Cognitive Training via Tablet and Computer Platforms on Cognitive Function in Patients with Mild Cognitive Impairment: A Systematic Review and Meta-Analysis. Behav Sci (Basel). 2025;16(1):40. [https://doi.org/10.3390/bs16010040](https://doi.org/10.3390/bs16010040) PMID: [41594981](http://www.ncbi.nlm.nih.gov/pubmed/41594981)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "5. Turner GR, Novakovic-Agopian T, Kornblith E, Adnan A, Madore M, Chen AJW, et al. Goal-Oriented Attention Self-Regulation (GOALS) training in older adults. Aging Ment Health. 2020;24(3):464–73. [https://doi.org/10.1080/13607863.2018.1534080](https://doi.org/10.1080/13607863.2018.1534080) PMID: [30724574](http://www.ncbi.nlm.nih.gov/pubmed/30724574)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "6. Pilloni G, Vogel-Eyny A, Lustberg M, Best P, Malik M, Walton-Masters L, et al. Tolerability and feasibility of at-home remotely supervised transcranial direct current stimulation (RS-tDCS): Single-center evidence from 6,779 sessions. Brain Stimul. 2022;15(3):707–16. [https://doi.org/10.1016/j.brs.2022.04.014](https://doi.org/10.1016/j.brs.2022.04.014) PMID: [35470019](http://www.ncbi.nlm.nih.gov/pubmed/35470019)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "7. Knopman DS, Laskowitz DT, Koltai DC, Charvet LE, Becker JH, Federman AD, et al. RECOVER-NEURO: study protocol for a multi-center, multi-arm, phase 2, randomized, active comparator trial evaluating three interventions for cognitive dysfunction in post-acute sequelae of SARS-CoV-2 infection (PASC). Trials. 2024;25(1):326. [https://doi.org/10.1186/s13063-024-08156-z](https://doi.org/10.1186/s13063-024-08156-z) PMID: [38755688](http://www.ncbi.nlm.nih.gov/pubmed/38755688)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "8. Fang Z, Ahrnsbrak R, Rekito A. Evidence Mounts That About 7% of US Adults Have Had Long COVID. JAMA. 2024;332(1):5–6. [https://doi.org/10.1001/jama.2024.11370](https://doi.org/10.1001/jama.2024.11370) PMID: [38848092](http://www.ncbi.nlm.nih.gov/pubmed/38848092)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "9. Frontera JA, Yang D, Lewis A, Patel P, Medicherla C, Arena V, et al. A prospective study of long-term outcomes among hospitalized COVID-19 patients with and without neurological complications. J Neurol Sci. 2021;426:117486. [https://doi.org/10.1016/j.jns.2021.117486](https://doi.org/10.1016/j.jns.2021.117486) PMID: [34000678](http://www.ncbi.nlm.nih.gov/pubmed/34000678)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "10. Knopman DS, Koltai D, Laskowitz DT, Becker J, Charvet L, Wisnivesky J, et al. Evaluation of Interventions for Cognitive Symptoms in Long COVID: A Randomized Clinical Trial. JAMA Neurol. 2026;83(1):49–59. [https://doi.org/10.1001/jamaneurol.2025.4415](https://doi.org/10.1001/jamaneurol.2025.4415) PMID: [41212544](http://www.ncbi.nlm.nih.gov/pubmed/41212544)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "11. Antal A, Bjekić J, Ganho-Ávila A, Alekseichuk I, Assecondi S, Bergmann TO, et al. Low intensity transcranial electric stimulation: Safety, ethical, legal regulatory and application guidelines (2017-2025: An update) - endorsed by the European Society for Brain Stimulation (ESBS) and by the International Federation for Clinical Neurophysiology (IFCN). Clin Neurophysiol. 2026;184:2111436. [https://doi.org/10.1016/j.clinph.2025.2111436](https://doi.org/10.1016/j.clinph.2025.2111436)PMID: [41622107](http://www.ncbi.nlm.nih.gov/pubmed/41622107)"
+    }
+  ]
+}

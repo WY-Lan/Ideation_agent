@@ -1,0 +1,248 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Zheng_Graph_Attention-Based_Fusion_of_Pathology_Images_and_Gene_Expression_for_Predict_10.1109_tmi.2024.3386108.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[1]. He B, Bergenstråhle L, Stenbeck L, Abid A, Andersson A, Borg A, Maaskola J, Lundeberg J, and Zou J, “Integrating spatial gene expression and breast tumour morphology via deep learning, Nat Biomed Eng, vol. 4, no. 8, pp. 827–834, 2020. [PubMed: 32572199]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[2]. Tan X, Su A, Tran M, and Nguyen Q, “SpaCell: integrating tissue morphology and spatial gene expression to predict disease cells,” Bioinformatics, vol. 36, no. 7, pp. 2293–2294, 2020. [PubMed: 31808789]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[3]. Velten B, Braunger JM, Argelaguet R, Arnol D, Wirbel J, Bredikhin D, Zeller G, and Stegle O, “Identifying temporal and spatial patterns of variation from multimodal data using MEFISTO,” Nat Methods, vol. 19, no. 2, pp. 179–186, 2022. [PubMed: 35027765]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[4]. TCGA Research Network, “The Cancer Genome Atlas Program,” Available: [https://portal.gdc.cancer.gov/](https://portal.gdc.cancer.gov/)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[5]. Chen RJ and et al. , “Pan-cancer Integrative Histology-Genomic Analysis via Multimodal Deep Learning,” Cancer Cell, vol. 40, no. 8, pp. 865–878.e6, 2022. [PubMed: 35944502]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[6]. Chen RJ, Lu MY, Weng W-H, Chen TY, Williamson DF, Manz T, Shady M, and Mahmood F, “Multimodal Co-Attention Transformer for Survival Prediction in Gigapixel Whole Slide Images,” in 2021 IEEE/CVF International Conference on Computer Vision (ICCV), 2021, pp. 3995–4005."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[7]. Tolstikhin IO, Houlsby N, Kolesnikov A, Beyer L, Zhai X, Unterthiner T, Yung J, Steiner A, Keysers D, Uszkoreit J, Lucic M, and Dosovitskiy A, “MLP-Mixer: An all-MLP Architecture for Vision,” CoRR, vol. abs/2105.01601, 2021."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[8]. Zheng Y, Gindra RH, Green EJ, Burks EJ, Betke M, Beane JE, and Kolachalama VB, “A Graph-Transformer for Whole Slide Image Classification,” IEEE Transactions on Medical Imaging, vol. 41, no. 11, pp. 3003–3015, 2022. [PubMed: 35594209]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[9]. Edwards NJ, Oberti M, Thangudu RR, Cai S, McGarvey PB, Jacob S, Madhavan S, and Ketchum KA, “The CPTAC Data Portal: A Resource for Cancer Proteomics Research,” Journal of Proteome Research, vol. 14, no. 6, pp. 2707–2713, 2015. [PubMed: 25873244]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[10]. The National Lung Screening Trial Research Team, “Reduced Lung-Cancer Mortality with Low-Dose Computed Tomographic Screening,” New England Journal of Medicine, vol. 365, no. 5, pp. 395–409, 2011. [PubMed: 21714641]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[11]. Sinjab A, Han G, Treekitkarnmongkol W, Hara K, Brennan PM, Dang M, Hao D, Wang R, Dai E, Dejima H, Zhang J, Bogatenkova E, Sanchez-Espiridion B, Chang K, Little DR, Bazzi S, Tran LM, Krysan K, Behrens C, Duose DY, Parra ER, Raso MG, Solis LM, Fukuoka J, Zhang J, Sepesi B, Cascone T, Byers LA, Gibbons DL, Chen J, Moghaddam SJ, Ostrin EJ, Rosen D, Heymach JV, Scheet P, Dubinett SM, Fujimoto J, Wistuba II, Stevenson CS, Spira A, Wang L, and Kadara H, “Resolving the Spatial and Cellular Architecture of Lung Adenocarcinoma by Multiregion Single-Cell Sequencing,” Cancer Discov, vol. 11, no. 10, pp. 2506–2523, May 2021. [PubMed: 33972311]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[12]. Travaglini KJ, Nabhan AN, Penland L, Sinha R, Gillich A, Sit RV, Chang S, Conley SD, Mori Y, Seita J, Berry GJ, Shrager JB, Metzger RJ, Kuo CS, Neff N, Weissman IL, Quake SR, and"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "Krasnow MA, “A molecular cell atlas of the human lung from single-cell RNA sequencing,” Nature, vol. 587, no. 7835, pp. 619–625, Nov. 2020. [PubMed: 33208946]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[13]. Chen T, Kornblith S, Norouzi M, and Hinton G, “A Simple Framework for Contrastive Learning of Visual Representations,” in Proceedings of the 37th International Conference on Machine Learning, D. H III and Singh A, Eds. 13–18 Jul 2020, vol. 119 of Proceedings of Machine Learning Research, pp. 1597–1607, PMLR."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[14]. Li W, Liu H, Guo T, Tang H, and Ding R, “GraphMLP: A Graph MLP-Like Architecture for 3D Human Pose Estimation,” arXiv preprint arXiv:2206.06420, 06 2022."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[15]. Brody S, Alon U, and Yahav E, “How Attentive are Graph Attention Networks? ,” in International Conference on Learning Representations (ICLR), 2022."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[16]. Grossman R, Heath A, Ferretti V, Varmus H, Lowy D, Kibbe W, and Staudt L, “Toward a Shared Vision for Cancer Genomic Data,” New England Journal of Medicine, vol. 375, pp. 1109–1112, 09 2016. [PubMed: 27653561]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[17]. Robinson MD and Others, “edgeR: A bioconductor package for differential expression analysis of digital gene expression data,” Bioinformatics (Oxford, England), vol. 26, no. 1, pp. 139–140, 2010. [PubMed: 19910308]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[18]. Langfelder P and Horvath S, “WGCNA: an R package for weighted correlation network analysis,” BMC Bioinformatics, vol. 9, no. 1, pp. 559, 2008. [PubMed: 19114008]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[19]. Johnson W, Li C, and Rabinovic A, “Adjusting batch effects in microarray expression data using empirical Bayes methods,” Biostatistics (Oxford, England), vol. 8, pp. 118–27, 01 2007. [PubMed: 16632515]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[20]. Vaswani A, Shazeer N, Parmar N, Uszkoreit J, Jones L, Gomez AN, Kaiser L, and Polosukhin I, “Attention Is All You Need,” CoRR, vol. abs/1706.03762, 2017."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[21]. Ilse M, Tomczak J, and Welling M, “Attention-based Deep Multiple Instance Learning,” in Proceedings of the 35th International Conference on Machine Learning, Dy J and Krause A, Eds. 10–15 Jul 2018, vol. 80 of Proceedings of Machine Learning Research, pp. 2127–2136, PMLR."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[22]. Zadeh SG and Schmid M, “Bias in Cross-Entropy-Based Training of Deep Survival Networks,” IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 43, no. 9, pp. 3126–3137, 2021. [PubMed: 32149626]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[23]. Selvaraju RR, Das A, Vedantam R, Cogswell M, Parikh D, and Batra D, “Grad-CAM: Why did you say that? Visual Explanations from Deep Networks via Gradient-based Localization,” CoRR, vol. abs/1610.02391, 2016."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[24]. Klambauer G, Unterthiner T, Mayr A, and Hochreiter S, “Self-Normalizing Neural Networks,” in Advances in Neural Information Processing Systems, Guyon I, Luxburg UV, Bengio S, Wallach H, Fergus R, Vishwanathan S, and Garnett R, Eds. 2017, vol. 30, Curran Associates, Inc."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[25]. Chen RJ, Lu MY, Shaban M, Chen C, Chen TY, Williamson DF, and Mahmood F, “Whole Slide Images are 2D Point Clouds: Context-Aware Survival Prediction using Patch-based Graph Convolutional Networks,” in Medical Image Computing and Computer Assisted Intervention – MICCAI 2021, pp. 339–349. Springer International Publishing, 2021."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[26]. Shao Z, Bian H, Chen Y, Wang Y, Zhang J, Ji X, and Zhang Y, “TransMIL: Transformer based Correlated Multiple Instance Learning for Whole Slide Image Classification,” in Advances in Neural Information Processing Systems, Ranzato M, Beygelzimer A, Dauphin Y, Liang P, and Vaughan JW, Eds. 2021, vol. 34, pp. 2136–2147, Curran Associates, Inc."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[27]. Yao J, Zhu X, Jonnagaddala J, Hawkins N, and Huang J, “Whole slide images based cancer survival prediction using attention guided deep multiple instance learning networks,” Medical Image Analysis, vol. 65, pp. 101789, 2020. [PubMed: 32739769]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[28]. Chen RJ, Lu MY, Wang J, Williamson DF, Rodig SJ, Lindeman NI, and Mahmood F, “Pathomic Fusion: An Integrated Framework for Fusing Histopathology and Genomic Features for Cancer Diagnosis and Prognosis,” IEEE Transactions on Medical Imaging, vol. 41, no. 4, pp. 757–770, 2022. [PubMed: 32881682]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[29]. Xu Y and Chen H, “Multimodal Optimal Transport-based Co-Attention Transformer with Global Structure Consistency for Survival Prediction,” in Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), October 2023, pp. 21241–21251."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[30]. Xiong Y, Zeng Z, Chakraborty R, Tan M, Fung G, Li Y, and Singh V, “Nyströmformer: A Nyström-based Algorithm for Approximating Self-Attention,” Proceedings of the AAAI Conference on Artificial Intelligence, vol. 35, no. 16, pp. 14138–14148, May 2021."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[31]. Bianchi FM, Grattarola D, and Alippi C, “Spectral Clustering with Graph Neural Networks for Graph Pooling,” in Proc. ICML, Virtual Event, 2020, pp. 874–883."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[32]. Hicklin H and Others, “Dysgonic fermenter 2 septicemia,” Reviews of Infectious Diseases, vol. 9, no. 5, pp. 884–890, 1987. [PubMed: 3317733]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[33]. Karasaki T and Others, “Evolutionary characterization of lung adenocarcinoma morphology in TRACERx,” Nature Medicine, vol. 29, no. 4, pp. 833–845, 2023."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[34]. Nicholson AG and Others, “The 2021 WHO Classification of Lung Tumors: Impact of Advances Since 2015,” Journal of Thoracic Oncology, vol. 17, no. 3, pp. 362–387, 2022. [PubMed: 34808341]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[35]. Yambayev I and Others, “Vascular invasion identifies the most aggressive histologic subset of stage I lung adenocarcinoma: Implications for adjuvant therapy,” Lung Cancer, vol. 171, pp. 82–89, 2022. [PubMed: 35932520]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[36]. Suaiti L and Others, “Vascular Invasion Predicts Recurrence in Stage IA2-IB Lung Adenocarcinoma but not Squamous Cell Carcinoma,” Clinical Lung Cancer, vol. 24, no. 3, pp. e126–e133, 2023. [PubMed: 36631388]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[37]. Sørensen T and Others, “A method of establishing groups of equal amplitude in plant sociology based on similarity of species and its application to analyses of the vegetation on Danish commons,” Kongelige Danske Videnskabernes Selskab, vol. 5, no. 4, pp. 1–34, 1948."
+    },
+    {
+      "page": 18,
+      "type": "text",
+      "text": "The mixer framework (left) uses the graph node embeddings and gene expression signature embeddings and jointly learns a spatial fingerprint of the WSI-transcriptomic relationship via an attention-based framework to predict survival. The graph mixer (right) comprises of consecutive node-mixing and channel-mixing layers for learning relationships between adjacent (blue and purple) nodes and more representative node features (blue to green) on the graph. The per-node encoding, per-signature encoding, and prediction modules consist of fully-connected layers. The details of graph mixer, genomic and image fusion, and global attention pooling modules are described in Section II-B."
+    },
+    {
+      "page": 21,
+      "type": "text",
+      "text": "The first column shows the H&E WSIs, the second column shows the pathologist annotations of the tissue, the third, and fourth columns indicate the SAMs based on the ISM and the FSM models, respectively. Top row, low-risk LUAD case where annotations are: low-risk related lepidic (dark green) and high-risk related tumor (light gray) histologic patterns. Second row, high-risk LUAD case where annotations are: high-risk related solid histologic pattern (lavender), high-risk related vascular invasion (light green), and low-risk related tumor (light gray) histologic patterns. Third and fourth rows, low-risk and high-risk LUSC cases, respectively where annotations are: tumor tissue (peach). The colorbar is relevant to the heatmaps shown in the last two columns."
+    },
+    {
+      "page": 23,
+      "type": "text",
+      "text": "The plots display the performance of the FSM SAM (blue), ISM SAM (red), ISM TAH (green), MIL TAH (purple), CoAttn sig#1 (orange), CoAttn sig#2 (brown), CoAttn sig#3 (pink), CoAttn sig#4 (gray), and CoAttn sig#5 (cyan) interpretability methods, in terms of the Dice coefficient across different threshold levels. For each case, the Dice coefficient was computed by generating binarized heatmaps at different thresholds, and comparing them with the pathologist annotations. ISM TAH, MIL TAH, and CoAttn heatmaps are shown in Fig. 5. The four cases correspond to the low- and high-risk LUAD as well as the low- and high-risk LUSC cases presented in Fig. 4, which also include the pathologist annotations and the SAMs. In the LUAD cases, the light gray annotations indicating tumor regions were excluded from the Dice coefficient calculation. This exclusion is because we focused solely on pathologic tumor features or patterns known to be associated with either favorable prognosis in low-risk LUAD or unfavorable prognosis in high-risk LUAD."
+    },
+    {
+      "page": 24,
+      "type": "text",
+      "text": "ck; Asian; American Indian or Alaska Native;"
+    },
+    {
+      "page": 24,
+      "type": "text",
+      "text": "nly used for fine-tuning feature generation Stage II; Stage III; Stage IV; Un"
+    },
+    {
+      "page": 25,
+      "type": "text",
+      "text": "ABLE I"
+    },
+    {
+      "page": 25,
+      "type": "text",
+      "text": "values of the model that used WSI and genomic data. Text in bold indicates our models. and CPTAC cohorts. The symbol \\* indicates the best c-index/tAUC values of the model that used WSIs, and the symbol † indicates the best c-index/tAUC (tAUC) are shown. Five-fold cross validation was performed and mean as well as standard deviation (in parentheses) values are reported on the TCGA Comparison of our models (ISM & FSM) with other published methods. The concordance index (c-index), and time-dependent area under the curve"
+    },
+    {
+      "page": 25,
+      "type": "text",
+      "text": "del performan"
+    },
+    {
+      "page": 27,
+      "type": "text",
+      "text": "ABLE II"
+    },
+    {
+      "page": 27,
+      "type": "text",
+      "text": "refers to the cases without was performed on the TCGA cohort; mean and standard deviation values are reported. Of note, the FSM model refers to the cases with GAM and the ISM under the curve, \\*: best performance on ISM model in each column, and †: best performance on FSM model in each column. Five-fold cross validation tuning Resnet using contrastive learning on NLST, ImageNet: Resnet pretrained on ImageNet, c-index: concordance index, tAUC: time-dependent area node or 8-node connectivity in graph. Here GML: graph mixer layer, GCN: graph convolutional network, GAM: genomic attention module, CL: fine\u0002 components of the architecture with other modules. We then compared the performance between these and the original ISM and FSM models. Conn: 4- On our proposed ISM and FSM model architectures (rows 1 and 2, respectively), we performed ablation studies by removing or replacing several Ablation studies on model structures, graph featurization and graph construction."
+    }
+  ]
+}

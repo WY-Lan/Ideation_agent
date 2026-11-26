@@ -1,0 +1,303 @@
+{
+  "source": "20260_GraphUAT_Uncertainty_Att.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[1] Javier Antorán, Umang Bhatt, Tameem Adel, Adrian Weller, and José Miguel Hernández-Lobato. Getting a clue: A method for explaining uncertainty estimates. In ICLR, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[2] Burouj Armgaan, Manthan Dalmia, Sourav Medya, and Sayan Ranu. Graphtrail: Translating gnn predictions into human-interpretable logical rules. In NeurIPS, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] Burouj Armgaan, Eshan Jain, Harsh Pandey, Mahesh Chandran, and Sayan Ranu. Gnnxemplar: Exemplars to explanations-natural language rules for global gnn interpretability. In NeurIPS, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] Gleb Bazhenov, Sergei Ivanov, Maxim Panov, Alexey Zaytsev, and Evgeny Burnaev. Towards ood detection in graph classification from uncertainty estimation perspective. arXiv preprint arXiv:2206.10691, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] Viktor Bengs, Eyke Hüllermeier, and Willem Waegeman. On second-order scoring rules for epistemic uncertainty quantification. In ICML, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Charles Blundell, Julien Cornebise, Koray Kavukcuoglu, and Daan Wierstra. Weight uncertainty in neural networks. In ICML, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Aleksandar Bojchevski and Stephan Günnemann. Deep gaussian embedding of graphs: Unsupervised inductive learning via ranking. In ICLR, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Hongyun Cai, Vincent W Zheng, and Kevin Chen-Chuan Chang. Active learning for graph embedding. arXiv preprint arXiv:1705.05085, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Seohyeon Cha, Honggu Kang, and Joonhyuk Kang. On the temperature of bayesian graph neural networks for conformal prediction. In NeurIPS, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Bertrand Charpentier, Oliver Borchert, Daniel Zügner, Simon Geisler, and Stephan Günnemann. Natural posterior network: Deep bayesian uncertainty for exponential family distributions. In ICLR, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Bertrand Charpentier, Daniel Zügner, and Stephan Günnemann. Posterior network: Uncertainty estimation without ood samples via density-based pseudo-counts. In NeurIPS, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Chao Chen, Chenghua Guo, Rui Xu, Xiangwen Liao, Xi Zhang, Sihong Xie, Hui Xiong, and Philip Yu. Uncertainty quantification on graph learning: A survey. arXiv preprint arXiv:2404.14642, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Jase Clarkson. Distribution free prediction sets for node classification. In ICML, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Jacob Cohen. A coefficient of agreement for nominal scales. Educational and psychological measurement, 1960."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Enyan Dai and Suhang Wang. Say no to the discrimination: Learning fair graph neural networks with limited sensitive attribute information. In WSDM, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Asim Kumar Debnath, Rosa L Lopez de Compadre, Gargi Debnath, Alan J Shusterman, and Corwin Hansch. Structure-activity relationship of mutagenic aromatic and heteroaromatic nitro compounds. correlation with molecular orbital energies and hydrophobicity. Journal of medicinal chemistry, 1991."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[17] Stefan Depeweg, José Miguel Hernández-Lobato, Finale Doshi-Velez, and Steffen Udluft. Decomposition of uncertainty in bayesian deep learning for efficient and risk-sensitive learning. In ICML, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[18] Chen Gao, Xiang Wang, Xiangnan He, and Yong Li. Graph neural networks for recommender system. In WSDM, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[19] Johannes Gasteiger, Aleksandar Bojchevski, and Stephan Günnemann. Predict then propagate: Graph neural networks meet personalized pagerank. In ICML, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] C Lee Giles, Kurt D Bollacker, and Steve Lawrence. Citeseer: An automatic citation indexing system. In Proceedings of the third ACM conference on Digital libraries, 1998."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] William L. Hamilton, Rex Ying, and Jure Leskovec. Inductive representation learning on large graphs. In NeurIPS, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] Arman Hasanzadeh, Ehsan Hajiramezanali, Shahin Boluki, Mingyuan Zhou, Nick Duffield, Krishna Narayanan, and Xiaoning Qian. Bayesian graph neural networks with adaptive connection sampling. In ICML, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Silu He, Qinyao Luo, Ronghua Du, Ling Zhao, Guangjun He, Han Fu, and Haifeng Li. Stgcgnns: A gnn-based traffic prediction framework with a spatial–temporal granger causality graph. Physica A: Statistical Mechanics and its Applications, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Geoffrey E. Hinton, Oriol Vinyals, and Jeffrey Dean. Distilling the knowledge in a neural network. ArXiv, abs/1503.02531, 2015."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Weihua Hu, Matthias Fey, Marinka Zitnik, Yuxiao Dong, Hongyu Ren, Bowen Liu, Michele Catasta, and Jure Leskovec. Open graph benchmark: Datasets for machine learning on graphs. arXiv preprint arXiv:2005.00687, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Kexin Huang, Ying Jin, Emmanuel Candes, and Jure Leskovec. Uncertainty quantification over graph with conformalized graph neural networks. In NeurIPS, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Eyke Hüllermeier and Willem Waegeman. Aleatoric and epistemic uncertainty in machine learning: an introduction to concepts and methods. Machine Learning, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Wei Jin, Tong Zhao, Jiayuan Ding, Yozen Liu, Jiliang Tang, and Neil Shah. Empowering graph representation learning with test-time graph transformation. In ICLR, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Mingxuan Ju, Tong Zhao, Wenhao Yu, Neil Shah, and Yanfang Ye. Graphpatcher: mitigating degree bias for graph neural networks via test-time augmentation. In NeurIPS, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Mira Juergens, Nis Meinert, Viktor Bengs, Eyke Hüllermeier, and Willem Waegeman. Is epistemic uncertainty faithfully represented by evidential deep learning methods? In ICML, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Jian Kang, Qinghai Zhou, and Hanghang Tong. Jurygcn: quantifying jackknife uncertainty on graph convolutional networks. In KDD, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Thomas N. Kipf and Max Welling. Semi-supervised classification with graph convolutional networks. In ICLR, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Mert Kosan, Zexi Huang, Sourav Medya, Sayan Ranu, and Ambuj Singh. Gcfexplainer: Global counterfactual explainer for graph neural networks. ACM Transactions on Intelligent Systems and Technology, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Mert Kosan, Samidha Verma, Burouj Armgaan, Khushbu Pahwa, Ambuj Singh, Sourav Medya, and Sayan Ranu. GNNX-BENCH: Unravelling the utility of perturbation-based GNN explainers through in-depth benchmarking. In ICLR, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Hao Liu, Jiarui Feng, Lecheng Kong, Ningyue Liang, Dacheng Tao, Yixin Chen, and Muhan Zhang. One for all: Towards training one graph model for all classification tasks. In ICLR, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[36] Yajing Liu, Zhengya Sun, and Wensheng Zhang. Improving fraud detection via hierarchical attention-based graph neural network. Journal of Information Security and Applications, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] Scott M Lundberg and Su-In Lee. A unified approach to interpreting model predictions. In NeurIPS, 2017."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] Robert Lunde, Elizaveta Levina, and Ji Zhu. Conformal prediction for network-assisted regression. Journal of the American Statistical Association, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Andrey Malinin and Mark Gales. Predictive uncertainty estimation via prior networks. In NeurIPS, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Galileo Mark Namata, Ben London, Lise Getoor, and Bert Huang. Query-driven active surveying for collective classification. In International Workshop on Mining and Learning with Graphs, Edinburgh, Scotland, 2012."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Weizhu Qian, Dalin Zhang, Yan Zhao, Kai Zheng, and James JQ Yu. Uncertainty quantification for traffic forecasting: A unified approach. In ICDE, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Murat Sensoy, Lance Kaplan, and Melih Kandemir. Evidential deep learning to quantify classification uncertainty. In NeurIPS, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] L. Shapley. 7. A Value for n-Person Games. Contributions to the Theory of Games II (1953) 307-317. Princeton University Press, 1997."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Oleksandr Shchur, Maximilian Mumme, Aleksandar Bojchevski, and Stephan Günnemann. Pitfalls of graph neural network evaluation. ArXiv, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Maohao Shen, Jongha Jon Ryu, Soumya Ghosh, Yuheng Bu, Prasanna Sattigeri, Subhro Das, and Gregory W. Wornell. Are uncertainty quantification capabilities of evidential deep learning a mirage? In NeurIPS, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Maximilian Stadler, Bertrand Charpentier, Simon Geisler, Daniel Zügner, and Stephan Günnemann. Graph posterior network: Bayesian predictive uncertainty for node classification. In NeurIPS, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Dennis Ulmer, Christian Hardmeier, and Jes Frellsen. Prior and posterior networks: A survey on evidential deep learning methods for uncertainty estimation. TMLR, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Petar Velickovi ˇ c, Guillem Cucurull, Arantxa Casanova, Adriana Romero, Pietro Liò, and Yoshua ´ Bengio. Graph attention networks. In ICLR, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] Samidha Verma, Burouj Armgaan, Sourav Medya, and Sayan Ranu. Induce: Inductive counterfactual explanations for graph neural networks. TMLR, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Fangxin Wang, Yuqing Liu, Kay Liu, Yibo Wang, Sourav Medya, and Philip S. Yu. Uncertainty in graph neural networks: A survey. TMLR, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] Qingyi Wang, Shenhao Wang, Dingyi Zhuang, Haris Koutsopoulos, and Jinhua Zhao. Uncertainty quantification of spatiotemporal travel demand with probabilistic graph neural networks. IEEE Transactions on Intelligent Transportation Systems, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Xiao Wang, Hongrui Liu, Chuan Shi, and Cheng Yang. Be confident! towards trustworthy graph neural networks via confidence calibration. In NeurIPS, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] Dongxia Wu, Liyao Gao, Matteo Chinazzi, Xinyue Xiong, Alessandro Vespignani, Yi-An Ma, and Rose Yu. Quantifying uncertainty in deep spatiotemporal forecasting. In KDD, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[54] Jiacheng Xiong, Zhaoping Xiong, Kaixian Chen, Hualiang Jiang, and Mingyue Zheng. Graph neural networks for automated de novo drug design. Drug discovery today, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[55] Hui Xu, Liyao Xiang, Junjie Ou, Yuting Weng, Xinbing Wang, and Chenghu Zhou. Open-world graph active learning for node classification. ACM Transactions on Knowledge Discovery from Data, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[56] Zhitao Ying, Dylan Bourgeois, Jiaxuan You, Marinka Zitnik, and Jure Leskovec. Gnnexplainer: Generating explanations for graph neural networks. In NeurIPS, 2019."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[57] Soroush H Zargarbashi, Simone Antonelli, and Aleksandar Bojchevski. Conformal prediction sets for graph neural networks. In ICML, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[58] Yingxue Zhang, Soumyasundar Pal, Mark Coates, and Deniz Ustebay. Bayesian graph convolutional neural networks for semi-supervised classification. In AAAI, 2019."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[59] Xujiang Zhao, Feng Chen, Shu Hu, and Jin-Hee Cho. Uncertainty aware semi-supervised learning on graph data. In NeurIPS, 2020."
+    }
+  ]
+}

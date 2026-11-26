@@ -1,0 +1,275 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Machine_Intelligence/2025_Doerig_High-level_visual_representations_in_the_human_brain_are_aligned_with_large_lang_10.1038_s42256-025-01072-0.pdf",
+  "sections": [
+    {
+      "heading": "High-level visual representations in the human brain are aligned with large language models",
+      "level": 1,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "A linear mapping from LLM embeddings captures brain responses to natural scenes",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "LLMs integrate complex information contained in scene captions that is important to match brain activities",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "LLM-trained RCNNs outperform other models of visual responses",
+      "level": 2,
+      "page": 5,
+      "block_index": 6
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 9,
+      "block_index": 3
+    },
+    {
+      "heading": "NSD",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "LLM embeddings for NSD stimuli",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "Category labels for NSD stimuli",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "Word embeddings for NSD stimuli",
+      "level": 2,
+      "page": 9,
+      "block_index": 11
+    },
+    {
+      "heading": "ANN activations for NSD stimuli",
+      "level": 2,
+      "page": 9,
+      "block_index": 13
+    },
+    {
+      "heading": "Quantifying model–brain representational agreement using RSA",
+      "level": 2,
+      "page": 9,
+      "block_index": 15
+    },
+    {
+      "heading": "Encoding model",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "Encoding-model-based brain activity predictions",
+      "level": 2,
+      "page": 10,
+      "block_index": 7
+    },
+    {
+      "heading": "– People",
+      "level": 2,
+      "page": 10,
+      "block_index": 9
+    },
+    {
+      "heading": "– Places",
+      "level": 2,
+      "page": 10,
+      "block_index": 15
+    },
+    {
+      "heading": "– Food",
+      "level": 2,
+      "page": 10,
+      "block_index": 21
+    },
+    {
+      "heading": "Decoding of LLM embeddings from brain data",
+      "level": 2,
+      "page": 10,
+      "block_index": 27
+    },
+    {
+      "heading": "RCNNs",
+      "level": 2,
+      "page": 10,
+      "block_index": 33
+    },
+    {
+      "heading": "RCNN fine-tuning",
+      "level": 2,
+      "page": 11,
+      "block_index": 7
+    },
+    {
+      "heading": "Other ANNs",
+      "level": 2,
+      "page": 11,
+      "block_index": 9
+    },
+    {
+      "heading": "Supervised models (object category).",
+      "level": 2,
+      "page": 11,
+      "block_index": 11
+    },
+    {
+      "heading": "Supervised models (scene category).",
+      "level": 2,
+      "page": 11,
+      "block_index": 18
+    },
+    {
+      "heading": "Semi-Supervised models.",
+      "level": 2,
+      "page": 11,
+      "block_index": 21
+    },
+    {
+      "heading": "Unsupervised models.",
+      "level": 2,
+      "page": 11,
+      "block_index": 25
+    },
+    {
+      "heading": "Predicting brain activity from ANN activations",
+      "level": 2,
+      "page": 11,
+      "block_index": 28
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 11,
+      "block_index": 30
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 11,
+      "block_index": 32
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 11,
+      "block_index": 34
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 36
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 14,
+      "block_index": 30
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 14,
+      "block_index": 32
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 14,
+      "block_index": 34
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 14,
+      "block_index": 36
+    },
+    {
+      "heading": "natureportfolio",
+      "level": 1,
+      "page": 16,
+      "block_index": 1
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 2,
+      "page": 16,
+      "block_index": 4
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 16,
+      "block_index": 6
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 16,
+      "block_index": 20
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 16,
+      "block_index": 25
+    },
+    {
+      "heading": "Research involving human participants, their data, or biological material",
+      "level": 2,
+      "page": 17,
+      "block_index": 1
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 17,
+      "block_index": 4
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 17,
+      "block_index": 6
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 17,
+      "block_index": 9
+    },
+    {
+      "heading": "Plants",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Li_Toward_Enabling_Cardiac_Digital_Twins_of_Myocardial_Infarction_Using_Deep_Comput_10.1109_tmi.2024.3367409.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[1] R. M. John et al., “Ventricular arrhythmias and sudden cardiac death,” Lancet, vol. 380, no. 9852, pp. 1520–1529, 2012."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[2] L. Li et al., “MyoPS: A benchmark of myocardial pathology segmentation combining three-sequence cardiac magnetic resonance images,” Med. Image Anal., vol. 87, Jul. 2023, Art. no. 102808."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[3] K. G. Ordovas and C. B. Higgins, “Delayed contrast enhancement on MR images of myocardium: Past, present, future,” Radiology, vol. 261, no. 2, pp. 358–374, Nov. 2011."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[4] N. Zhang et al., “Deep learning for diagnosis of chronic myocardial infarction on nonenhanced cardiac cine MRI,” Radiology, vol. 291, no. 3, pp. 606–617, Jun. 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[5] C. Xu, L. Xu, P. Ohorodnyk, M. Roth, B. Chen, and S. Li, “Contrast agent-free synthesis and segmentation of ischemic heart disease images using progressive sequential causal GANs,” Med. Image Anal., vol. 62, May 2020, Art. no. 101668."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[6] P. J. Zimetbaum and M. E. Josephson, “Use of the electrocardiogram in acute myocardial infarction,” New England J. Med., vol. 348, no. 10, pp. 933–940, Mar. 2003."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[7] E. B. Hanna and D. L. Glancy, “ST-segment depression and T-wave inversion: Classification, differential diagnosis, and caveats,” Cleveland Clinic J. Med., vol. 78, no. 6, pp. 404–414, Jun. 2011."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[8] L. Li et al., “Influence of myocardial infarction on QRS properties: A simulation study,” in Proc. Int. Conf. Funct. Imag. Modeling Heart, 2023, pp. 223–232."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[9] J. Corral-Acero et al., “The ‘digital twin’ to enable the vision of precision cardiology,” Eur. Heart J., vol. 41, no. 48, pp. 4556–4564, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[10] H. J. Arevalo et al., “Arrhythmia risk stratification of patients after myocardial infarction using personalized heart models,” Nature Commun., vol. 7, no. 1, p. 11437, May 2016."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[11] K. Gillette et al., “A framework for the generation of digital twins of cardiac electrophysiology from clinical 12-leads ECGs,” Med. Image Anal., vol. 71, Jul. 2021, Art. no. 102080."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[12] J. Qiu et al., “MyoPS-Net: Myocardial pathology segmentation with flexible combination of multi-sequence CMR images,” Med. Image Anal., vol. 84, Feb. 2023, Art. no. 102694."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[13] K.-N. Wang et al., “AWSnet: An auto-weighted supervision attention network for myocardial scar and edema segmentation in multi-sequence cardiac magnetic resonance images,” Med. Image Anal., vol. 77, Apr. 2022, Art. no. 102362."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[14] W. Ding et al., “Aligning multi-sequence CMR towards fully automated myocardial pathology segmentation,” IEEE Trans. Med. Imag., vol. 42, no. 12, pp. 3474–3486, Dec. 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[15] R. Karim et al., “Evaluation of state-of-the-art segmentation algorithms for left ventricle infarct from late Gadolinium enhancement MR images,” Med. Image Anal., vol. 30, pp. 95–107, May 2016."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[16] Q. Tao et al., “Automated segmentation of myocardial scar in late enhancement MRI using combined intensity and spatial information,” Magn. Reson. Med., vol. 64, no. 2, pp. 586–594, 2010."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[17] N. Baron et al., “Quantification of myocardial edema and necrosis during acute myocardial infarction,” in Proc. Comput. Cardiol., Sep. 2008, pp. 781–784."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[18] E. Ukwatta et al., “Myocardial infarct segmentation from magnetic resonance images for personalized modeling of cardiac electrophysiology,” IEEE Trans. Med. Imag., vol. 35, no. 6, pp. 1408–1419, Jun. 2016."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[19] M. Rajchl et al., “Interactive hierarchical-flow segmentation of scar tissue from late-enhancement cardiac MR images,” IEEE Trans. Med. Imag., vol. 33, no. 1, pp. 159–172, Jan. 2014."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] S. Moccia et al., “Development and testing of a deep learning-based strategy for scar segmentation on CMR-LGE images,” Magn. Reson. Mater. Phys., Biol. Med., vol. 32, no. 2, pp. 187–195, Apr. 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] D. M. Popescu et al., “Anatomically informed deep learning on contrastenhanced cardiac magnetic resonance imaging for scar segmentation and clinical feature extraction,” Cardiovascular Digit. Health J., vol. 3, no. 1, pp. 2–13, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] B. Wieslander et al., “Localization of myocardial scar in patients with cardiomyopathy and left bundle branch block using electrocardiographic Selvester QRS scoring,” J. Electrocardiol., vol. 46, no. 3, pp. 249–255, 2013."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] U. B. Baloglu, M. Talo, O. Yildirim, R. S. Tan, and U. R. Acharya, “Classification of myocardial infarction with multi-lead ECG signals and deep CNN,” Pattern Recognit. Lett., vol. 122, pp. 23–30, May 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] P. Xiong et al., “Localization of myocardial infarction with multi-lead ECG based on DenseNet,” Comput. Methods Programs Biomed., vol. 203, May 2021, Art. no. 106024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] S. Ghimire, J. L. Sapp, B. M. Horácek, and L. Wang, “Noninvasive reconstruction of transmural transmembrane potential with simultaneous estimation of prior model error,” IEEE Trans. Med. Imag., vol. 38, no. 11, pp. 2582–2595, Nov. 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] L. Li, W. Ding, L. Huang, X. Zhuang, and V. Grau, “Multi-modality cardiac image computing: A survey,” Med. Image Anal., vol. 88, Aug. 2023, Art. no. 102869."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] C. L. Brett et al., “Novel workflow for conversion of catheter-based electroanatomic mapping to DICOM imaging for noninvasive radioablation of ventricular tachycardia,” Practical Radiat. Oncol., vol. 11, no. 1, pp. 84–88, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] A. Radford et al., “Learning transferable visual models from natural language supervision,” in Proc. Int. Conf. Mach. Learn., 2021, pp. 8748–8763."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] C. Jia et al., “Scaling up visual and vision-language representation learning with noisy text supervision,” in Proc. 38th Int. Conf. Mach. Learn., 2021, pp. 4904–4916."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] F. Meister et al., “Graph convolutional regression of cardiac depolarization from sparse endocardial maps,” in Statistical Atlases and Computational Models of the Heart. M&Ms and EMIDEC Challenges. New York, NY, USA: Association for Computing Machinery, 2020, pp. 23–34."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] D. Khattar, J. S. Goud, M. Gupta, and V. Varma, “MVAE: Multimodal variational autoencoder for fake news detection,” in Proc. World Wide Web Conf., 2019, pp. 2915–2921."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] A. Lawry Aguila, J. Chapman, and A. Altmann, “Multi-modal variational autoencoders for normative modelling across multiple imaging modalities,” 2023, arXiv:2303.12706."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] L. Li et al., “Deep computational model for the inference of ventricular activation properties,” in Statistical Atlases and Computational Models of the Heart. Regular and CMRxMotion Challenge Papers. Cham, Switzerland: Springer, 2023, pp. 369–380."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] J. Kaipio and E. Somersalo, Statistical and Computational Inverse Problems, vol. 160. New York, NY, USA: Springer, 2006."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] L. Yu, Z. Zhou, and B. He, “Temporal sparse promoting three dimensional imaging of cardiac activation,” IEEE Trans. Med. Imag., vol. 34, no. 11, pp. 2309–2319, Nov. 2015."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] A. Karoui, L. Bear, P. Migerditichan, and N. Zemzemi, “Evaluation of fifteen algorithms for the resolution of the electrocardiography imaging inverse problem using ex-vivo and in-silico data,” Frontiers Physiol., vol. 9, p. 1708, Nov. 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] J. Xu et al., “Robust transmural electrophysiological imaging: Integrating sparse and dynamic physiological models into ECG-based inference,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent., 2015, pp. 519–527."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] J. Camps et al., “Inference of ventricular activation properties from non-invasive electrocardiography,” Med. Image Anal., vol. 73, Oct. 2021, Art. no. 102143."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] T. Bacoyannis, B. Ly, N. Cedilnik, H. Cochet, and M. Sermesant, “Deep learning formulation of electrocardiographic imaging integrating image and signal information with data-driven regularization,” EP Europace, vol. 23, pp. i55–i62, Mar. 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] S. Schuler et al., “Reducing line-of-block artifacts in cardiac activation maps estimated using ECG imaging: A comparison of source models and estimation methods,” IEEE Trans. Biomed. Eng., vol. 69, no. 6, pp. 2041–2052, Jun. 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] A. Kalinin, D. Potyagaylo, and V. Kalinin, “Solving the inverse problem of electrocardiography on the endocardium using a single layer source,” Frontiers Physiol., vol. 10, p. 58, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] X. Zhang, I. Ramachandra, Z. Liu, B. Muneer, S. M. Pogwizd, and B. He, “Noninvasive three-dimensional electrocardiographic imaging of ventricular activation sequence,” Amer. J. Physiol.-Heart Circulatory Physiol., vol. 289, no. 6, pp. H2724–H2732, Dec. 2005."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] M. Cluitmans et al., “Wavelet-promoted sparsity for non-invasive reconstruction of electrical activity of the heart,” Med. Biol. Eng. Comput., vol. 56, pp. 2039–2050, May 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] X. Jiang et al., “Improving generalization by learning geometrydependent and physics-based reconstruction of image sequences,” IEEE Trans. Med. Imag., vol. 42, no. 2, pp. 403–415, Feb. 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] F. Meister et al., “Graph convolutional regression of cardiac depolarization from sparse endocardial maps,” in Proc. 11th Int. Workshop Stat. Atlases Comput. Models Heart (STACOM). Lima, Peru: Springer, 2021, pp. 23–34."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] K.-W. Chen, L. Bear, and C.-W. Lin, “Solving inverse electrocardiographic mapping using machine learning and deep learning frameworks,” Sensors, vol. 22, no. 6, p. 2331, Mar. 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] S. Pezzuto et al., “Reconstruction of three-dimensional biventricular activation based on the 12-lead electrocardiogram via patient-specific modelling,” EP Europace, vol. 23, no. 4, pp. 640–647, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] J. Xu, J. L. Sapp, A. R. Dehaghani, F. Gao, and L. Wang, “Variational Bayesian electrophysiological imaging of myocardial infarction,” in Proc. 17th Int. Conf. Med. Image Comput. Comput.-Assist. Intervent., Boston, MA, USA, Sep. 2014, pp. 529–537."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] K. Nikus et al., “Updated electrocardiographic classification of acute coronary syndromes,” Current Cardiol. Rev., vol. 10, no. 3, pp. 229–236, 2014."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] A. Banerjee et al., “A completely automated pipeline for 3D reconstruction of human heart from 2D cine magnetic resonance slices,” Philos. Trans. Roy. Soc. A, vol. 379, no. 2212, 2021, Art. no. 20200257."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] H. J. Smith, A. Banerjee, R. P. Choudhury, and V. Grau, “Automated torso contour extraction from clinical cardiac MR slices for 3D torso reconstruction,” in Proc. 44th Annu. Int. Conf. IEEE Eng. Med. Biol. Soc. (EMBC), Jul. 2022, pp. 3809–3813."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] S. Schuler, N. Pilia, D. Potyagaylo, and A. Loewe, “Cobiveco: Consistent biventricular coordinates for precise and intuitive description of position in the heart–with MATLAB implementation,” Med. Image Anal., vol. 74, Dec. 2021, Art. no. 102247."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] K. Thygesen et al., “Fourth universal definition of myocardial infarction (2018),” Eur. Heart J., vol. 40, no. 3, pp. 237–269, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[54] K. Gima and Y. Rudy, “Ionic current basis of electrocardiographic waveforms: A model study,” Circulat. Res., vol. 90, no. 8, pp. 889–896, May 2002."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[55] A. Mincholé et al., “MRI-based computational torso/biventricular multiscale models to investigate the impact of anatomical variability on the ECG QRS complex,” Frontiers Physiol., vol. 10, p. 1103, Aug. 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[56] J. De Bakker et al., “Slow conduction in the infarcted human heart. ‘Zigzag’ course of activation,” Circulation, vol. 88, no. 3, pp. 915–926, 1993."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[57] C. R. Qi, L. Yi, H. Su, and L. J. Guibas, “PointNet++: Deep hierarchical feature learning on point sets in a metric space,” in Proc. Adv. Neural Inf. Process. Syst., vol. 30, 2017, pp. 5105–5114."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[58] M. Beetz, A. Banerjee, J. Ossenberg-Engels, and V. Grau, “Multi-class point cloud completion networks for 3D cardiac anatomy reconstruction from cine magnetic resonance images,” Med. Image Anal., vol. 90, Dec. 2023, Art. no. 102975."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[59] F. Zhu, F. Ye, Y. Fu, Q. Liu, and B. Shen, “Electrocardiogram generation with a bidirectional LSTM-CNN generative adversarial network,” Sci. Rep., vol. 9, no. 1, p. 6734, May 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[60] M. Beetz, A. Banerjee, and V. Grau, “Multi-domain variational autoencoders for combined modeling of MRI-based biventricular anatomy and ECG-based cardiac electrophysiology,” Frontiers Physiol., vol. 13, Jun. 2022, Art. no. 886723."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[61] T. J. Littlejohns, C. Sudlow, N. E. Allen, and R. Collins, “U.K. Biobank: Opportunities for cardiovascular research,” Eur. Heart J., vol. 40, no. 14, pp. 1158–1166, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[62] L. Cardone-Noott, A. Bueno-Orovio, A. Mincholé, N. Zemzemi, and B. Rodriguez, “Human ventricular activation sequence and the simulation of the electrocardiographic QRS complex and its variability in healthy and intraventricular block conditions,” EP Europace, vol. 18, pp. iv4–iv15, Dec. 2016."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[63] J. Camps et al., “Inference of number and location of Purkinje root nodes and ventricular conduction properties from clinical 12-lead ecgs for cardiac digital twinning,” in Proc. Comput. Cardiol., vol. 498, 2022, pp. 1–4."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[64] R. J. Myerburg, H. Gelband, K. Nilsson, A. Castellanos, A. R. Morales, and A. L. Bassett, “The role of canine superficial ventricular muscle fibers in endocardial impulse distribution,” Circulat. Res., vol. 42, no. 1, pp. 27–35, 1978."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[65] P. Taggart et al., “Inhomogeneous transmural conduction during early ischaemia in patients with coronary artery disease,” J. Mol. Cellular Cardiol., vol. 32, no. 4, pp. 621–630, 2000."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[66] M. Beetz, A. Banerjee, and V. Grau, “Generating subpopulation-specific biventricular anatomy models using conditional point cloud variational autoencoders,” in Proc. Int. Workshop Stat. Atlases Comput. Models Heart. Springer, 2021, pp. 75–83."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[67] J. Cupa et al., “Diagnostic and prognostic value of QRS duration and QTc interval in patients with suspected myocardial infarction,” Cardiol. J., vol. 25, no. 5, pp. 601–610, Oct. 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[68] R. Delewi et al., “Pathological Q waves in myocardial infarction in patients treated by primary PCI,” JACC: Cardiovascular Imag., vol. 6, no. 3, pp. 324–331, 2013."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[69] S. Kurisu et al., “Poor R-wave progression and myocardial infarct size after anterior myocardial infarction in the coronary intervention era,” IJC Heart Vasculature, vol. 7, pp. 106–109, Jun. 2015."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[70] M. K. Das et al., “Significance of a fragmented QRS complex versus a Q wave in patients with coronary artery disease,” Circulation, vol. 113, no. 21, pp. 2495–2501, 2006."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[71] S. Mittal and P. Srivastava, “Differentiation of poor R wave progression of old anteroseptal myocardial infarction from that due to emphysema,” Int. J. Cardiol., vol. 13, no. 1, pp. 92–94, 1986."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[72] G. Luo et al., “The predictive value of fragmented QRS for cardiovascular events in acute myocardial infarction: A systematic review and meta-analysis,” Frontiers Physiol., vol. 11, p. 1027, Oct. 2020."
+    }
+  ]
+}

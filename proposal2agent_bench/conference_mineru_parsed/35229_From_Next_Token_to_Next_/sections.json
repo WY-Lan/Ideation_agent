@@ -1,0 +1,239 @@
+{
+  "source": "35229_From_Next_Token_to_Next_.pdf",
+  "sections": [
+    {
+      "heading": "From Next-Token to Next-Block: A Principled Adaptation Path for Diffusion LLMs",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 2,
+      "block_index": 10
+    },
+    {
+      "heading": "3 Rethinking AR-to-DLM Adaptation",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "3.1 Revisiting Previous Adaptation",
+      "level": 2,
+      "page": 4,
+      "block_index": 1
+    },
+    {
+      "heading": "3.2 Block-Diffusion and its Advantages",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "4 Designing the Adaptation Path",
+      "level": 2,
+      "page": 5,
+      "block_index": 3
+    },
+    {
+      "heading": "4.1 How Should the Unmasked Context Attend?",
+      "level": 2,
+      "page": 5,
+      "block_index": 4
+    },
+    {
+      "heading": "4.2 Training Parallelism",
+      "level": 2,
+      "page": 6,
+      "block_index": 2
+    },
+    {
+      "heading": "4.3 AR Loss Guidance",
+      "level": 2,
+      "page": 6,
+      "block_index": 5
+    },
+    {
+      "heading": "4.4 Gradual Block Growth",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "5 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 7
+    },
+    {
+      "heading": "6 NBDiff-7B",
+      "level": 2,
+      "page": 8,
+      "block_index": 4
+    },
+    {
+      "heading": "6.1 Setup",
+      "level": 2,
+      "page": 8,
+      "block_index": 6
+    },
+    {
+      "heading": "6.2 Evaluation",
+      "level": 2,
+      "page": 9,
+      "block_index": 3
+    },
+    {
+      "heading": "7 Limitations and Broader Impact",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "8 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 0
+    },
+    {
+      "heading": "Acknowledgement",
+      "level": 2,
+      "page": 10,
+      "block_index": 2
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "A Methodology Details",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "B Other Experiments",
+      "level": 2,
+      "page": 13,
+      "block_index": 20
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 17,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 17,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 17,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 17,
+      "block_index": 23
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 18,
+      "block_index": 20
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 19,
+      "block_index": 8
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 19,
+      "block_index": 16
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 20,
+      "block_index": 1
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 20,
+      "block_index": 10
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 20,
+      "block_index": 18
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 21,
+      "block_index": 2
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 21,
+      "block_index": 11
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 21,
+      "block_index": 24
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 22,
+      "block_index": 3
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 22,
+      "block_index": 11
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 22,
+      "block_index": 20
+    }
+  ]
+}

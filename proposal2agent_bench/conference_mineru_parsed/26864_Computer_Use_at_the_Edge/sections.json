@@ -1,0 +1,485 @@
+{
+  "source": "26864_Computer_Use_at_the_Edge.pdf",
+  "sections": [
+    {
+      "heading": "Computer Use at the Edge of the Statistical Precipice",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "2 Common pitfalls of CUA environment and metric design",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "2.1 Outrageously small agents can succeed on static benchmarks",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "2.2 Point estimates and pass@k as fragile CUA evals foundation",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "3 Principles for Computer Use Environment Design",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "PRISM Design Principles",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "3.1 Evaluating existing benchmarks against PRISM",
+      "level": 2,
+      "page": 5,
+      "block_index": 2
+    },
+    {
+      "heading": "4 From point estimates to principled aggregation",
+      "level": 2,
+      "page": 5,
+      "block_index": 4
+    },
+    {
+      "heading": "4.1 Sources of variability in CUA evaluation",
+      "level": 2,
+      "page": 5,
+      "block_index": 6
+    },
+    {
+      "heading": "4.2 Wilson score intervals for binary outcomes",
+      "level": 2,
+      "page": 6,
+      "block_index": 1
+    },
+    {
+      "heading": "4.3 Hierarchical bootstrap",
+      "level": 2,
+      "page": 6,
+      "block_index": 5
+    },
+    {
+      "heading": "5 DIGIWORLD: Following PRISM for Mobile Computer Use",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "6 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "6.1 Validating the bootstrap via simulation",
+      "level": 2,
+      "page": 7,
+      "block_index": 5
+    },
+    {
+      "heading": "6.2 Experimental results",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "6.3 Evaluation cost and budget flexibility",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "7 Related work",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "8 Limitations, broader impact, and conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 2
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "A Proof of Replay Equivalence",
+      "level": 2,
+      "page": 12,
+      "block_index": 8
+    },
+    {
+      "heading": "B Replay agent evaluation details",
+      "level": 2,
+      "page": 12,
+      "block_index": 14
+    },
+    {
+      "heading": "B.1 MobileWorld",
+      "level": 2,
+      "page": 13,
+      "block_index": 1
+    },
+    {
+      "heading": "C Cost considerations",
+      "level": 2,
+      "page": 13,
+      "block_index": 3
+    },
+    {
+      "heading": "D Additional simulation results",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "D.1 Full coverage tables",
+      "level": 2,
+      "page": 14,
+      "block_index": 2
+    },
+    {
+      "heading": "D.2 Sensitivity to number of bootstrap replicates",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "E Detailed DIGIWORLD statistics",
+      "level": 2,
+      "page": 14,
+      "block_index": 7
+    },
+    {
+      "heading": "F Sources of variability in DIGIWORLD",
+      "level": 2,
+      "page": 14,
+      "block_index": 9
+    },
+    {
+      "heading": "G Scenario lifecycle details",
+      "level": 2,
+      "page": 14,
+      "block_index": 10
+    },
+    {
+      "heading": "H Variability decomposition: methodology and per-app details",
+      "level": 2,
+      "page": 15,
+      "block_index": 6
+    },
+    {
+      "heading": "I Per-app performance",
+      "level": 2,
+      "page": 16,
+      "block_index": 5
+    },
+    {
+      "heading": "J Additional model results",
+      "level": 2,
+      "page": 16,
+      "block_index": 6
+    },
+    {
+      "heading": "J.1 Open-weight baselines",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "K Integrity checking implementation details",
+      "level": 2,
+      "page": 18,
+      "block_index": 1
+    },
+    {
+      "heading": "K.1 Context extraction and grounded data injection",
+      "level": 2,
+      "page": 18,
+      "block_index": 3
+    },
+    {
+      "heading": "K.2 Constraint-based feasibility checking",
+      "level": 2,
+      "page": 18,
+      "block_index": 10
+    },
+    {
+      "heading": "K.3 Triviality filtering",
+      "level": 2,
+      "page": 19,
+      "block_index": 1
+    },
+    {
+      "heading": "L Detailed PRISM evaluation of existing benchmarks",
+      "level": 2,
+      "page": 19,
+      "block_index": 3
+    },
+    {
+      "heading": "L.1 AndroidWorld",
+      "level": 2,
+      "page": 19,
+      "block_index": 11
+    },
+    {
+      "heading": "L.2 OSWorld",
+      "level": 2,
+      "page": 20,
+      "block_index": 1
+    },
+    {
+      "heading": "L.3 VisualWebArena",
+      "level": 2,
+      "page": 20,
+      "block_index": 8
+    },
+    {
+      "heading": "L.4 WorkArena",
+      "level": 2,
+      "page": 20,
+      "block_index": 15
+    },
+    {
+      "heading": "L.5 REAL-bench",
+      "level": 2,
+      "page": 21,
+      "block_index": 0
+    },
+    {
+      "heading": "L.6 DigiData-Bench",
+      "level": 2,
+      "page": 21,
+      "block_index": 7
+    },
+    {
+      "heading": "L.7 WebVoyager",
+      "level": 2,
+      "page": 21,
+      "block_index": 14
+    },
+    {
+      "heading": "L.8 MobileWorld",
+      "level": 2,
+      "page": 21,
+      "block_index": 21
+    },
+    {
+      "heading": "L.9 OpenApps",
+      "level": 2,
+      "page": 22,
+      "block_index": 3
+    },
+    {
+      "heading": "L.10 MiniWoB++",
+      "level": 2,
+      "page": 22,
+      "block_index": 10
+    },
+    {
+      "heading": "L.11 Agents’ Last Exam",
+      "level": 2,
+      "page": 22,
+      "block_index": 17
+    },
+    {
+      "heading": "M Simulation calibration from evaluation data",
+      "level": 2,
+      "page": 23,
+      "block_index": 3
+    },
+    {
+      "heading": "M.1 Base-level estimator calibration (Figure 1a)",
+      "level": 2,
+      "page": 23,
+      "block_index": 5
+    },
+    {
+      "heading": "M.2 Hierarchical bootstrap calibration (Figure 1b)",
+      "level": 2,
+      "page": 23,
+      "block_index": 8
+    },
+    {
+      "heading": "N Application gallery",
+      "level": 2,
+      "page": 24,
+      "block_index": 0
+    },
+    {
+      "heading": "O Visual impact of variability axes",
+      "level": 2,
+      "page": 24,
+      "block_index": 3
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 25,
+      "block_index": 1
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 25,
+      "block_index": 2
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 26,
+      "block_index": 0
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 26,
+      "block_index": 12
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 26,
+      "block_index": 23
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 27,
+      "block_index": 1
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 27,
+      "block_index": 3
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 27,
+      "block_index": 13
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 28,
+      "block_index": 6
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 28,
+      "block_index": 14
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 28,
+      "block_index": 18
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 29,
+      "block_index": 3
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 29,
+      "block_index": 12
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 29,
+      "block_index": 20
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 30,
+      "block_index": 5
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 30,
+      "block_index": 14
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 31,
+      "block_index": 5
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 31,
+      "block_index": 14
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 31,
+      "block_index": 22
+    },
+    {
+      "heading": "Answer: [N/A]",
+      "level": 2,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 32,
+      "block_index": 2
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 32,
+      "block_index": 7
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 32,
+      "block_index": 9
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 32,
+      "block_index": 11
+    }
+  ]
+}

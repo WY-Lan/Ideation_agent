@@ -1,0 +1,223 @@
+{
+  "source": "方向3_临床AI与数字医学/npj_Digital_Medicine/2026_Strøm_Fully-automated_sleep_staging_for_Parkinson's_disease_and_isolated_REM_sleep_beh_10.1038_s41746-026-02946-2.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "1. Dorsey, E.R. Global, regional, and national burden of Parkinson’s disease, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016. Lancet Neurol. 17, 939–953 (2018)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "2. Su, D. et al. Projections for prevalence of Parkinson’s disease and its driving factors in 195 countries and territories to 2050: modelling study of Global Burden of Disease Study 2021. BMJ 388, e080952 (2025)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "3. Dauvilliers, Y. et al. REM sleep behaviour disorder. Nat. Rev. Dis. Prim. 4, 19 (2018)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "4. Heinzel, S. et al. Update of the MDS research criteria for prodromal Parkinson’s disease. Mov. Disord. 34, 1464–1470 (2019)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "5. Postuma, R. B. et al. Risk and predictors of dementia and Parkinsonism in idiopathic REM sleep behaviour disorder: a multicentre study. Brain 142, 744–759 (2019)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "6. Iranzo, A. et al. Neurodegenerative disorder risk in idiopathic REM sleep behavior disorder: study in 174 patients. PLoS ONE 9, e89741 (2014)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "7. Postuma, R. B. Neuroprotective Trials in REM sleep behavior disorder: the way forward becomes clearer. Neurology 99, 19–25 (2022)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "8. Fedorova, T. D. et al. A screening-based method for identifying patients with REM sleep behaviour disorder in a danish community setting. J. Parkinsons Dis. 10, 1249–1253 (2020)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "9. Seger, A. et al. Evaluation of a structured screening assessment to detect isolated rapid eye movement sleep behavior disorder. Mov. Disord. 38, 990–999 (2023)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "10. Postuma, R. B. et al. Screening for prodromal Parkinson’s disease in the general community: a sleep-based approach. Sleep. Med. 21, 101–105 (2016)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "11. Brink-Kjaer, A. et al. Ambulatory detection of isolated rapid-eyemovement sleep behavior disorder combining actigraphy and questionnaire. Mov. Disord. 38, 82–91 (2023)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "12. Stefani, A. et al. Screening for idiopathic REM sleep behavior disorder: usefulness of actigraphy. Sleep 41, [https://doi.org/10.1093/sleep/zsy053](https://doi.org/10.1093/sleep/zsy053) (2018)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "13. Possti, D. et al. Semi automatic quantification of REM sleep without atonia in natural sleep environment. NPJ Digit Med. 7, 341 (2024)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "14. Bertram, D. et al. ActiTect: a generalizable machine learning pipeline for REM sleep behavior disorder screening through standardized actigraphy. NPJ Digit Med. [https://doi.org/10.1038/s41746-026-02738-8](https://doi.org/10.1038/s41746-026-02738-8) (2026)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "15. Yan, S. et al. Neuronally derived extracellular vesicle alpha-Synuclein as a serum biomarker for individuals at risk of developing Parkinson disease. JAMA Neurol. 81, 59–68 (2024)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "16. Siderowf, A. et al. Assessment of heterogeneity among participants in the Parkinson’s progression markers initiative cohort using alphasynuclein seed amplification: a cross-sectional study. Lancet Neurol. 22, 407–417 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "17. Cesari, M. et al. Video-polysomnography procedures for diagnosis of rapid eye movement sleep behavior disorder (RBD) and the identification of its prodromal stages: guidelines from the International RBD Study Group. Sleep 45, [https://doi.org/10.1093/sleep/zsab257](https://doi.org/10.1093/sleep/zsab257)(2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "18. Troester, M. M., Quan, S. F., Medicine, A. A. o. S. & Berry, R. B. The AASM Manual for the Scoring of Sleep and Associated Events (American Academy Of Sleep Medicine, 2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "19. Lee, Y. J., Lee, J. Y., Cho, J. H. & Choi, J. H. Interrater reliability of sleep stage scoring: a meta-analysis. J. Clin. Sleep. Med. 18, 193–202 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "20. Fantini, M. L. et al. Slowing of electroencephalogram in rapid eye movement sleep behavior disorder. Ann. Neurol. 53, 774–780 (2003)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "21. Gagnon, J. F. et al. Association between waking EEG slowing and REM sleep behavior disorder in PD without dementia. Neurology 62, 401–406 (2004)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "22. Latreille, V. et al. Sleep spindles in Parkinson’s disease may predict the development of dementia. Neurobiol. Ageing 36, 1083–1090 (2015)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "23. Montini, A. & Provini, F. Sleep scoring in neurodegenerative diseases: towards new rules. Clin. Neurophysiol. 185, 2110946 (2026)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "24. Schroeder, L. A. et al. Reduced rapid eye movement density in Parkinson disease: a polysomnography-based case-control study. Sleep 39, 2133–2139 (2016)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "25. Danker-Hopfe, H. et al. Interrater reliability between scorers from eight European sleep laboratories in subjects with different sleep disorders. J. Sleep. Res. 13, 63–69 (2004)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "26. Bliwise, D. L., Williams, M. L., Irbe, D., Ansari, F. P. & Rye, D. B. Interrater reliability for identification of REM sleep in Parkinson’s disease. Sleep 23, 1–6 (2000)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "27. Montini, A. et al. Scoring sleep in neurodegenerative diseases: a pilot study in the synucleinopathies. Sleep. Med. 110, 268–286 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "28. Perslev, M. et al. U-Sleep: resilient high-frequency sleep staging. NPJ Digit Med. 4, 72 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "29. Phan, H. et al. L-SeqSleepNet: whole-cycle long sequence modeling for automatic sleep staging. IEEE J. Biomed. Health Inform. 27, 4748–4757 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "30. Fiorillo, L. et al. U-Sleep’s resilience to AASM guidelines. NPJ Digit. Med. 6, 33 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "31. Cooray, N. et al. Detection of REM sleep behaviour disorder by automated polysomnography analysis. Clin. Neurophysiol. 130, 505–514 (2019)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "32. Dodet, P. et al. Sleep stage mixing is associated with poor prognosis in early Parkinson’s disease. NPJ Parkinson’s. Dis. 11, 275 (2025)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "33. Postuma, R. B. et al. REM sleep behavior disorder and neuropathology in Parkinson’s disease. Mov. Disord. 30, 1413–1417 (2015)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "34. Cesari, M. et al. Interrater sleep stage scoring reliability between manual scoring from two European sleep centers and automatic scoring performed by the artificial intelligence-based Stanford-STAGES algorithm. J. Clin. Sleep. Med. 17, 1237–1247 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "35. Hanif, U. et al. Deciphering Insomnia: benchmarking automated sleep staging algorithms for complex sleep disorders. J. Sleep. Res. 34, e70048 (2025)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "36. Moeller, A. L. et al. Artificial intelligence or sleep experts: comparing polysomnographic sleep staging in children and adolescents. Sleep 48, [https://doi.org/10.1093/sleep/zsaf053](https://doi.org/10.1093/sleep/zsaf053) (2025)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "37. Rothenbacher, A. et al. RBDtector: an open-source software to detect REM sleep without atonia according to visual scoring criteria. Sci. Rep. 12, 20886 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "38. Joza, S. et al. Validation of RBDtector: an open-source automated software for scoring REM sleep without atonia. J. Sleep Res. 34, e70037 (2025)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "39. Cesari, M. et al. A Clinically Applicable Interactive Micro and Macro-Sleep Staging Algorithm for Elderly and Patients with Neurodegeneration. Annu. Int. Conf. IEEE Eng. Med. Biol. Soc. 2019, 3649–3652 (2019)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "40. Abdelfattah, M. et al. Automated detection of isolated REM sleep behavior disorder using computer vision. Annal Neurol. [https://doi.org/10.1002/ana.27170](https://doi.org/10.1002/ana.27170) (2025)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "41. Kales, A., Rechtschaffen, A. & University of California, L. A. B. I. S. A Manual of Standardized Terminology, Techniques and Scoring System for Sleep Stages of Human Subjects (U. S. National Institute of Neurological Diseases and Blindness, Neurological Information Network, 1968)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "42. Berry, R. B. et al. AASM scoring manual updates for 2017 (Version 2.4). J. Clin. Sleep. Med. 13, 665–666 (2017)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "43. Strom, J., Engholm, A. L., Lorenzen, K. P. & Mikkelsen, K. B. Common sleep data pipeline for combined data sets. PLoS ONE 19, e0307202 (2024)."
+    }
+  ]
+}

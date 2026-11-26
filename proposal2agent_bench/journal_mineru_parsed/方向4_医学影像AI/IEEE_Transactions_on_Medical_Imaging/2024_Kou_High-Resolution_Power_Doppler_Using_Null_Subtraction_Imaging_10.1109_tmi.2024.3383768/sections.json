@@ -1,0 +1,155 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Kou_High-Resolution_Power_Doppler_Using_Null_Subtraction_Imaging_10.1109_tmi.2024.3383768.pdf",
+  "sections": [
+    {
+      "heading": "High-Resolution Power Doppler Using Null Subtraction Imaging",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 15
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "I. INTRODUCTION",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "II. METHODS",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "A. NSI",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "B. Element Sensitivity Correction",
+      "level": 2,
+      "page": 4,
+      "block_index": 10
+    },
+    {
+      "heading": "C. SVD Clutter Filter",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "D. Processing Chain",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "III. EXPERIMENTAL SETUP",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Element Sensitivity Measurement",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Microbubble Trace Experiment",
+      "level": 2,
+      "page": 7,
+      "block_index": 12
+    },
+    {
+      "heading": "C. In Vivo Experiment",
+      "level": 2,
+      "page": 8,
+      "block_index": 7
+    },
+    {
+      "heading": "D. Image Quality Metrics",
+      "level": 2,
+      "page": 8,
+      "block_index": 12
+    },
+    {
+      "heading": "E. Computational Cost Measurement",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "IV. RESULTS",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Element Sensitivity Measurement",
+      "level": 2,
+      "page": 9,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Microbubble Trace",
+      "level": 2,
+      "page": 9,
+      "block_index": 12
+    },
+    {
+      "heading": "C. Rat Brain",
+      "level": 2,
+      "page": 10,
+      "block_index": 8
+    },
+    {
+      "heading": "D. Computational Cost",
+      "level": 2,
+      "page": 11,
+      "block_index": 8
+    },
+    {
+      "heading": "V. DISCUSSION",
+      "level": 2,
+      "page": 11,
+      "block_index": 10
+    },
+    {
+      "heading": "VI. CONCLUSION",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    },
+    {
+      "heading": "Supplementary Material",
+      "level": 2,
+      "page": 14,
+      "block_index": 7
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 14,
+      "block_index": 9
+    },
+    {
+      "heading": "REFERENCES",
+      "level": 2,
+      "page": 14,
+      "block_index": 12
+    }
+  ]
+}

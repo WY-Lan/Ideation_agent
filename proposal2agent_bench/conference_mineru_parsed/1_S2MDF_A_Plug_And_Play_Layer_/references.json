@@ -1,0 +1,393 @@
+{
+  "source": "1_S2MDF_A_Plug_And_Play_Layer_.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[1] P. Achlioptas, O. Diamanti, I. Mitliagkas, and L. Guibas. Learning Representations and Generative Models for 3D Point Clouds. In International Conference on Machine Learning, pages 40–49, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[2] Brandon Amos and J Zico Kolter. Optnet: Differentiable optimization as a layer in neural networks. In International conference on machine learning, pages 136–145. PMLR, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] Antoine Bambade, Fabian Schramm, Adrien Taylor, and Justin Carpentier. Leveraging augmented-lagrangian techniques for differentiating over infeasible quadratic programs in machine learning. In The Twelfth International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] S. Boyd and L. Vandenberghe. Convex Optimization. Cambridge University Press, 2004."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] S.L. Chan and E.O. Purisima. A new tetrahedral tesselation scheme for isosurface generation. Computers & Graphics, 22(1):83–90, 1998."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Rui Chen, Jianfeng Zhang, Yixun Liang, Guan Luo, Weiyu Li, Jiarui Liu, Xiu Li, Xiaoxiao Long, Jiashi Feng, and Ping Tan. Dora: Sampling and benchmarking for 3d shape variational auto-encoders. In Conference on Computer Vision and Pattern Recognition, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Y. Chen, J. Yang, D. S. Mercadier, H. Le, and P. Fua. Medtet: An Online Motion Model for 4D Heart Reconstruction. In arXiv Preprint, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Z. Chen, A. Tagliasacchi, T. Funkhouser, and H. Zhang. Neural Dual Contouring. In arXiv Preprint, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Z. Chen and H. Zhang. Learning Implicit Fields for Generative Shape Modeling. In Conference on Computer Vision and Pattern Recognition, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Z. Chen and H. Zhang. Neural Marching Cubes. In ACM Transactions on Graphics (Special Issue of SIGGRAPH Asia), 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] J. Chibane, A. Mir, and G. Pons-Moll. Neural Unsigned Distance Fields for Implicit Function Learning. In Advances in Neural Information Processing Systems, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] C. Choy, D. Xu, J. Gwak, K. Chen, and S. Savarese. 3D-R2n2: A Unified Approach for Single and Multi-View 3D Object Reconstruction. In European Conference on Computer Vision, pages 628–644, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] A. Dai, C. Qi, and M. Nießner. Shape Completion Using 3D-Encoder-Predictor CNNs and Shape Synthesis. In Conference on Computer Vision and Pattern Recognition, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] B. Deng, S. Kulal, Z. Deng, C. Deng, Y. Tian, and J. Wu. Unsupervised Learning of Shape Programs with Repeatable Implicit Parts. In Advances in Neural Information Processing Systems, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] A. Doi and A. Koide. An Efficient Method of Triangulating Equivalued Surfaces by Using Tetrahedral Cells. Transactopms on Information and Systems, 74(1):214–224, 1991."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] C. Dumery, A. Fan, R. Li, N. Talabot, and P. Fua. Enforcing View-Consistency in Class-Agnostic 3D Segmentation Fields. In Conference on Computer Vision and Pattern Recognition, June 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] H. Fan, H. Su, and L. Guibas. A Point Set Generation Network for 3D Object Reconstruction from a Single Image. In Conference on Computer Vision and Pattern Recognition, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Wenhang Ge, Tao Hu, Haoyu Zhao, Shu Liu, and Ying-Cong Chen. Ref-neus: Ambiguityreduced neural implicit surface learning for multi-view reconstruction with reflection. arXiv Preprint, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] T. Groueix, M. Fisher, V. Kim, B. Russell, and M. Aubry. Atlasnet: A Papier-Mâché Approach to Learning 3D Surface Generation. In Conference on Computer Vision and Pattern Recognition, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] B. Guillard, E. Remelli, A. Lukoianov, S. Richter, T. Bagautdinov, P. Baque, and P. Fua. Deepmesh: Differentiable Iso-Surface Extraction. IEEE Transactions on Pattern Analysis and Machine Intelligence, 46(11):7072–7087, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] B. Guillard, F. Stella, and P. Fua. Meshudf: Fast and Differentiable Meshing of Unsigned Distance Field Networks. In European Conference on Computer Vision, pages 576–592, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] Z. Hao, H. Averbuch-Elor, N. Snavely, and S. Belongie. Dualsdf: Semantic Shape Manipulation Using a Two-Level Representation. In Conference on Computer Vision and Pattern Recognition, pages 7631–7641, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Y. Jiang, D. Ji, Z. Han, and M. Zwicker. Sdfdiff: Differentiable Rendering of Signed Distance Fields for 3D Shape Optimization. In Conference on Computer Vision and Pattern Recognition, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] T. Ju, F. Losasso, S. Schaefer, and J. Warren. Dual Contouring of Hermite Data. In ACM SIGGRAPH, 2002."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] A. Kanazawa, S. Tulsiani, A. Efros, and J. Malik. Learning Category-Specific Mesh Reconstruction from Image Collections. In Conference on Computer Vision and Pattern Recognition, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] K. Karunratanakul, J. Yang, Y. Zhang, M. Black, K. Muandet, and S. Tang. Grasping Field: Learning Implicit Representations for Human Grasps. In International Conference on 3D Vision, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Xin Kong, Shikun Liu, Marwan Taher, and Andrew J Davison. vmap: Vectorised object mapping for neural field slam. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 952–961, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Zeqiang Lai, Yunfei Zhao, Haolin Liu, Zibo Zhao, Qingxiang Lin, Huiwen Shi, Xianghui Yang, Mingxin Yang, Shuhui Yang, Yifei Feng, et al. Hunyuan3d 2.5: Towards high-fidelity 3d assets generation with ultimate details. arXiv Preprint, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] H. Le, J. Xu, N. Talabot, J. Yang, and P. Fua. Pairwise-Constrained Implicit Functions for 3D Human Heart Modeling. In Conference on Medical Image Computing and Computer Assisted Intervention, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] T. Lewiner, H. Lopes, A. W. Vieira, and G. Tavares. Efficient Implementation of Marching Cubes’ Cases with Topological Guarantees. In Journal of Graphics Tools, 2003."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Y.-T. Liu, L. Wang, J. Yang, W. Chen, X. Meng, B. Yang, and L. Gao. NeUDF: Leaning Neural Unsigned Distance Fields with Volume Rendering. In Conference on Computer Vision and Pattern Recognition, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Yuchun Liu, Benjamin Planche, Meng Zheng, Zhongpai Gao, Pierre Sibut-Bourde, Fan Yang, Terrence Chen, and Ziyan Wu. Implicit modeling of non-rigid objects with cross-category signals, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] X. Long, C. Lin, L. Liu, Y. Liu, P. Wang, C. Theobalt, T. Komura, and W. Wang. Neuraludf: Learning Unsigned Distance Fields for Multi-View Reconstruction of Surfaces with Arbitrary Topologies. In Conference on Computer Vision and Pattern Recognition, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] W.E. Lorensen and H.E. Cline. Marching Cubes: A High Resolution 3D Surface Construction Algorithm. In ACM SIGGRAPH, pages 163–169, 1987."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] L. Mescheder, M. Oechsle, M. Niemeyer, S. Nowozin, and A. Geiger. Occupancy Networks: Learning 3D Reconstruction in Function Space. In Conference on Computer Vision and Pattern Recognition, pages 4460–4470, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Ben Mildenhall, S. P. P., M. Tancik, J. T. Barron, R. Ramamoorthi, and R. Ng. NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis. In European Conference on Computer Vision, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] P. Mittal, Y.-C. Cheng, M. Singh, and S. Tulsiani. AutoSDF: Shape Priors for 3D Completion, Reconstruction and Generation. In Conference on Computer Vision and Pattern Recognition, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] K. Mo, S. Zhu A. X., Chang, L. Yi, S. Tripathi, L. J. Guibas, and H. Su. PartNet: A Large-Scale Benchmark for Fine-Grained and Hierarchical Part-Level 3D Object Understanding. In Conference on Computer Vision and Pattern Recognition, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] M. Niemeyer and A. Geiger. GIRAFFE: Representing Scenes As Compositional Generative Neural Feature Fields. In Conference on Computer Vision and Pattern Recognition, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] J. Pan and K. Jia. Deep Mesh Reconstruction from Single RGB Images via Topology Modification Networks. In International Conference on Computer Vision, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] J. J. Park, P. Florence, J. Straub, R. A. Newcombe, and S. Lovegrove. Deepsdf: Learning Continuous Signed Distance Functions for Shape Representation. In Conference on Computer Vision and Pattern Recognition, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] S. Peng, C. Jiang, Y. Liao, M. Niemeyer, M. Pollefeys, and A. Geiger. Shape as Points: A Differentiable Poisson Solver. In Advances in Neural Information Processing Systems, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] D. Petrov, M. Gadelha, R. Mech, and E. Kalogerakis. ANISE: Assembly-Based Neural Implicit ˇ Surface Reconstruction. In IEEE Transactions on Visualization and Computer Graphics, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Tanweer Rashid, Sharmin Sultana, Mallar Chakravarty, and Michel Albert Audette. Atlas-based shared-boundary deformable multi-surface models through multi-material and two-manifold dual contouring. Information, 14(4), 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] E. Remelli, A. Lukoianov, S. Richter, B. Guillard, T. Bagautdinov, P. Baque, and P. Fua. Meshsdf: Differentiable Iso-Surface Extraction. In Advances in Neural Information Processing Systems, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] D. Ren, H. Shi, J. Zheng, and J. Cai. Mcgrids: Monte Carlo-Driven Adaptive Grids For iso-Surface Extraction, page 127144. Springer Nature Switzerland, September 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] T. Shen, J. Gao, K. Yin, M.-Y. Liu, and S. Fidler. Deep Marching Tetrahedra: A Hybrid Representation for High-Resolution 3D Shape Synthesis. In Advances in Neural Information Processing Systems, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] T. Shen, J. Munkberg, J. Hasselgren, K. Yin, Z. Wang, W. Chen, Z. Gojcic, S. Fidler, N. Sharp, and J. Gao. Flexible Isosurface Extraction for Gradient-Based Mesh Optimization. ACM Trans. Graph., 42(4), July 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] F. Stella, N. Talabot, H. Le, and P. Fua. High Resolution UDF Meshing via Iterative Networks. In Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Julian Straub, Thomas Whelan, Lingni Ma, Yufan Chen, Erik Wijmans, Simon Green, Jakob J. Engel, Raul Mur-Artal, Carl Ren, Shobhit Verma, Anton Clarkson, Mingfei Yan, Brian Budge, Yajie Yan, Xiaqing Pan, June Yon, Yuyang Zou, Kimberly Leon, Nigel Carter, Jesus Briales, Tyler Gillingham, Elias Mueggler, Luis Pesqueira, Manolis Savva, Dhruv Batra, Hauke M. Strasdat, Renzo De Nardi, Michael Goesele, Steven Lovegrove, and Richard Newcombe. The Replica dataset: A digital replica of indoor spaces. arXiv preprint arXiv:1906.05797, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] T. Takikawa, J. Litalien, K. Yin, K. Kreis, C. Loop, D. Nowrouzezahrai, A. Jacobson, M. McGuire, and S. Fidler. Neural Geometric Level of Detail: Real-Time Rendering with Implicit 3D Shapes. In Conference on Computer Vision and Pattern Recognition, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Nicolas Talabot, Olivier Clerc, Arda Cinar Demirtas, Alexis Goujon, Hieu Le, Doruk Oner, and Pascal Fua. PartSDF: Part-Based Implicit Neural Representation for Composite 3D Shape Parametrization and Optimization. Transactions on Machine Learning Research, October 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] M. Tancik, E. Weber, E. Ng, R. Li, B. Yi, J. Kerr, T. Wang, A. Kristoffersen, J. Austin, K. Salahi, A. Ahuja, D. McAllister, and A. Kanazawa. Nerfstudio: A Modular Framework for Neural Radiance Field Development. In ACM SIGGRAPH, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[54] K. Tertikas, D. Paschalidou, B. Pan J. J.and Park, M. A. Uy, I. Emiris, Y. Avrithis L., and Guibas. Generating Part-Aware Editable 3D Shapes Without 3D Supervision. In Conference on Computer Vision and Pattern Recognition, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[55] Graham M Treece, Richard W Prager, and Andrew H Gee. Regularised marching tetrahedra: improved iso-surface extraction. Computers & Graphics, 23(4):583–598, 1999."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[56] Fuat Turk and Mahmut Kılıçaslan. Lung image segmentation with improved u-net, v-net and seg-net techniques. PeerJ Computer Science, 11:e2700, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[57] S. Vasu, N. Talabot, A. Lukoianov, P. Baque, J. Donier, and P. Fua. Hybridsdf: Combining Free Form Shapes and Geometric Primitives for Effective Shape Manipulation. In International Conference on 3D Vision, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[58] B. Wang, C. Lu, and Y. Bo. DM-NeRF: 3D Scene Geometry Decomposition and Manipulation from 2D Images. International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[59] N. Wang, Y. Zhang, Z. Li, Y. Fu, W. Liu, and Y. Jiang. Pixel2mesh: Generating 3D Mesh Models from Single RGB Images. In European Conference on Computer Vision, 2018."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[60] P. Wang, L. Liu, Y. Liu, C. Theobalt, T. Komura, and W. Wang. Neus: Learning Neural Implicit Surfaces by Volume Rendering for Multi-View Reconstruction. In Advances in Neural Information Processing Systems, 2021."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[61] Jakob Wasserthal, Hanns-Christian Breit, Manfred T Meyer, Maurice Pradella, Daniel Hinck, Alexander W Sauter, Tobias Heye, Daniel T Boll, Joshy Cyriac, Shan Yang, et al. Totalsegmentator: Robust Segmentation of 104 Anatomic Structures in CT Images. Radiology: Artificial Intelligence, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[62] J. Wu, C. Zhang, T. Xue, B. Freeman, and J. Tenenbaum. Learning a Probabilistic Latent Space of Object Shapes via 3D Generative-Adversarial Modeling. In Advances in Neural Information Processing Systems, pages 82–90, 2016."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[63] Qianyi Wu, Xian Liu, Yuedong Chen, Kejie Li, Chuanxia Zheng, Jianfei Cai, and Jianmin Zheng. Object-compositional neural implicit surfaces. In European Conference on Computer Vision, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[64] Qianyi Wu, Kaisiyuan Wang, Kejie Li, Jianmin Zheng, and Jianfei Cai. Objectsdf++: Improved object-compositional neural implicit surfaces. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 21764–21774, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[65] R. Wu, Y. Zhuang, K. Xu, H. Zhang, and B. Chen. PQ-NET: A Generative Part Seq2seq Network for 3D Shapes. In Conference on Computer Vision and Pattern Recognition, 2020."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[66] Z. Wu, S. Song, A. Khosla, F. Yu, L. Zhang, X. Tang, and J. Xiao. 3D Shapenets: A Deep Representation for Volumetric Shapes. In Conference on Computer Vision and Pattern Recognition, pages 1912–1920, 2015."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[67] C. Xie, K. Park, R. Martin-Brualla, and M. Brown. FiG-NeRF: Figure-Ground Neural Radiance Fields for 3D Object Category Modelling, 2021."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[68] Y. Yang, C. Feng, Y. Shen, and D. Tian. Foldingnet: Point Cloud Auto-Encoder via Deep Grid Deformation. In Conference on Computer Vision and Pattern Recognition, June 2018."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[69] Zehao Yu, Songyou Peng, Michael Niemeyer, Torsten Sattler, and Andreas Geiger. Monosdf: Exploring monocular geometric cues for neural implicit surface reconstruction. Advances in Neural Information Processing Systems (NeurIPS), 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[70] X. Zeng, A. Vahdat, F. Williams, Z. Gojcic, O. Litany, S. Fidler, and K. Kreis. LION: Latent Point Diffusion Models for 3D Shape Generation. In Advances in Neural Information Processing Systems, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[71] B. Zhang, M. Nießner, and P. Wonka. 3DILG: Irregular Latent Grids for 3D Generative Modeling. In Advances in Neural Information Processing Systems, 2022."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[72] B. Zhang, J. Tang, M. Nießner, and P. Wonka. 3DShape2VecSet: A 3D Shape Representation for Neural Fields and Generative Diffusion Models. In ACM SIGGRAPH, 2023."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[73] C. Zhang, G. Lin, L. Yang, X. Li, T. Komura, S. Schaefer, J. Keyser, and W. Wang. Surface Extraction from Neural Unsigned Distance Fields. In International Conference on Computer Vision, pages 0000–0000, October 2023."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[74] Congyi Zhang, Mohamed Elgharib, Gereon Fox, Min Gu, Christian Theobalt, and Wenping Wang. An implicit parametric morphable dental model. ACM Trans. Graph., 41(6), nov 2022."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[75] Longwen Zhang, Ziyu Wang, Qixuan Zhang, Qiwei Qiu, Anqi Pang, Haoran Jiang, Wei Yang, Lan Xu, and Jingyi Yu. Clay: A controllable large-scale generative model for creating high-quality 3d assets. ACM Transactions on Graphics, 2024."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[76] S. Zhi, T. Laidlow, S. Leutenegger, and A. Davison. In-Place Scene Labelling and Understanding with Implicit Scene Representation. In International Conference on Computer Vision, 2021."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[77] X. Zhuang. Multivariate Mixture Model for Myocardial Segmentation Combining Multi-Source Images. IEEE Transactions on Pattern Analysis and Machine Intelligence, 41(12):2933–2946, 2018."
+    }
+  ]
+}

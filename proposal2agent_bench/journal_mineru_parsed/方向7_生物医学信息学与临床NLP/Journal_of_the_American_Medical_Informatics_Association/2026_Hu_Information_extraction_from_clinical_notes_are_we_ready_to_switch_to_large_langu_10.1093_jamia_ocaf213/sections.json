@@ -1,0 +1,227 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Journal_of_the_American_Medical_Informatics_Association/2026_Hu_Information_extraction_from_clinical_notes_are_we_ready_to_switch_to_large_langu_10.1093_jamia_ocaf213.pdf",
+  "sections": [
+    {
+      "heading": "Information extraction from clinical notes: are we ready to switch to large language models?",
+      "level": 1,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 13
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "Tasks",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "Datasets",
+      "level": 2,
+      "page": 2,
+      "block_index": 8
+    },
+    {
+      "heading": "Models",
+      "level": 2,
+      "page": 2,
+      "block_index": 10
+    },
+    {
+      "heading": "Large Language Model Meta AI",
+      "level": 2,
+      "page": 2,
+      "block_index": 11
+    },
+    {
+      "heading": "Bidirectional encoder representations from transformers",
+      "level": 2,
+      "page": 2,
+      "block_index": 13
+    },
+    {
+      "heading": "Instruction format",
+      "level": 2,
+      "page": 2,
+      "block_index": 15
+    },
+    {
+      "heading": "Named entity recognition",
+      "level": 2,
+      "page": 2,
+      "block_index": 17
+    },
+    {
+      "heading": "Relation extraction",
+      "level": 2,
+      "page": 2,
+      "block_index": 19
+    },
+    {
+      "heading": "Evaluation",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "Performance and significance test",
+      "level": 2,
+      "page": 3,
+      "block_index": 5
+    },
+    {
+      "heading": "Cross-institution generalizability",
+      "level": 2,
+      "page": 3,
+      "block_index": 7
+    },
+    {
+      "heading": "Computing costs",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "Throughput",
+      "level": 2,
+      "page": 3,
+      "block_index": 11
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 3,
+      "block_index": 13
+    },
+    {
+      "heading": "Fine-tuning performance",
+      "level": 2,
+      "page": 3,
+      "block_index": 14
+    },
+    {
+      "heading": "Cross-institution generalizability",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "Computational resources and throughput",
+      "level": 2,
+      "page": 5,
+      "block_index": 4
+    },
+    {
+      "heading": "Memory usage",
+      "level": 2,
+      "page": 5,
+      "block_index": 6
+    },
+    {
+      "heading": "Energy consumption and carbon emission",
+      "level": 2,
+      "page": 5,
+      "block_index": 9
+    },
+    {
+      "heading": "Training and inference throughput",
+      "level": 2,
+      "page": 5,
+      "block_index": 11
+    },
+    {
+      "heading": "Error analysis",
+      "level": 2,
+      "page": 6,
+      "block_index": 4
+    },
+    {
+      "heading": "Package implementation",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 6,
+      "block_index": 10
+    },
+    {
+      "heading": "Performance and generalizability",
+      "level": 2,
+      "page": 7,
+      "block_index": 5
+    },
+    {
+      "heading": "Throughput",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "Computing resources",
+      "level": 2,
+      "page": 7,
+      "block_index": 11
+    },
+    {
+      "heading": "Conclusion",
+      "level": 2,
+      "page": 8,
+      "block_index": 10
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 9,
+      "block_index": 5
+    },
+    {
+      "heading": "Supplementary material",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "Funding",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "Conflicts of interest",
+      "level": 2,
+      "page": 9,
+      "block_index": 11
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 9,
+      "block_index": 13
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 9,
+      "block_index": 16
+    }
+  ]
+}

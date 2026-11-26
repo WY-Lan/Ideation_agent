@@ -1,0 +1,248 @@
+{
+  "source": "方向3_临床AI与数字医学/npj_Digital_Medicine/2026_Shao_AI-driven_tumor_heterogeneity_quantification_and_survival_prediction_in_pancreat_10.1038_s41746-026-02979-7.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "1.Siegel, R. L. et al. Cancer statistics, 2025. CA CancerJ. Clin. 75, 10–45 (2025)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "2. Pu, N. et al. Survival benefit and impact of adjuvant chemotherapy following systemic neoadjuvant chemotherapy in patients with resected pancreas ductal adenocarcinoma: a retrospective cohort study. Int J. Surg. 109, 3137–3146 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "3. Tempero, M. A. et al. Pancreatic adenocarcinoma, version 2.2021, NCCN clinical practice guidelines in oncology. J. Natl. Compr. Cancer Netw. 19, 439–457 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "4. Daly, M. B. et al. NCCN guidelines® insights: genetic/familial high-risk assessment: breast, ovarian, and pancreatic, version 2.2024: featured updates to the NCCN guidelines. J. Natl. Compr. Cancer Netw. 21, 1000–1010 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "5. Hu, Z, O, I., Reilly & E, M. Therapeutic developments in pancreatic cancer. Nat. Rev. Gastroenterol. Hepatol. 21, 7–24 (2024)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "6. Conroy, T. et al. Five-year outcomes of FOLFIRINOX vs gemcitabine as adjuvant therapy for pancreatic cancer. JAMA Oncol. 8, 1571 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "7. Neoptolemos, J. P. et al. Comparison of adjuvant gemcitabine and capecitabine with gemcitabine monotherapy in patients with resected"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "pancreatic cancer (ESPAC-4): a multicentre, open-label, randomised, phase 3 trial. Lancet 389, 1011–1024 (2017)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "8. Halbrook, C. J. et al. Pancreatic cancer: advances and challenges. Cell 186, 1729–1754 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "9. Mahajan, U. M. et al. Tumor-specific delivery of 5- fluorouracil-incorporated epidermal growth factor receptor-targeted aptamers as an efficient treatment in pancreatic ductal adenocarcinoma models. Gastroenterology 161, 996–1010 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "10. Tempero, M. A. et al. Adjuvant nab-paclitaxel+ gemcitabine in resected pancreatic ductal adenocarcinoma: results from a randomized, open-label, phase III trial. J. Clin. Oncol. 41, 2007–2019 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "11. Conroy, T. et al. Five-year outcomes of FOLFIRINOX vs gemcitabine as adjuvant therapy for pancreatic cancer: a randomized clinical trial JAMA Oncol. 8, 1571–1578 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "12. Ghaneh, P. et al. Immediate surgery compared with short-course neoadjuvant gemcitabine plus capecitabine, FOLFIRINOX, or chemoradiotherapy in patients with borderline resectable pancreatic cancer (ESPAC5): a four-arm, multicentre, randomised, phase 2 trial. Lancet Gastroenterol. Hepatol. 8, 157–168 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "13. Manukyan, M. et al. P-224 Toxicity and tolerability of the mFOLFIRINOX regimen in young elderly and older elderly patients with pancreatic carcinoma (PC). Ann. Oncol. 33, S328 (2022)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "14. Tjaden, C. et al. Risk of the watch-and-wait concept in surgical treatment of intraductal papillary mucinous neoplasm[J]. JAMA Surg. 156, 818–825 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "15. Hank, T. et al. A Pretreatment Prognostic Score to Stratify Survival in Pancreatic Cancer[J]. Ann. Surg. 276, e914–e922 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "16. Fraunhoffer, N. A. et al. Multi-omics data integration and modeling unravels new mechanisms for pancreatic cancer and improves prognostic prediction. npj Precis Oncol. 6, 57 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "17. Xue, N. et al. A fusion-based deep-learning algorithm predicts PDAC metastasis based on primary tumour CT images: a multinational study. Gut, (2025)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "18. Bärthel, S. et al. Single-cell profiling to explore pancreatic cancer heterogeneity, plasticity and response to therapy. Nat. Cancer 4, 454–467 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "19. Hosein, A. N., Brekken, R. A. & Maitra, A. Pancreatic cancer stroma: an update on therapeutic targeting strategies[J]. Nat. Rev. Gastroenterol. Hepatol. 17, 487–505 (2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "20. Helms, E. J. et al. Mesenchymal lineage heterogeneity underlies nonredundant functions of pancreatic cancer-associated fibroblasts. Cancer Discov. 12, 484–501 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "21. Connor, A. A. & Gallinger, S. Pancreatic cancer evolution and heterogeneity: integrating omics and clinical data. Nat. Rev. Cancer 22, 131–142 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "22. Espinet, E. et al. Mechanisms of PDAC subtype heterogeneity and therapy response. Trends Cancer 8, 1060–1071 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "23. Wang H., et al. Pathologic examination of pancreatic specimens resected for treated pancreatic ductal adenocarcinoma: recommendations from the Pancreatobiliary Pathology Society. Am J. Surg. Pathol. 2022, 46."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "24. Amgad, M. et al. A population-level digital histologic biomarker for enhanced prognosis of invasive breast cancer. Nat. Med. 30, 85–97 (2024)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "25. Baxi, V. et al. Digital pathology and artificial intelligence in translational medicine and clinical practice]. Mod. Pathol. 35, 23–32 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "26. Ghaznavi, F. et al. Digital imaging in pathology: whole-slide imaging and beyond. Annu. Rev. Pathol. 8, 331–359 (2013)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "27. Kather, J. N. et al. Predicting survival from colorectal cancer histology slides using deep learning: a retrospective multicenter study. PLOS Med. 16, e1002730 (2019)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "28. Hölscher, D. L. et al. Next-Generation Morphometry for pathomicsdata mining in histopathology. Nat. Commun. 14, 470 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "29. Bulten, W. et al. Automated deep-learning system for Gleason grading of prostate cancer using biopsies: a diagnostic study. Lancet Oncol. 21, 233–241 (2020)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "30. van der Laak, J., Litjens, G. & Ciompi, F. Deep learning in histopathology: the path to the clinic. Nat. Med. 27, 775–784 (2021)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "31. Lu, M. Y. et al. A visual-language foundation model for computational pathology. Nat. Med. 30, 863–874 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "32. Chen, R. J. et al. Towards a general-purpose foundation model for computational pathology[J]. Nat. Med. 30, 850–862 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "33. Lu, M. Y. et al. A multimodal generative Al Copilot for human pathology. Nature, (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "34. Wang, X. et al. A pathology foundation model for cancer diagnosis and prognosis prediction. Nature 634, 970–978 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "35. Campanella, G. et al. A clinical benchmark of public self-supervised pathology foundation models. Nat. Commun. 16, 3640 (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "36. Perez-Lopez, R. et al. A guide to artificial intelligence for cancer researchers. Nat. Rev. Cancer 24, 427–441 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "37. Collins, G. S. & Moons, K. G. M. Reporting of artificial intelligence prediction models. Lancet 393, 1577–1579 (2019)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "38. Tejani, A. S. et al. Updating the Checklist for Artificial Intelligence in Medical Imaging (CLAIM) for reporting Al research. Nat. Mach. Intell. 5, 950–951 (2023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "39. Conroy, T. et al. FOLFIRINOX or gemcitabine as adjuvant therapy for pancreatic cancer. N. Engl. J. Med. 379, 2395–2406 (2018)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "40. Wainberg, Z. A. et al. NALIRIFOX versus nab-paclitaxel and gemcitabine in treatment-naive patients with metastatic pancreatic ductal adenocarcinoma (NAPOLI 3): a randomised, open-label, phase 3 trial. Lancet 402, 1272–1281 (2023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "41. Katz, M. H. G. et al. Efficacy of preoperative mFOLFIRINOX vs mFOLFIRINOX plus hypofractionated radiotherapy for borderline resectable adenocarcinoma of the pancreas: the A021501 phase 2 randomized clinical trial. JAMA Oncol. 8, 1263–1270 (2022)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "42. Fu, Y. et al. Pan-cancer computational histopathology reveals mutations, tumor composition and prognosis. Nat. Cancer 1, 800–810 (2020)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "43. Wakiya, T. et al. Roles of the nervous system in pancreatic cancer. Ann. Gastroenterol. Surg. 5, 623–633 (2021)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "44. Orhan, A. et al. The prognostic value of tumour-infiltrating lymphocytes in pancreatic cancer: a systematic review and metaanalysis[J]. Eur. J. Cancer 132, 71–84 (2020)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "45. Huang, S. et al. Artificial intelligence in cancer diagnosis and prognosis: opportunities and challenges. Cancer Lett. 471, 61–71 (2020)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "46. Luo, L. et al. Deep learning in breast cancer imaging: a decade of progress and future directions. IEEE Rev. Biomed. Eng. 18, 130–151 (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "47. Tejani, A. S. et al. Checklist for Artificial Intelligence in Medical Imaging (CLAIM): 2024 update. Radiol. Artif. Intell. 6, e240300 (2024)."
+    }
+  ]
+}

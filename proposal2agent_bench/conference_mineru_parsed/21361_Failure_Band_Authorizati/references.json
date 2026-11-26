@@ -1,0 +1,108 @@
+{
+  "source": "21361_Failure_Band_Authorizati.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Abylay Amanbayev, Brian Tsan, Tri Dang, and Florin Rusu. Filtered Approximate Nearest Neighbor Search in Vector Databases: System Design and Performance Analysis. arXiv preprint arXiv:2602.11443, 2026. doi: 10.48550/arXiv.2602.11443. URL [https://arxiv.org/abs/2602.11443](https://arxiv.org/abs/2602.11443)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Qi Chen, Bing Zhao, Haidong Wang, Mingqin Li, Chuanjie Liu, Zengzhong Li, Mao Yang, and Jingdong Wang. SPANN: Highly-efficient Billion-scale Approximate Nearest Neighborhood Search. In Advances in Neural Information Processing Systems, volume 34, pages 5199–5212. Curran Associates, Inc., 2021. URL [https://proceedings.neurips.cc/paper\\_files/paper/2021/file/299dc35e747eb77177d9cea10a802da2-Paper.pdf.](https://proceedings.neurips.cc/paper_files/paper/2021/file/299dc35e747eb77177d9cea10a802da2-Paper.pdf)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Zhuocheng Gan and Yifan Wang. Efficient Filtered-ANN via Learning-based Query Planning. arXiv preprint arXiv:2602.17914, 2026. doi: 10.48550/arXiv.2602.17914. URL [https://arxiv.org/abs/2602.17914](https://arxiv.org/abs/2602.17914)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, Meng Wang, and Haofen Wang. Retrieval-Augmented Generation for Large Language Models: A Survey. arXiv preprint arXiv:2312.10997, 2023. doi: 10.48550/arXiv.2312.10997. URL [https://arxiv.org/abs/2312.10997.](https://arxiv.org/abs/2312.10997)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Siddharth Gollapudi, Neel Karia, Varun Sivashankar, Ravishankar Krishnaswamy, Nikit Begwani, Swapnil Raz, Yiyong Lin, Yin Zhang, Neelam Mahapatro, Premkumar Srinivasan, Amit Singh, and Harsha Vardhan Simhadri. Filtered-DiskANN: Graph Algorithms for Approximate Nearest Neighbor Search with Filters. In Proceedings of the ACM Web Conference 2023, pages 3406–3416. ACM, 2023. doi: 10.1145/3543507.3583552. URL [https://doi.org/10.1145/3543507.3583552.](https://doi.org/10.1145/3543507.3583552)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Hervé Jégou, Matthijs Douze, and Cordelia Schmid. Product Quantization for Nearest Neighbor Search. IEEE Transactions on Pattern Analysis and Machine Intelligence, 33(1):117–128, 2011. doi: 10.1109/tpami.2010.57. URL [https://doi.org/10.1109/tpami.2010.57.](https://doi.org/10.1109/tpami.2010.57)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, and Wen tau Yih. Dense Passage Retrieval for Open-Domain Question Answering. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 6769–6781. Association for Computational Linguistics, 2020. doi: 10.18653/v1/2020.emnlp-main.550. URL [https://aclanthology.org/2020.emnlp-main.550/](https://aclanthology.org/2020.emnlp-main.550/)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Omar Khattab and Matei Zaharia. ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT. In Proceedings of the 43rd International ACM SI-GIR Conference on Research and Development in Information Retrieval, pages 39–48. Association for Computing Machinery, 2020. doi: 10.1145/3397271.3401075. URL [https://doi.org/10.1145/3397271.3401075.](https://doi.org/10.1145/3397271.3401075)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Nakyung Lee, Soobin Cho, Jiwoong Park, and Gyuyeong Kim. GateANN: I/O-Efficient Filtered Vector Search on SSDs. arXiv preprint arXiv:2603.21466, 2026. doi: 10.48550/arXiv. 2603.21466. URL [https://arxiv.org/abs/2603.21466.](https://arxiv.org/abs/2603.21466)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, Sebastian Riedel, and Douwe Kiela. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. In Advances in Neural Information Processing Systems, volume 33, pages 9459–9474, 2020. URL [https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html.](https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[11] Zhaoheng Li, Silu Huang, Wei Ding, Yongjoo Park, and Jianjun Chen. SIEVE: Effective Filtered Vector Search with Collection of Indexes. Proceedings of the VLDB Endowment, 18(11):4723–4736, 2025. doi: 10.14778/3749646.3749725. URL [https://doi.org/10.14778/3749646.3749725](https://doi.org/10.14778/3749646.3749725)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Anqi Liang, Pengcheng Zhang, Bin Yao, Zhongpu Chen, Yitong Song, and Guangxu Cheng. UNIFY: Unified Index for Range Filtered Approximate Nearest Neighbors Search. Proceedings of the VLDB Endowment, 18(4):1118–1130, 2024. doi: 10.14778/3717755.3717770. URL [https://doi.org/10.14778/3717755.3717770.](https://doi.org/10.14778/3717755.3717770)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Yanjun Lin, Kai Zhang, Zhenying He, Yinan Jing, and X. Sean Wang. Survey of Filtered Approximate Nearest Neighbor Search over the Vector-Scalar Hybrid Data. arXiv preprint arXiv:2505.06501, 2025. doi: 10.48550/arXiv.2505.06501. URL [https://arxiv.org/abs/2505.06501](https://arxiv.org/abs/2505.06501)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Hanwen Liu, Shashank Giridhara, and Ibrahim Sabek. Conformal Prediction for Verifiable Learned Query Optimization. Proceedings of the VLDB Endowment, 18(8):2653–2666, 2025. doi: 10.14778/3742728.3742755. URL [https://doi.org/10.14778/3742728.3742755.](https://doi.org/10.14778/3742728.3742755)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Yu A. Malkov and D. A. Yashunin. Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs. IEEE Transactions on Pattern Analysis and Machine Intelligence, 42(4):824–836, 2020. doi: 10.1109/tpami.2018.2889473. URL [https://doi.org/10.1109/tpami.2018.2889473.](https://doi.org/10.1109/tpami.2018.2889473)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Ryan Marcus, Parimarjan Negi, Hongzi Mao, Nesime Tatbul, Mohammad Alizadeh, and Tim Kraska. Bao: Making Learned Query Optimization Practical. In Proceedings of the 2021 International Conference on Management of Data, pages 1275–1288. ACM, 2021. doi: 10. 1145/3448016.3452838. URL [https://doi.org/10.1145/3448016.3452838.](https://doi.org/10.1145/3448016.3452838)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Liana Patel, Peter Kraft, Carlos Guestrin, and Matei Zaharia. ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data. Proceedings of the ACM on Management of Data, 2(3):1–27, 2024. doi: 10.1145/3654923. URL [https://doi.org/10.1145/3654923](https://doi.org/10.1145/3654923)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Saravanan Thirumuruganathan, Suraj Shetiya, Nick Koudas, and Gautam Das. Prediction Intervals for Learned Cardinality Estimation: An Experimental Evaluation. In 2022 IEEE 38th International Conference on Data Engineering (ICDE), pages 3051–3064. IEEE, 2022. doi: 10.1109/icde53745.2022.00274. URL [https://doi.org/10.1109/icde53745.2022.00274](https://doi.org/10.1109/icde53745.2022.00274)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Jintao Zhang, Chao Zhang, Guoliang Li, and Chengliang Chai. PACE: Poisoning Attacks on Learned Cardinality Estimation. Proceedings of the ACM on Management of Data, 2(1):1–27, 2024. doi: 10.1145/3639292. URL [https://doi.org/10.1145/3639292.](https://doi.org/10.1145/3639292)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Chaoji Zuo, Miao Qiao, Wenchao Zhou, Feifei Li, and Dong Deng. SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search. Proceedings of the ACM on Management of Data, 2(1):1–26, 2024. doi: 10.1145/3639324. URL [https://doi.org/10.1145/3639324](https://doi.org/10.1145/3639324)."
+    }
+  ]
+}

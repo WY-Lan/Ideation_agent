@@ -1,0 +1,538 @@
+{
+  "source": "方向1_临床医学旗舰/Nature_Medicine/2026_Abila_Histological_aging_signatures_for_monitoring_tissue-specific_aging_and_disease_10.1038_s41591-026-04566-5.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "1. Flatt, T. & Partridge, L. Horizons in the evolution of aging. BMC Biol. 16, 93 (2018)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "2. Shock, N. W. Some physiological aspects of aging in man. Bull. N. Y. Acad. Med. 32, 268–283 (1956)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "3. Khan, S. S., Singer, B. D. & Vaughan, D. E. Molecular and physiological manifestations and measurement of aging in humans. Aging Cell 16, 624–633 (2017)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "4. Haldane, J. B. S. New Paths in Genetics. (George Allen & Unwin, 1941)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "5. Medawar, P. B. Old age and natural death. Mod. Quart. 1, 30–56 (1946)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "6. Charlesworth, B. Fisher, Medawar, Hamilton and the evolution of aging. Genetics 156, 927–931 (2000)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "7. Flatt, T. & Schmidt, P. S. Integrating evolutionary and molecular genetics of aging. Biochim. Biophys. Acta 1790, 951–962 (2009)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "8. Lemoine, M. The evolution of the hallmarks of aging. Front. Genet. 12, 693071 (2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "9. López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M. & Kroemer, G. Hallmarks of aging: an expanding universe. Cell 186, 243–278 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "10. Kirkland, J. L. Translating the science of aging into therapeutic interventions. Cold Spring Harb. Perspect. Med. 6, a025908 (2016)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "11. Albert, S. M. Convergence gerontology: rethinking translation in research on aging. Innov. Aging 4, igaa003 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "12. Guo, J. et al. Aging and aging-related diseases: from molecular mechanisms to interventions and treatments. Signal Transduct. Target. Ther. 7, 391 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "13. Rice, J. Animal models: not close enough. Nature 484, S9 (2012)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "14. Calado, R. T. & Dumitriu, B. Telomere dynamics in mice and humans. Semin. Hematol. 50, 165–174 (2013)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "15. Lassen, J. K. et al. Large-scale metabolomics: predicting biological age using 10,133 routine untargeted LC–MS measurements. Aging Cell 22, e13813 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "16. Tian, Y. E. et al. Heterogeneous aging across multiple organ systems and prediction of chronic disease and mortality. Nat. Med. 29, 1221–1231 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "17. Tabula Muris Consortium. A single-cell transcriptomic atlas characterizes ageing tissues in the mouse. Nature 583, 590–595 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "18. Gladyshev, T. V. & Gladyshev, V. N. A disease or not a disease? Aging as a pathology. Trends Mol. Med. 22, 995–996 (2016)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "19. Cohen, A. A. et al. A complex systems approach to aging biology. Nat. Aging 2, 580–591 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "20. LeCun, Y., Bengio, Y. & Hinton, G. Deep learning. Nature 521, 436–444 (2015)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "21. Chen, R. J. et al. Towards a general-purpose foundation model for computational pathology. Nat. Med. 30, 850–862 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "22. Xu, H. et al. A whole-slide foundation model for digital pathology from real-world data. Nature 630, 181–188 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "23. Esteva, A. et al. Dermatologist-level classification of skin cancer with deep neural networks. Nature 542, 115–118 (2017)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "24. Coudray, N. et al. Classification and mutation prediction from non-small-cell lung cancer histopathology images using deep learning. Nat. Med. 24, 1559–1567 (2018)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "25. GTEx Consortium. The Genotype-Tissue Expression (GTEx) project. Nat. Genet. 45, 580–585 (2013)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "26. GTEx Consortium. Human genomics. The Genotype-Tissue Expression (GTEx) pilot analysis: multitissue gene regulation in humans. Science 348, 648–660 (2015)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "27. GTEx Consortium. The GTEx Consortium atlas of genetic regulatory effects across human tissues. Science 369, 1318–1330 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "28. Horvath, S. DNA methylation age of human tissues and cell types. Genome Biol. 14, R115 (2013)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "29. Levine, M. E., Lu, A. T., Bennett, D. A. & Horvath, S. Epigenetic age of the prefrontal cortex is associated with neuritic plaques, amyloid load, and Alzheimer’s disease-related cognitive functioning. Aging 7, 1198–1211 (2015)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "30. Horvath, S. & Ritz, B. R. Increased epigenetic age and granulocyte counts in the blood of Parkinson’s disease patients. Aging 7, 1130–1142 (2015)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "31. Horvath, S. et al. Huntington’s disease accelerates epigenetic aging of human brain and disrupts DNA methylation levels. Aging 8, 1485–1512 (2016)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "32. Zhang, M. et al. DNA methylation age acceleration is associated with ALS age of onset and survival. Acta Neuropathol. 139, 943–946 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "33. Zhang, Y. et al. DNA methylation signatures in peripheral blood strongly predict all-cause mortality. Nat. Commun. 8, 14617 (2017)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "34. Demanelis, K. et al. Determinants of telomere length across human tissues. Science 369, eaaz6876 (2020)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "35. Huang, Z., Bianchi, F., Yuksekgonul, M., Montine, T. J. & Zou, J. A visual-language foundation model for pathology image analysis using medical Twitter. Nat. Med. 29, 2307–2316 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "36. Lu, M. Y. et al. A visual-language foundation model for computational pathology. Nat. Med. 30, 863–874 (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "37. Lin, Q. et al. DNA methylation levels at individual age-associated CpG sites can be indicative for life expectancy. Aging 8, 394–401 (2016)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "38. Zhang, Q. et al. Improved precision of epigenetic clock estimates across tissues and its implication for biological aging. Genome Med. 11, 54 (2019)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "39. de Lima Camillo, L. P., Lapierre, L. R. & Singh, R. A pan-tissue DNA-methylation epigenetic clock based on deep learning. npj Aging 8, 4 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "40. Belsky, D. W. et al. DunedinPACE, a DNA methylation biomarker of the pace of aging. eLife 11, e73420 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "41. Higgins-Chen, A. T. et al. A computational solution for bolstering reliability of epigenetic clocks: implications for clinical trials and longitudinal tracking. Nat. Aging 2, 644–661 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "42. Oliva, M. et al. DNA methylation QTL mapping across diverse human tissues provides molecular links between genetic variation and complex traits. Nat. Genet. 55, 112–122 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "43. Pfister, M. et al. A 4-bp insertion in the EYA-homologous region (eyaHR) of EYA4 causes hearing impairment in a Hungarian family linked to DFNA10. Mol. Med. 8, 607–611 (2002)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "44. Arnold, R., Issar, T., Krishnan, A. V. & Pussell, B. A. Neurological complications in chronic kidney disease. JRSM Cardiovasc. Dis. 5, 2048004016677687 (2016)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "45. Schneider, J. L. et al. The aging lung: physiology, disease, and immunity. Cell 184, 1990–2019 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "46. Gong, Z. & Muzumdar, R. H. Pancreatic function, type 2 diabetes, and metabolism in aging. Int. J. Endocrinol. 2012, 320482 (2012)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "47. Sawaki, D. et al. Visceral adipose tissue drives cardiac aging through modulation of fibroblast senescence by osteopontin production. Circulation 138, 809–822 (2018)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "48. Atkinson, J. P., Schreiber, A. D. & Frank, M. M. Effects of corticosteroids and splenectomy on the immune clearance and destruction of erythrocytes. J. Clin. Invest. 52, 1509–1517 (1973)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "49. Beckinghausen, J. et al. The cerebellum contributes to generalized seizures by altering activity in the ventral posteromedial nucleus. Commun. Biol. 6, 731 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "50. Matityahou, A., Rosenzweig, N. & Golomb, E. Rapid proliferation of prostatic epithelial cells in spontaneously hypertensive rats: a model of spontaneous hypertension and prostate hyperplasia. J. Androl. 24, 263–269 (2003)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "51. Michel, M. C., Heemann, U., Schumacher, H., Mehlburger, L. & Goepel, M. Association of hypertension with symptoms of benign prostatic hyperplasia. J. Urol. 172, 1390–1393 (2004)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "52. Lachmann, A. et al. Massive mining of publicly available RNA-seq data from human and mouse. Nat. Commun. 9, 1366 (2018)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "53. Hao, Z., Yang, C., Liu, M. & Wu, B. Renal dysfunction and thrombolytic therapy in patients with acute ischemic stroke: a systematic review and meta-analysis. Medicine 93, e286 (2014)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "54. Roy, B. et al. Regional brain tissue changes in patients with cystic fibrosis. J. Transl. Med. 19, 419 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "55. Sehgal, R. et al. Systems age: a single blood methylation test to quantify aging heterogeneity across 11 physiological systems. Nat. Aging 5, 1880–1896 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "56. Fuentealba, M., Arpawong, T. E., Schneider, K., Crimmins, E. M. & Furman, D. Blood omics models for system-specific mortality risk estimation. Preprint at bioRxiv [https://doi.org/10.1101/2024.11.27.625723](https://doi.org/10.1101/2024.11.27.625723) (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "57. Campanella, G. et al. A clinical benchmark of public self-supervised pathology foundation models. Nat. Commun. 16, 3640 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "58. Neidlinger, P. et al. Benchmarking foundation models as feature extractors for weakly supervised computational pathology. Nat. Biomed. Eng. 10, 1113–1123 (2026)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "59. Argentieri, M. A. et al. Proteomic aging clock predicts mortality and risk of common age-related diseases in diverse populations. Nat. Med. 30, 2450–2460 (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "60. Bilal, M. et al. Foundation models in computational pathology: a review of challenges, opportunities, and impact. Preprint at [https://doi.org/10.48550/arXiv.2502.08333](https://doi.org/10.48550/arXiv.2502.08333) (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "61. Rutledge, J., Oh, H. & Wyss-Coray, T. Measuring biological age using omics data. Nat. Rev. Genet. 23, 715–727 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "62. Meyer, D. H. & Schumacher, B. Aging clocks based on accumulating stochastic variation. Nat. Aging 4, 871–885 (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "63. Jennings, C. N. et al. Bridging the gap with the UK genomics pathology imaging collection. Nat. Med. 28, 1107–1108 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "64. Yu, Z. et al. Thermal facial image analyses reveal quantitative hallmarks of aging and metabolic diseases. Cell Metab. 36, 1482–1493 (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "65. Oh, H. S.-H. et al. Organ aging signatures in the plasma proteome track health and disease. Nature 624, 164–172 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "66. Wen, J. et al. The genetic architecture of biological age in nine human organ systems. Nat. Aging 4, 1290–1307 (2024)."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "text": "**Publisher’s note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "text": "**Open Access** This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit [http://creativecommons.org/licenses/by-nc-nd/4.0/](http://creativecommons.org/licenses/by-nc-nd/4.0/)."
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "text": "© The Author(s) 2026"
+    },
+    {
+      "page": 10,
+      "type": "text",
+      "text": "**Ernesto Abila  1,2,22, Iva Buljan  1,2,22, Yimin Zheng (**郑易民)  **1,22, Lisa Kleissl  1,3, Sigrid Klotz**<strong><sup>4</sup></strong>**, Tamas Veres**<strong><sup>1</sup></strong>, **Zhilong Weng  5, Maja Nackenhorst**<strong><sup>6</sup></strong>**, Rizqah Kamies**<strong><sup>7,8</sup></strong>**, Anja Michl**<strong><sup>7,8</sup></strong>**, Safwen Kadri  7,8, Samir Moustafa**<strong><sup>1,9</sup></strong>**, Wolfgang Hulla**<strong><sup>10</sup></strong>**, Matthias Perkonigg**<strong><sup>11</sup></strong>**, Mathias Drach**<strong><sup>3</sup></strong>**, Philipp Tschandl  3, Barbara Sterniczky**<strong><sup>3</sup></strong>**, Matthias Heinig  12,13,14, Laurens J. De Sadeleer**<strong><sup>15</sup></strong>**, Wim Wuyts**<strong><sup>15</sup></strong>**, Bart Vanaudenaerde  15, Laurens J. Ceulemans  15,16, Daniel D. Buchanan  17,18,19, Lochlan J. Fennell  20, Georg Stary  1,3, Yuri Tolkach  5, Adelheid Wöhrer  4,11, Herbert B. Schiller**<strong><sup>7,8,21</sup></strong> **& André F. Rendeiro  1,2**"
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "text": "<sup>1</sup>CeMM Research Center for Molecular Medicine of the Austrian Academy of Sciences, Vienna, Austria. <sup>2</sup>Ludwig Boltzmann Institute for Network Medicine, University of Vienna, Vienna, Austria. <sup>3</sup>Department of Dermatology, Medical University of Vienna, Vienna, Austria. <sup>4</sup>Department of Neurology, Division of Neuropathology and Neurochemistry, Medical University of Vienna, Vienna, Austria. <sup>5</sup>Institute of Pathology, University Hospital of Cologne, Medical Faculty, University of Cologne, Cologne, Germany. <sup>6</sup>Department of Pathology, Medical University of Vienna, Vienna, Austria. <sup>7</sup>Research Unit Precision Regenerative Medicine, Helmholz Munich, Munich, Germany. <sup>8</sup>Comprehensive Pneumology Center Munich (CPC-M), German Center for Lung Research (DZL), Munich, Germany. <sup>9</sup>Faculty of Computer Science, University of Vienna, Vienna, Austria. 10<sub>Institute</sub> of Pathology, Landesklinikum Wiener Neustadt, Wiener Neustadt, Austria. 11<sub>Institute</sub> of Neuropathology and Neuromolecular Pathology, Medical University of Innsbruck, Innsbruck, Austria. 12<sub>Institute</sub> of Computational Biology, Helmholtz Munich, Neuherberg, Germany. 13<sub>Department</sub> of Computer Science, TUM School of Computation, Information and Technology, Technical University of Munich, Garching, Germany. 14<sub>German</sub> Centre for Cardiovascular Research (DZHK), Munich Heart Association, Partner Site Munich, Berlin, Germany. 15<sub>Laboratory</sub> of Respiratory Diseases and Thoracic Surgery (BREATHE), Department of Chronic Diseases and Metabolism and Ageing (CHROMETA), KU Leuven, Leuven, Belgium. 16<sub>Department</sub> of Thoracic Surgery, UZ Leuven, Leuven, Belgium. 17<sub>Colorectal</sub> Oncogenomics Group, Department of Clinical Pathology, Melbourne Medical School, The University of Melbourne, Parkville, Victoria, Australia. 18<sub>Collaborative</sub> Centre for Genomic Cancer Medicine, Victorian Comprehensive Cancer Centre, Parkville, Victoria, Australia. 19<sub>Genomic</sub> Medicine and Family Cancer Clinic, Royal Melbourne Hospital, Parkville, Victoria, Australia. 20<sub>Centre</sub> for Bionnovation and the School of Health, University of Sunshine Coast, Sippy Downs, Queensland, Australia. 21<sub>Institute</sub> of Experimental Pneumology, LMU University Hospital, Ludwig-Maximilians University, Munich, Germany. 22<sub>These</sub> authors contributed equally: Ernesto Abila, Iva Buljan, Yimin Zheng.  e-mail: [arendeiro@cemm.oeaw.ac.at](mailto:arendeiro@cemm.oeaw.ac.at)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "67. Lu, M. Y. et al. Data-efficient and weakly supervised computational pathology on whole-slide images. Nat. Biomed. Eng. 5, 555–570 (2021)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "68. Wolf, F. A., Angerer, P. & Theis, F. J. SCANPY: large-scale single-cell gene expression data analysis. Genome Biol. 19, 15 (2018)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "69. Seabold, S. & Perktold, J. Statsmodels: econometric and statistical modeling with Python. In Proc. 9th Python in Science Conference [https://doi.org/10.25080/majora-92bf1922-011](https://doi.org/10.25080/majora-92bf1922-011) (SciPy, 2010)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "70. Pedregosa, F. et al. Scikit-learn: machine learning in Python. J. Mach. Learn. Res. 12, 2825–2830 (2011)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "71. Wang, X. et al. A pathology foundation model for cancer diagnosis and prognosis prediction. Nature 634, 970–978 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "72. Wang, X. et al. Transformer-based unsupervised contrastive learning for histopathological image classification. Med. Image Anal. 81, 102559 (2022)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "73. Filiot, A. et al. Distilling foundation models for robust and efficient models in digital pathology. In Medical Image Computing and Computer Assisted Intervention-MICCAI 2025 (eds Gee, J. C. et al.) 162–172 (Springer, 2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "74. Saillard, C. et al. H-optimus-0. GitHub [https://github.com/bioptimus/releases/tree/main/models/h-optimus/v0](https://github.com/bioptimus/releases/tree/main/models/h-optimus/v0) (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "75. Scalbert, M. et al. H-optimus-1: a foundation model for computational histopathology. Hugging Face [https://huggingface.co/bioptimus/H-optimus-1](https://huggingface.co/bioptimus/H-optimus-1) (2026)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "76. Nechaev, D., Pchelnikov, A. & Ivanova, E. Hibou: a family of foundational vision transformers for pathology. Preprint at [https://doi.org/10.48550/arXiv.2406.05074](https://doi.org/10.48550/arXiv.2406.05074) (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "77. Karasikov, M. et al. Training state-of-the-art pathology foundation models with orders of magnitude less data. In Medical Image Computing and Computer Assisted Intervention—MICCAI 2025 (eds Gee, J. C. et al.) 573–583 (Springer, 2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "78. Filiot, A. et al. Scaling self-supervised learning for histopathology with masked image modeling. Preprint at medRxiv [https://doi.org/10.1101/2023.07.21.23292757](https://doi.org/10.1101/2023.07.21.23292757) (2023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "79. Filiot, A., Jacob, P., Mac Kain, A. & Saillard, C. Phikon-v2, a large and public feature extractor for biomarker prediction. Preprint at [https://doi.org/10.48550/arXiv.2409.09173](https://doi.org/10.48550/arXiv.2409.09173)(2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "80. Vorontsov, E. et al. A foundation model for clinical-grade computational pathology and rare cancers detection. Nat. Med. 30, 2924–2935 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "81. Zimmermann, E. et al. Virchow2: scaling self-supervised mixed magnification models in pathology. Preprint at [https://doi.org/10.48550/arXiv.2408.00738](https://doi.org/10.48550/arXiv.2408.00738) (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "82. Xiang, J. et al. A vision-language foundation model for precision oncology. Nature 638, 769–778 (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "83. Chen, W. et al. A visual-omics foundation model to bridge histopathology with spatial transcriptomics. Nat. Methods 22, 1568–1582 (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "84. Shaikovski, G. et al. PRISM: a multimodal generative foundation model for slide-level histopathology. Preprint at [https://doi.org/10.48550/arXiv.2405.10254](https://doi.org/10.48550/arXiv.2405.10254) (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "85. Ding, T. et al. A multimodal whole-slide foundation model for pathology. Nat. Med. 31, 3749–3761 (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "86. Stringer, C., Wang, T., Michaelos, M. & Pachitariu, M. Cellpose: a generalist algorithm for cellular segmentation. Nat. Methods 18, 100–106 (2021)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "87. Weng, Z. et al. GrandQC: a comprehensive solution to quality control problem in digital pathology. Nat. Commun. 15, 10685 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "88. Adjadj, B. et al. Towards comprehensive cellular characterisation of H&E slides. Preprint at [https://doi.org/10.48550/arXiv.2508.09926](https://doi.org/10.48550/arXiv.2508.09926) (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "89. Goldsborough, T. et al. InstanSeg: an embedding-based instance segmentation algorithm optimized for accurate, efficient and portable cell segmentation. Preprint at [https://doi.org/10.48550/arXiv.2408.15954](https://doi.org/10.48550/arXiv.2408.15954) (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "90. Tommasino, C., Russo, C. & Rinaldi, A.M. NuLite-Lightweight and fast model for nuclei instance segmentation and classification. Biomed. Signal Process. Control 114, 109333 (2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "91. Haghighat, M. et al. Automated quality assessment of large digitised histology cohorts by artificial intelligence. Sci. Rep. 12, 5002 (2022)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "92. Wang, Z., Hosseini, M. S., Miles, A., Plataniotis, K. N. & Wang, Z. FocusLiteNN: high efficiency focus quality assessment for digital pathology. In Medical Image Computing and Computer Assisted Intervention—MICCAI 2020 (eds Martel, A. L. et al.) 403–413 (Springer, 2020)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "93. Jaume, G. et al. Multistain pretraining for slide representation learning in pathology. In Computer Vision—ECCV 2024 (eds Leonardis, A. et al.) 19–37 (Springer, 2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "94. Wu, E. et al. ROSIE: AI generation of multiplex immunofluorescence staining from histopathology images. Nat. Commun. 16, 7633 (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "95. Zheng, Y. et al. LazySlide: accessible and interoperable whole-slide image analysis. Nat. Methods 23, 728–731 (2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "96. de Lima Camillo, L. P. pyaging: a Python-based compendium of GPU-optimized aging clocks. Bioinformatics 40, btae200 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "97. Kuleshov, M. V. et al. Enrichr: a comprehensive gene set enrichment analysis web server 2016 update. Nucleic Acids Res. 44, W90–W97 (2016)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "98. Fang, Z., Liu, X. & Peltz, G. GSEApy: a comprehensive package for performing gene set enrichment analysis in Python. Bioinformatics 39, btac757 (2023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "99. Rendeiro, A. Dataset of histopathological image crops from GTEx project. Zenodo [https://doi.org/10.5281/zenodo.13330659](https://doi.org/10.5281/zenodo.13330659) (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "100. Abila, E., Buljan, I., Zheng, Y. & Rendeiro, A. Histopathological features for GTEx dataset. Zenodo [https://doi.org/10.5281/zenodo.20709093](https://doi.org/10.5281/zenodo.20709093) (2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "101. Abila, E. et al. Histological aging signatures for monitoring tissue-specific aging and disease. Zenodo [https://doi.org/10.5281/zenodo.20671352](https://doi.org/10.5281/zenodo.20671352) (2026)."
+    }
+  ]
+}

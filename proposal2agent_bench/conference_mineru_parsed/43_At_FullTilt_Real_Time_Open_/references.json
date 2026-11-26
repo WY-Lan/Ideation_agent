@@ -1,0 +1,238 @@
+{
+  "source": "43_At_FullTilt_Real_Time_Open_.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] T. L. Blundell, “Structure-based drug design,” Nature, vol. 384, no. 6604, p. 23, 1996. 1"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] M. Duran-Frigola, R. Mosca, and P. Aloy, “Structural systems pharmacology: the role of 3d structures in next-generation drug development,” Chemistry & biology, vol. 20, no. 5, pp. 674–684, 2013. 1"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] M. Turk and W. Baumeister, “The promise and the challenges of cryo-electron tomography,” FEBS letters, vol. 594, no. 20, pp. 3243–3261, 2020. 1"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] A. J. Watson and A. Bartesaghi, “Advances in cryo-et data processing: meeting the demands of visual proteomics,” Current Opinion in Structural Biology, vol. 87, p. 102861, 2024. 1, 10"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] T. Wagner and S. Raunser, “Cryo-electron tomography: Challenges and computational strategies for particle picking,” Current Opinion in Structural Biology, vol. 93, p. 103113, 2025. 1"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] T. Wagner, F. Merino, M. Stabrin, T. Moriya, C. Antoni, A. Apelbaum, P. Hagel, O. Sitsel, T. Raisch, D. Prumbaum, et al., “Sphire-cryolo is a fast and accurate fully automated particle picker for cryo-em,” Communications biology, vol. 2, no. 1, p. 218, 2019. 1, 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] E. Moebel, A. Martinez-Sanchez, L. Lamm, R. D. Righetto, W. Wietrzynski, S. Albert, D. Larivière, E. Fourmentin, S. Pfeffer, J. Ortiz, et al., “Deep learning improves macromolecule identification in 3d cellular cryo-electron tomograms,” Nature methods, vol. 18, no. 11, pp. 1386–1394, 2021. 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] G. Liu, T. Niu, M. Qiu, Y. Zhu, F. Sun, and G. Yang, “Deepetpicker: Fast and accurate 3d particle picking for cryo-electron tomography using weakly supervised deep learning,” Nature Communications, vol. 15, no. 1, p. 2090, 2024. 1"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] G. Rice, T. Wagner, M. Stabrin, O. Sitsel, D. Prumbaum, and S. Raunser, “Tomotwin: generalized 3d localization of macromolecules in cryo-electron tomograms with structural data mining,” Nature methods, vol. 20, no. 6, pp. 871–880, 2023. 1, 2, 3, 6, 7, 8, 18, 19, 21, 23, 24, 27, 34"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Y. Zhao, H. Bian, M. Mu, M. R. Uddin, Z. Li, X. Li, T. Wang, and M. Xu, “Cryosam: Training-free cryoet tomogram segmentation with foundation models,” in International Conference on Medical Image Computing and Computer-Assisted Intervention, pp. 124–134, Springer, 2024. 1, 2, 3, 6, 7, 8, 18, 21, 23, 24"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] S. Wiedemann, Z. Fabian, M. Soltanolkotabi, and R. Heckel, “Propicker: promptable segmentation for particle picking in cryogenic electron tomography,” Journal of Structural Biology, p. 108298, 2026. 1, 2, 3, 6, 7, 8, 18, 21, 23, 24, 27, 34"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] M. R. Uddin, A. Y. Ahmed, M. T. Tahmid, M. Z. U. Alam, Z. Freyberg, and M. Xu, “Tomopicker: annotation-efficient particle picking in cryo-electron tomograms,” bioRxiv, 2024. 1, 2, 8, 21, 27"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] A. Kirillov, E. Mintun, N. Ravi, H. Mao, C. Rolland, L. Gustafson, T. Xiao, S. Whitehead, A. C. Berg, W.-Y. Lo, et al., “Segment anything,” in Proceedings of the IEEE/CVF international conference on computer vision, pp. 4015–4026, 2023. 1, 3, 21"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] M. Levoy, Volume rendering using the Fourier projection-slice theorem. Computer Systems Laboratory, Stanford University, 1992. 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] H. Winkler and K. A. Taylor, “Accurate marker-free alignment with simultaneous geometry determination and reconstruction of tilt series in electron tomography,” Ultramicroscopy, vol. 106, no. 3, pp. 240–254, 2006. 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] N. Carion, F. Massa, G. Synnaeve, N. Usunier, A. Kirillov, and S. Zagoruyko, “End-to-end object detection with transformers,” in European conference on computer vision, pp. 213–229, Springer, 2020. 2, 3, 4, 10, 14, 15"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Z. Liu, Y. Lin, Y. Cao, H. Hu, Y. Wei, Z. Zhang, S. Lin, and B. Guo, “Swin transformer: Hierarchical vision transformer using shifted windows,” in Proceedings of the IEEE/CVF international conference on computer vision, pp. 10012–10022, 2021. 2, 8"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] A. Singh, “Surround-view vision-based 3d detection for autonomous driving: A survey,” in Proceedings of the IEEE/CVF International Conference on Computer Vision, pp. 3243–3252, 2023. 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Y. Wang, V. C. Guizilini, T. Zhang, Y. Wang, H. Zhao, and J. Solomon, “Detr3d: 3d object detection from multi-view images via 3d-to-2d queries,” in Conference on robot learning, pp. 180–191, PMLR, 2022. 2, 3, 6, 7, 8, 14, 22, 23, 24"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Y. Liu, T. Wang, X. Zhang, and J. Sun, “Petr: Position embedding transformation for multi-view 3d object detection,” in European conference on computer vision, pp. 531–548, Springer, 2022. 2, 3, 6, 7, 8, 23, 24"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Z. Yang, D. Zang, H. Li, Z. Zhang, F. Zhang, and R. Han, “Self-supervised noise modeling and sparsity guided electron tomography volumetric image denoising,” Ultramicroscopy, vol. 255, p. 113860, 2024. 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] X. Zeng, Z. Lin, M. R. Uddin, B. Zhou, C. Cheng, J. Zhang, Z. Freyberg, and M. Xu, “Structure detection in three-dimensional cellular cryoelectron tomograms by reconstructing two-dimensional annotated tilt series,” Journal of Computational Biology, vol. 29, no. 8, pp. 932–941, 2022. 2, 3, 6, 7, 8, 21, 23, 24"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] E. Genthe, S. Miletic, I. Tekkali, R. H. James, T. C. Marlovits, and P. Heuser, “Pickyolo: Fast deep learning particle detector for annotation of cryo electron tomograms,” Journal of structural biology, vol. 215, no. 3, p. 107990, 2023. 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] I. de Teresa-Trueba, S. K. Goetz, A. Mattausch, F. Stojanovska, C. E. Zimmerli, M. Toro-Nahuelpan, D. W. Cheng, F. Tollervey, C. Pape, M. Beck, et al., “Convolutional networks for supervised mining of molecular patterns within cellular context,” Nature Methods, vol. 20, no. 2, pp. 284–294, 2023. 2"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Y. Hao, B. Zhang, X. Wan, R. Yan, Z. Liu, J. Li, S. Zhang, X. Cui, and F. Zhang, “Vp-detector: A 3d convolutional neural network for automated macromolecule localization and classification in cryo-electron tomograms,” bioRxiv, pp. 2021–05, 2021. 2"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Q. Huang, Y. Zhou, H.-F. Liu, and A. Bartesaghi, “Accurate detection of proteins in cryo-electron tomograms from sparse labels,” in European Conference on Computer Vision, pp. 644–660, Springer, 2022. 2, 8, 18, 21, 27"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] R. Kiryo, G. Niu, M. C. Du Plessis, and M. Sugiyama, “Positive-unlabeled learning with non-negative risk estimator,” Advances in neural information processing systems, vol. 30, 2017. 2"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] M. Alzahrani, M. Usman, S. K. Jarraya, S. Anwar, and T. Helmy, “Deep models for multi-view 3d object recognition: a review,” Artificial Intelligence Review, vol. 57, no. 12, p. 323, 2024. 3"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Y. Liu, J. Yan, F. Jia, S. Li, A. Gao, T. Wang, and X. Zhang, “Petrv2: A unified framework for 3d perception from multi-camera images,” in Proceedings of the IEEE/CVF international conference on computer vision, pp. 3262–3272, 2023. 3"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] X. Zhu, W. Su, L. Lu, B. Li, X. Wang, and J. Dai, “Deformable DETR: deformable transformers for end-to-end object detection,” in 9th International Conference on Learning Representations, ICLR 2021, Virtual Event, Austria, May 3-7, 2021, OpenReview.net, 2021. 5, 15"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] J. Wang, M. Chen, N. Karaev, A. Vedaldi, C. Rupprecht, and D. Novotny, “Vggt: Visual geometry grounded transformer,” in Proceedings of the Computer Vision and Pattern Recognition Conference, pp. 5294–5306, 2025. 5, 14"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Q. Jiang, F. Li, Z. Zeng, T. Ren, S. Liu, and L. Zhang, “T-rex2: Towards generic object detection via text-visual prompt synergy,” in European Conference on Computer Vision, pp. 38–57, Springer, 2024. 5, 6, 8, 21"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] S. Liu, Z. Zeng, T. Ren, F. Li, H. Zhang, J. Yang, Q. Jiang, C. Li, J. Yang, H. Su, et al., “Grounding dino: Marrying dino with grounded pre-training for open-set object detection,” in European conference on computer vision, pp. 38–55, Springer, 2024. 5, 6, 8, 15, 21, 22, 23"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] H. Zhang, F. Li, S. Liu, L. Zhang, H. Su, J. Zhu, L. M. Ni, and H.-Y. Shum, “Dino: Detr with improved denoising anchor boxes for end-to-end object detection,” 2022. 6, 8"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] H. Rullgård, L.-G. Öfverstedt, S. Masich, B. Daneholt, and O. Öktem, “Simulation of transmission electron microscope images of biological specimens,” Journal of microscopy, vol. 243, no. 3, pp. 234–256, 2011. 7, 18"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] A. Peck, Y. Yu, J. Schwartz, A. Cheng, U. H. Ermel, J. Hutchings, S. Kandel, D. Kimanius, E. A. Montabana, D. Serwas, et al., “A realistic phantom dataset for benchmarking cryo-et data annotation,” Nature Methods, vol. 22, no. 9, pp. 1819–1823, 2025. 7, 18, 19"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] F. Eisenstein, R. Danev, and M. Pilhofer, “Improved applicability and robustness of fast cryo-electron tomography data acquisition,” Journal of structural biology, vol. 208, no. 2, pp. 107–114, 2019. 7, 18, 19"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] D. Tegunov, L. Xue, C. Dienemann, P. Cramer, and J. Mahamid, “Multi-particle cryo-em refinement with m visualizes ribosome-antibiotic complex at 3.5 å in cells,” Nature methods, vol. 18, no. 2, pp. 186–193, 2021. 7, 18, 19"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] I. Loshchilov and F. Hutter, “Decoupled weight decay regularization,” in International Conference on Learning Representations, 2019. 8, 21"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] H.-F. Liu, Y. Zhou, Q. Huang, J. Piland, W. Jin, J. Mandel, X. Du, J. Martin, and A. Bartesaghi, “nextpyp: a comprehensive and scalable platform for characterizing protein variability in situ using single-particle cryo-electron tomography,” Nature Methods, vol. 20, no. 12, pp. 1909–1919, 2023. 19"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] A. Bartesaghi, D. Matthies, S. Banerjee, A. Merk, and S. Subramaniam, “Structure of β-galactosidase at 3.2-å resolution obtained by cryo-electron microscopy,” Proceedings of the National Academy of Sciences, vol. 111, no. 32, pp. 11709–11714, 2014. 19"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] S. Jain, X. Li, and M. Xu, “Knowledge transfer from macro-world to micro-world: enhancing 3d cryo-et classification through fine-tuning video-based deep models,” Bioinformatics, vol. 40, no. 7, p. btae368, 2024. 19"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] A. Wang, L. Liu, H. Chen, Z. Lin, J. Han, and G. Ding, “Yoloe: Real-time seeing anything,” in Proceedings of the IEEE/CVF International Conference on Computer Vision, pp. 24591–24602, 2025. 21"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] S. Ren, K. He, R. Girshick, and J. Sun, “Faster r-cnn: Towards real-time object detection with region proposal networks,” IEEE transactions on pattern analysis and machine intelligence, vol. 39, no. 6, pp. 1137–1149, 2016. 21"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] M. A. Fischler and R. C. Bolles, “Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography,” Communications of the ACM, vol. 24, no. 6, pp. 381–395, 1981. 22"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] T. Dao, D. Fu, S. Ermon, A. Rudra, and C. Ré, “Flashattention: Fast and memory-efficient exact attention with io-awareness,” Advances in neural information processing systems, vol. 35, pp. 16344–16359, 2022. 54"
+    }
+  ]
+}

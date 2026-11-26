@@ -1,0 +1,138 @@
+{
+  "source": "arXiv_2611.12419_Optimal_Rates_for_Adaptive_Private_k_PCA.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "John M Abowd, Gary L Benedetto, Simson L Garfinkel, Scot A Dahl, Aref N Dajani, Matthew Graham, Michael B Hawes, Vishesh Karwa, Daniel Kifer, Hang Kim, et al. The modernization of statistical disclosure limitation at the us census bureau. URL: bit. ly/DPcensus20, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Differential Privacy Team Apple. Learning with privacy at scale, 2017. https://machinelearning.apple.com/research/learning-with-privacy-at-scale."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Avrim Blum, Cynthia Dwork, Frank McSherry, and Kobbi Nissim. Practical privacy: the sulq framework. In Principles of Database Systems (PODS), 2005."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "T Tony Cai, Dong Xia, and Mengyue Zha. Optimal differentially private pca and estimation for spiked covariance matrices. arXiv:2401.03820, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Andrew Campbell, Anna Scaglione, and Sean Peisert. Decentralized differentially private power method. arXiv preprint arXiv:2507.22849, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Kamalika Chaudhuri, Anand D Sarwate, and Kaushik Sinha. A near-optimal algorithm for differentially-private principal components. Journal of Machine Learning Research, 2013."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Johanna Düngler and Amartya Sanyal. An iterative algorithm for differentially private k-pca with adaptive noise. In Neural Information Processing Systems (NeurIPS), 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Cynthia Dwork, Frank McSherry, Kobbi Nissim, and Adam Smith. Calibrating noise to sensitivity in private data analysis. In Theory of Cryptography (TCC), 2006."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Cynthia Dwork, Kunal Talwar, Abhradeep Thakurta, and Li Zhang. Analyze gauss: optimal bounds for privacy-preserving principal component analysis. In Symposium on Theory of Computing (STOC), 2014."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Tommaso d’Orsi and Gleb Novikov. Tight differentially private pca via matrix coherence. In Proceedings of the 2026 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), pages 10–51. SIAM, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Maria Florina Balcan, Simon S Du, Yining Wang, and Adams Wei Yu. An improved gap-dependency analysis of the noisy power method. In Conference on Algorithmic Learning Theory (ALT), 2016."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Moritz Hardt and Eric Price. The noisy power method: A meta algorithm with applications. Neural Information Processing Systems (NeurIPS), 2014."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Moritz Hardt and Aaron Roth. Beyond worst-case analysis in private singular vector computation. In Symposium on Theory of Computing (STOC), 2013."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yaxi Hu, Amartya Sanyal, and Bernhard Schölkopf. Provable privacy with non-private pre-processing. In International Conference on Learning Representations (ICLR), 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "De Huang, Jonathan Niles-Weed, and Rachel Ward. Streaming k-pca: Efficient guarantees for oja’s algorithm, beyond rank-one updates. In Conference on Algorithmic Learning Theory (ALT), 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Vishesh Karwa and Salil Vadhan. Finite sample differentially private confidence intervals. In Innovations in Theoretical Computer Science Conference, 2017."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xiyang Liu, Weihao Kong, Prateek Jain, and Sewoong Oh. Dp-pca: Statistically optimal and differentially private pca. In Neural Information Processing Systems (NeurIPS), 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Julien Nicolas, César Sabater, Mohamed Maouche, Sonia Ben Mokhtar, and Mark Coates. Differentially private and decentralized randomized power method. arXiv:2411.01931, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Erkki Oja. Simplified neuron model as a principal component analyzer. Journal of Mathematical Biology, 1982."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Erkki Oja and Juha Karhunen. On stochastic approximation of the eigenvectors and eigenvalues of the expectation of a random matrix. Journal of mathematical analysis and applications, 106(1):69–84, 1985."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Iosif Pinelis. Optimum bounds for the distributions of martingales in banach spaces. The Annals of Probability, pages 1679–1706, 1994."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Vikrant Singhal and Thomas Steinke. Privately learning subspaces. Neural Information Processing Systems (NeurIPS), 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Phuc Tran, Nisheeth K Vishnoi, and Van H Vu. Spectral perturbation bounds for low-rank approximation with applications to privacy. arXiv preprint arXiv:2510.25670, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Joel A Tropp. User-friendly tail bounds for sums of random matrices. Foundations of Computational Mathematics (FoCM), 2012."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Joel A Tropp. An introduction to matrix concentration inequalities. Foundations and trends® in machine learning, 8(1-2):1–230, 2015."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Eliad Tsfadia. On differentially private subspace estimation in a distribution-free setting. In Neural Information Processing Systems (NeurIPS), 2024."
+    }
+  ]
+}

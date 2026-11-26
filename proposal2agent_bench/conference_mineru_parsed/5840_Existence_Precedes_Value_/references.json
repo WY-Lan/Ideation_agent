@@ -1,0 +1,283 @@
+{
+  "source": "5840_Existence_Precedes_Value_.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[1] Wenjie Du, David Côté, and Yan Liu. Saits: Self-attention-based imputation for time series. Expert Systems with Applications, 219:119619, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[2] Jie Yang, Yifan Hu, Kexin Zhang, Luyang Niu, Philip S Yu, and Kaize Ding. Revisiting multivariate time series forecasting with missing values. arXiv preprint arXiv:2509.23494, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] Tong Nie, Guoyang Qin, Wei Ma, Yuewen Mei, and Jian Sun. Imputeformer: Low ranknessinduced transformers for generalizable spatiotemporal imputation. In Proceedings of the 30th ACM SIGKDD conference on knowledge discovery and data mining, pages 2260–2271, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] Haoyi Zhou, Shanghang Zhang, Jieqi Peng, Shuai Zhang, Jianxin Li, Hui Xiong, and Wancai Zhang. Informer: Beyond efficient transformer for long sequence time-series forecasting. In Proceedings of the AAAI conference on artificial intelligence, volume 35, pages 11106–11115, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] Tao Dai, Beiliang Wu, Peiyuan Liu, Naiqi Li, Jigang Bao, Yong Jiang, and Shu-Tao Xia. Periodicity decoupling framework for long-term series forecasting. In International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Weijia Zhang, Chenlong Yin, Hao Liu, Xiaofang Zhou, and Hui Xiong. Irregular multivariate time series forecasting: A transformable patching graph neural networks approach. In The International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Yicheng Luo, Bowen Zhang, Zhen Liu, and Qianli Ma. Hi-patch: Hierarchical patch GNN for irregular multivariate time series. In The International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Timothée Hornek, Youngsub Lee, Sergio Potenciano Menci, and Ivan Pavic. The value of bat- ´ tery energy storage in the continuous intraday market: Forecast vs. perfect foresight strategies. In 2025 IEEE Kiel PowerTech, pages 1–7. IEEE, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Xvyuan Liu, Xiangfei Qiu, Xingjian Wu, Zhengyu Li, Chenjuan Guo, Jilin Hu, and Bin Yang. Rethinking irregular time series forecasting: A simple yet effective baseline. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 40, pages 23873–23881, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Zahra Karevan and Johan AK Suykens. Transductive lstm for time-series prediction: An application to weather forecasting. Neural Networks, 125:1–9, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Yifan Hu, Yuante Li, Peiyuan Liu, Yuxia Zhu, Naiqi Li, Tao Dai, Shu-tao Xia, Dawei Cheng, and Changjun Jiang. Fintsb: A comprehensive and practical benchmark for financial time series forecasting. arXiv preprint arXiv:2502.18834, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Wanneng Shu, Ken Cai, and Neal Naixue Xiong. A short-term traffic flow prediction model based on an improved gate recurrent unit neural network. IEEE Transactions on Intelligent Transportation Systems, 23(9):16654–16665, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Caizheng Liu, Zhengyu Zhu, Wanming Hao, and Gangcan Sun. Heterogeneous multivariate time series imputation by transformer model with missing position encoding. Expert Systems with Applications, 271:126435, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Chengqing Yu, Fei Wang, Zezhi Shao, Tangwen Qian, Zhao Zhang, Wei Wei, Zhulin An, Qi Wang, and Yongjun Xu. Ginar+: A robust end-to-end framework for multivariate time series forecasting with missing values. IEEE Transactions on Knowledge and Data Engineering, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Jie Yang, Yifan Hu, Yuante Li, Kexin Zhang, Kaize Ding, and Philip S. Yu. From observations to states: Latent time series forecasting. In Forty-third International Conference on Machine Learning, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[16] Yixin Wang, Yifan Hu, Peiyuan Liu, Naiqi Li, Tao Dai, and Shu-Tao Xia. Forecasting as rendering: A 2d gaussian splatting framework for time series forecasting. In Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2, KDD ’26. Association for Computing Machinery, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[17] Alireza Zamanian, Henrik von Kleist, Octavia-Andreea Ciora, Marta Piperno, Gino Lancho, and Narges Ahmidi. Analysis of missingness scenarios for observational health data. Journal of Personalized Medicine, 14(5):514, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[18] Yiding Liu, Yifan Hu, Hongjie Xia, Peiyuan Liu, Hongzhou Chen, Xilin Dai, Zewei Dong, and Jiang-Ming Yang. Falcon-x: A time series foundation model for heterogeneous multivariate modeling. arXiv preprint arXiv:2605.27286, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[19] Hongjie Xia, Yiding Liu, Yifan Hu, Peiyuan Liu, and Zewei Dong. Into the orbit for time series: Training regimes for foundation models. arXiv preprint arXiv:2608.13262, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] Alex Eric Yuan and Wenying Shou. Data-driven causal analysis of observational biological time series. Elife, 11:e72518, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] Yifan Hu, Xilin Dai, Zhiyuan Qu, Yiding Liu, Zewei Dong, Jiang-ming Yang, and Qiang Xu. When tomorrow becomes today: Self-evolving policies for agentic time-series forecasting. arXiv preprint arXiv:2609.24862, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] Shiyang Li, Xiaoyong Jin, Yao Xuan, Xiyou Zhou, Wenhu Chen, Yu-Xiang Wang, and Xifeng Yan. Enhancing the locality and breaking the memory bottleneck of transformer on time series forecasting. In Advances in Neural Information Processing Systems, volume 32, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Haixu Wu, Jiehui Xu, Jianmin Wang, and Mingsheng Long. Autoformer: Decomposition transformers with auto-correlation for long-term series forecasting. In Advances in Neural Information Processing Systems, volume 34, pages 22419–22430, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Xiangjie Kong, Zhenghao Chen, Weiyao Liu, Kaili Ning, Lechao Zhang, Syauqie Muhammad Marier, Yichen Liu, Yuhao Chen, and Feng Xia. Deep learning for time series forecasting: a survey. International Journal of Machine Learning and Cybernetics, 16(7):5079–5112, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Shengsheng Lin, Weiwei Lin, Wentai Wu, Feiyu Zhao, Ruichao Mo, and Haotong Zhang. Seg-RNN: Segment recurrent neural network for long-term time series forecasting. IEEE Internet of Things Journal, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Yixuan Tan, Liyan Xie, and Xiuyuan Cheng. Neural differential recurrent neural network with adaptive time steps. arXiv preprint arXiv:2306.01674, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Haixu Wu, Tengge Hu, Yong Liu, Hang Zhou, Jianmin Wang, and Mingsheng Long. TimesNet: Temporal 2d-variation modeling for general time series analysis. In International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Huiqiang Wang, Jian Peng, Feihu Huang, Jince Wang, Junhui Chen, and Yifei Xiao. MICN: Multi-scale local and global context modeling for long-term series forecasting. In International Conference on Learning Representations, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Huiqiang Wang, Jieming Shi, and Li Qing. FACT: Fine-grained across-variable convolution for multivariate time series forecasting. In The International Conference on Learning Representations, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Ailing Zeng, Muxi Chen, Lei Zhang, and Qiang Xu. Are transformers effective for time series forecasting? In Proceedings of the AAAI conference on artificial intelligence, volume 37, pages 11121–11128, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Shiyu Wang, Haixu Wu, Xiaoming Shi, Tengge Hu, Huakun Luo, Lintao Ma, James Y Zhang, and Jun Zhou. TimeMixer: Decomposable multiscale mixing for time series forecasting. In International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[32] Wenzhen Yue, Yong Liu, Hao Wang, Haoxuan Li, Xianghua Ying, Ruohao Guo, Bowei Xing, and Ji Shi. OLinear: A linear model for time series forecasting in orthogonally transformed domain. In Neural Information Processing Systems, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[33] Yifan Hu, Peiyuan Liu, Peng Zhu, Dawei Cheng, and Tao Dai. Adaptive multi-scale decomposition framework for time series forecasting. Proceedings of the AAAI Conference on Artificial Intelligence, 39(16):17359–17367, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[34] Yifan Hu, Jie Yang, Tian Zhou, Peiyuan Liu, Yujin Tang, Rong Jin, and Liang Sun. Bridging past and future: Distribution-aware alignment for time series forecasting. In The Fourteenth International Conference on Learning Representations, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[35] Yifan Hu, Guibin Zhang, Peiyuan Liu, Disen Lan, Naiqi Li, Dawei Cheng, Tao Dai, Shu-Tao Xia, and Shirui Pan. TimeFilter: Patch-specific spatial-temporal graph filtration for time series forecasting. In International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[36] Zonghan Wu, Shirui Pan, Guodong Long, Jing Jiang, Xiaojun Chang, and Chengqi Zhang. Connecting the dots: Multivariate time series forecasting with graph neural networks. In Proceedings of the 26th ACM SIGKDD international conference on knowledge discovery & data mining, pages 753–763, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] Wanlin Cai, Yuxuan Liang, Xianggen Liu, Jianshuai Feng, and Yuankai Wu. Msgnet: Learning multi-scale inter-series correlations for multivariate time series forecasting. Proceedings of the AAAI Conference on Artificial Intelligence, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] Tian Zhou, Ziqing Ma, Qingsong Wen, Xue Wang, Liang Sun, and Rong Jin. FEDformer: Frequency enhanced decomposed transformer for long-term series forecasting. In International Conference on Machine Learning, pages 27268–27286. PMLR, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Peiyuan Liu, Beiliang Wu, Yifan Hu, Naiqi Li, Tao Dai, Jigang Bao, and Shu-tao Xia. Time-Bridge: Non-stationarity matters for long-term time series forecasting. In International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Yuqi Nie, Nam H. Nguyen, Phanwadee Sinthong, and Jayant Kalagnanam. A time series is worth 64 words: Long-term forecasting with transformers. In International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Yong Liu, Tengge Hu, Haoran Zhang, Haixu Wu, Shiyu Wang, Lintao Ma, and Mingsheng Long. iTransformer: Inverted transformers are effective for time series forecasting. In International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Yifan Hu, Jie Yang, Xilin Dai, Wanxu Cai, Kuiye Ding, Yuante Li, Qinghua Liu, Enze Ma, Zhiyuan Qu, Yixin Wang, Binyan Xu, Kexin Zhang, Peiyuan Liu, Zhijian Xu, Guibin Zhang, Yujin Tang, Yanwei Yue, Kening Zheng, Chengze Li, Hanrong Zhang, Haoyan Xu, Naiqi Li, Tao Dai, Dawei Cheng, John Paparrizos, Kaize Ding, Tian Zhou, Qiang Xu, Shu-tao Xia, Shirui Pan, and Philip S. Yu. The landscape of agentic time series systems: Architectures, reliability, and frontiers. Preprint, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] Xuanying Li, Sha Xiang, and Cheng Dai. A survey of forecasting methods for irregular time series. In IEEE International Conferences on Internet of Things, pages 83–90, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Edward De Brouwer, Jaak Simm, Adam Arany, and Yves Moreau. Gru-ode-bayes: Continuous modeling of sporadically-observed time series. Advances in neural information processing systems, 32, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Yulia Rubanova, Ricky TQ Chen, and David K Duvenaud. Latent ordinary differential equations for irregularly-sampled time series. Advances in neural information processing systems, 32, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Mona Schirmer, Mazin Eltayeb, Stefan Lessmann, and Maja Rudolph. Modeling irregular time series with continuous recurrent units. In International conference on machine learning, pages 19388–19405. PMLR, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[47] Christian Klötergens, Vijaya Krishna Yalavarthi, Randolf Scholz, Maximilian Stubbemann, Stefan Born, and Lars Schmidt-Thieme. Physiome-ode: A benchmark for irregularly sampled multivariate time series forecasting based on biological odes. arXiv preprint arXiv:2502.07489, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[48] Xiaodan Chen, Xiucheng Li, Bo Liu, and Zhijun Li. Biased temporal convolution graph network for time series forecasting with missing values. In International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[49] Vijaya Krishna Yalavarthi, Kiran Madhusudhanan, Randolf Scholz, Nourhan Ahmed, Johannes Burchert, Shayan Jawed, Stefan Born, and Lars Schmidt-Thieme. Grafiti: Graphs for forecasting irregularly sampled time series. In Proceedings of the AAAI Conference on Artificial Intelligence, pages 16255–16263, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[50] Taha Aksu, Gerald Woo, Juncheng Liu, Xu Liu, Chenghao Liu, Silvio Savarese, Caiming Xiong, and Doyen Sahoo. Gift-EVAL: A benchmark for general time series forecasting model evaluation. arXiv preprint arXiv:2410.10393, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[51] Yunhao Zhang and Junchi Yan. Crossformer: Transformer utilizing cross-dimension dependency for multivariate time series forecasting. In International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[52] Md Mahmuddun Nabi Murad, Mehmet Aktukmak, and Yasin Yilmaz. WPMixer: Efficient multi-resolution mixing for long-term time series forecasting. In Proceedings of the AAAI conference on artificial intelligence, volume 39, pages 19581–19588, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[53] Adam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, et al. Pytorch: An imperative style, high-performance deep learning library. In Advances in Neural Information Processing Systems, volume 32, 2019."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[54] Diederik P Kingma. Adam: A method for stochastic optimization. In International Conference on Learning Representations, 2015."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[55] Yifan Hu, Peiyuan Liu, Yuante Li, Dawei Cheng, Naiqi Li, Tao Dai, Jigang Bao, and Shu-Tao Xia. Finmamba: Market-aware graph enhanced multi-level mamba for stock movement prediction. arXiv preprint arXiv:2502.06707, 2025."
+    }
+  ]
+}

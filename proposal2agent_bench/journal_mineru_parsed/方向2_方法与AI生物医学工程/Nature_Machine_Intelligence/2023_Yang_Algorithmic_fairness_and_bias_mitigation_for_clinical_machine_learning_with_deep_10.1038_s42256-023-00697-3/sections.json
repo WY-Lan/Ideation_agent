@@ -1,0 +1,179 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Machine_Intelligence/2023_Yang_Algorithmic_fairness_and_bias_mitigation_for_clinical_machine_learning_with_deep_10.1038_s42256-023-00697-3.pdf",
+  "sections": [
+    {
+      "heading": "Algorithmic fairness and bias mitigation for clinical machine learning with deep reinforcement learning",
+      "level": 1,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 3,
+      "block_index": 5
+    },
+    {
+      "heading": "Debiasing ethnicity",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "Debiasing hospital",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 5,
+      "block_index": 5
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 6,
+      "block_index": 6
+    },
+    {
+      "heading": "Datasets and preprocessing",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "Reinforcement learning for classification",
+      "level": 2,
+      "page": 7,
+      "block_index": 6
+    },
+    {
+      "heading": "Reinforcement learning training procedure",
+      "level": 2,
+      "page": 8,
+      "block_index": 26
+    },
+    {
+      "heading": "Algorithm 1 Environment reward procedure.",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "Algorithm 2 DDQN training procedure.",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "Model comparators and evaluation metrics",
+      "level": 2,
+      "page": 9,
+      "block_index": 8
+    },
+    {
+      "heading": "Hyperparameter optimization and threshold adjustment",
+      "level": 2,
+      "page": 9,
+      "block_index": 13
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 9,
+      "block_index": 17
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 10,
+      "block_index": 2
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 11,
+      "block_index": 5
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 11,
+      "block_index": 7
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 11,
+      "block_index": 9
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 11,
+      "block_index": 11
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 1,
+      "page": 12,
+      "block_index": 3
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 12,
+      "block_index": 5
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 12,
+      "block_index": 18
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 12,
+      "block_index": 26
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 13,
+      "block_index": 1
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 13,
+      "block_index": 3
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 13,
+      "block_index": 6
+    },
+    {
+      "heading": "Human research participants",
+      "level": 2,
+      "page": 13,
+      "block_index": 9
+    }
+  ]
+}

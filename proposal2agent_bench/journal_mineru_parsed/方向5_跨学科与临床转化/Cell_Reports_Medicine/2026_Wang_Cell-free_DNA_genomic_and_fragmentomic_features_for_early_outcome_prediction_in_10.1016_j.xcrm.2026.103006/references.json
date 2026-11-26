@@ -1,0 +1,328 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Wang_Cell-free_DNA_genomic_and_fragmentomic_features_for_early_outcome_prediction_in_10.1016_j.xcrm.2026.103006.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "1. Sehn, L.H., and Salles, G. (2021). Diffuse Large B-Cell Lymphoma. N. Engl. J. Med. 384, 842–858. [https://doi.org/10.1056/NEJMra2027612](https://doi.org/10.1056/NEJMra2027612)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "2. Alaggio, R., Amador, C., Anagnostopoulos, I., Attygalle, A.D., Araujo, I.B.D.O., Berti, E., Bhagat, G., Borges, A.M., Boyer, D., Calaminici, M., et al. (2022). The 5th edition of the World Health Organization Classification of Haematolymphoid Tumours: Lymphoid Neoplasms. Leukemia 36, 1720–1748. [https://doi.org/10.1038/s41375-022-01620-2](https://doi.org/10.1038/s41375-022-01620-2)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "3. Crump, M., Neelapu, S.S., Farooq, U., Van Den Neste, E., Kuruvilla, J., Westin, J., Link, B.K., Hay, A., Cerhan, J.R., Zhu, L., et al. (2017). Outcomes in refractory diffuse large B-cell lymphoma: results from the international SCHOLAR-1 study. Blood 130, 1800–1808. [https://doi.org/10.1182/blood-2017-03-769620](https://doi.org/10.1182/blood-2017-03-769620)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "4. Moskowitz, C.H., Schö der, H., Teruya-Feldstein, J., Sima, C., Iasonos, A., Portlock, C.S., Straus, D., Noy, A., Palomba, M.L., O’Connor, O.A., et al. (2010). Risk-Adapted Dose-Dense Immunochemotherapy Determined by Interim FDG-PET in Advanced-Stage Diffuse Large B-Cell Lymphoma. J. Clin. Orthod. 28, 1896–1903. [https://doi.org/10.1200/JCO.2009.26.5942](https://doi.org/10.1200/JCO.2009.26.5942)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "5. Stiff, P.J., Unger, J.M., Cook, J.R., Constine, L.S., Couban, S., Stewart, D.A., Shea, T.C., Porcu, P., Winter, J.N., Kahl, B.S., et al. (2013). Autologous Transplantation as Consolidation for Aggressive Non-Hodgkin’s Lymphoma. N. Engl. J. Med. 369, 1681–1690. [https://doi.org/10.1056/NEJMoa1301077](https://doi.org/10.1056/NEJMoa1301077)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "6. Chiappella, A., Martelli, M., Angelucci, E., Brusamolino, E., Evangelista, A., Carella, A.M., Stelitano, C., Rossi, G., Balzarotti, M., Merli, F., et al. (2017). Rituximab-dose-dense chemotherapy with or without high-dose chemotherapy plus autologous stem-cell transplantation in high-risk diffuse large B-cell lymphoma (DLCL04): final results of a multicentre, open-label, randomised, controlled, phase 3 study. Lancet Oncol. 18, 1076–1088. [https://doi.org/10.1016/S1470-2045(17)30444-8](https://doi.org/10.1016/S1470-2045%2817%2930444-8)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "7. Casasnovas, R.-O., Ysebaert, L., Thieblemont, C., Bachy, E., Feugier, P., Delmer, A., Tricot, S., Gabarre, J., Andre, M., Fruchart, C., et al. (2017). FDG-PET–driven consolidation strategy in diffuse large B-cell lymphoma: final results of a randomized phase 2 study. Blood 130, 1315–1326. [https://doi.org/10.1182/blood-2017-02-766691](https://doi.org/10.1182/blood-2017-02-766691)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "8. Younes, A., Sehn, L.H., Johnson, P., Zinzani, P.L., Hong, X., Zhu, J., Patti, C., Belada, D., Samoilova, O., Suh, C., et al. (2019). Randomized Phase III Trial of Ibrutinib and Rituximab Plus Cyclophosphamide, Doxorubicin, Vincristine, and Prednisone in Non–Germinal Center B-Cell Diffuse Large B-Cell Lymphoma. J. Clin. Orthod. 37, 1285–1295. [https://doi.org/10.1200/JCO.18.02403](https://doi.org/10.1200/JCO.18.02403)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "9. Davies, A., Cummin, T.E., Barrans, S., Maishman, T., Mamot, C., Novak, U., Caddy, J., Stanton, L., Kazmi-Stokes, S., McMillan, A., et al. (2019). Gene-expression profiling of bortezomib added to standard chemoimmunotherapy for diffuse large B-cell lymphoma (REMoDL-B): an open-label, randomised, phase 3 trial. Lancet Oncol. 20, 649–662. [https://doi.org/10.1016/S1470-2045(18)30935-5](https://doi.org/10.1016/S1470-2045%2818%2930935-5)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "10. Nowakowski, G.S., Chiappella, A., Gascoyne, R.D., Scott, D.W., Zhang, Q., Jurczak, W., Ö zcan, M., Hong, X., Zhu, J., Jin, J., et al. (2021). ROBUST: A Phase III Study of Lenalidomide Plus R-CHOP Versus Placebo Plus R-CHOP in Previously Untreated Patients With ABC-Type Diffuse Large B-Cell Lymphoma. J. Clin. Orthod. 39, 1317–1328. [https://doi.org/10.1200/JCO.20.01366](https://doi.org/10.1200/JCO.20.01366)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "11. Dickinson, M.J., Carlo-Stella, C., Morschhauser, F., Bachy, E., Corradini, P., Iacoboni, G., Khan, C., Wró bel, T., Offner, F., Trneny � ´ , M., et al. (2022). Glofitamab for Relapsed or Refractory Diffuse Large B-Cell Lymphoma. N. Engl. J. Med. 387, 2220–2231. [https://doi.org/10.1056/NEJMoa2206913](https://doi.org/10.1056/NEJMoa2206913)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "12. Locke, F.L., Miklos, D.B., Jacobson, C.A., Perales, M.-A., Kersten, M.-J., Oluwole, O.O., Ghobadi, A., Rapoport, A.P., McGuirk, J., Pagel, J.M., et al. (2022). Axicabtagene Ciloleucel as Second-Line Therapy for Large B-Cell Lymphoma. N. Engl. J. Med. 386, 640–654. [https://doi.org/10.1056/NEJMoa2116133](https://doi.org/10.1056/NEJMoa2116133)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "13. Neelapu, S.S., Dickinson, M., Munoz, J., Ulrickson, M.L., Thieblemont, C., Oluwole, O.O., Herrera, A.F., Ujjani, C.S., Lin, Y., Riedell, P.A., et al. (2022). Axicabtagene ciloleucel as first-line therapy in high-risk large B-cell lymphoma: the phase 2 ZUMA-12 trial. Nat. Med. 28, 735–742. [https://doi.org/10.1038/s41591-022-01731-4](https://doi.org/10.1038/s41591-022-01731-4)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "14. Wang, S., Mouliere, F., Pegtel, D.M., and Chamuleau, M.E.D. (2024). Turning the tide in aggressive lymphoma: liquid biopsy for risk-adapted treatment strategies. Trends Mol. Med. 30, 660–672. [https://doi.org/10.1016/j.molmed.2024.04.005](https://doi.org/10.1016/j.molmed.2024.04.005)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "15. Tie, J., Cohen, J.D., Lahouel, K., Lo, S.N., Wang, Y., Kosmider, S., Wong, R., Shapiro, J., Lee, M., Harris, S., et al. (2022). Circulating Tumor DNA Analysis Guiding Adjuvant Therapy in Stage II Colon Cancer. N. Engl. J. Med. 386, 2261–2272. [https://doi.org/10.1056/NEJMoa2200075](https://doi.org/10.1056/NEJMoa2200075)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "16. Valpione, S., Clipson, A., Rothwell, D.G., Dive, C., and Mouliere, F. (2026). Advancing the applications of liquid biopsies in oncology. Nat. Rev. Genet. 27, 724–738. [https://doi.org/10.1038/s41576-026-00974-y](https://doi.org/10.1038/s41576-026-00974-y)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "17. Kurtz, D.M., Soo, J., Co Ting Keh, L., Alig, S., Chabon, J.J., Sworder, B.J., Schultz, A., Jin, M.C., Scherer, F., Garofalo, A., et al. (2021). Enhanced detection of minimal residual disease by targeted sequencing of phased variants in circulating tumor DNA. Nat. Biotechnol. 39, 1537–1547. [https://doi.org/10.1038/s41587-021-00981-w](https://doi.org/10.1038/s41587-021-00981-w)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "18. Roschewski, M., Kurtz, D.M., Westin, J.R., Lynch, R.C., Gopal, A.K., Alig, S.K., Sworder, B.J., Cherng, H.-J.J., Kuffer, C., Blair, D., et al. (2025). Remission Assessment by Circulating Tumor DNA in Large B-Cell Lymphoma. J. Clin. Oncol. 43, 3652–3661. [https://doi.org/10.1200/JCO-25-01534](https://doi.org/10.1200/JCO-25-01534)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "19. Wang, S., Nijland, M., Strobbe, L., Oosterveld, M., Boersma, R., Koene, H., Klerk, C., De Jongh, E., Koster, A., Pruijt, H., et al. (2026). Prospective Validation of Circulating Tumor DNA Measurable Residual Disease After First-Line Therapy in Large B-Cell Lymphoma. J. Clin. Oncol. 44, 400–409. [https://doi.org/10.1200/JCO-25-01712](https://doi.org/10.1200/JCO-25-01712)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "20. Krupka, J.A., Moutsopoulos, I., Cutmore, N.H., Trethewey, C.S., Dayimu, A., Goodhew, R., Kaji, F., Raso-Barnett, L., Cheow, H., Elzubeir, L., et al. (2026). Phased Variant–Supported Circulating Tumor DNA as a Prognostic Biomarker After First-Line Treatment in Large B-Cell Lymphoma: Findings From the DIRECT Study. J. Clin. Oncol. 44, 410–420. [https://doi.org/10.1200/JCO-25-01587](https://doi.org/10.1200/JCO-25-01587)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "21. Kurtz, D.M., Scherer, F., Jin, M.C., Soo, J., Craig, A.F.M., Esfahani, M.S., Chabon, J.J., Stehr, H., Liu, C.L., Tibshirani, R., et al. (2018). Circulating Tumor DNA Measurements As Early Outcome Predictors in Diffuse Large B-Cell Lymphoma. J. Clin. Orthod. 36, 2845–2853. [https://doi.org/10.1200/JCO.2018.78.5246](https://doi.org/10.1200/JCO.2018.78.5246)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "22. Nijland, M., Jardin, F., Haioun, C., Wrobel, T., Joergensen, J., Bastos-Oreiro, M., Mou, E., Lopez, J.M., Budde, L.E., Bartlett, N., et al. (2025). 152 | Glofitamab+R-CHOP in Patients with Previously Untreated Large B-Cell Lymphoma Defined as High Risk by Circulating Tumor DNA (ctDNA) Dynamics: Primary Results. Hematol. Oncol. 43, e152.70093. [https://doi.org/10.1002/hon.70093\\_152](https://doi.org/10.1002/hon.70093_152)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "23. Newman, A.M., Bratman, S.V., To, J., Wynne, J.F., Eclov, N.C.W., Modlin, L.A., Liu, C.L., Neal, J.W., Wakelee, H.A., Merritt, R.E., et al. (2014). An ultrasensitive method for quantitating circulating tumor DNA with broad patient coverage. Nat. Med. 20, 548–554. [https://doi.org/10.1038/nm.3519](https://doi.org/10.1038/nm.3519)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "24. Wang, S., Nijland, M., Bilgin, Y., Sandberg, Y., Bohmer, L., Visser, O., De Graauw, N., Ludwig, I., Van Zaanen, H., Tromp, Y., et al. (2025). Longitudinal circulating tumor DNA dynamics during & after first-line therapy in a national cohort of large B-cell lymphomas. Blood 146, 474. [https://doi.org/10.1182/blood-2025-474](https://doi.org/10.1182/blood-2025-474)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "25. van der Pol, Y., and Mouliere, F. (2019). Toward the Early Detection of Cancer by Decoding the Epigenetic and Environmental Fingerprints of Cell-Free DNA. Cancer Cell 36, 350–368. [https://doi.org/10.1016/j.ccell.2019.09.003](https://doi.org/10.1016/j.ccell.2019.09.003)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "26. Adalsteinsson, V.A., Ha, G., Freeman, S.S., Choudhury, A.D., Stover, D.G., Parsons, H.A., Gydush, G., Reed, S.C., Rotem, D., Rhoades, J., et al. (2017). Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors. Nat. Commun. 8, 1324. [https://doi.org/10.1038/s41467-017-00965-y](https://doi.org/10.1038/s41467-017-00965-y)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "27. Zviran, A., Schulman, R.C., Shah, M., Hill, S.T.K., Deochand, S., Khamnei, C.C., Maloney, D., Patel, K., Liao, W., Widman, A.J., et al. (2020). Genomewide cell-free DNA mutational integration enables ultra-sensitive cancer monitoring. Nat. Med. 26, 1114–1124. [https://doi.org/10.1038/s41591-020-0915-3](https://doi.org/10.1038/s41591-020-0915-3)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "28. Peneder, P., Stü tz, A.M., Surdez, D., Krumbholz, M., Semper, S., Chicard, M., Sheffield, N.C., Pierron, G., Lapouble, E., Tö tzl, M., et al. (2021). Multimodal analysis of cell-free DNA whole-genome sequencing for pediatric cancers with low mutational burden. Nat. Commun. 12, 3230. [https://doi.org/10.1038/s41467-021-23445-w](https://doi.org/10.1038/s41467-021-23445-w)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "29. Mouliere, F. (2022). A hitchhiker’s guide to cell-free DNA biology. Neurooncol. Adv. 4, ii6–ii14. [https://doi.org/10.1093/noajnl/vdac066](https://doi.org/10.1093/noajnl/vdac066)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "30. Moldovan, N., Van Der Pol, Y., Van Den Ende, T., Boers, D., Verkuijlen, S., Creemers, A., Ramaker, J., Vu, T., Bootsma, S., Lenos, K.J., et al. (2024). Multi-modal cell-free DNA genomic and fragmentomic patterns enhance cancer survival and recurrence analysis. Cell Rep. Med. 5, 101349. [https://doi.org/10.1016/j.xcrm.2023.101349](https://doi.org/10.1016/j.xcrm.2023.101349)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "31. Cristiano, S., Leal, A., Phallen, J., Fiksel, J., Adleff, V., Bruhm, D.C., Jensen, S.Ø., Medina, J.E., Hruban, C., White, J.R., et al. (2019). Genome-wide cell-free DNA fragmentation in patients with cancer. Nature 570, 385–389. [https://doi.org/10.1038/s41586-019-1272-6](https://doi.org/10.1038/s41586-019-1272-6)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "32. Olsen, L.R., Odinokov, D., Holsting, J.Q., Kondrup, K., Iisager, L., Rusan, M., Buus, S., Laursen, B.E., Borre, M., Jochumsen, M.R., et al. (2025). Cross-dataset pan-cancer detection by correlating cell-free DNA fragment coverage with open chromatin sites across cell types. Nat. Commun. 16, 11522. [https://doi.org/10.1038/s41467-025-66503-3](https://doi.org/10.1038/s41467-025-66503-3)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "33. Mouliere, F., Chandrananda, D., Piskorz, A.M., Moore, E.K., Morris, J., Ahlborn, L.B., Mair, R., Goranova, T., Marass, F., Heider, K., et al. (2018). Enhanced detection of circulating tumor DNA by fragment size analysis. Sci. Transl. Med. 10, eaat4921. [https://doi.org/10.1126/sci-translmed.aat4921](https://doi.org/10.1126/scitranslmed.aat4921)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "34. Li, J.W., Bandaru, R., Baliga, K., and Liu, Y. (2025). FinaleToolkit: accelerating cell-free DNA fragmentation analysis with a high-speed computational toolkit. Bioinform. Adv. 236. [https://doi.org/10.1093/bioadv/vbaf236](https://doi.org/10.1093/bioadv/vbaf236)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "35. Chapuy, B., Stewart, C., Dunford, A.J., Kim, J., Kamburov, A., Redd, R.A., Lawrence, M.S., Roemer, M.G.M., Li, A.J., Ziepert, M., et al. (2018). Molecular subtypes of diffuse large B cell lymphoma are associated with distinct pathogenic mechanisms and outcomes. Nat. Med. 24, 679–690. [https://doi.org/10.1038/s41591-018-0016-8](https://doi.org/10.1038/s41591-018-0016-8)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "36. Tschaharganeh, D.F., Bosbach, B., and Lowe, S.W. (2016). Coordinated Tumor Suppression by Chromosome 8p. Cancer Cell 29, 617–619. [https://doi.org/10.1016/j.ccell.2016.04.011](https://doi.org/10.1016/j.ccell.2016.04.011)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "37. Wan, J.C.M., Heider, K., Gale, D., Murphy, S., Fisher, E., Mouliere, F., Ruiz-Valdepenas, A., Santonja, A., Morris, J., Chandrananda, D., et al. (2020). ctDNA monitoring using patient-specific sequencing and integration of variant reads. Sci. Transl. Med. 12, eaaz8084. [https://doi.org/10.1126/scitranslmed.aaz8084](https://doi.org/10.1126/scitranslmed.aaz8084)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "38. Black, J.R.M., Karasaki, T., Abbott, C.W., Li, B., Veeriah, S., Al Bakir, M., Liu, W.K., Huebner, A., Martı´nez-Ruiz, C., Pawlik, P., et al. (2025). Longitudinal ultrasensitive ctDNA monitoring for high-resolution lung cancer risk prediction. Cell 188, 7083–7098.e18. [https://doi.org/10.1016/j.cell.2025.10.020](https://doi.org/10.1016/j.cell.2025.10.020)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "39. Cherng, H.-J.J., Meek, S., Leu, C.-S., Corradini, B., Tolu, S.S., Amengual, J., Pro, B., and Kurtz, D.M. (2025). Sequencing-guided chemotherapy optimization using real-time evaluation in newly diagnosed DLBCL with circulating tumor DNA: SHORTEN-ctDNA (NCT06693830). J. Clin. Oncol. 43, TPS7095. [https://doi.org/10.1200/JCO.2025.43.16\\_suppl.TPS7095](https://doi.org/10.1200/JCO.2025.43.16_suppl.TPS7095)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "40. Saussele, S., Richter, J., Guilhot, J., Gruber, F.X., Hjorth-Hansen, H., Almeida, A., Janssen, J.J.W.M., Mayer, J., Koskenvesa, P., Panayiotidis, P., et al. (2018). Discontinuation of tyrosine kinase inhibitor therapy in chronic myeloid leukaemia (EURO-SKI): a prespecified interim analysis of a prospective, multicentre, non-randomised, trial. Lancet Oncol. 19, 747–757. [https://doi.org/10.1016/S1470-2045(18)30192-X](https://doi.org/10.1016/S1470-2045%2818%2930192-X)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "41. Burgener, J.M., Zou, J., Zhao, Z., Zheng, Y., Shen, S.Y., Huang, S.H., Keshavarzi, S., Xu, W., Liu, F.-F., Liu, G., et al. (2021). Tumor-Naı¨ve Multi-modal Profiling of Circulating Tumor DNA in Head and Neck Squamous Cell Carcinoma. Clin. Cancer Res. 27, 4230–4244. [https://doi.org/10.1158/1078-0432.CCR-21-0110](https://doi.org/10.1158/1078-0432.CCR-21-0110)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "42. Richardson, S.A., Safrastyan, A., Karimpour, M., Gulati, G., Harker, P.J.B., Redfern, A., Pearce, S.P., Makeev, V.J., Brennan, B., Lee, A.T.J., et al. (2026). Cell-free DNA methylome and fragmentome analysis for relapse monitoring of Ewing sarcoma. EMBO Mol. Med. 18, 1342–1357. [https://doi.org/10.1038/s44321-026-00396-7](https://doi.org/10.1038/s44321-026-00396-7)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "43. Jardin, F., Jais, J.-P., Molina, T.-J., Parmentier, F., Picquenot, J.-M., Ruminy, P., Tilly, H., Bastard, C., Salles, G.-A., Feugier, P., et al. (2010). Diffuse large B-cell lymphomas with CDKN2A deletion have a distinct gene expression signature and a poor prognosis under R-CHOP treatment: a GELA study. Blood 116, 1092–1104. [https://doi.org/10.1182/blood-2009-10-247122](https://doi.org/10.1182/blood-2009-10-247122)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "44. Fiskvik, I., Aamot, H.V., Delabie, J., Smeland, E.B., Stokke, T., Heim, S., and Holte, H. (2013). Karyotyping of diffuse large B-cell lymphomas: loss of 17p is associated with poor patient outcome. Eur. J. Haematol. 91, 332–338. [https://doi.org/10.1111/ejh.12171](https://doi.org/10.1111/ejh.12171)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "45. Boellaard, R., Buvat, I., Nioche, C., Ceriani, L., Cottereau, A.-S., Guerra, L., Hicks, R.J., Kanoun, S., Kobe, C., Loft, A., et al. (2024). International Benchmark for Total Metabolic Tumor Volume Measurement in Baseline<sup>18</sup> F-FDG PET/CT of Lymphoma Patients: A Milestone Toward Clinical Implementation. J. Nucl. Med. 65, 1343–1348. [https://doi.org/10.2967/jnumed.124.267789](https://doi.org/10.2967/jnumed.124.267789)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "46. Kostakoglu, L., Mattiello, F., Martelli, M., Sehn, L.H., Belada, D., Ghiggi, C., Chua, N., Gonzá lez-Barca, E., Hong, X., Pinto, A., et al. (2022). Total metabolic tumor volume as a survival predictor for patients with diffuse large B-cell lymphoma in the GOYA study. Haematologica 107, 1633–1642. [https://doi.org/10.3324/haematol.2021.278663](https://doi.org/10.3324/haematol.2021.278663)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "47. Eertink, J.J., Zwezerijnen, G.J.C., Heymans, M.W., Pieplenbosch, S., Wiegers, S.E., Dü hrsen, U., Hü ttmann, A., Kurch, L., Hanoun, C., Lugtenburg, P.J., et al. (2023). Baseline PET radiomics outperform the IPI risk score for prediction of outcome in diffuse large B-cell lymphoma. Blood 141, 3055–3064. [https://doi.org/10.1182/blood.2022018558](https://doi.org/10.1182/blood.2022018558)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "48. Arffman, M., Meriranta, L., Autio, M., Holte, H., Jørgensen, J., Brown, P., Jyrkkiö , S., Jerkeman, M., Drott, K., Fluge, Ø., et al. (2024). Inflammatory and subtype-dependent serum protein signatures predict survival beyond the ctDNA in aggressive B cell lymphomas. Med 5, 583–602.e5. [https://doi.org/10.1016/j.medj.2024.03.007](https://doi.org/10.1016/j.medj.2024.03.007)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "49. Alig, S., Macaulay, C.W., Kurtz, D.M., Dü hrsen, U., Hü ttmann, A., Schmitz, C., Jin, M.C., Sworder, B.J., Garofalo, A., Shahrokh Esfahani, M., et al. (2021). Short Diagnosis-to-Treatment Interval Is Associated With Higher Circulating Tumor DNA Levels in Diffuse Large B-Cell Lymphoma. J. Clin. Orthod. 39, 2605–2616. [https://doi.org/10.1200/JCO.20.02573](https://doi.org/10.1200/JCO.20.02573)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "50. Rivas-Delgado, A., Nadeu, F., Enjuanes, A., Casanueva-Eliceiry, S., Mozas, P., Magnano, L., Castrejó n De Anta, N., Rovira, J., Dlouhy, I., Martı´n, S., et al. (2021). Mutational Landscape and Tumor Burden Assessed by Cell-free DNA in Diffuse Large B-Cell Lymphoma in a Population-Based Study. Clin. Cancer Res. 27, 513–521. [https://doi.org/10.1158/1078-0432.CCR-20-2558](https://doi.org/10.1158/1078-0432.CCR-20-2558)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "51. Meriranta, L., Alkodsi, A., Pasanen, A., Lepistö , M., Mapar, P., Blaker, Y.N., Jørgensen, J., Karjalainen-Lindsberg, M.-L., Fiskvik, I., Mikalsen, L.T.G., et al. (2022). Molecular features encoded in the ctDNA reveal heterogeneity and predict outcome in high-risk aggressive B-cell lymphoma. Blood 139, 1863–1877. [https://doi.org/10.1182/blood.2021012852](https://doi.org/10.1182/blood.2021012852)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "52. Van Der Meij, K.R.M., Sistermans, E.A., Macville, M.V.E., Stevens, S.J.C., Bax, C.J., Bekker, M.N., Bilardo, C.M., Boon, E.M.J., Boter, M., Diderich, K.E.M., et al. (2019). TRIDENT-2: National Implementation of Genomewide Non-invasive Prenatal Testing as a First-Tier Screening Test in the Netherlands. Am. J. Hum. Genet. 105, 1091–1101. [https://doi.org/10.1016/j.ajhg.2019.10.005](https://doi.org/10.1016/j.ajhg.2019.10.005)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "53. Ravitsky, V., Roy, M.-C., Haidar, H., Henneman, L., Marshall, J., Newson, A.J., Ngan, O.M.Y., and Nov-Klaiman, T. (2021). The Emergence and Global Spread of Noninvasive Prenatal Testing. Annu. Rev. Genomics Hum. Genet. 22, 309–338. [https://doi.org/10.1146/annurev-genom-083118-015053](https://doi.org/10.1146/annurev-genom-083118-015053)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "54. Hatic, H., Sampat, D., and Goyal, G. (2021). Immune checkpoint inhibitors in lymphoma: challenges and opportunities. Ann. Transl. Med. 9, 1037. [https://doi.org/10.21037/atm-20-6833](https://doi.org/10.21037/atm-20-6833)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "55. Curtis, S.D., Liu, T., Bai, Y., Wang, Y., Panda, S., Li, A., Xu, H., O’Reilly, E., Dobbyn, L., Popoli, M., et al. (2025). Fragmentation signatures in cancer patients resemble those of patients with vascular or autoimmune"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "diseases. Proc. Natl. Acad. Sci. USA 122, e2426890122. [https://doi.org/10.1073/pnas.2426890122](https://doi.org/10.1073/pnas.2426890122)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "56. Sanz-Garcia, E., Zou, J., Avery, L., Spreafico, A., Waldron, J., Goldstein, D., Hansen, A., Cho, B.C.J., De Almeida, J., Hope, A., et al. (2024). Multi-modal detection of molecular residual disease in high-risk locally advanced squamous cell carcinoma of the head and neck. Cell Death Differ. 31, 460–468. [https://doi.org/10.1038/s41418-024-01272-y](https://doi.org/10.1038/s41418-024-01272-y)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "57. Hruban, C., Bruhm, D.C., Chen, I.M., Koul, S., Annapragada, A.V., Vulpescu, N.A., Short, S., Theile, S., Boyapati, K., Alipanahi, B., et al. (2025). Genome-wide analyses of cell-free DNA for therapeutic monitoring of patients with pancreatic cancer. Sci. Adv. 11, eads5002. [https://doi.org/10.1126/sciadv.ads5002](https://doi.org/10.1126/sciadv.ads5002)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "58. Janke, F., Gasser, M., Angeles, A.K., Riediger, A.L., Gö rtz, M., Appenheimer, L., Laut, A.K., Ogrodnik, S., Gerhardt, S., Stenzinger, A., et al. (2025). Low-coverage whole genome sequencing of cell-free DNA to predict and track immunotherapy response in advanced non-small cell lung cancer. J. Exp. Clin. Cancer Res. 44, 87. [https://doi.org/10.1186/s13046-025-03348-0](https://doi.org/10.1186/s13046-025-03348-0)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "59. Fü llgrabe, J., Gosal, W.S., Creed, P., Liu, S., Lumby, C.K., Morley, D.J., Ost, T.W.B., Vilella, A.J., Yu, S., Bignell, H., et al. (2023). Simultaneous sequencing of genetic and epigenetic bases in DNA. Nat. Biotechnol. 41, 1457–1464. [https://doi.org/10.1038/s41587-022-01652-0](https://doi.org/10.1038/s41587-022-01652-0)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "60. Li, H., and Durbin, R. (2010). Fast and accurate long-read alignment with Burrows–Wheeler transform. Bioinformatics 26, 589–595. [https://doi.org/10.1093/bioinformatics/btp698](https://doi.org/10.1093/bioinformatics/btp698)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "61. Li, H. (2013). Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM. arXiv. [https://doi.org/10.48550/arXiv.1303.3997](https://doi.org/10.48550/arXiv.1303.3997)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "62. Danecek, P., Bonfield, J.K., Liddle, J., Marshall, J., Ohan, V., Pollard, M.O., Whitwham, A., Keane, T., McCarthy, S.A., Davies, R.M., and Li, H. (2021). Twelve years of SAMtools and BCFtools. GigaScience 10, giab008. [https://doi.org/10.1093/gigascience/giab008](https://doi.org/10.1093/gigascience/giab008)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "63. Tarasov, A., Vilella, A.J., Cuppen, E., Nijman, I.J., and Prins, P. (2015). Sambamba: fast processing of NGS alignment formats. Bioinformatics 31, 2032–2034. [https://doi.org/10.1093/bioinformatics/btv098](https://doi.org/10.1093/bioinformatics/btv098)."
+    }
+  ]
+}

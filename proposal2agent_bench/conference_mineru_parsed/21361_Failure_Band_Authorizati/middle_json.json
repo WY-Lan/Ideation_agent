@@ -1,0 +1,5532 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "Failure-Band Authorization for Filtered Retrieval",
+      "authors": [
+        "Rui Li, Shuang Cao"
+      ],
+      "created_at": "2026-10-19T11:16:51-07:00",
+      "modified_at": "2026-10-19T11:16:51-07:00",
+      "creator_application": "LaTeX with hyperref",
+      "producer_application": "pdfTeX-1.40.27",
+      "page_count": 24,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.199,
+            0.123,
+            0.799,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Failure-Band Authorization for Filtered Retrieval"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.422,
+            0.197,
+            0.578,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Rui Li Shuang Cao",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Hill Research"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.461,
+            0.261,
+            0.539,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Abstract"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.23,
+            0.295,
+            0.768,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Filtered vector search in CPU-only retrieval-augmented generation must protect retrieval latency under fixed RAM and SSD budgets. Across recurring workloads, we identify a failure band in which changes in vector–metadata alignment reverse execution-plan rankings and produce 3–6× P95 spread. Within this band, similar predicted winning margins conceal sharply different realized regret, making the cost of a dispatch error central to retrieval control. PACER addresses this instability through runtime authorization: it adjusts four execution plans to a common recall floor, tests top-candidate latency-interval containment and normalized tail width, and vetoes unreliable winners in favor of a regime-local feasible fallback. On a dual-AMD EPYC 7543 server with 128GB RAM, identical-model, identical-action controls isolate the effect: PACER reduces failure-band P95 from 49 to 37ms relative to winner-only dispatch and from 42 to 37ms relative to calibrated confidence, closing 75% of the winner-to-oracle gap at 0.951 Recall@20. Paired evaluation across 25 seeds gives a −12ms P95 difference against winneronly, with a 95% interval of [−14,−10]ms. The criterion-defined band recurs on three public workloads, and authorization improves both learned-planner and SSD-backend compositions. Across the enterprise request mixture, P95 falls from 46 to 34ms relative to Qdrant. Recall-adjusted authorization thus connects a recurring workload failure to a transferable dispatch intervention for predictable retrieval."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.605,
+            0.314,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 Introduction"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.637,
+            0.827,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consider two queries on the same CPU-only RAG server, both near 8% selectivity and both under an 80ms retrieval budget. When metadata aligns with embedding neighborhoods, ANN-first expansion is economical; when alignment weakens, the same choice can trigger post-filter expansion and random SSD probes. Switching unconditionally to filter-first can instead spend the budget scanning the wrong slice. The operational challenge is deciding whether the predicted gain justifies committing a query to that execution order."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.727,
+            0.827,
+            0.812
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Filtered vector retrieval is a latency-critical operator in retrieval-augmented generation [10, 4], including pipelines using dense retrievers [7, 8]. Private and on-prem deployments often serve these queries with fixed CPU, RAM, and SSD resources. If generation reserves "
+            },
+            {
+              "type": "equation_inline",
+              "content": "b _ { \\mathrm { L L M } }"
+            },
+            {
+              "type": "text",
+              "content": " of an application deadline T, retrieval has slack "
+            },
+            {
+              "type": "equation_inline",
+              "content": "T   -   b _ { \\mathrm { L L M } } ;"
+            },
+            {
+              "type": "text",
+              "content": " consuming that slack leaves less time for downstream generation. Retrieval-tail control therefore has a direct serving consequence, which we evaluate through retrieval-tail latency under fixed resource budgets."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.171,
+            0.817,
+            0.828,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Our measurements identify a recurring instability regime. Define selectivity as the fraction of vectors satisfying the predicate: a small passing fraction favors filtering first, while a large passing fraction often favors ANN first. Between these extremes, correlation, cache residency, and coldread amplification can reverse their ranking. Before controller design, we defined a failure band as the contiguous selectivity interval where the ratio of slowest to fastest recall-feasible fixed-plan P95 exceeds 3× at some observed correlation. Calibration identifies 4.6–15.3%; we freeze 5–15% for"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 8,
+          "bbox": [
+            0.172,
+            0.925,
+            0.581,
+            0.938
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "40th Conference on Neural Information Processing Systems (NeurIPS 2026)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.171,
+            0.092,
+            0.826,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "reporting and recover 5.1–15.8% on held-out queries. Figure 1 shows how this criterion transfers across workloads."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.201,
+            0.146,
+            0.813,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.201,
+                0.146,
+                0.813,
+                0.348
+              ],
+              "image_path": "images/page_1_chart_1.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 2,
+              "bbox": [
+                0.171,
+                0.381,
+                0.827,
+                0.425
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 1: Failure bands under the predeclared criterion: fixed recall-feasible P1–P4 P95 spread exceeds 3× at some correlation in [.08, .52]. Shading marks the frozen EntDoc reporting band, not a universal boundary."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.451,
+            0.828,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The key empirical finding concerns the cost of committing to a ranking. Among queries with the same 20–30% predicted margin, the provisional winner’s mean regret is 3.1ms when its latency interval has little overlap with the runner-up, but 19.7ms when overlap exceeds 0.15. A second population has separated candidates but broad conditional tails relative to their predicted P95. A winning margin summarizes relative predicted benefit; these interval features expose different routes to expensive mistakes. This distinction motivates PACER’s dual authorization gate: recall-adjust the fanout, filter infeasible candidates, propose the lowest predicted-P95 plan, then test interval containment and normalized tail width before execution. A veto selects a recent feasible plan for the same workload regime. The recall adjustment is integral: additional fanout changes both cold-read exposure and the latency intervals on which authorization operates."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.595,
+            0.827,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This control boundary complements the surrounding retrieval stack. Gan and Wang’s learned planning [3] supplies a candidate ranking; GateANN’s SSD traversal [9] reduces cold-tier work; and workload characterization [1] identifies selectivity/correlation effects. PACER connects workload instability to an evaluated dispatch intervention. Adding its gate to the GW* reimplementation with common recall tables reduces P95 from 48 to 39ms. Composing PACER with GateANN* on an I/Obound server reduces P95 from 74 to 53ms. The asterisks identify reimplementations throughout."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.685,
+            0.826,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The evaluation covers CPU-only single-server and small-cluster deployments with 64–192GB RAM and 1TB SSD budgets. Four execution families—filter-first, ANN-first, interleaved, and partitionaware—remain fixed throughout controller comparisons. The paper establishes three results:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.216,
+            0.743,
+            0.826,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• A predeclared fixed-plan-spread criterion identifies a recurring failure band on enterprise traces and on MoReVec, MS MARCO-v2, and 10M LAION, with workload-dependent boundaries and 3.6–5.1× public-data peak spread."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.216,
+            0.8,
+            0.827,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• The dispatch mechanism targets both ambiguous rankings and broad conditional tails after recall adjustment. Its two signals yield 44 and 45ms P95 separately and 37ms together. With identical actions and models, the combined gate beats calibrated confidence by 5ms and closes 75% of the winner-to-oracle gap."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.216,
+            0.87,
+            0.827,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• The gain persists across resource profiles and composes with learned planning and SSD traversal. Relative to Qdrant, failure-band P95/P99 fall by 46%/45%; across the whole enterprise request mixture, P95 falls from 46 to 34ms and P99 from 74 to 52ms."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.494,
+            0.937,
+            0.506,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.09,
+            0.455,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 Related work and positioning"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.123,
+            0.827,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Filtered search couples metadata selection with approximate-neighbor traversal. HNSW, product quantization, SPANN, and Filtered-DiskANN provide important graph, compression, and storage design points [15, 6, 2, 5]. ACORN extends HNSW with predicate-agnostic graph search [17]; SIEVE constructs a workload-aware collection of indexes for different predicate forms [11]. SeRF organizes graph segments for range predicates, while UNIFY combines range-filter search paths in a unified index [20, 12]. These mechanisms change the cost of feasible actions. The filtered-ANN survey by Lin et al. [13] places them within the vector–scalar search space."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.226,
+            0.827,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The closest planner comparison is Gan and Wang [3], whose dataset and predicate statistics guide execution-order selection across ANN backends. PACER evaluates a subsequent decision: whether to execute the proposed winner after recall-dependent fanout adjustment. In our matched-budget comparison, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf { \\bar { G W ^ { * } } }"
+            },
+            {
+              "type": "text",
+              "content": " with common recall tables reaches 48ms P95 and adding the authorization gate reaches 39ms (Table 3). GateANN [9] separates graph traversal from vector retrieval, routing through nonmatching nodes in memory to avoid their SSD reads. Its traversal changes the cost of an action; PACER’s gate selects which feasible action to execute. Their composition is particularly effective on I/O-bound Small+EntDoc. Table 8 separates reimplementation checks from these controlled comparisons."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.357,
+            0.826,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Amanbayev et al. [1] introduce MoReVec, characterize filtering strategies, and relate global and local selectivity to search performance. Our criterion measures the spread of recall-feasible fixedplan tails and fixes the evaluation band before controller testing. Applying it across three public workloads establishes where plan choice is consequential; the identical-action comparisons establish how authorization reduces that cost."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.433,
+            0.828,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Learned query optimization and cardinality estimation motivate model-guided decisions, calibrated uncertainty, and robustness to estimation errors [16, 18, 19, 14]. For filtered retrieval, recalldependent fanout and asymmetric cold-probe exposure make the magnitude of a dispatch error consequential. Probability of winning and point-margin size summarize different aspects of a decision from conditional tail shape. PACER uses containment and dispersion to select when to consult a regime-keyed feasible fallback. Table 2 holds the models, actions, and fallback ranking fixed; Figure 3 connects the advantage over margin and calibrated-confidence gates to complementary error populations."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.172,
+            0.565,
+            0.326,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 System design"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.597,
+            0.827,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PACER places a dispatch decision after recall-dependent plan construction. Fanout adjustment changes each plan’s predicted work, so authorization operates on the resulting feasible actions and their conditional latency intervals. Top-candidate interval containment tests whether the leading alternatives overlap; normalized tail width tests whether an admitted action has a broad conditional tail relative to its predicted P95 even when the leaders are separated. A regime-local fallback makes this distinction actionable: the controller can exchange a provisional winner for a recently reliable feasible plan. Figure 3 links each signal to its measured decision consequence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.172,
+            0.714,
+            0.425,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.1 Query model and architecture"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.74,
+            0.826,
+            0.797
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A request is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "Q   =   \\left( q , \\Pi , k , \\tau , m _ { \\mathrm { m a x } } \\right)"
+            },
+            {
+              "type": "text",
+              "content": " , with query embedding "
+            },
+            {
+              "type": "equation_inline",
+              "content": "q ,"
+            },
+            {
+              "type": "text",
+              "content": " predicate conjunction Π, requested result count "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k ,"
+            },
+            {
+              "type": "text",
+              "content": " latency target τ , and per-query memory cap "
+            },
+            {
+              "type": "equation_inline",
+              "content": "m _ { \\mathrm { m a x } }"
+            },
+            {
+              "type": "text",
+              "content": " . Deployment-level RAM, SSD capacity, and CPU allocations are fixed separately. For each plan "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p \\in \\{ \\mathrm { P } 1 , \\ldots , \\mathrm { P } 4 \\}"
+            },
+            {
+              "type": "text",
+              "content": " , a recall table selects the smallest calibrated fanout "
+            },
+            {
+              "type": "equation_inline",
+              "content": "k _ { p } ^ { \\prime }"
+            },
+            {
+              "type": "text",
+              "content": " meeting "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\rho ."
+            },
+            {
+              "type": "text",
+              "content": " With feature vector x, define"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.228,
+            0.808,
+            0.824,
+            0.856
+          ],
+          "image_path": "images/page_2_equation_9.jpg",
+          "content": "\\begin{aligned} { \\mathcal { F } ( Q ) } & { { } = \\{ ( p , k _ { p } ^ { \\prime } ) : \\widehat { R } ( p , k _ { p } ^ { \\prime } \\mid x ) \\geq \\rho , \\widehat { M } ( p , k _ { p } ^ { \\prime } \\mid x ) \\leq m _ { \\operatorname* { m a x } } \\} , } \\\\ { \\mathcal { A } ( Q ) } & { { } = \\{ c \\in \\mathcal { F } ( Q ) : \\widehat { L } _ { 9 5 } ( c \\mid x ) + \\widehat { W } ( c \\mid x ) \\leq \\tau \\} , \\quad a = \\operatorname { a r g } \\operatorname* { m i n } _ { c \\in \\mathcal { A } ( Q ) } \\widehat { L } _ { 9 5 } ( c \\mid x ) . } \\\\ \\end{aligned}\\tag{1}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.172,
+            0.869,
+            0.824,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Here "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\widehat { W }"
+            },
+            {
+              "type": "text",
+              "content": " is predicted admission waiting time. Recall and memory define feasible candidates; service P95 plus waiting defines the admitted set under the current load. Ranking and gating both use "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal { A } ( Q )"
+            },
+            {
+              "type": "text",
+              "content": " An empty admission set invokes feasible degraded service under the request policy or rejection. The"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.494,
+            0.937,
+            0.505,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.171,
+            0.092,
+            0.828,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "observed P95 SLO is evaluated across requests; admission is a forecast, not a deterministic perrequest deadline guarantee. Fanout is never reduced below its calibrated recall floor to make a latency forecast fit."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.185,
+            0.16,
+            0.811,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.185,
+                0.16,
+                0.811,
+                0.34
+              ],
+              "image_path": "images/page_3_image_1.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 2,
+              "bbox": [
+                0.171,
+                0.378,
+                0.826,
+                0.422
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 2: Closed-loop authorization. Recall-adjusted candidates pass resource admission, ranking, and the dual gate. A veto rechecks a regime-local fallback before dispatch. Quantile models belong to the planner."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.17,
+            0.435,
+            0.828,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The frontend normalizes the request, and the estimator produces selectivity and vector–metadata alignment features. The planner’s companion quantile models produce the latency intervals, rank candidates, and apply the gate. The execution engine implements the fixed actions over RAM and SSD and returns service telemetry (Table 5). Here, authorization concerns resource dispatch and retrieval reliability; metadata predicate evaluation remains a trusted component."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.521,
+            0.418,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.2 Plan space and authorization"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.547,
+            0.826,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 1 summarizes the four actions. P4 exploits hierarchical predicates aligned with index partitions, such as region/department/team; P3 streams predicate checks through a bounded traversal frontier. The gate changes the dispatch decision while these execution kernels stay fixed."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.176,
+            0.622,
+            0.82,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.301,
+                0.601,
+                0.696,
+                0.616
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 1: Execution plans and their resource/recall tradeoffs."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.176,
+                0.622,
+                0.82,
+                0.805
+              ],
+              "image_path": "images/page_3_table_7.jpg",
+              "content": "<table><tr><td>Plan</td><td>Dominant work / cold expo- sure</td><td>State and recall response</td><td>Favorable regime</td></tr><tr><td>P1</td><td>Predicate scan and candidate set; cold reads on spill</td><td>Candidate-set memory; scan eligible vectors</td><td>Small passing fraction</td></tr><tr><td>P2</td><td>ANN expansion and post- filter; cold reads grow with rejected candidates</td><td>Frontier and fanout expand to meet recall</td><td>Large passing fraction, aligned or hot neighbor- hoods</td></tr><tr><td>P3</td><td>Interleaved traversal and checks; bounded cold prob- ing</td><td>Frontier/visited caps; cali- brated expansion budget</td><td>Failure band and conserva- tive fallback</td></tr><tr><td>P4</td><td>Partition-local ANN; avoids irrelevant cold partitions</td><td>Partition buffers; fanout across eligible partitions</td><td>Hierarchy aligned with parti- tions</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.826,
+            0.827,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For Π "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\textstyle = \\bigwedge _ { j } P _ { j }"
+            },
+            {
+              "type": "text",
+              "content": " , selectivity is estimated as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\textstyle \\hat { s } _ { \\Pi }   =   \\prod _ { j } \\hat { s } _ { P _ { j } } \\prod _ { ( i , j ) \\in \\mathcal { E } } \\hat { \\omega } _ { P _ { i } , P _ { j } }"
+            },
+            {
+              "type": "text",
+              "content": " , where sketches supply marginal rates and sampled pairs supply correlation corrections. Vector–metadata alignment uses the first 500 ANN candidates: "
+            },
+            {
+              "type": "equation_inline",
+              "content": "y _ { i }   =   \\mathbf { 1 } [ \\Pi ( c _ { i } ) ] ,   u _ { i }   =   - i ,"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat { r }   =   \\mathrm { S p e a r m a n } ( y , u )"
+            },
+            {
+              "type": "text",
+              "content": " Positive rˆ indicates that predicate matches concentrate near the query. This candidate probe is retrieval work, distinct from evaluating the controller on its resulting features; it must be included in request-level latency even when candidates are reused by the selected action."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.494,
+            0.937,
+            0.506,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.171,
+            0.09,
+            0.827,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Companion LightGBM quantile regressors predict conditional service-latency quantiles "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\widehat { L } _ { 5 0 }"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\widehat { L } _ { 9 5 }"
+            },
+            {
+              "type": "text",
+              "content": " from selectivity, correlation, fanout, requested k, plan identity, cache-miss probability, SSD queue depth, and recent fallback activity. Their interval "
+            },
+            {
+              "type": "equation_inline",
+              "content": "I _ { c } = [ \\ell _ { c } , h _ { c } ] = [ \\widehat { L } _ { 5 0 } ( c \\mid x ) , \\widehat { L } _ { 9 5 } ( c \\mid x ) ]"
+            },
+            {
+              "type": "text",
+              "content": " describes conditional tail dispersion. It is not a confidence interval for an estimated P95. Calibration uses heldout query outcomes to align latency predictions and recall-floor lookup with the workload/hardware regime; uncertainty in reported experimental quantiles is assessed separately across runs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.172,
+            0.184,
+            0.461,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For the admitted candidates "
+            },
+            {
+              "type": "equation_inline",
+              "content": "{ \\mathcal { A } } \\subseteq { \\mathcal { F } } ,"
+            },
+            {
+              "type": "text",
+              "content": " define"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.199,
+            0.824,
+            0.244
+          ],
+          "image_path": "images/page_4_equation_2.jpg",
+          "content": "u _ { c } = \\frac { h _ { c } - \\ell _ { c } } { \\operatorname* { m a x } ( h _ { c } , 1 \\operatorname { m s } ) } , \\qquad \\hat { u } = \\operatorname* { m a x } _ { c \\in \\mathcal { A } } u _ { c } , \\qquad \\operatorname { o v } ( a , b ) = \\frac { \\operatorname* { m a x } \\{ 0 , \\operatorname* { m i n } ( h _ { a } , h _ { b } ) - \\operatorname* { m a x } ( \\ell _ { a } , \\ell _ { b } ) \\} } { \\operatorname* { m i n } \\{ h _ { a } - \\ell _ { a } , h _ { b } - \\ell _ { b } \\} } ,\\tag{2}"
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.244,
+            0.827,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "a ,"
+            },
+            {
+              "type": "text",
+              "content": " b are the two lowest predicted-P95 admitted candidates. For a zero-width interval, overlap is defined as zero; crossed or nonfinite quantiles invalidate a candidate. This explicit branch avoids a numerical epsilon in the denominator. With one candidate, only its dispersion is tested. Normalization by the narrower interval makes complete containment score one even when the other interval is much wider. Overlap is a decision feature, not a test of equal mean latency; maximizing dispersion over admitted actions supplies a conservative regime-level signal. With overlap threshold "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\bar { \\theta = 0 . 1 5 }"
+            },
+            {
+              "type": "text",
+              "content": " and dispersion cap "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sigma _ { \\mathrm { m a x } }   =   0 . 3 0"
+            },
+            {
+              "type": "text",
+              "content": " , the gate vetoes if "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm { o v } ( a , b ) \\bar { \\mathrm { ~ } } > \\theta"
+            },
+            {
+              "type": "text",
+              "content": " or "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat { u }   >   \\sigma _ { \\mathrm { m a x } }"
+            },
+            {
+              "type": "text",
+              "content": " These thresholds were selected on a predicate-template-disjoint held-out window and fixed before test evaluation; Section 4.4 quantifies their sensitivity."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.17,
+            0.375,
+            0.828,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Recall cells are keyed by dataset, hardware, workload family, requested k, and selectivity/correlation bin. Sparse cells back off to a coarser key; a candidate without a calibrated floor is unavailable. The floor constrains calibration-cell mean recall, and reported test recall averages per-query recall; neither is an individual-query recall certificate. Fallbacks are ranked within the current regime by zero recent audited recall-floor misses, then lower realized P95, then fewer SSD probes, with ties toward P3. A cache hit is rechecked against the current predicate regime, requested k, recall-adjusted fanout, and admission constraints. An empty or stale cache uses P3 only if its recall-adjusted candidate belongs to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal { A } ( Q ) ;"
+            },
+            {
+              "type": "text",
+              "content": " otherwise the admission failure path applies. Appendix Table 6 collects the boundary cases."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.172,
+            0.515,
+            0.49,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.3 Tiered storage and resource accounting"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.17,
+            0.539,
+            0.827,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The hot tier uses HNSW [15]; the cold tier uses compressed SSD-backed ANN with PQ-style compression or SPANN-like partitioning [6, 2]. The default Medium configuration keeps 35% of vectors in the hot tier. The 10–70% sensitivity sweep changes this residency fraction under the same 128GB RAM and 1TB SSD caps; vectors, graph state, metadata, and buffers all consume the deployment budget. For an 85M-vector deployment, the two-tier index occupies 94GB RAM and 420GB SSD, versus 153GB RAM for an all-HNSW configuration at comparable recall."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.171,
+            0.629,
+            0.827,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hot-hit probability and predicted cold probes affect both ranking and authorization. As hot-hit probability rises from 0.4 to 0.9, the observed P2-to-P3 boundary moves about four selectivity percentage points; PACER moves away from P2 beyond roughly 35 predicted cold probes per query. Tier migration uses telemetry, rate limits, and increased hotness for frequently revisited P3 frontiers. Recalibrating the latency models and recall cells after a residency change preserves the gate’s meaning (Table 18)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.718,
+            0.828,
+            0.804
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "P3 maintains separate routing and result eligibility: a nonmatching node can still connect the traversal to matching neighbors. Predicate failure excludes a node from results, not from routing. Frontier and visited state count toward the memory cap, and duplicate nodes are suppressed. Calibrated fanout and frontier limits determine the search effort; resource exhaustion is recorded as incomplete service, not as successful satisfaction of the recall target. Algorithm 1 gives this traversal invariant. Recall is measured against exact filtered search, as defined in Section 4.5."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.172,
+            0.817,
+            0.396,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.4 Telemetry and calibration"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.171,
+            0.843,
+            0.828,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Normal telemetry records the chosen plan, (ŝ, r, ˆ û), latency, cache events, frontier size, and veto decisions. Records are aggregated in 5-second windows. A predicted/observed P95 divergence above 15% over the latest 10K queries triggers asynchronous retraining on the latest 50K records, retaining the previous checkpoint for rollback. Headline comparisons freeze the checkpoint within each run; the drift experiment enables adaptation."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.494,
+            0.937,
+            0.506,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.17,
+            0.092,
+            0.828,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mis-picks require counterfactual plan outcomes, and exact recall requires an oracle. We therefore distinguish the replay audit from ordinary service telemetry: the audit executes recall-feasible alternatives under reconstructed cache state and supplies the mis-pick and recall-miss labels. The one-minute safe-mode statistic is defined over such labeled decisions, not inferred from the latency of the chosen plan alone. Safe mode routes failure-band queries to feasible P3 above 15% mis-picks and exits below 5%; other regimes use threshold heuristics. Audit execution is accounted separately from the 0.18ms feature-to-dispatch controller cost. The main serving comparison includes the selected retrieval path, while the audit supports diagnosis and the controlled drift evaluation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.172,
+            0.223,
+            0.3,
+            0.24
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4 Evaluation"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.254,
+            0.827,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The central test changes the dispatch rule while keeping the predictor, recall adjustment, execution actions, and fallback ranking fixed. We then explain the gain through margin-conditioned regret and separate gate signals, test transfer to the closest planner and backend, and measure impact across workloads and resource profiles."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.172,
+            0.326,
+            0.355,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.1 Setup and inference"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.352,
+            0.827,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Small uses 2×Intel Xeon Gold 6248R and 64GB RAM; Medium uses 2×AMD EPYC 7543 and 128GB; Cluster uses four 24-core nodes with 48GB each and 25GbE. All use Samsung PM9A3 NVMe SSDs, Ubuntu 22.04, pinned threads, NUMA-aware allocation, and predicate JIT, with GPUs disabled. EntDoc has 50M 768-dimensional vectors, EcomProd 100M 512-dimensional vectors, LegalDoc 20M 1024-dimensional vectors, and SciPaper 30M 768-dimensional vectors. Each has 4–8 metadata attributes; predicates cover temporal, categorical, hierarchical, and multi-constraint forms, 0.1–30% passing fractions, and correlation "
+            },
+            {
+              "type": "equation_inline",
+              "content": "r \\in [ . 0 8 , . 5 2 ]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.455,
+            0.828,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The enterprise mixture contains 15,000 de-identified queries collected over seven days from three RAG deployments. Normalized predicate templates are grouped before splitting into model-fitting, calibration/threshold-selection, and test windows, and before per-plan expansion. Thus all plan outcomes for a template remain in the same partition. SciPaper is evaluated separately. Default results use Medium+EntDoc, the frozen 5–15% band, and Recall@20 floor "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\rho = . 9 4"
+            },
+            {
+              "type": "text",
+              "content": " . Each arm uses five runs of 1,000 queries, a 30-second warm-up after page-cache reset, the same query cohort and cache controls, and a frozen planner checkpoint per run. Latencies describe retrieval service through result construction, including planning, predicate checks, ANN work, and SSD access; application generation is outside this boundary. Queue state is a model feature, while admission waiting and service latency are distinct quantities in Section 3.1."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.6,
+            0.827,
+            0.644
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We report the median of run-level P95/P99 estimates and 95% bootstrap intervals from 1,000 resamples of runs. The expanded 25-seed comparison pairs methods within each run; paired intervals resample run-level differences rather than treating pooled requests as independent runs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.172,
+            0.659,
+            0.548,
+            0.674
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.2 Authorization with identical models and actions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.195,
+            0.738,
+            0.803,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 8,
+              "bbox": [
+                0.172,
+                0.687,
+                0.826,
+                0.73
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 2: Authorization under identical models and P1–P4 actions on Medium+EntDoc. Online arms share recall tables, admission rules, query cohort, and fallback ranking. Brackets are run-level 95% intervals; OH is feature-to-dispatch overhead. Oracle is retrospective."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.195,
+                0.738,
+                0.803,
+                0.848
+              ],
+              "image_path": "images/page_5_table_9.jpg",
+              "content": "<table><tbody><tr><td>Controller</td><td>P95, ms</td><td>P99, ms</td><td>Recall</td><td>Mis-pick</td><td>SSD/q</td><td>Veto</td><td>OH, ms</td></tr><tr><td>Winner-only</td><td>49 [47,52]</td><td>78 [74,83]</td><td>.947</td><td>12.4%</td><td>41</td><td>0%</td><td>.12</td></tr><tr><td>Margin 10%</td><td>45 [43,48]</td><td>70 [66,74]</td><td>.948</td><td>10.1%</td><td>36</td><td>18.6%</td><td>.13</td></tr><tr><td>Margin 25%</td><td>43 [41,45]</td><td>66 [63,70]</td><td>.948</td><td>9.2%</td><td>33</td><td>31.2%</td><td>.13</td></tr><tr><td>Calibrated .70</td><td>42 [40,44]</td><td>64 [61,68]</td><td>.949</td><td>8.6%</td><td>31</td><td>24.8%</td><td>.15</td></tr><tr><td>PACER</td><td>37 [35,39]</td><td>56 [53,59]</td><td>.951</td><td>4.6%</td><td>26</td><td>21.7%</td><td>.18</td></tr><tr><td>Oracle</td><td>33 [31,35]</td><td>50 [47,53]</td><td>.956</td><td>0%</td><td>21</td><td>-</td><td>-</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 10,
+              "bbox": [
+                0.171,
+                0.867,
+                0.826,
+                0.915
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 2 changes only the ranking-to-execution rule. Winner-only dispatches the minimum predicted-P95 admitted action in A(Q), using the same recall, memory, and latency admission rules as the gated arms. The margin gate vetoes when "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "( \\widehat { L } _ { 9 5 , b } - \\widehat { L } _ { 9 5 , a } ) / \\widehat { L } _ { 9 5 , a } { < } m"
+                },
+                {
+                  "type": "text",
+                  "content": " , selecting "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "m = 2 5 \\%"
+                },
+                {
+                  "type": "text",
+                  "content": " from"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.494,
+            0.937,
+            0.506,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.827,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "{5, 10, 15, 20, 25, 30, 40}%. The confidence gate vetoes when isotonic-calibrated "
+            },
+            {
+              "type": "equation_inline",
+              "content": "P ( L _ { a } \\leq L _ { b } ) <"
+            },
+            {
+              "type": "text",
+              "content": " c, selecting "
+            },
+            {
+              "type": "equation_inline",
+              "content": "c   =   . 7 0"
+            },
+            {
+              "type": "text",
+              "content": " from "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{ . 5 5 , . 6 0 , . 7 0 , . 8 0 , . 9 0 \\}"
+            },
+            {
+              "type": "text",
+              "content": " , with held-out expected calibration error .021. Selection precedes testing on template-disjoint windows. A mis-pick selects an action other than a measured fastest recall-feasible action for that query; equal-latency best actions count as ties. The retrospective oracle uses these measured outcomes to bound the value of dispatch, while the online arms use predicted admission costs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.182,
+            0.827,
+            0.267
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Both standard gates improve winner-only. PACER reduces P95 a further 5–6ms with a 21.7% veto rate, compared with 31.2% for the best margin gate and 24.8% for calibrated confidence. Its 12ms gain over winner-only closes "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(49 - 37) / \\widetilde{(49 - 33)} = 75\\%"
+            },
+            {
+              "type": "text",
+              "content": " of the oracle gap, and its 26 SSD reads/- query compare with winner-only’s 41. The joint gate achieves lower tail latency with fewer vetoes, identifying the choice of rejected proposals as the useful intervention. Its feature-to-dispatch cost is.18ms, compared with .12–.15ms for the controls; these costs are included in the retrieval timer."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.27,
+            0.827,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PACER’s five-run P95/P99 are 37 [35,39]/56 [53,59]ms, versus 37 [36,38]/57 [55,58]ms over 25 seeds. The latter cohort gives paired P95 differences of −12 [−14,−10]ms against winner-only, −6 [−8,−4] against margin, −5 [−7,−4] against calibrated confidence, and −31 [−34,−28] against Qdrant. These effect intervals provide the primary tail-inference evidence; the distinct P99 estimates retain their respective cohort labels."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.347,
+            0.828,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The mechanism is visible at comparable predicted margins. Among 1,142 of 5,000 queries with margins of 20–30%, 604 have overlap at most .15 and mean provisional-winner regret 3.1ms; the remaining 538 have higher overlap and mean regret 19.7ms. Regret is realized latency minus that of the fastest recall-feasible action under the same replay conditions. Figure 3 connects this separation at comparable margins to the joint value of the two signals."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.456,
+            0.474,
+            0.65
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.287,
+                0.443,
+                0.437,
+                0.472
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(a) Same 20–30% predicted margin"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 5,
+              "bbox": [
+                0.195,
+                0.456,
+                0.474,
+                0.65
+              ],
+              "image_path": "images/page_6_chart_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.268,
+                0.65,
+                0.455,
+                0.667
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Top-candidate overlap"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 8,
+          "bbox": [
+            0.535,
+            0.477,
+            0.814,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 6,
+              "bbox": [
+                0.621,
+                0.443,
+                0.785,
+                0.474
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(b) Complementary veto signals"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 8,
+              "bbox": [
+                0.535,
+                0.477,
+                0.814,
+                0.651
+              ],
+              "image_path": "images/page_6_chart_8.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 9,
+              "bbox": [
+                0.171,
+                0.7,
+                0.826,
+                0.772
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 3: Why the dispatch rule matters on Medium+EntDoc. Left: queries in the same 20–30% predicted-margin range separate by top-candidate overlap into groups with different mean provisional-winner regret. Right: disabling either veto signal increases P95 with the same recall adjustment, action menu, and fallback. Bars show the reported group means (left) and median runlevel P95 (right); they are distinct statistics."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.172,
+            0.802,
+            0.511,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.3 Closest planners and backend composition"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.17,
+            0.828,
+            0.828,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the public-configuration checks, our GW* reimplementation reaches 89.5% plan-selection accuracy and our GateANN* reimplementation reduces SSD reads by 3.1× relative to Filtered-DiskANN. These checks characterize the reimplementations used here; the controlled comparisons below use the common resource budget. Under common recall tables, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf { G W ^ { * } } \\mathrm { s }"
+            },
+            {
+              "type": "text",
+              "content": " 48ms is close to winner-only’s 49ms; adding the gate yields 39ms (Table 3). The improvement transfers to a different learned planner."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.494,
+            0.936,
+            0.505,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.219,
+            0.14,
+            0.78,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.171,
+                0.088,
+                0.826,
+                0.132
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 3: Planner transfer and backend composition on the same Medium+EntDoc cohort. * denotes a reimplementation; Table 8 separates public-configuration checks from this matched-budget comparison."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.219,
+                0.14,
+                0.78,
+                0.249
+              ],
+              "image_path": "images/page_7_table_1.jpg",
+              "content": "<table><tbody><tr><td>Arm</td><td>P95, ms</td><td>P99, ms</td><td>Recall</td><td>Mis-pick</td><td>SSD/q</td></tr><tr><td>GW*</td><td>54 [51,57]</td><td>84 [80,89]</td><td>.944</td><td>15.7%</td><td>47</td></tr><tr><td>GW* + recall tables</td><td>48 [46,51]</td><td>75 [71,79]</td><td>.949</td><td>13.1%</td><td>40</td></tr><tr><td>GW* + tables + gate</td><td>39 [37,42]</td><td>59 [56,63]</td><td>.950</td><td>5.9%</td><td>28</td></tr><tr><td>GateANN*</td><td>71 [67,76]</td><td>104 [98,111]</td><td>.943</td><td>-</td><td>19</td></tr><tr><td>PACER over GateANN*</td><td>36 [34,38]</td><td>55 [52,58]</td><td>.952</td><td>4.5%</td><td>20</td></tr><tr><td>PACER</td><td>37 [35,39]</td><td>56 [53,59]</td><td>.951</td><td>4.6%</td><td>26</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.17,
+            0.277,
+            0.828,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GateANN* uses fewer SSD reads than PACER on Medium, but CPU predicate work leaves its total P95 higher. The composition’s 36ms and PACER’s 37ms have overlapping intervals. On I/O-bound Small+EntDoc, with 22% hot residency, GateANN* reaches 74 [70,79]ms, PACER 58 [55,62]ms, and their composition 53 [50,56]ms. Backend specialization and dispatch control are most complementary when cold I/O is the bottleneck. The original Medium backend reference is Qdrant at 68 [64,72]/101 [96,107]ms P95/P99 and .942 recall, yielding the 46%/45% headline reduction (Figure 5)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.172,
+            0.391,
+            0.474,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.4 Band replication and gate robustness"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.416,
+            0.828,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For each selectivity/correlation cell, fixed-plan spread is the largest divided by the smallest runsummary P95 among recall-feasible P1–P4 actions. Applying the pre-controller > 3× criterion over "
+            },
+            {
+              "type": "equation_inline",
+              "content": "r   \\in   [ . 0 8 , . 5 2 ]"
+            },
+            {
+              "type": "text",
+              "content": " gives 4.6–15.3% on calibration and 5.1–15.8% on held-out EntDoc. Table 4 applies the same criterion to MoReVec [1], MS MARCO-v2 (12M vectors, 768 dimensions), and 10M LAION. Both the instability and the gain over winner-only recur; band edges vary with the workload."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.228,
+            0.546,
+            0.771,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.171,
+                0.51,
+                0.826,
+                0.539
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 4: Criterion-defined public failure bands. Spread is a ratio with a run-level 95% interval; controller columns are P95 in ms, and recall is PACER Recall@20. All use the five-run protocol."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.228,
+                0.546,
+                0.771,
+                0.615
+              ],
+              "image_path": "images/page_7_table_6.jpg",
+              "content": "<table><tbody><tr><td>Workload</td><td>Band</td><td>Peak spread</td><td>Qdrant</td><td>Winner</td><td>PACER</td><td>Recall</td></tr><tr><td>MoReVec</td><td>6-13%</td><td>4.3 [3.7,5.0]</td><td>71</td><td>57</td><td>44</td><td>.949</td></tr><tr><td>MS MARCO-v2</td><td>5-14%</td><td>3.6 [3.1,4.2]</td><td>48</td><td>39</td><td>31</td><td>.957</td></tr><tr><td>10M LAION</td><td>5-16%</td><td>5.1 [4.4,5.9]</td><td>66</td><td>51</td><td>39</td><td>.946</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.17,
+            0.641,
+            0.828,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Across the 6 × 5 threshold grid, P95 ranges from 37 to 47ms, recall from .947 to .954, and 22 of 30 settings achieve P95 at most 40ms. The worst setting still improves on Qdrant’s 68ms by approximately 31%. Table 10 reports the two intersecting sensitivity slices. Fixed defaults cost at most 1.4ms (3.3%) against per-cell tuning on Small+EntDoc, Cluster+EcomProd, and Medium+LegalDoc. To isolate the two gate signals, overlap-only disables the dispersion veto and dispersion-only disables the overlap veto, preserving recall adjustment and fallback. Their P95 values are 44 and 45ms, compared with 37ms for both (Figure 3). Of 1,085 vetoes, 63.7% trigger overlap alone, 18.1% dispersion alone, and 18.2% both; dispersion-only cases have mean overlap.06 and mean û = .41. Thus the joint gate handles both overlapping alternatives and separated candidates in a broad-tail regime."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.786,
+            0.828,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The counterfactual audit covers 5,000 decisions and 1,085 vetoes, rerunning each provisional winner with the same reconstructed cache state. P3 receives 68.2% of fallbacks (Table 12). The original component-removal cohort retains its 50ms minus-fallback result, distinct from the 49ms winneronly cohort; removing P3 or restricting the menu to P1+P2 changes action availability (Table 11)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.172,
+            0.858,
+            0.608,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.5 Quality, deployment breadth, and whole-mixture impact"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.171,
+            0.884,
+            0.827,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The exact filtered oracle ranks all predicate-eligible vectors by exact distance. Per-query recall divides the number of retrieved oracle neighbors by min "
+            },
+            {
+              "type": "equation_inline",
+              "content": "( k , \\vec { N _ { \\Pi } } )"
+            },
+            {
+              "type": "text",
+              "content": " ; an empty eligible set is evaluated"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.494,
+            0.936,
+            0.506,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.171,
+            0.093,
+            0.827,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "by correct empty return and excluded from the mean neighbor-recall denominator. Aggregate Recall@20 is .951 in the headline cell. Across the separate predicate-pattern experiment, it spans.943–.978 (rounded .94–.98). Table 14 holds the latency budget fixed and exposes quality degradation; it is distinct from the common-recall-floor latency experiments. Both experiments use the exact filtered oracle as their recall reference."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.168,
+            0.827,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PACER improves P95 by 22% on Small+EntDoc, 35% on Cluster+EcomProd, 31% on Medium+SciPaper, and 32% on Medium+LegalDoc against each cell’s named backend reference (Table 17). On LegalDoc, zero-shot P95 is 66ms versus 51ms in-domain; 5K calibration queries reduce it to 53ms, recovering 22 of the 24ms in-domain advantage over Qdrant. On the hierarchyaligned slice, P4 reaches 51ms versus P3’s 59ms, while the controller reaches 49ms and selects P4 on 73.6% of queries (Tables 15–16)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.257,
+            0.827,
+            0.384
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A deployment cell is feasible when the median of its run-level P95 values is at most 80ms within the 1TB SSD cap. The 85M-vector configuration in Section 3.3 illustrates the resource tradeoff: the two-tier index uses 94GB RAM and 420GB SSD, compared with 153GB RAM for all-HNSW at comparable recall. In the hot-tier sweep, calibrated PACER retains a 44–46% P95 advantage over Qdrant as the band shifts from 4–13% to 7–19%. Reusing the 35% model at 10% residency raises P95 from 49 to 56ms and mis-picks from 6.9% to 12.9%; resource-profile calibration matters more than modest threshold adjustment. Under four-phase drift, recalibration plus fallback caps the hardest transition at 52ms versus 71ms frozen and 58ms with recalibration alone, recovering within 6–8% of steady-state P95 in 22/41/29 seconds after the three transitions (Figure 4)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.389,
+            0.827,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The unweighted enterprise mixture has 4,338 in-band queries out of 15,000 (28.92%); deployment shares are 24.1/29.6/33.2%, and weighting by request volume gives 31.4%. The corresponding request-weighted veto rate is 8.9%, combining 21.7% in-band and 3.1% out-of-band. Across the whole request mixture, Qdrant-to-PACER P95 falls from 46 [44,49] to 34 [32,36]ms and P99 from 74 [70,79] to 52 [49,55]ms. The whole-mixture P95 improvement is 26%, compared with 46% in the failure band; including out-of-band requests preserves a substantial serving gain while distinguishing population impact from the stress-slice effect."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.492,
+            0.827,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "These experiments distinguish three operating decisions. A hardware or residency change calls for recalibrating the candidate costs and recall cells; a transient ambiguous ranking calls for a feasible fallback; persistent cold-I/O pressure favors composing the controller with a specialized backend. The distinction follows from the stale-profile penalty, joint-gate ablation, and Small+EntDoc composition, respectively. Table 13 maps these decisions to their resource boundaries and measured costs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.581,
+            0.827,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The deployment assumption is a recurring CPU workload with enough calibration coverage to select recall-feasible fanouts. Predicate evaluation and resource accounting are trusted, and authorization is evaluated as empirical retrieval reliability. Authorization combines model-based admission with a recent feasible fallback; the measured tail improvements apply to the evaluated resource profiles. Lower retrieval tails preserve downstream serving slack within these operating conditions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.172,
+            0.681,
+            0.302,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5 Conclusion"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.171,
+            0.719,
+            0.828,
+            0.833
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The failure band exposes a consequential gap between a predicted winning margin and the realized cost of dispatch. PACER closes much of that gap by evaluating interval containment and normalized tail width after recall adjustment, then using a regime-local feasible fallback. The signals yield 44 and 45ms P95 separately and 37ms together; identical-model winner-only and calibrated-confidence controls reach 49 and 42ms. The gate improves a second learned planner and composes with SSD traversal, while whole-mixture P95 falls from 46 to 34ms against Qdrant. The resulting design principle is to make recall-feasible actions comparable, authorize their execution using both relative separation and tail dispersion, and recalibrate those decisions when the resource profile changes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.172,
+            0.86,
+            0.556,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Acknowledgments and Disclosure of Funding"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.172,
+            0.898,
+            0.727,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "This work received no external funding. The authors declare no competing interests."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.494,
+            0.936,
+            0.505,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.09,
+            0.271,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.182,
+            0.115,
+            0.826,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[1] Abylay Amanbayev, Brian Tsan, Tri Dang, and Florin Rusu. Filtered Approximate Nearest Neighbor Search in Vector Databases: System Design and Performance Analysis. arXiv preprint arXiv:2602.11443, 2026. doi: 10.48550/arXiv.2602.11443. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://arxiv.org/abs/2602.11443",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://arxiv.org/abs/2602.11443"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.182,
+            0.182,
+            0.826,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[2] Qi Chen, Bing Zhao, Haidong Wang, Mingqin Li, Chuanjie Liu, Zengzhong Li, Mao Yang, and Jingdong Wang. SPANN: Highly-efficient Billion-scale Approximate Nearest Neighborhood Search. In Advances in Neural Information Processing Systems, volume 34, pages 5199–5212. Curran Associates, Inc., 2021. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/299dc35e747eb77177d9cea10a802da2-Paper.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://proceedings.neurips.cc/paper_files/paper/2021/file/299dc35e747eb77177d9cea10a802da2-Paper.pdf."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.182,
+            0.263,
+            0.826,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[3] Zhuocheng Gan and Yifan Wang. Efficient Filtered-ANN via Learning-based Query Planning. arXiv preprint arXiv:2602.17914, 2026. doi: 10.48550/arXiv.2602.17914. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://arxiv.org/abs/2602.17914",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://arxiv.org/abs/2602.17914"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.182,
+            0.317,
+            0.826,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[4] Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, Meng Wang, and Haofen Wang. Retrieval-Augmented Generation for Large Language Models: A Survey. arXiv preprint arXiv:2312.10997, 2023. doi: 10.48550/arXiv.2312.10997. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://arxiv.org/abs/2312.10997",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://arxiv.org/abs/2312.10997."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.182,
+            0.384,
+            0.826,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[5] Siddharth Gollapudi, Neel Karia, Varun Sivashankar, Ravishankar Krishnaswamy, Nikit Begwani, Swapnil Raz, Yiyong Lin, Yin Zhang, Neelam Mahapatro, Premkumar Srinivasan, Amit Singh, and Harsha Vardhan Simhadri. Filtered-DiskANN: Graph Algorithms for Approximate Nearest Neighbor Search with Filters. In Proceedings of the ACM Web Conference 2023, pages 3406–3416. ACM, 2023. doi: 10.1145/3543507.3583552. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1145/3543507.3583552",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1145/3543507.3583552."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.182,
+            0.478,
+            0.825,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[6] Hervé Jégou, Matthijs Douze, and Cordelia Schmid. Product Quantization for Nearest Neighbor Search. IEEE Transactions on Pattern Analysis and Machine Intelligence, 33(1):117–128, 2011. doi: 10.1109/tpami.2010.57. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1109/tpami.2010.57",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1109/tpami.2010.57."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.182,
+            0.532,
+            0.826,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[7] Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, and Wen tau Yih. Dense Passage Retrieval for Open-Domain Question Answering. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 6769–6781. Association for Computational Linguistics, 2020. doi: 10.18653/v1/2020.emnlp-main.550. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://aclanthology.org/2020.emnlp-main.550/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://aclanthology.org/2020.emnlp-main.550/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.182,
+            0.627,
+            0.826,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[8] Omar Khattab and Matei Zaharia. ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT. In Proceedings of the 43rd International ACM SI-GIR Conference on Research and Development in Information Retrieval, pages 39–48. Association for Computing Machinery, 2020. doi: 10.1145/3397271.3401075. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1145/3397271.3401075",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1145/3397271.3401075."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.182,
+            0.708,
+            0.826,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[9] Nakyung Lee, Soobin Cho, Jiwoong Park, and Gyuyeong Kim. GateANN: I/O-Efficient Filtered Vector Search on SSDs. arXiv preprint arXiv:2603.21466, 2026. doi: 10.48550/arXiv. 2603.21466. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://arxiv.org/abs/2603.21466",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://arxiv.org/abs/2603.21466."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.762,
+            0.826,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[10] Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, Sebastian Riedel, and Douwe Kiela. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. In Advances in Neural Information Processing Systems, volume 33, pages 9459–9474, 2020. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.174,
+            0.855,
+            0.825,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[11] Zhaoheng Li, Silu Huang, Wei Ding, Yongjoo Park, and Jianjun Chen. SIEVE: Effective Filtered Vector Search with Collection of Indexes. Proceedings of the VLDB Endowment, 18(11):4723–4736, 2025. doi: 10.14778/3749646.3749725. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.14778/3749646.3749725",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.14778/3749646.3749725"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 12,
+          "bbox": [
+            0.491,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "ref_text",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.092,
+            0.826,
+            0.149
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[12] Anqi Liang, Pengcheng Zhang, Bin Yao, Zhongpu Chen, Yitong Song, and Guangxu Cheng. UNIFY: Unified Index for Range Filtered Approximate Nearest Neighbors Search. Proceedings of the VLDB Endowment, 18(4):1118–1130, 2024. doi: 10.14778/3717755.3717770. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.14778/3717755.3717770",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.14778/3717755.3717770."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.157,
+            0.827,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[13] Yanjun Lin, Kai Zhang, Zhenying He, Yinan Jing, and X. Sean Wang. Survey of Filtered Approximate Nearest Neighbor Search over the Vector-Scalar Hybrid Data. arXiv preprint arXiv:2505.06501, 2025. doi: 10.48550/arXiv.2505.06501. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://arxiv.org/abs/2505.06501",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://arxiv.org/abs/2505.06501"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.222,
+            0.825,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[14] Hanwen Liu, Shashank Giridhara, and Ibrahim Sabek. Conformal Prediction for Verifiable Learned Query Optimization. Proceedings of the VLDB Endowment, 18(8):2653–2666, 2025. doi: 10.14778/3742728.3742755. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.14778/3742728.3742755",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.14778/3742728.3742755."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.174,
+            0.273,
+            0.826,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[15] Yu A. Malkov and D. A. Yashunin. Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs. IEEE Transactions on Pattern Analysis and Machine Intelligence, 42(4):824–836, 2020. doi: 10.1109/tpami.2018.2889473. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1109/tpami.2018.2889473",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1109/tpami.2018.2889473."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.339,
+            0.826,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[16] Ryan Marcus, Parimarjan Negi, Hongzi Mao, Nesime Tatbul, Mohammad Alizadeh, and Tim Kraska. Bao: Making Learned Query Optimization Practical. In Proceedings of the 2021 International Conference on Management of Data, pages 1275–1288. ACM, 2021. doi: 10. 1145/3448016.3452838. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1145/3448016.3452838",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1145/3448016.3452838."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.404,
+            0.827,
+            0.461
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[17] Liana Patel, Peter Kraft, Carlos Guestrin, and Matei Zaharia. ACORN: Performant and Predicate-Agnostic Search Over Vector Embeddings and Structured Data. Proceedings of the ACM on Management of Data, 2(3):1–27, 2024. doi: 10.1145/3654923. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1145/3654923",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1145/3654923"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.174,
+            0.469,
+            0.826,
+            0.539
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[18] Saravanan Thirumuruganathan, Suraj Shetiya, Nick Koudas, and Gautam Das. Prediction Intervals for Learned Cardinality Estimation: An Experimental Evaluation. In 2022 IEEE 38th International Conference on Data Engineering (ICDE), pages 3051–3064. IEEE, 2022. doi: 10.1109/icde53745.2022.00274. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1109/icde53745.2022.00274",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1109/icde53745.2022.00274"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.174,
+            0.548,
+            0.826,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[19] Jintao Zhang, Chao Zhang, Guoliang Li, and Chengliang Chai. PACE: Poisoning Attacks on Learned Cardinality Estimation. Proceedings of the ACM on Management of Data, 2(1):1–27, 2024. doi: 10.1145/3639292. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1145/3639292",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1145/3639292."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.599,
+            0.826,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[20] Chaoji Zuo, Miao Qiao, Wenchao Zhou, Feifei Li, and Dong Deng. SeRF: Segment Graph for Range-Filtering Approximate Nearest Neighbor Search. Proceedings of the ACM on Management of Data, 2(1):1–26, 2024. doi: 10.1145/3639324. URL "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1145/3639324",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1145/3639324"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.49,
+            0.936,
+            0.509,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.091,
+            0.624,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A Operational contract and controlled comparisons"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.121,
+            0.826,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The component interfaces in Table 5 separate request normalization, estimation, authorization, and execution. This separation places quantile prediction and gate decisions in the planner while retaining service telemetry at the engine boundary."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.176,
+            0.197,
+            0.821,
+            0.281
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.283,
+                0.175,
+                0.715,
+                0.19
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 5: Inputs and outputs at the request-to-execution interfaces."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.176,
+                0.197,
+                0.821,
+                0.281
+              ],
+              "image_path": "images/page_11_table_3.jpg",
+              "content": "<table><tbody><tr><td>Component</td><td>Input</td><td>Output</td></tr><tr><td>Frontend</td><td>Query, predicate, SLO</td><td>Normalized request</td></tr><tr><td>Estimator</td><td>Request, sketches, candidate probe</td><td>Selectivity and correlation</td></tr><tr><td>Planner</td><td>Features, recall cells, budgets</td><td>Quantiles, gate decision, plan/fanout</td></tr><tr><td>Engine</td><td>Plan/fanout, resource caps</td><td>Results and service telemetry</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.298,
+            0.826,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 6 makes the operational checks explicit. Admission precedes both ranking and gating, and a vetoed proposal can only be replaced by a currently feasible action; audit-driven recovery additionally requires labeled decisions."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.181,
+            0.372,
+            0.816,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.324,
+                0.351,
+                0.674,
+                0.366
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 6: Authorization contract and failure handling."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.181,
+                0.372,
+                0.816,
+                0.665
+              ],
+              "image_path": "images/page_11_table_6.jpg",
+              "content": "<table><tbody><tr><td>Stage</td><td>Rule and boundary behavior</td></tr><tr><td>Recall lookup</td><td>Smallest calibrated fanout meeting the cell-mean floor; coarser-key backoff for sparse cells; unavailable floor excludes a candidate.</td></tr><tr><td>Feasibility</td><td>Equation 1 constructs recall/memory-feasible F and latency-admitted A; ranking and gating both use A. Deployment RAM/SSD and per-query state are accounted separately.</td></tr><tr><td>Quantile handling</td><td>Crossed or nonfinite quantiles invalidate a candidate; a zero-width interval has zero overlap by definition. Dispersion is maximized over admitted can-didates only.</td></tr><tr><td>Gate</td><td>Veto when top-two overlap exceeds .15 or maximum dispersion exceeds.30; a single candidate uses only the dispersion test.</td></tr><tr><td>Fallback</td><td>Recheck current query key, fanout, recall, and budgets. Rank recent feasi-ble plans by audited recall misses, P95, SSD probes; ties favor P3. Emp-ty/stale cache uses P3 only if admitted under Equation 1; otherwise use the admission failure path.</td></tr><tr><td>Safe mode</td><td>On labeled audit decisions, enter above 15% one-minute mis-picks and exit below 5%. Normal single-plan telemetry does not provide counterfactual labels.</td></tr><tr><td>Recalibration</td><td>A 15% predicted/observed P95 discrepancy on 10K queries triggers fitting on the latest 50K records; preserve the prior checkpoint for rollback.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.49,
+            0.936,
+            0.511,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.484,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.1 Traversal and comparison boundaries"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.117,
+            0.826,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Algorithm 1 specifies the bounded-state P3 traversal used in the candidate menu. Traversing predicate-ineligible nodes preserves routing paths to eligible results, while explicit frontier, memory, and time checks define how incomplete service is returned."
+            }
+          ]
+        },
+        {
+          "type": "code",
+          "index": 2,
+          "bbox": [
+            0.173,
+            0.173,
+            0.825,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "code_body",
+              "index": 2,
+              "bbox": [
+                0.173,
+                0.173,
+                0.825,
+                0.472
+              ],
+              "content": "Algorithm 1 P3: routing through eligible and ineligible nodes with bounded state.\nRequire: q, Π, k, calibrated expansion/fanout limits, frontier cap, time and memory caps\n1: Initialize frontier H, visited set V , and result heap R; account for all allocated state\n2: Insert seed into H and mark it discovered in V\n3: while H ̸= ∅ and calibrated expansion budget remains do\n4: if time or memory cap would be exceeded then\n5: Mark service incomplete and stop\n6: end if\n7: Pop u from H and evaluate its distance\n8: if Π(u) then\n9: Insert u into R if it improves the eligible top-k\n10: end if\n11: for each routing neighbor v of u do\n12: if v /∈ V and backend search/pruning rule admits v then\n13: Reserve frontier and visited memory; if unavailable, mark service incomplete and termi-\nnate traversal\n14: Mark v in V and insert into the bounded frontier\n15: end if\n16: end for\n17: end while\n18: return eligible results R and completion status"
+            }
+          ],
+          "sub_type": "code",
+          "guess_lang": "txt"
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.488,
+            0.826,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Predicate failure affects result eligibility, while routing follows the graph’s neighbor relation. The frontier cap and expansion budget are part of the recall-calibrated configuration; a resource stop is not reported as a recall certificate."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.536,
+            0.826,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 7 connects each comparison to the decision it changes. The learned-planner and cold-tier controls separate the value of authorization from improvements to ranking or SSD traversal."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.176,
+            0.598,
+            0.822,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.268,
+                0.576,
+                0.729,
+                0.592
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 7: Decision mechanisms, controlled evidence, and implications."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.176,
+                0.598,
+                0.822,
+                0.766
+              ],
+              "image_path": "images/page_12_table_6.jpg",
+              "content": "<table><tr><td>System</td><td>Decision mechanism</td><td>Controlled evidence</td><td>Consequence</td></tr><tr><td>GW*</td><td>Learned ranking</td><td>48ms with recall tables; 39ms with gate</td><td>dis- improves Gate patch.</td></tr><tr><td>GateANN*</td><td>Routing through non- matches; SSD vector reads</td><td>Small: 74ms; composi- tion: 53ms</td><td>Cold-tier and dispatch gains compose.</td></tr><tr><td>Amanbayev et al.</td><td>Workload characteriza- tion</td><td>Public bands: Table 4</td><td>Diagnosis guides dis- patch.</td></tr><tr><td>PACER</td><td>Recall adjustment, dual gate, fallback</td><td>Winner/calibrated/dual: 49/42/37ms; single: 44/45ms</td><td>Joint signals improve veto selection.</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.49,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.473,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.2 Baseline controls and realized regret"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.117,
+            0.827,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 8 records the baseline configurations and the scope of the two reimplementations. Reimplementation checks characterize their behavior in the public configuration; the common-budget experiment separately applies shared recall and resource controls."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.181,
+            0.206,
+            0.816,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.171,
+                0.171,
+                0.825,
+                0.201
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 8: Baseline families and reimplementation checks, evaluated separately from the commonbudget workload comparison."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.181,
+                0.206,
+                0.816,
+                0.443
+              ],
+              "image_path": "images/page_13_table_3.jpg",
+              "content": "<table><tbody><tr><td>Comparator</td><td>Configuration and comparison boundary</td></tr><tr><td>FF / AF</td><td>Filter-first HNSW/IVF versus ANN-first HNSW; AF starts at k' = 200 and expands on misses.</td></tr><tr><td>Milvus 2.3.4</td><td>IVF_FLAT, bitmap/filter scan, n<sub>list</sub> = 4096.</td></tr><tr><td>Qdrant 1.7.3</td><td>HNSW with payload filtering. HNSW reference settings: M = 32, ef<sub>c</sub> = 200, ef<sub>s</sub> = 128, with recall-target tuning.</td></tr><tr><td>ACORN</td><td>Predicate-agnostic HNSW graph search [17]; graph connectivity and filter-aware traversal, with recall-target search tuning.</td></tr><tr><td>SIEVE</td><td>Workload-aware collection of predicate-serving indexes [11]; collection construction and query routing, under the common memory cap.</td></tr><tr><td>GW*</td><td>Reimplementation of learned planning [3]. Our public-configuration check gives 89.5% accuracy. Matched-budget evaluation separately adds common recall tables, then the gate.</td></tr><tr><td>GateANN*</td><td>Reimplementation of SSD traversal [9]. Our public-configuration check gives 3.1× fewer reads than Filtered-DiskANN. Composition substitutes its cold tier beneath the controller.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.458,
+            0.826,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The comparable-margin groups in Table 9 show why a predicted margin alone is an incomplete dispatch signal. Higher overlap separates requests with much larger provisional-winner regret despite their comparable predicted margins, supporting the use of overlap as an additional authorization signal."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.177,
+            0.564,
+            0.82,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.172,
+                0.526,
+                0.825,
+                0.557
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 9: Regret under matched replay conditions. The margin subgroups contain 1,142 of 5,000 queries; regret uses the fastest recall-feasible action, with equal-latency actions tied."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.177,
+                0.564,
+                0.82,
+                0.633
+              ],
+              "image_path": "images/page_13_table_6.jpg",
+              "content": "<table><tbody><tr><td rowspan=\"2\">Comparable-margin subgroup</td><td rowspan=\"2\">Query count</td><td rowspan=\"2\">Mean provisional-winner re-gret, ms</td></tr><tr></tr><tr><td>Margin 20-30%, overlap ≤ .15</td><td>604</td><td>3.1</td></tr><tr><td>Margin 20-30%, overlap &gt; .15</td><td>538</td><td>19.7</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.49,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.506,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.3 Thresholds and component contributions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.117,
+            0.827,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 10 varies one gate threshold at a time around the selected pair. The nearby settings retain similar latency, complementing the full-grid result reported in the main paper and showing that the benefit is not confined to a single threshold pair."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.236,
+            0.22,
+            0.761,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.172,
+                0.17,
+                0.826,
+                0.215
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 10: Intersecting threshold-sensitivity slices on the held-out Medium+EntDoc cohort. The full 30-cell sweep spans 37–47ms P95, with 22 settings at most 40ms and recall .947–.954. The shared center is counted once."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.236,
+                0.22,
+                0.761,
+                0.29
+              ],
+              "image_path": "images/page_14_table_3.jpg",
+              "content": "<table><tr><td>θ, fixed <eq>\\sigma _ { \\mathrm { m a x } } = . 3 0</eq> P95 (ms)</td><td>.05 40</td><td>.10 38</td><td>.15 37</td><td>.20 37</td><td>.30 39</td><td>.50 43</td></tr><tr><td>fixed <eq>\\theta = . 1 5</eq> <eq>\\sigma _ { \\mathrm { m a x } } ,</eq></td><td>.15</td><td>.20</td><td>.30</td><td>.40</td><td>.60</td><td></td></tr><tr><td>P95 (ms)</td><td>39</td><td>38</td><td>37</td><td>38</td><td>41</td><td></td></tr></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.171,
+                0.305,
+                0.826,
+                0.348
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 11 separates action-menu changes from controller changes. Removing P3, restricting the menu, or removing fallback each increases P95, demonstrating that both feasible alternatives and the decision to use them contribute to the observed result."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.207,
+            0.405,
+            0.789,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.171,
+                0.355,
+                0.826,
+                0.4
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 11: Original failure-band component ablations on Medium+EntDoc. Minus-P3 and P1+P2 alter action availability; the heuristic preserves P1–P4. The 50ms minus-fallback result is from this cohort, while Table 2 uses the separate same-menu controller cohort."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.207,
+                0.405,
+                0.789,
+                0.505
+              ],
+              "image_path": "images/page_14_table_6.jpg",
+              "content": "<table><tbody><tr><td>Variant</td><td>P95 (ms)</td><td>∆</td><td>Note</td></tr><tr><td>Full (P1-P4 + fallback)</td><td>37</td><td>-</td><td>reference</td></tr><tr><td>minus P3</td><td>46</td><td>+24%</td><td>no interleaving</td></tr><tr><td>minus fallback</td><td>50</td><td>+35%</td><td>risky mis-picks</td></tr><tr><td>P1+P2 only</td><td>52</td><td>+41%</td><td>binary limit</td></tr><tr><td>Heuristic (no learned model)</td><td>56</td><td>+51%</td><td>threshold-based</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.171,
+                0.521,
+                0.826,
+                0.566
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "With ±20% selectivity noise, mis-picks are 5.1% and P95 increases 3.6%; at "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\pm 4 0 \\% ,"
+                },
+                {
+                  "type": "text",
+                  "content": " mis-picks remain below 8% and P95 degradation below 6%. Correlation noise of ±30% yields 5.9% mispicks and 4.1% P95 degradation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.49,
+            0.936,
+            0.511,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.514,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.4 Veto accounting and operating boundaries"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.117,
+            0.826,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 12 follows the intervention from trigger to fallback and recovery. Explicit trigger and destination counts identify the proposals most often rejected and the alternatives used, while the requestweighted rate distinguishes band-specific intervention from whole-mixture frequency."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.181,
+            0.204,
+            0.815,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.172,
+                0.171,
+                0.825,
+                0.201
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 12: Veto triggers, destinations, and recovery. Conditional percentages are rounded and use vetoes as their denominator."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.181,
+                0.204,
+                0.815,
+                0.399
+              ],
+              "image_path": "images/page_15_table_3.jpg",
+              "content": "<table><tbody><tr><td>Audit quantity</td><td>Outcome and denominator</td></tr><tr><td>In-band decisions / vetoes</td><td>5,000 / 1,085; veto rate 21.7%</td></tr><tr><td>Veto outcome (±2ms neutral)</td><td>Correct/neutral/harmful: 78.4/13.9/7.7% of 1,085 vetoes</td></tr><tr><td>Trigger</td><td>Overlap only 63.7%; dispersion only 18.1%; both 18.2% of vetoes</td></tr><tr><td>Vetoed proposal</td><td>P2/P4/P1/P3: 61.3/22.9/11.4/4.4% of vetoes</td></tr><tr><td>Fallback destination</td><td>P3/P1/P4/P2: 68.2/24.5/5.9/1.4% of vetoes</td></tr><tr><td>Recent feasible cache</td><td>Usable in 97.8% of vetoes; other 2.2% use the P3 fall-back</td></tr><tr><td>Out-of-band / mixture rate</td><td>3.1% of out-of-band requests; 8.9% in the request-weighted mixture</td></tr><tr><td>Safe mode</td><td>No headline activations; two drift activations lasting 37s and 19s at one-minute mis-pick peaks 17.4% and 15.8%</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.172,
+                0.415,
+                0.826,
+                0.458
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 13 maps these outcomes to the boundary being controlled. It distinguishes query-level ambiguity from deployment-profile changes, linking each perturbation to the relevant evidence and recovery mechanism."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.175,
+            0.504,
+            0.822,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.172,
+                0.468,
+                0.825,
+                0.499
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 13: Dispatch boundaries and measured outcomes under workload perturbations; admission and authorization follow Equations 1–2."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.175,
+                0.504,
+                0.822,
+                0.671
+              ],
+              "image_path": "images/page_15_table_6.jpg",
+              "content": "<table><tr><td>Boundary and trust assump- tion</td><td>Perturbation and control</td><td>Measured outcome</td></tr><tr><td>Recall/deadline slack; trusted predicates and recall cells</td><td>Correlation shifts; calibrated gate/GW* on template-disjoint queries</td><td>.951 recall, .18ms cost, 4.6% mis-picks (Tables 2–3)</td></tr><tr><td>Feasible fallback; trusted re- play labels and cache key</td><td>gates and threshold/noise sweeps</td><td>Noisy estimates; single-signal 21.7% vetoes with estimate- noise robustness (Tables 10, 12)</td></tr><tr><td>RAM/SSD and retrieval SLO; trusted resource ac- counting</td><td>shifts; Residency/workload frozen and recalibration-only controls</td><td>44–46% gain over Qdrant; stale profile raises P95 from 49 to 56ms (Table 18, Figure 4)</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.49,
+            0.936,
+            0.511,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.09,
+            0.617,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B Quality, workload transfer, and resource profiles"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.121,
+            0.827,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The fixed-latency comparison in Table 14 isolates retrieval quality across predicate patterns. PACER attains the highest recall in each evaluated pattern; these points answer a different question from the main paper’s latency comparison at a common recall floor."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.221,
+            0.213,
+            0.776,
+            0.295
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.171,
+                0.174,
+                0.825,
+                0.205
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 14: Recall@20 on Medium+EntDoc under identical latency budgets. These qualityconstrained service points are separate from the common-recall-floor latency comparisons."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.221,
+                0.213,
+                0.776,
+                0.295
+              ],
+              "image_path": "images/page_16_table_3.jpg",
+              "content": "<table><tbody><tr><td>Pattern (selectivity)</td><td>FF</td><td>AF</td><td>Qdrant</td><td>ACORN</td><td>SIEVE</td><td>PACER</td></tr><tr><td>Temp. (0.5%)</td><td>0.971</td><td>0.818</td><td>0.948</td><td>0.962</td><td>0.954</td><td>0.978</td></tr><tr><td>Cat. (5%)</td><td>0.938</td><td>0.782</td><td>0.912</td><td>0.928</td><td>0.919</td><td>0.958</td></tr><tr><td>Hier. (12%)</td><td>0.891</td><td>0.847</td><td>0.886</td><td>0.912</td><td>0.905</td><td>0.943</td></tr><tr><td>Multi (2%)</td><td>0.922</td><td>0.811</td><td>0.901</td><td>0.918</td><td>0.908</td><td>0.962</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.171,
+                0.311,
+                0.826,
+                0.354
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 15 measures how adaptation recovers performance on LegalDoc. Increasing the calibration set moves both tail latency and recall toward the in-domain result, providing an operational path for transfer from the EntDoc-trained controller."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.224,
+            0.399,
+            0.774,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.172,
+                0.362,
+                0.826,
+                0.392
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 15: LegalDoc transfer. Calibration uses 1K or 5K adaptation queries; evaluation is on held-out queries. Brackets are 95% run-level intervals."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.224,
+                0.399,
+                0.774,
+                0.496
+              ],
+              "image_path": "images/page_16_table_6.jpg",
+              "content": "<table><tbody><tr><td>Condition</td><td>P95, ms</td><td>P99, ms</td><td>Recall</td><td>Mis-pick</td><td>SSD/q</td></tr><tr><td>Qdrant</td><td>75 [71,80]</td><td>110 [104,117]</td><td>.941</td><td>-</td><td>52</td></tr><tr><td>In-domain</td><td>51 [48,54]</td><td>76 [72,81]</td><td>.954</td><td>5.2%</td><td>29</td></tr><tr><td>Zero-shot EntDoc</td><td>66 [62,71]</td><td>97 [91,104]</td><td>.944</td><td>14.8%</td><td>43</td></tr><tr><td>+1K calibration</td><td>57 [54,61]</td><td>84 [79,90]</td><td>.949</td><td>9.1%</td><td>35</td></tr><tr><td>+5K calibration</td><td>53 [50,56]</td><td>79 [75,84]</td><td>.952</td><td>6.0%</td><td>30</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 7,
+              "bbox": [
+                0.171,
+                0.515,
+                0.826,
+                0.559
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "The hierarchy-aligned slice in Table 16 explains the role of P4. The controller selects this action most frequently where it is effective, while retaining other actions to improve the aggregate latency over a fixed-P4 policy."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.311,
+            0.605,
+            0.688,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 8,
+              "bbox": [
+                0.171,
+                0.569,
+                0.826,
+                0.598
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 16: Hierarchy-aligned LegalDoc slice. Fixed-plan mis-pick is undefined; PACER mis-pick is 4.8%. Its selection shares are P4 73.6%, P3 21.8%, and P1 4.6%."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.311,
+                0.605,
+                0.688,
+                0.703
+              ],
+              "image_path": "images/page_16_table_9.jpg",
+              "content": "<table><tbody><tr><td>Plan</td><td>P95, ms</td><td>P99, ms</td><td>Recall</td><td>SSD/q</td></tr><tr><td>P1</td><td>68 [64,73]</td><td>99 [93,106]</td><td>.943</td><td>37</td></tr><tr><td>P2</td><td>91 [85,98]</td><td>134 [125,144]</td><td>.941</td><td>71</td></tr><tr><td>P3</td><td>59 [56,63]</td><td>87 [82,93]</td><td>.947</td><td>28</td></tr><tr><td>P4</td><td>51 [48,54]</td><td>74 [70,79]</td><td>.953</td><td>16</td></tr><tr><td>PACER</td><td>49 [46,52]</td><td>71 [67,76]</td><td>.955</td><td>17</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.49,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.462,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B.1 Deployment breadth and residency"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.117,
+            0.826,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 17 reports each deployment with its named backend reference under the common recall floor. The gains span hardware and dataset changes, with the comparator retained explicitly because different deployments stress different serving costs."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.218,
+            0.207,
+            0.78,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.172,
+                0.171,
+                0.826,
+                0.201
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 17: Deployment comparisons at the common Recall@20 floor of .94. Each backend reference is named; confidence intervals are over runs. LegalDoc appears in Table 15."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.218,
+                0.207,
+                0.78,
+                0.346
+              ],
+              "image_path": "images/page_17_table_3.jpg",
+              "content": "<table><tbody><tr><td>Deployment / arm</td><td>P95, ms</td><td>P99, ms</td><td>Recall</td><td>SSD/q</td></tr><tr><td>Medium+EntDoc / PACER</td><td>37 [35,39]</td><td>56 [53,59]</td><td>.951</td><td>26</td></tr><tr><td>Medium+EntDoc / Qdrant</td><td>68 [64,72]</td><td>101 [96,107]</td><td>.942</td><td>44</td></tr><tr><td>Small+EntDoc / PACER</td><td>58 [55,62]</td><td>87 [82,93]</td><td>.946</td><td>31</td></tr><tr><td>Small+EntDoc / GateANN*</td><td>74 [70,79]</td><td>111 [105,118]</td><td>.940</td><td>27</td></tr><tr><td>Cluster+EcomProd / PACER</td><td>46 [43,49]</td><td>69 [65,74]</td><td>.943</td><td>24</td></tr><tr><td>Cluster+EcomProd / Qdrant</td><td>71 [67,76]</td><td>106 [100,113]</td><td>.940</td><td>46</td></tr><tr><td>Medium+SciPaper / PACER</td><td>42 [40,45]</td><td>63 [59,67]</td><td>.949</td><td>22</td></tr><tr><td>Medium+SciPaper / ACORN</td><td>61 [58,65]</td><td>90 [85,96]</td><td>.943</td><td>38</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.362,
+            0.825,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PACER mis-pick rates on Small+EntDoc, Cluster+EcomProd, and Medium+SciPaper are 6.3%, 5.8%, and 5.5%, respectively."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.172,
+            0.397,
+            0.826,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 18 varies hot-vector residency within fixed RAM and SSD caps. Lower residency increases SSD work and veto frequency, while recalibrated dispatch retains the latency advantage across the evaluated resource profiles."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.299,
+            0.487,
+            0.699,
+            0.613
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.172,
+                0.45,
+                0.826,
+                0.48
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 18: Hot-vector residency sweep under 128GB RAM and 1TB SSD caps. Each setting uses its calibrated resource profile."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.299,
+                0.487,
+                0.699,
+                0.613
+              ],
+              "image_path": "images/page_17_table_7.jpg",
+              "content": "<table><tbody><tr><td>Hot</td><td>PACER P95, ms</td><td>Qdrant P95, ms</td><td>Band</td><td>SSD/q</td><td>Veto</td></tr><tr><td>10%</td><td>49 [46,52]</td><td>88 [83,94]</td><td>4-13%</td><td>44</td><td>27.9%</td></tr><tr><td>20%</td><td>41 [39,44]</td><td>76 [72,81]</td><td>5-14%</td><td>33</td><td>24.3%</td></tr><tr><td>30%</td><td>38 [36,40]</td><td>70 [66,74]</td><td>5-15%</td><td>28</td><td>22.4%</td></tr><tr><td>35%</td><td>37 [35,39]</td><td>68 [64,72]</td><td>5-15%</td><td>26</td><td>21.7%</td></tr><tr><td>55%</td><td>35 [33,37]</td><td>64 [60,68]</td><td>6-17%</td><td>18</td><td>19.8%</td></tr><tr><td>70%</td><td>34 [32,36]</td><td>61 [58,65]</td><td>7-19%</td><td>12</td><td>18.1%</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.491,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.452,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B.2 Recovery across workload phases"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.117,
+            0.827,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 19 separates transition segments from steady operation. The second transition has the largest temporary latency and mis-pick increase; the subsequent phase returns close to the initial operating point, consistent with the recovery behavior in Figure 4."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.279,
+            0.207,
+            0.72,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.171,
+                0.171,
+                0.826,
+                0.201
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 19: Four-phase drift: run-level interval summaries for steady and transition segments. Oneminute safe-mode peaks in Table 12 are distinct from these segment aggregates."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.279,
+                0.207,
+                0.72,
+                0.333
+              ],
+              "image_path": "images/page_18_table_3.jpg",
+              "content": "<table><tbody><tr><td>Segment</td><td>P95, ms</td><td>P99, ms</td><td>Recall</td><td>Mis-pick</td><td>SSD/q</td></tr><tr><td>Phase 1</td><td>37 [35,39]</td><td>56 [53,59]</td><td>.951</td><td>4.6%</td><td>26</td></tr><tr><td>1 → 2</td><td>43 [40,46]</td><td>65 [62,69]</td><td>.948</td><td>7.8%</td><td>31</td></tr><tr><td>Phase 2</td><td>38 [36,40]</td><td>58 [55,61]</td><td>.950</td><td>4.9%</td><td>27</td></tr><tr><td>2 → 3</td><td>52 [49,55]</td><td>79 [75,84]</td><td>.944</td><td>11.6%</td><td>39</td></tr><tr><td>Phase 3</td><td>39 [37,42]</td><td>60 [57,64]</td><td>.949</td><td>5.6%</td><td>29</td></tr><tr><td>3 → 4</td><td>45 [42,48]</td><td>68 [64,72]</td><td>.947</td><td>8.9%</td><td>34</td></tr><tr><td>Phase 4</td><td>38 [36,40]</td><td>58 [55,62]</td><td>.951</td><td>4.7%</td><td>25</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.171,
+                0.348,
+                0.826,
+                0.379
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 4 places the segment summaries alongside frozen and recalibration-only controls. The comparison attributes the strongest transition recovery to combining recalibration with feasible fallback."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 5,
+          "bbox": [
+            0.194,
+            0.403,
+            0.814,
+            0.621
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 5,
+              "bbox": [
+                0.194,
+                0.403,
+                0.814,
+                0.621
+              ],
+              "image_path": "images/page_18_chart_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 6,
+              "bbox": [
+                0.171,
+                0.67,
+                0.826,
+                0.715
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 4: Steady and transition segment P95 under four-phase drift. Error bars show PACER runlevel 95% intervals. Recovery after the three transitions takes 22/41/29s; one-minute safe-mode peaks are separate from these segment summaries."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.49,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.09,
+            0.653,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C Additional views of latency and workload prevalence"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.12,
+            0.826,
+            0.152
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 5 displays the failure-band tail comparison with uncertainty. The common recall floor makes the latency reduction interpretable as a serving improvement at matched retrieval quality."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.193,
+            0.168,
+            0.544,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.193,
+                0.168,
+                0.544,
+                0.351
+              ],
+              "image_path": "images/page_19_chart_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.566,
+            0.168,
+            0.815,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.566,
+                0.168,
+                0.815,
+                0.352
+              ],
+              "image_path": "images/page_19_chart_3.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.171,
+                0.388,
+                0.826,
+                0.433
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 5: Medium+EntDoc failure-band quantiles at a common Recall@20 floor of .94, with runlevel 95% intervals. Bars are aggregate band summaries, not within-band curves. Qdrant is the backend reference for the 46%/45% P95/P99 reductions."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 6,
+          "bbox": [
+            0.194,
+            0.501,
+            0.822,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 5,
+              "bbox": [
+                0.171,
+                0.443,
+                0.826,
+                0.487
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 6 relates this stress regime to the workload population. Request weighting changes prevalence because deployment traffic volumes differ; this distinction motivates reporting the whole-mixture result separately from the band-specific result."
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 6,
+              "bbox": [
+                0.194,
+                0.501,
+                0.822,
+                0.738
+              ],
+              "image_path": "images/page_19_chart_6.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.171,
+                0.77,
+                0.826,
+                0.815
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 6: Marginal band prevalence. The unweighted population contains 4,338 in-band queries out of 15,000; request weighting gives 31.4%. Deployment-specific percentages have their own query populations."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.489,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.237,
+            0.182,
+            0.761,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.171,
+                0.092,
+                0.827,
+                0.136
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 20 compares the primary run-level inference with a larger seed cohort and a pooled-query sensitivity view. The stable P95 point estimate across cohorts supports the tail comparison, while run-level resampling preserves the experimental unit used for the headline intervals."
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.172,
+                0.145,
+                0.825,
+                0.176
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 20: PACER tail inference on Medium+EntDoc. Pooled-query resampling is a sensitivity view and does not replace the run-level intervals. Brackets denote 95% intervals."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.237,
+                0.182,
+                0.761,
+                0.253
+              ],
+              "image_path": "images/page_20_table_2.jpg",
+              "content": "<table><tbody><tr><td>Cohort / summary</td><td>P95, ms</td><td>P99, ms</td></tr><tr><td>Five-run, run-level bootstrap</td><td>37 [35,39]</td><td>56 [53,59]</td></tr><tr><td>25-seed, run-level bootstrap</td><td>37 [36,38]</td><td>57 [55,58]</td></tr><tr><td>Five-run, pooled-query bootstrap</td><td>37 [36,38]</td><td>56 [54,58]</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.171,
+                0.268,
+                0.826,
+                0.311
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 7 resolves the controller’s feature-to-dispatch cost. Its measured overhead is included in retrieval latency, so the main service comparison accounts for the cost of the authorization decision itself."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.33,
+            0.814,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 4,
+              "bbox": [
+                0.174,
+                0.33,
+                0.814,
+                0.523
+              ],
+              "image_path": "images/page_20_chart_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 5,
+              "bbox": [
+                0.171,
+                0.565,
+                0.826,
+                0.61
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 7: Feature-to-dispatch overhead on Medium+EntDoc. Candidate-probe retrieval and counterfactual audit execution are separate from this controller timer. Veto rates and fallback destinations are reported with explicit denominators in Table 12."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 6,
+          "bbox": [
+            0.489,
+            0.936,
+            0.509,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.173,
+            0.09,
+            0.389,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NeurIPS Paper Checklist"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.213,
+            0.116,
+            0.284,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Claims"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.23,
+            0.135,
+            0.826,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Do the main claims made in the abstract and introduction accurately reflect the paper’s contributions and scope?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.232,
+            0.168,
+            0.332,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [Yes]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.23,
+            0.185,
+            0.826,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The abstract and introduction state the failure-band criterion, dual gate, identical-model effect, public replication, and whole-mixture result (Sections 1 and 4)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.211,
+            0.217,
+            0.313,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Limitations"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.231,
+            0.236,
+            0.807,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper discuss the limitations of the work performed by the authors? Answer: [Yes]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.23,
+            0.273,
+            0.826,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The final paragraph of Section 4 states recurring-workload, calibration, and trusted-component assumptions; Section 4.5 reports the stale-profile penalty."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.211,
+            0.305,
+            0.443,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Theory assumptions and proofs"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.229,
+            0.324,
+            0.825,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: For each theoretical result, does the paper provide the full set of assumptions and a complete (and correct) proof?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.232,
+            0.356,
+            0.336,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [N/A]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.23,
+            0.374,
+            0.825,
+            0.403
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The paper presents an operational formulation and empirical systems evaluation, without theorem-proof claims."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.212,
+            0.406,
+            0.466,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Experimental result reproducibility"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.229,
+            0.425,
+            0.826,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper fully disclose all the information needed to reproduce the main experimental results of the paper to the extent that it affects the main claims and/or conclusions of the paper (regardless of whether the code and data are provided or not)?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.232,
+            0.471,
+            0.328,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [No]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.23,
+            0.489,
+            0.826,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The paper specifies controlled arms, recall floors, split discipline, and aggregate results, but does not fully specify the public-workload construction and model-fitting configuration."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.212,
+            0.535,
+            0.429,
+            0.55
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Open access to data and code"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.229,
+            0.554,
+            0.826,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper provide open access to the data and code, with sufficient instructions to faithfully reproduce the main experimental results, as described in supplemental material?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.232,
+            0.6,
+            0.328,
+            0.614
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [No]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.231,
+            0.617,
+            0.826,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: Enterprise traces are access-restricted; the manuscript provides experimental protocols and aggregate results."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.212,
+            0.65,
+            0.419,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Experimental setting/details"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.23,
+            0.668,
+            0.825,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper specify all the training and test details (e.g., data splits, hyperparameters, how they were chosen, type of optimizer) necessary to understand the results?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.232,
+            0.7,
+            0.327,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [No]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.23,
+            0.718,
+            0.825,
+            0.748
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: Hardware, model families, gate thresholds, and split discipline are described; exact fitting hyperparameters and split allocations are not fully specified."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.212,
+            0.751,
+            0.461,
+            0.765
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Experiment statistical significance"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.23,
+            0.769,
+            0.825,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper report error bars suitably and correctly defined or other appropriate information about the statistical significance of the experiments?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.233,
+            0.802,
+            0.332,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [Yes]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.231,
+            0.82,
+            0.826,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: Sections 4.1 and 4.2 report run-level bootstrap intervals and paired 25-seed differences. Tables retain separate cohorts and confidence intervals."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 28,
+          "bbox": [
+            0.212,
+            0.852,
+            0.445,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Experiments compute resources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.23,
+            0.87,
+            0.826,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: For each experiment, does the paper provide sufficient information on the computer resources (type of compute workers, memory, time of execution) needed to reproduce the experiments?"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 30,
+          "bbox": [
+            0.49,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.232,
+            0.093,
+            0.328,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [No]"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.23,
+            0.111,
+            0.826,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: Section 4.1 states hardware, run counts, and warm-up; complete training and experiment durations are not reported."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.211,
+            0.144,
+            0.332,
+            0.158
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Code of ethics"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.23,
+            0.162,
+            0.826,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the research conducted in the paper conform, in every respect, with the NeurIPS Code of Ethics "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://neurips.cc/public/EthicsGuidelines",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://neurips.cc/public/EthicsGuidelines"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.232,
+            0.195,
+            0.332,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [Yes]"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.23,
+            0.213,
+            0.825,
+            0.243
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The research uses de-identified workload traces and public retrieval workloads; no human-subject intervention is performed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.205,
+            0.246,
+            0.345,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Broader impacts"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.23,
+            0.265,
+            0.825,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper discuss both potential positive societal impacts and negative societal impacts of the work performed?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.232,
+            0.298,
+            0.328,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [No]"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.23,
+            0.315,
+            0.826,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The evaluation addresses retrieval efficiency and empirical reliability within the stated operating conditions; societal impacts are not separately analyzed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.205,
+            0.349,
+            0.311,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. Safeguards"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.23,
+            0.367,
+            0.826,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper describe safeguards that have been put in place for responsible release of data or models that have a high risk for misuse (e.g., pre-trained language models, image generators, or scraped datasets)?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.232,
+            0.414,
+            0.335,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [N/A]"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.23,
+            0.432,
+            0.825,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The work evaluates retrieval execution control, without releasing a generative model or a new sensitive dataset."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.205,
+            0.465,
+            0.416,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12. Licenses for existing assets"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.231,
+            0.484,
+            0.826,
+            0.527
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Are the creators or original owners of assets (e.g., code, data, models), used in the paper, properly credited and are the license and terms of use explicitly mentioned and properly respected?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.233,
+            0.53,
+            0.328,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [No]"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.231,
+            0.548,
+            0.825,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: Existing retrieval systems and methods are cited in Section 2 and Table 8; the manuscript does not enumerate all third-party asset licenses."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.205,
+            0.581,
+            0.31,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13. New assets"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.231,
+            0.6,
+            0.825,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Are new assets introduced in the paper well documented and is the documentation provided alongside the assets?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.232,
+            0.633,
+            0.335,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [N/A]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.231,
+            0.651,
+            0.825,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: The submission introduces no separately distributed dataset, model, or software asset."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 22,
+          "bbox": [
+            0.205,
+            0.684,
+            0.561,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14. Crowdsourcing and research with human subjects"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.23,
+            0.703,
+            0.825,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: For crowdsourcing experiments and research with human subjects, does the paper include the full text of instructions given to participants and screenshots, if applicable, as well as details about compensation (if any)?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.232,
+            0.749,
+            0.336,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [N/A]"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.23,
+            0.768,
+            0.825,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: This research does not involve crowdsourcing or research with human subjects."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.205,
+            0.8,
+            0.823,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.224,
+            0.817,
+            0.827,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper describe potential risks incurred by study participants, whether such risks were disclosed to the subjects, and whether Institutional Review Board (IRB) approvals (or an equivalent approval/review based on the requirements of your country or institution) were obtained?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.232,
+            0.88,
+            0.336,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [N/A]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.231,
+            0.898,
+            0.71,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: This research does not involve human-subject experiments."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 30,
+          "bbox": [
+            0.489,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.205,
+            0.092,
+            0.411,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16. Declaration of LLM usage"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.229,
+            0.111,
+            0.827,
+            0.168
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Question: Does the paper describe the usage of LLMs if it is an important, original, or non-standard component of the core methods in this research? Note that if the LLM is used only for writing, editing, or formatting purposes and does not impact the core methodology, scientific rigor, or originality of the research, declaration is not required."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.231,
+            0.171,
+            0.336,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Answer: [N/A]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.23,
+            0.19,
+            0.826,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Justification: LLMs are not components of the controller, experiments, or evaluation protocol."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 4,
+          "bbox": [
+            0.489,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,208 @@
+{
+  "source": "30989_Is_sqrt_d_Separation_Nec.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Dimitris Achlioptas and Frank McSherry. On spectral learning of mixtures of distributions. In International Conference on Computational Learning Theory, pages 458–469. Springer, 2005."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Animashree Anandkumar, Rong Ge, Daniel J Hsu, Sham M Kakade, Matus Telgarsky, et al. Tensor decompositions for learning latent variable models. J. Mach. Learn. Res., 15(1):2773–2832, 2014."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Sivaraman Balakrishnan, Martin J Wainwright, and Bin Yu. Statistical guarantees for the em algorithm: From population to sample-based analysis. The Annals of Statistics, 2017."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Aditya Bhaskara, Moses Charikar, Ankur Moitra, and Aravindan Vijayaraghavan. Smoothed analysis of tensor decompositions. In Proceedings of the forty-sixth annual ACM symposium on Theory of computing, pages 594–603, 2014."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yudong Chen, Dogyoon Song, Xumei Xi, and Yuqian Zhang. Local minima structures in gaussian mixture models. IEEE Transactions on Information Theory, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Sanjoy Dasgupta. Learning mixtures of gaussians. In 40th annual symposium on foundations of computer science (Cat. No. 99CB37039), pages 634–644. IEEE, 1999."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Sanjoy Dasgupta and Leonard Schulman. A probabilistic analysis of em for mixtures of separated, spherical gaussians. Journal of Machine Learning Research, 8(2), 2007."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Constantinos Daskalakis, Christos Tzamos, and Manolis Zampetakis. Ten steps of em suffice for mixtures of two gaussians. In Conference on Learning Theory, pages 704–710. PMLR, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Arthur P Dempster, Nan M Laird, and Donald B Rubin. Maximum likelihood from incomplete data via the em algorithm. Journal of the royal statistical society: series B (methodological), 39(1): 1–22, 1977."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ilias Diakonikolas and Daniel M Kane. Implicit high-order moment tensor estimation and learning latent variable models. arXiv preprint arXiv:2411.15669, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ilias Diakonikolas, Daniel M Kane, and Alistair Stewart. List-decodable robust mean estimation and learning mixtures of spherical gaussians. In Proceedings of the 50th Annual ACM SIGACT Symposium on Theory of Computing, pages 1047–1060, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Raaz Dwivedi, Koulik Khamaru, Martin J Wainwright, Michael I Jordan, et al. Theoretical guarantees for em under misspecified gaussian mixture models. Advances in Neural Information Processing Systems, 31, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Raaz Dwivedi, Nhat Ho, Koulik Khamaru, Martin Wainwright, Michael Jordan, and Bin Yu. Sharp analysis of expectation-maximization for weakly identifiable models. In International Conference on Artificial Intelligence and Statistics, pages 1866–1876. PMLR, 2020a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Raaz Dwivedi, Nhat Ho, Koulik Khamaru, Martin J Wainwright, Michael I Jordan, and Bin Yu. Singularity, misspecification and the convergence rate of em. The Annals of Statistics, 48(6): 3161–3182, 2020b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jon Feldman, Rocco A Servedio, and Ryan O’Donnell. Pac learning axis-aligned mixtures of gaussians with no separation assumption. In International Conference on Computational Learning Theory, pages 20–34. Springer, 2006."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Rong Ge, Qingqing Huang, and Sham M Kakade. Learning mixtures of gaussians in high dimensions. In Proceedings of the forty-seventh annual ACM symposium on Theory of computing, pages 761–770, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Samuel B Hopkins and Jerry Li. Mixture models, robustness, and sum of squares proofs. In Proceedings of the 50th Annual ACM SIGACT Symposium on Theory of Computing, pages 1021–1034, 2018a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Samuel B Hopkins and Jerry Li. Mixture models, robustness, and sum of squares proofs. In Proceedings of the 50th Annual ACM SIGACT Symposium on Theory of Computing, pages 1021–1034, 2018b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Chi Jin, Yuchen Zhang, Sivaraman Balakrishnan, Martin J Wainwright, and Michael I Jordan. Local maxima in the likelihood of gaussian mixture models: Structural results and algorithmic consequences. Advances in neural information processing systems, 29, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Norman L Johnson, Samuel Kotz, and Narayanaswamy Balakrishnan. Continuous univariate distributions, volume 2, volume 2. John wiley & sons, 1995."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Pravesh K Kothari, Jacob Steinhardt, and David Steurer. Robust moment estimation and improved clustering via sum of squares. In Proceedings of the 50th Annual ACM SIGACT Symposium on Theory of Computing, pages 1035–1046, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jeongyeol Kwon and Constantine Caramanis. The em algorithm gives sample-optimality for learning mixtures of well-separated gaussians. In Conference on Learning Theory, pages 2425–2487. PMLR, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Beatrice Laurent and Pascal Massart. Adaptive estimation of a quadratic functional by model selection. Annals of statistics, pages 1302–1338, 2000."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Allen Liu and Jerry Li. Clustering mixtures with almost optimal separation in polynomial time. In Proceedings of the 54th Annual ACM SIGACT Symposium on Theory of Computing, pages 1248–1261, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Michael Mitzenmacher and Eli Upfal. Probability and Computing: Randomized Algorithms and Probabilistic Analysis. Cambridge University Press, New York, NY, USA, 2005."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Frank WJ Olver. NIST handbook of mathematical functions hardback and CD-ROM. Cambridge university press, 2010."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Oded Regev and Aravindan Vijayaraghavan. On learning mixtures of well-separated gaussians. In 2017 IEEE 58th Annual Symposium on Foundations of Computer Science (FOCS), pages 85–96. IEEE, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Arora Sanjeev and Ravi Kannan. Learning mixtures of arbitrary gaussians. In Proceedings of the thirty-third annual ACM symposium on Theory of computing, pages 247–257, 2001."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Nimrod Segol and Boaz Nadler. Improved convergence guarantees for learning gaussian mixture models by em and gradient em. Electronic journal of statistics, 15(2):4510–4544, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Santosh Vempala and Grant Wang. A spectral algorithm for learning mixture models. Journal of Computer and System Sciences, 68(4):841–860, 2004."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Larry Wasserman. All of statistics: a concise course in statistical inference. Springer Science & Business Media, 2013."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Nir Weinberger and Guy Bresler. The em algorithm is adaptively-optimal for unbalanced symmetric gaussian mixtures. Journal of Machine Learning Research, 23(103):1–79, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "CF Jeff Wu. On the convergence properties of the em algorithm. The Annals of statistics, pages 95–103, 1983."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Yihong Wu and Harrison H Zhou. Randomly initialized em algorithm for two-component gaussian mixture achieves near optimality in $o ( { \\sqrt { n } } )$ iterations. Mathematical Statistics & Learning, 4, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Ji Xu, Daniel J Hsu, and Arian Maleki. Global analysis of expectation maximization for mixtures of two gaussians. Advances in Neural Information Processing Systems, 29, 2016."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Lei Xu and Michael I Jordan. On convergence properties of the em algorithm for gaussian mixtures. Neural computation, 8(1):129–151, 1996."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Weihang Xu, Maryam Fazel, and Simon S Du. Toward global convergence of gradient em for over-paramterized gaussian mixture models. Advances in Neural Information Processing Systems, 37:10770–10800, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Bowei Yan, Mingzhang Yin, and Purnamrita Sarkar. Convergence of gradient em on multi-component mixture of gaussians. Advances in Neural Information Processing Systems, 30, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Ruofei Zhao, Yuanzhi Li, and Yuekai Sun. Statistical convergence of the em algorithm on gaussian mixture models. Electronic Journal of Statistics, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Mo Zhou, Weihang Xu, Maryam Fazel, and Simon S Du. Global convergence of gradient em for over-parameterized gaussian mixtures. arXiv preprint arXiv:2506.06584, 2025."
+    }
+  ]
+}

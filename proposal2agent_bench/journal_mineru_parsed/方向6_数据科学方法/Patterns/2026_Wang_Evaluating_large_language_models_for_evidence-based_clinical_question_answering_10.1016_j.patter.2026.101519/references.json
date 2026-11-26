@@ -1,0 +1,208 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Wang_Evaluating_large_language_models_for_evidence-based_clinical_question_answering_10.1016_j.patter.2026.101519.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "1. Kamalloo, E., Dziri, N., Clarke, C.L.A., and Rafiei, D. (2013). Evaluating Open-Domain Question Answering in the Era of Large Language Models. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics, 1 (Long Papers). [https://doi.org/10.18653/v1/2023.acl-long.307](https://doi.org/10.18653/v1/2023.acl-long.307)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "2. Singhal, K., Tu, T., Gottweis, J., Sayres, R., Wulczyn, E., Amin, M., Hou, L., Clark, K., Pfohl, S.R., Cole-Lewis, H., et al. (2025). Toward expert-level medical question answering with large language models. Nat. Med. 31, 943–950. [https://doi.org/10.1038/s41591-024-03423-7](https://doi.org/10.1038/s41591-024-03423-7)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "3. Vladika, J., Schneider, P., and Matthes, F. (2024). HealthFC: Verifying Health Claims with Evidence-Based Medical Fact-Checking. Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING). [https://aclanthology.org/2024.lrec-main.709/](https://aclanthology.org/2024.lrec-main.709/)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "4. Wan A., Wallace E., and Klein D. What Evidence Do Language Models Find Convincing? Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics, 1 (Long Papers). [https://doi.org/10.18653/v1/2024.acl-long.403](https://doi.org/10.18653/v1/2024.acl-long.403)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "5. Zheng, Q., Abdullah, S., Rawal, S., Zakka, C., Ostmeier, S., Purk, M., Reis, E., Topol, E.J., Leskovec, J., and Moor, M. (2025). MIRIAD: Augmenting LLMs with millions of medical query-response pairs. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2506.06091](https://doi.org/10.48550/arXiv.2506.06091)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "6. Raji, I.D., Daneshjou, R., and Alsentzer, E. (2025). It’s time to bench the medical exam benchmark. NEJM AI 2, e2401235. [https://doi.org/10.1056/AIe2401235](https://doi.org/10.1056/AIe2401235)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "7. Katz, U., Cohen, E., Shachar, E., Somer, J., Fink, A., Morse, E., Shreiber, B., and Wolf, I. (2024). GPT versus resident physicians—a benchmark based on official board scores. NEJM AI 1, AIdbp2300192. [https://doi.org/10.1056/AIdbp2300192](https://doi.org/10.1056/AIdbp2300192)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "8. Krithara, A., Nentidis, A., Bougiatiotis, K., and Paliouras, G. (2023). BioASQ-QA: A manually curated corpus for Biomedical Question Answering. Sci. Data 10, 170. [https://doi.org/10.1038/s41597-023-02068-4](https://doi.org/10.1038/s41597-023-02068-4)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "9. Vladika J., Schneider P., and Matthes F. (2024). MedREQAL: Examining Medical Knowledge Recall of Large Language Models via Question Answering Findings of the Association for Computational Linguistics: ACL. [https://doi.org/10.18653/v1/2024.findings-acl.860](https://doi.org/10.18653/v1/2024.findings-acl.860)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "10. Polzak, C., Lozano, A., Sun, M.W., Burgess, J., Zhang, Y., Wu, K., and Yeung-Levy, S. (2025). Can Large Language Models Match the Conclusions of Systematic Reviews? Preprint at arXiv. [https://doi.org/10.48550/arXiv.2505.22787](https://doi.org/10.48550/arXiv.2505.22787)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "11. Yan, L.K., Niu, Q., Li, M., Zhang, Y., Yin, C.H., Fei, C., Peng, B., Bi, Z., Feng, P., Chen, K., et al. (2024). Large language model benchmarks in medical tasks. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2410.21348](https://doi.org/10.48550/arXiv.2410.21348)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "12. Jin, Q., Dhingra, B., Liu, Z., Cohen, W.W., and Lu, X. (2019). PubMedQA: A Dataset for Biomedical Research Question Answering. In In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) (Hong Kong, China: Association for Computational Linguistics), pp. 2567–2577. [https://doi.org/10.18653/v1/D19-1259](https://doi.org/10.18653/v1/D19-1259)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "13. Woolf, S.H., Grol, R., Hutchinson, A., Eccles, M., and Grimshaw, J. (1999). Potential benefits, limitations, and harms of clinical guidelines. BMJ 318, 527–530. [https://doi.org/10.1136/bmj.318.7182.527](https://doi.org/10.1136/bmj.318.7182.527)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "14. Li, X., Gao, M., Hao, Y., Li, T., Wan, G., Wang, Z., and Wang, Y. (2025). MedGUIDE: Benchmarking Clinical Decision-Making in Large Language Models. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2505.11613](https://doi.org/10.48550/arXiv.2505.11613)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "15. Fast, D., Adams, L.C., Busch, F., Fallon, C., Huppertz, M., Siepmann, R., Prucker, P., Bayerl, N., Truhn, D., Makowski, M., et al. (2024). Autonomous medical evaluation for guideline adherence of large language models. npj Digit. Med. 7, 358. [https://doi.org/10.1038/s41746-024-01356-6](https://doi.org/10.1038/s41746-024-01356-6)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "16. Angelopoulos, A.N., Bates, S., Fannjiang, C., Jordan, M.I., and Zrnic, T. (2023). Prediction-powered inference. Science 382, 669–674. [https://doi.org/10.1126/science.adi6000](https://doi.org/10.1126/science.adi6000)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "17. Rogan, W.J., and Gladen, B. (1978). Estimating prevalence from the results of a screening test. Am. J. Epidemiol. 107, 71–76. [https://doi.org/10.1093/oxfordjournals.aje.a112510](https://doi.org/10.1093/oxfordjournals.aje.a112510)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "18. Kalai, A.T., Nachum, O., Vempala, S.S., and Zhang, E. (2025). Why Language Models Hallucinate. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2509.04664](https://doi.org/10.48550/arXiv.2509.04664)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "19. Ngo, K., Kotecha, D., Walters, J.A., Manzano, L., Palazzuoli, A., van Veldhuisen, D.J., and Flather, M. (2010). Erythropoiesis-stimulating agents for anaemia in chronic heart failure patients. Cochrane Database Syst. Rev. 2010. [https://doi.org/10.1002/14651858.CD007613.pub2](https://doi.org/10.1002/14651858.CD007613.pub2)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "20. Orrell, R.W., Copeland, S., and Rose, M.R. (2010). Scapular fixation in muscular dystrophy. Cochrane Database Syst. Rev. [https://doi.org/10.1002/14651858.CD003278](https://doi.org/10.1002/14651858.CD003278)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "21. Christie, A., Dagfinrud, H., Matre, K.E., Flaatten, H.I., Osnes, H.R., and Hagen, K.B. (2010). Surgical interventions for the rheumatoid shoulder. Cochrane Database Syst. Rev. [https://doi.org/10.1002/14651858.CD006188.pub2](https://doi.org/10.1002/14651858.CD006188.pub2)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "22. Belem C.G., Kelly M., Steyvers M., Singh S., and Smyth P. (2024) Perceptions of linguistic uncertainty by language models and humans. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing. Miami, Florida, USA: Association for Computational Linguistics. pp. 8467–8502. [https://doi.org/10.18653/v1/2024.emnlp-main.483](https://doi.org/10.18653/v1/2024.emnlp-main.483)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "23. Xu, Z., Song, T., and Lee, Y.C. (2025). Confronting verbalized uncertainty: Understanding how LLM’s verbalized uncertainty influences users in AI-assisted decision-making. Int. J. Hum. Comput. Stud. 197, 103455. [https://doi.org/10.1016/j.ijhcs.2025.103455](https://doi.org/10.1016/j.ijhcs.2025.103455)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "24. Reimers, N., and Gurevych, I. (2019). Sentence-BERT: Sentence embeddings using siamese BERT-networks. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing (Association for Computational Linguistics). [https://doi.org/10.18653/v1/D19-1410](https://doi.org/10.18653/v1/D19-1410)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "25. Bowman, S., Feng, S., and Panickssery, A. (2024). LLM evaluators recognize and favor their own generations. NeurIPS 37, 68772–68802. [https://doi.org/10.52202/079017-2197](https://doi.org/10.52202/079017-2197)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "26. Xu, J., Li, G., and Jiang, J.Y. (2025). AI self-preferencing in algorithmic hiring: Empirical evidence and insights. In Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, pp. 2757–2758. [https://doi.org/10.1609/aies.v8i3.36755](https://doi.org/10.1609/aies.v8i3.36755)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "27. Rajashekar, N.C., Shin, Y.E., Pu, Y., Chung, S., You, K., Giuffre, M., Chan, C.E., Saarinen, T., Hsiao, A., Sekhon, J., et al. (2024). Human-algorithmic interaction using a large language model-augmented artificial intelligence clinical decision support system. In Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems, pp. 1–20. [https://doi.org/10.1145/3613904.3642024](https://doi.org/10.1145/3613904.3642024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "28. Breazeal, C., Chan, Y., Ghassemi, M., Jeong, H., Kim, Y., Lee, H., McDuff, D., Park, C., Park, H., and Xu, X. (2024). MDAgents: An adaptive collaboration of LLMs for medical decision-making. NeurIPS 37, 79410–79452. [https://doi.org/10.52202/079017-2522](https://doi.org/10.52202/079017-2522)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "29. Kellogg, K.C., and Sadeh-Sharvit, S. (2022). Pragmatic AI-augmentation in mental healthcare: key technologies, potential benefits, and real-world challenges and solutions for frontline clinicians. Front. Psychiatr. 13, 990370. [https://doi.org/10.3389/fpsyt.2022.990370](https://doi.org/10.3389/fpsyt.2022.990370)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "30. Huang, Z., Yang, E., Shen, J., Gratzinger, D., Eyerer, F., Liang, B., Nirschl, J., Bingham, D., Dussaq, A.M., Kunder, C., et al. (2025). A pathologist–AI collaboration framework for enhancing diagnostic accuracies and efficiencies. Nat. Biomed. Eng. 9, 455–470. [https://doi.org/10.1038/s41551-024-01223-5](https://doi.org/10.1038/s41551-024-01223-5)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "31. Sun, W., Li, M., Sileo, D., Davis, J., and Moens, M.F. (2025). Generating explanations in medical question-answering by expectation maximization inference over evidence. ACM Trans. Comput. Healthc. 6, 1–23. [https://doi.org/10.1145/3712296](https://doi.org/10.1145/3712296)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "32. Xiong, G., Jin, Q., Lu, Z., and Zhang, A. (2024). Benchmarking retrievalaugmented generation for medicine. In Findings of the Association for Computational Linguistics ACL 2024 (Association for Computational"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Linguistics), pp. 6233–6251. [https://doi.org/10.18653/v1/2024.findings-acl.372](https://doi.org/10.18653/v1/2024.findings-acl.372)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "33. Matsumoto, N., Moran, J., Choi, H., Hernandez, M.E., Venkatesan, M., Wang, P., and Moore, J.H. (2024). KRAGEN: a knowledge graphenhanced RAG framework for biomedical problem solving using large language models. Bioinformatics 40, btae353. [https://doi.org/10.1093/bioin-formatics/btae353](https://doi.org/10.1093/bioinformatics/btae353)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "34. Manes, I., Ronn, N., Cohen, D., Ber, R.I., and Horowitz-Kugler, Z. (2024). K-QA: A real-world medical Q&A benchmark. In Proceedings of the 23rd Workshop on Biomedical Natural Language Processing (Bangkok, Thailand: Association for Computational Linguistics), pp. 277–294. [https://doi.org/10.18653/v1/2024.bionlp-1.22](https://doi.org/10.18653/v1/2024.bionlp-1.22)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "35. Arora, R.K., Wei, J., Hicks, R.S., Bowman, P., Quiñ onero-Candela, J., Tsimpourlas, F., Sharman, M., Shah, M., Vallone, A., Beutel, A., et al."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "(2025). Healthbench: Evaluating large language models towards improved human health. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2505.08775](https://doi.org/10.48550/arXiv.2505.08775)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "36. [Gulati, M., Levy, P.D., Mukherjee, D., Amsterdam, E., Bhatt, D.L., Birtcher, K.K., Blankstein, R., Boyd, J., Bullock-Palmer, R.P., Conejo, T., et al. (2021). AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR guideline for the evaluation and diagnosis of chest pain: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. J. Am. Coll. Cardiol. 78, e187–e285](http://refhub.elsevier.com/S2666-3899%2826%2900028-0/sref38)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "37. Wang, C., and Chen, Y.T. (2026). MEDAL dataset: Evaluating large language models for evidence-based clinical question answering. Zenodo. [https://doi.org/10.5281/zenodo.18363150](https://doi.org/10.5281/zenodo.18363150)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "38. Chen, Y.T., and Wang, C. (2026). yiqunchen/medal: Manuscript-submission. Zenodo. [https://doi.org/10.5281/zenodo.18372374](https://doi.org/10.5281/zenodo.18372374)."
+    }
+  ]
+}

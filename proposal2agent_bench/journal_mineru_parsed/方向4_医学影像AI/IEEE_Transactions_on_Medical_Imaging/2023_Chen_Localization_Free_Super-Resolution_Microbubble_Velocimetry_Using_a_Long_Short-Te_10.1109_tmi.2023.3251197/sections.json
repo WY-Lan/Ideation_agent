@@ -1,0 +1,155 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2023_Chen_Localization_Free_Super-Resolution_Microbubble_Velocimetry_Using_a_Long_Short-Te_10.1109_tmi.2023.3251197.pdf",
+  "sections": [
+    {
+      "heading": "Localization Free Super-Resolution Microbubble Velocimetry Using a Long Short-Term Memory Neural Network",
+      "level": 1,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 15
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "I. INTRODUCTION",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "II. Methods",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "A. Deep-SMV Architecture and Design",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "B. CAM Optical and Mouse Brain ULM Image-Based Training Data Simulation",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "2) CAM Vessel Flow Dynamics Model: A binary vessel map of each CAM",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "C. Ethics Approval",
+      "level": 2,
+      "page": 8,
+      "block_index": 9
+    },
+    {
+      "heading": "D. Ultrasound Imaging",
+      "level": 2,
+      "page": 8,
+      "block_index": 11
+    },
+    {
+      "heading": "E. Microbubble Flow Phantom",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "F. Ex Ovo CAM Imaging",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "G. Mouse Brain Imaging",
+      "level": 2,
+      "page": 9,
+      "block_index": 11
+    },
+    {
+      "heading": "H. Conventional ULM Image Processing and Analysis",
+      "level": 2,
+      "page": 10,
+      "block_index": 7
+    },
+    {
+      "heading": "III. Results",
+      "level": 2,
+      "page": 10,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Deep-SMV Architecture Efficiently Uses Spatiotemporal MB Data",
+      "level": 2,
+      "page": 10,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Flow Channel Phantom Validates Deep-SMV Reconstructions",
+      "level": 2,
+      "page": 10,
+      "block_index": 12
+    },
+    {
+      "heading": "C. Deep-SMV Outperforms Conventional ULM on Short Data Segments",
+      "level": 2,
+      "page": 11,
+      "block_index": 7
+    },
+    {
+      "heading": "D. Chicken Embryo CAM Velocimetry Reveals Super-Resolved Vascular Pulsatility",
+      "level": 2,
+      "page": 11,
+      "block_index": 9
+    },
+    {
+      "heading": "E. Tissue-Specific Training Data Improves the Performance of Deep-SMV",
+      "level": 2,
+      "page": 12,
+      "block_index": 9
+    },
+    {
+      "heading": "F. Mouse Brain Deep-SMV Pulsatility Follow Cardiac Cycle",
+      "level": 2,
+      "page": 13,
+      "block_index": 9
+    },
+    {
+      "heading": "IV. Discussion",
+      "level": 2,
+      "page": 14,
+      "block_index": 6
+    },
+    {
+      "heading": "Supplementary Material",
+      "level": 2,
+      "page": 16,
+      "block_index": 9
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 16,
+      "block_index": 11
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 16,
+      "block_index": 13
+    }
+  ]
+}

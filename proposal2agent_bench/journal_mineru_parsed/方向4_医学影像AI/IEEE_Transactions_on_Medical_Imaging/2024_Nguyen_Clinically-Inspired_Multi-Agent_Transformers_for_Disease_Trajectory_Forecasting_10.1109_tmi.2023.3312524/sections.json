@@ -1,0 +1,149 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Nguyen_Clinically-Inspired_Multi-Agent_Transformers_for_Disease_Trajectory_Forecasting_10.1109_tmi.2023.3312524.pdf",
+  "sections": [
+    {
+      "heading": "Clinically-Inspired Multi-Agent Transformers for Disease Trajectory Forecasting From Multimodal Data",
+      "level": 1,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 16
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 1,
+      "block_index": 18
+    },
+    {
+      "heading": "I. Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "To summarize, our contributions are the following:",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "II. Related Work",
+      "level": 2,
+      "page": 3,
+      "block_index": 12
+    },
+    {
+      "heading": "A. Knee Osteoarthritis Prognosis",
+      "level": 2,
+      "page": 3,
+      "block_index": 13
+    },
+    {
+      "heading": "B. Alzheimer’s Disease Prognosis",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "C. Transformers for Vision Tasks",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "D. Multimodal Data Processing With Transformers",
+      "level": 2,
+      "page": 4,
+      "block_index": 11
+    },
+    {
+      "heading": "III. Methods",
+      "level": 2,
+      "page": 4,
+      "block_index": 13
+    },
+    {
+      "heading": "A. The CLIMAT Framework: A Conceptual Overview",
+      "level": 2,
+      "page": 4,
+      "block_index": 14
+    },
+    {
+      "heading": "B. Technical Realization",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "C. Calibrated Loss Based on Upper Bound for Multi-Task",
+      "level": 2,
+      "page": 8,
+      "block_index": 7
+    },
+    {
+      "heading": "D. Multi-Task Learning for Disease Trajectory Forecasting",
+      "level": 2,
+      "page": 10,
+      "block_index": 9
+    },
+    {
+      "heading": "IV. Experiments",
+      "level": 2,
+      "page": 11,
+      "block_index": 10
+    },
+    {
+      "heading": "A. Data",
+      "level": 2,
+      "page": 11,
+      "block_index": 11
+    },
+    {
+      "heading": "B. Experimental Setup",
+      "level": 2,
+      "page": 12,
+      "block_index": 11
+    },
+    {
+      "heading": "C. Ablation Studies",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    },
+    {
+      "heading": "D. Performance and Calibration Comparisons to Competitive Baselines",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "E. Attention Maps Over Multiple Modalities",
+      "level": 2,
+      "page": 15,
+      "block_index": 11
+    },
+    {
+      "heading": "V. Conclusion",
+      "level": 2,
+      "page": 16,
+      "block_index": 9
+    },
+    {
+      "heading": "Acknowledgment",
+      "level": 2,
+      "page": 17,
+      "block_index": 10
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    }
+  ]
+}

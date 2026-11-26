@@ -1,0 +1,338 @@
+{
+  "source": "9037_Distribution_Corrected_De.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Wensong Bai, Chufan Chen, Yichao Fu, Qihang Xu, Chao Zhang, and Hui Qian. Rebalancing return coverage for conditional sequence modeling in offline reinforcement learning. In The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Dimitri P Bertsekas. Weighted sup-norm contractions in dynamic programming: A review and some new applications. Dept. Elect. Eng. Comput. Sci., Massachusetts Inst. Technol., Cambridge, MA, USA, Tech. Rep. LIDS-P-2884, page 5, 2012."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Dimitri P Bertsekas and John N Tsitsiklis. Neuro-dynamic programming: an overview. In Proceedings of 1995 34th IEEE conference on decision and control, volume 1, pages 560–564. IEEE, 1995."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Stephen Boyd and Lieven Vandenberghe. Convex optimization. Cambridge university press, 2004."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] David Brandfonbrener, Alberto Bietti, Jacob Buckman, Romain Laroche, and Joan Bruna. When does return-conditioned supervised learning work for offline reinforcement learning? Advances in Neural Information Processing Systems, 35:1542–1553, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Yevgen Chebotar, Quan Vuong, Karol Hausman, Fei Xia, Yao Lu, Alex Irpan, Aviral Kumar, Tianhe Yu, Alexander Herzog, Karl Pertsch, et al. Q-transformer: Scalable offline reinforcement learning via autoregressive q-functions. In Conference on Robot Learning, pages 3909–3928. PMLR, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Lili Chen, Kevin Lu, Aravind Rajeswaran, Kimin Lee, Aditya Grover, Misha Laskin, Pieter Abbeel, Aravind Srinivas, and Igor Mordatch. Decision transformer: Reinforcement learning via sequence modeling. Advances in neural information processing systems, 34:15084–15097, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Scott Emmons, Benjamin Eysenbach, Ilya Kostrikov, and Sergey Levine. Rvs: What is essential for offline rl via supervised learning? arXiv preprint arXiv:2112.10751, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Ben Eysenbach, Sergey Levine, and Russ R Salakhutdinov. Replacing rewards with examples: Example-based policy search via recursive classification. Advances in Neural Information Processing Systems, 34:11541–11552, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Justin Fu, Aviral Kumar, Ofir Nachum, George Tucker, and Sergey Levine. D4rl: Datasets for deep data-driven reinforcement learning. arXiv preprint arXiv:2004.07219, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Scott Fujimoto and Shixiang Shane Gu. A minimalist approach to offline reinforcement learning. Advances in neural information processing systems, 34:20132–20145, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Scott Fujimoto, Herke Hoof, and David Meger. Addressing function approximation error in actor-critic methods. In International conference on machine learning, pages 1587–1596. PMLR, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Scott Fujimoto, David Meger, and Doina Precup. Off-policy deep reinforcement learning without exploration. In International conference on machine learning, pages 2052–2062. PMLR, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Scott Fujimoto, David Meger, and Doina Precup. Off-policy deep reinforcement learning without exploration. In International conference on machine learning, pages 2052–2062. PMLR, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Scott Fujimoto, David Meger, and Doina Precup. A deep reinforcement learning approach to marginalized importance sampling with the successor representation. In International Conference on Machine Learning, pages 3518–3529. PMLR, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Divyansh Garg, Shuvam Chakraborty, Chris Cundy, Jiaming Song, and Stefano Ermon. Iq-learn: Inverse soft-q learning for imitation. Advances in Neural Information Processing Systems, 34: 4028–4039, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Matthieu Geist, Bruno Scherrer, and Olivier Pietquin. A theory of regularized markov decision processes. In International conference on machine learning, pages 2160–2169. PMLR, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio. Generative adversarial networks. Communications of the ACM, 63(11):139–144, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Ishaan Gulrajani, Faruk Ahmed, Martin Arjovsky, Vincent Dumoulin, and Aaron C Courville. Improved training of wasserstein gans. Advances in neural information processing systems, 30, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Hado Hasselt. Double q-learning. Advances in neural information processing systems, 23, 2010."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Zhang-Wei Hong, Pulkit Agrawal, Rémi Tachet des Combes, and Romain Laroche. Harnessing mixed offline reinforcement learning datasets via trajectory weighting. arXiv preprint arXiv:2306.13085, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Zhang-Wei Hong, Aviral Kumar, Sathwik Karnik, Abhishek Bhandwaldar, Akash Srivastava, Joni Pajarinen, Romain Laroche, Abhishek Gupta, and Pulkit Agrawal. Beyond uniform sampling: Offline reinforcement learning with imbalanced datasets. Advances in Neural Information Processing Systems, 36:4985–5009, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] Shengchao Hu, Li Shen, Ya Zhang, and Dacheng Tao. Graph decision transformer. arXiv preprint arXiv:2303.03747, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Shengchao Hu, Li Shen, Ya Zhang, and Dacheng Tao. Prompt-tuning decision transformer with preference ranking. arXiv preprint arXiv:2305.09648, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Shengchao Hu, Ziqing Fan, Chaoqin Huang, Li Shen, Ya Zhang, Yanfeng Wang, and Dacheng Tao. Q-value regularized transformer for offline reinforcement learning. In International Conference on Machine Learning, pages 19165–19181. PMLR, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] Xiaohan Hu, Yi Ma, Chenjun Xiao, Yan Zheng, and HAO Jianye. Iteratively refined behavior regularization for offline reinforcement learning. In NeurIPS 2023 Workshop on Distribution Shifts: New Frontiers with Foundation Models, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[27] Michael Janner, Qiyang Li, and Sergey Levine. Offline reinforcement learning as one big sequence modeling problem. Advances in neural information processing systems, 34:1273–1286, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Li Jiang, Sijie Cheng, Jielin Qiu, Haoran Xu, Wai Kin Chan, and Zhao Ding. Offline reinforcement learning with imbalanced datasets. arXiv preprint arXiv:2307.02752, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Geon-Hyeong Kim, Seokin Seo, Jongmin Lee, Wonseok Jeon, HyeongJoo Hwang, Hongseok Yang, and Kee-Eung Kim. Demodice: Offline imitation learning with supplementary imperfect demonstrations. In International Conference on Learning Representations, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Diederik P Kingma and Jimmy Ba. Adam: A method for stochastic optimization. arXiv preprint arXiv:1412.6980, 2014."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Ilya Kostrikov, Rob Fergus, Jonathan Tompson, and Ofir Nachum. Offline reinforcement learning with fisher divergence critic regularization. In International Conference on Machine Learning, pages 5774–5783. PMLR, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Ilya Kostrikov, Ashvin Nair, and Sergey Levine. Offline reinforcement learning with implicit q-learning. arXiv preprint arXiv:2110.06169, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Aviral Kumar, Justin Fu, Matthew Soh, George Tucker, and Sergey Levine. Stabilizing offpolicy q-learning via bootstrapping error reduction. Advances in Neural Information Processing Systems, 32, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Aviral Kumar, Aurick Zhou, George Tucker, and Sergey Levine. Conservative q-learning for offline reinforcement learning. Advances in Neural Information Processing Systems, 33: 1179–1191, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Michail G Lagoudakis and Ronald Parr. Least-squares policy iteration. Journal of machine learning research, 4(Dec):1107–1149, 2003."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Sascha Lange, Thomas Gabel, and Martin Riedmiller. Batch reinforcement learning. In Reinforcement learning: State-of-the-art, pages 45–73. Springer, 2012."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Jongmin Lee, Wonseok Jeon, Byungjun Lee, Joelle Pineau, and Kee-Eung Kim. Optidice: Offline policy optimization via stationary distribution correction estimation. In International Conference on Machine Learning, pages 6120–6130. PMLR, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Sergey Levine, Aviral Kumar, George Tucker, and Justin Fu. Offline reinforcement learning: Tutorial, review, and perspectives on open problems. arXiv preprint arXiv:2005.01643, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] Jianxiong Li, Xianyuan Zhan, Haoran Xu, Xiangyu Zhu, Jingjing Liu, and Ya-Qin Zhang. When data geometry meets deep function: Generalizing offline reinforcement learning. arXiv preprint arXiv:2205.11027, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Jianxiong Li, Xiao Hu, Haoran Xu, Jingjing Liu, Xianyuan Zhan, Qingyong Jia, and Ya-Qin Zhang. Mind the gap: Offline policy optimization for imperfect rewards. In International Conference on Learning Representations (ICLR), 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] Qiang Liu, Lihong Li, Ziyang Tang, and Dengyong Zhou. Breaking the curse of horizon: Infinite-horizon off-policy estimation. Advances in neural information processing systems, 31, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] Jiafei Lyu, Xiaoteng Ma, Xiu Li, and Zongqing Lu. Mildly conservative q-learning for offline reinforcement learning. Advances in Neural Information Processing Systems, 35, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] Yecheng Ma, Andrew Shen, Dinesh Jayaraman, and Osbert Bastani. Versatile offline imitation from observations and examples via regularized state-occupancy matching. In International Conference on Machine Learning, pages 14639–14663. PMLR, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[44] Shie Mannor, Duncan Simester, Peng Sun, and John N Tsitsiklis. Bias and variance approximation in value function estimates. Management Science, 53(2):308–322, 2007."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[45] Rémi Munos. Error bounds for approximate policy iteration. In Proceedings of the Twentieth International Conference on International Conference on Machine Learning, pages 560–567, 2003."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Rémi Munos. Performance bounds in l\\_p-norm for approximate value iteration. SIAM journal on control and optimization, 46(2):541–561, 2007."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Ofir Nachum, Yinlam Chow, Bo Dai, and Lihong Li. DualDICE: Behavior-agnostic estimation of discounted stationary distribution corrections. In Advances in Neural Information Processing Systems (NeurIPS), 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Georg Ostrovski, Pablo Samuel Castro, and Will Dabney. The difficulty of passive learning in deep reinforcement learning. Advances in Neural Information Processing Systems, 34: 23283–23295, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] Mark D Pendrith, Malcolm RK Ryan, and CC Sammut. Estimator variance in reinforcement learning: Theoretical problems and practical solutions. University of New South Wales, School of Computer Science and Engineering, 1997."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Xue Bin Peng, Aviral Kumar, Grace Zhang, and Sergey Levine. Advantage-weighted regression: Simple and scalable off-policy reinforcement learning. arXiv preprint arXiv:1910.00177, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] Paria Rashidinejad, Hanlin Zhu, Kunhe Yang, Stuart Russell, and Jiantao Jiao. Optimal conservative offline rl with general function approximation via augmented lagrangian. arXiv preprint arXiv:2211.00716, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Harshit Sikchi, Qinqing Zheng, Amy Zhang, and Scott Niekum. Dual rl: Unification and new methods for reinforcement and imitation learning. In The Twelfth International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] Richard S Sutton and Andrew G Barto. Reinforcement learning: An introduction. MIT press, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[54] Richard S Sutton, Doina Precup, and Satinder Singh. Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning. Artificial Intelligence, 1999."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[55] Shengpu Tang and Jenna Wiens. Model selection for offline reinforcement learning: Practical considerations for healthcare settings. In Machine Learning for Healthcare Conference, pages 2–35. PMLR, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[56] Sebastian Thrun and Anton Schwartz. Issues in using function approximation for reinforcement learning. In Proceedings of the 1993 connectionist models summer school, pages 255–263. Psychology Press, 2014."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[57] Emanuel Todorov, Tom Erez, and Yuval Tassa. Mujoco: A physics engine for model-based control. In 2012 IEEE/RSJ international conference on intelligent robots and systems, pages 5026–5033. IEEE, 2012."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[58] Nino Vieillard, Tadashi Kozuno, Bruno Scherrer, Olivier Pietquin, Rémi Munos, and Matthieu Geist. Leverage the average: an analysis of kl regularization in reinforcement learning. Advances in Neural Information Processing Systems, 33:12163–12174, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[59] Yuanfu Wang, Chao Yang, Ying Wen, Yu Liu, and Yu Qiao. Critic-guided decision transformer for offline reinforcement learning. arXiv preprint arXiv:2312.13716, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[60] Yifan Wu, George Tucker, and Ofir Nachum. Behavior regularized offline reinforcement learning. arXiv preprint arXiv:1911.11361, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[61] Tengyang Xie, Ching-An Cheng, Nan Jiang, Paul Mineiro, and Alekh Agarwal. Bellmanconsistent pessimism for offline reinforcement learning. Advances in neural information processing systems, 34:6683–6694, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[62] Taku Yamagata, Ahmed Khalil, and Raul Santos-Rodriguez. Q-learning decision transformer: Leveraging dynamic programming for conditional sequence modelling in offline rl. In International Conference on Machine Learning, pages 38989–39007. PMLR, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[63] Kai Yan, Alex Schwing, and Yu-Xiong Wang. Reinforcement learning gradients as vitamin for online finetuning decision transformers. Advances in Neural Information Processing Systems, 37:38590–38628, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[64] Wenhao Zhan, Baihe Huang, Audrey Huang, Nan Jiang, and Jason Lee. Offline reinforcement learning with realizability and single-policy concentrability. In Conference on Learning Theory, pages 2730–2775. PMLR, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[65] Hongling Zheng, Li Shen, Yong Luo, Deheng Ye, Shuhan Xu, Bo Du, Jialie Shen, and Dacheng Tao. Value-guided decision transformer: A unified reinforcement learning framework for online and offline settings. In The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[66] Konrad Zolna, Alexander Novikov, Ksenia Konyushkova, Caglar Gulcehre, Ziyu Wang, Yusuf Aytar, Misha Denil, Nando De Freitas, and Scott Reed. Offline learning from demonstrations and unlabeled experience. arXiv preprint arXiv:2011.13885, 2020."
+    }
+  ]
+}

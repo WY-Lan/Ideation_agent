@@ -1,0 +1,348 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_An_IoT-LLM_A_framework_for_enhancing_large_language_model_reasoning_from_real-world_10.1016_j.patter.2025.101429.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "1. Radford, A., Narasimhan, K., Salimans, T., and Sutskever, I. (2018). Improving language understanding by generative pre-training. Tech. Rep. OpenAI. [https://cdn.openai.com/research-covers/language-unsupervised/language\\_understanding\\_paper.pdf](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "2. [Radford, A., Wu, J., Child, R., Luan, D., Amodei, D., and Sutskever, I. (2019). Language models are unsupervised multitask learners. OpenAI blog 1, 9](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref2)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "3. [Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J.D., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., et al. (2020). Language models are few-shot learners. Adv. Neural Inf. Process. Syst. 33, 1877–1901](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref3)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "4. Achiam, J., Adler, S., Agarwal, S., Ahmad, L., Akkaya, I., Aleman, F.L., Almeida, D., Altenschmidt, J., Altman, S., Anadkat, S., et al. (2023). Gpt-4 technical report. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2303.08774](https://doi.org/10.48550/arXiv.2303.08774)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "5. Dosovitskiy, A., Beyer, L., Kolesnikov, A., Weissenborn, D., Zhai, X., Unterthiner, T., Dehghani, M., Minderer, M., Heigold, G., Gelly, S., et al. (2021). An image is worth 16× 16 words: Transformers for image recognition at scale. In Proceedings of the International Conference on Learning Representations (ICLR) 2021 [https://openreview.net/forum?id=YicbFdNTTy](https://openreview.net/forum?id=YicbFdNTTy)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "6. Ho, J., Jain, A., and Abbeel, P. (2020). Denoising diffusion probabilistic models. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2006.11239](https://doi.org/10.48550/arXiv.2006.11239)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "7. [Peebles, W., and Xie, S. (2023). Scalable diffusion models with transformers. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pp. 4195–4205](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref7)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "8. Blattmann, A., Dockhorn, T., Kulal, S., Mendelevitch, D., Kilian, M., Lorenz, D., Levi, Y., English, Z., Voleti, V., Letts, A., et al. (2023). Stable video diffusion: Scaling latent video diffusion models to large datasets. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2311.15127](https://doi.org/10.48550/arXiv.2311.15127)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "9. Kim, M.J., Pertsch, K., Karamcheti, S., Xiao, T., Balakrishna, A., Nair, S., Rafailov, R., Foster, E., Lam, G., Sanketi, P., et al. (2024). Openvla: An open-source vision-language-action model. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2406.09246](https://doi.org/10.48550/arXiv.2406.09246)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "10. [Mu, Y., Zhang, Q., Hu, M., Wang, W., Ding, M., Jin, J., Wang, B., Dai, J., Qiao, Y., and Luo, P. (2023). Embodiedgpt: Vision-language pre-training via embodied chain of thought. Adv. Neural Inf. Process. Syst. 36, 25081–25094](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref10)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "11. Wang, J., Wu, Z., Li, Y., Jiang, H., Shu, P., Shi, E., Hu, H., Ma, C., Liu, Y., Wang, X., et al. (2024). Large language models for robotics: Opportunities, challenges, and perspectives. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2401.04334](https://doi.org/10.48550/arXiv.2401.04334)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "12. [Alkaissi, H., and McFarlane, S.I. (2023). Artificial hallucinations in chatgpt: implications in scientific writing. Cureus 15, e35179](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref12)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "13. Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., Chen, Q., Peng, W., Feng, X., Qin, B., and Liu, T. (2025). A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions. Preprint at arXiv 43, 1–55. [https://doi.org/10.1145/3703155](https://doi.org/10.1145/3703155)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "14. Brooks, T., Peebles, B., Holmes, C., DePue, W., Guo, Y., Jing, L., Schnurr, D., Taylor, J., Luhman, T., Luhman, E., et al. (2024). Video generation models as world simulators. [https://openai.com/research/video-generation-models-as-world-simulators](https://openai.com/research/video-generation-models-as-world-simulators)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "15. Dawid, A., and LeCun, Y. (2023). Introduction to latent variable energybased models: A path towards autonomous machine intelligence. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2306.02572](https://doi.org/10.48550/arXiv.2306.02572)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "16. Garrido, Q., Assran, M., Ballas, N., Bardes, A., Najman, L., and LeCun, Y. (2024). Learning and leveraging world models in visual representation learning. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2403.00504](https://doi.org/10.48550/arXiv.2403.00504)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "17. Liu, H., Yan, W., Zaharia, M., and Abbeel, P. (2024). World model on million-length video and language with ringattention. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2402.08268](https://doi.org/10.48550/arXiv.2402.08268)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "18. [Churchland, P.S., and Sejnowski, T.J. (1988). Perspectives on cognitive neuroscience. Science 242, 741–745](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref18)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "19. [Saxe, R.R., Whitfield-Gabrieli, S., Scholz, J., and Pelphrey, K.A. (2009). Brain regions for perceiving and reasoning about other people in schoolaged children. Child Dev. 80, 1197–1209](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref19)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "20. [Hobeika, L., Diard-Detoeuf, C., Garcin, B., Levy, R., and Volle, E. (2016). General and specialized brain correlates for analogical reasoning: A meta-analysis of functional imaging studies. Hum. Brain Mapp. 37, 1953–1969](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref20)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "21. [Grezes, J., Fonlupt, P., Bertenthal, B., Delon-Martin, C., Segebarth, C., and Decety, J. (2001). Does perception of biological motion rely on specific brain regions? Neuroimage 13, 775–785](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref21)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "22. [Fedorenko, E., Piantadosi, S.T., and Gibson, E.A.F. (2024). Language is primarily a tool for communication rather than thought. Nature 630, 575–586](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref22)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "23. Zhang, J., Huang, J., Jin, S., and Lu, S. (2024). Vision-language models for vision tasks: A survey. IEEE Trans. Pattern Anal. Mach. Intell. 46, 5625–5644. [https://doi.org/10.1109/TPAMI.2024.3369699](https://doi.org/10.1109/TPAMI.2024.3369699)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "24. [Madakam, S., Ramaswamy, R., and Tripathi, S. (2015). Internet of things (iot): A literature review. J. Comput. Commun. 03, 164–173](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref24)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "25. [Xu, H., Han, L., Yang, Q., Li, M., and Srivastava, M. (2024). Penetrative ai: Making llms comprehend the physical world. In Proceedings of the 25th International Workshop on Mobile Computing Systems and Applications, pp. 1–7](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref25)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "26. Ji, S., Zheng, X., and Wu, C. (2024). Hargpt: Are llms zero-shot human activity recognizers?. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2403.02727](https://doi.org/10.48550/arXiv.2403.02727)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "27. [Zhou, L., Schellaert, W., Martı´nez-Plumed, F., Moros-Daval, Y., Ferri, C.,](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref27) and Herná ndez-Orallo, J. (2024). Larger and more instructable language [models become less reliable. Nature 634, 1–8](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref27)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "28. [Gruver, N., Finzi, M., Qiu, S., and Wilson, A.G. (2024). Large language models are zero-shot time series forecasters. Adv. Neural Inf. Process. Syst. 36](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref28)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "29. [Abdi, H., and Williams, L.J. (2010). Principal component analysis. WIREs Computational Stats. 2, 433–459](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref29)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "30. [Tharwat, A., Gaber, T., Ibrahim, A., and Hassanien, A.E. (2017). Linear discriminant analysis: A detailed tutorial. AI communications 30, 169–190](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref30)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "31. [Cieslak, M.C., Castelfranco, A.M., Roncalli, V., Lenz, P.H., and Hartline, D.K. (2020). t-distributed stochastic neighbor embedding (t-sne): A tool for eco-physiological transcriptomic analysis. Mar. Genom. 51, 100723](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref31)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "32. McInnes, L., Healy, J., and Melville, J. (2018). Umap: Uniform manifold approximation and projection for dimension reduction. Preprint at arXiv. [https://doi.org/10.48550/arXiv.1802.03426](https://doi.org/10.48550/arXiv.1802.03426)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "33. [Howard, A., Sandler, M., Chu, G., Chen, L.C., Chen, B., Tan, M., Wang, W., Zhu, Y., Pang, R., Vasudevan, V., et al. (2019). Searching for mobilenetv3. In Proceedings of the IEEE/CVF international conference on computer vision, pp. 1314–1324](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref33)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "34. [Tan, M., and Le, Q. (2019). Efficientnet: Rethinking model scaling for convolutional neural networks. In International conference on machine learning (PMLR), pp. 6105–6114](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref34)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "35. [Liu, Z., Lin, Y., Cao, Y., Hu, H., Wei, Y., Zhang, Z., Lin, S., and Guo, B. (2021). Swin transformer: Hierarchical vision transformer using shifted windows. In Proceedings of the IEEE/CVF international conference on computer vision, pp. 10012–10022](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref35)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "36. [Qi, C.R., Yi, L., Su, H., and Guibas, L.J. (2017). Pointnet++: Deep hierarchical feature learning on point sets in a metric space. Adv. Neural Inf. Process. Syst. 30](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref36)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "37. [Hu, Q., Yang, B., Xie, L., Rosa, S., Guo, Y., Wang, Z., Trigoni, N., and Markham, A. (2020). Randla-net: Efficient semantic segmentation of large-scale point clouds. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pp. 11108–11117](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref37)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "38. [Han, J., Gong, K., Zhang, Y., Wang, J., Zhang, K., Lin, D., Qiao, Y., Gao, P., and Yue, X. (2024). Onellm: One framework to align all modalities with language. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 26584–26595](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref38)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "39. Zhang, Y., Gong, K., Zhang, K., Li, H., Qiao, Y., Ouyang, W., and Yue, X. (2023). Meta-transformer: A unified framework for multimodal learning. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2307.10802](https://doi.org/10.48550/arXiv.2307.10802)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "40. [Li, F., Huang, J., Gao, Y., and Dong, W. (2023). Chatiot: Zero-code generation of trigger-action based iot programs with chatgpt. In Proceedings of the 7th Asia-Pacific Workshop on Networking, pp. 219–220](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref40)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "41. Cui, H., Du, Y., Yang, Q., Shao, Y., and Liew, S.C. (2023). Llmind: Orchestrating ai and iot with llms for complex task execution. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2312.09007](https://doi.org/10.48550/arXiv.2312.09007)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "42. [Du, J., Jia, B., and Fu, X. (2023). Space brain: An ai autonomous spatial decision system. In CAAI International Conference on Artificial Intelligence (Springer), pp. 61–67](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref42)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "43. [Yang, L., Wei, C., Yang, J., Xia, W., Yang, Y., Luo, Y., Niyato, D., Sun, L., and Liu, Z. (2025). Fuzzcode: Code large language model-based fuzz testing for industrial iot programs. IEEE Internet Things J.](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref43)"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "44. [Xia, Y., Chen, Y., Zhao, Y., Kuang, L., Liu, X., Hu, J., and Liu, Z. (2024). Fcllm-dt: Enpowering federated continual learning with large language models for digital twin-based industrial iot. IEEE Internet Things J. 12, 6070–6081](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref44)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "45. Xu, H., Han, L., Yang, Q., Li, M., and Srivastava, M. (2024). Penetrative AI: Making LLMs comprehend the physical world. In Findings of the Association for Computational Linguistics ACL 2024. Bangkok, Thailand and virtual meeting, L.W. Ku, A. Martins, and V. Srikumar, eds. (Association for Computational Linguistics), pp. 7324–7341. [https://aclanthology.org/2024.findings-acl.437](https://aclanthology.org/2024.findings-acl.437)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "46. Moody, G.B., and Mark, R.G. (2001). The impact of the mit-bih arrhythmia database. IEEE Eng. Med. Biol. Mag. 20, 45–50. [https://doi.org/10.1109/51.932724](https://doi.org/10.1109/51.932724)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "47. [Yang, J., Huang, H., Zhou, Y., Chen, X., Xu, Y., Yuan, S., Zou, H., Lu, C.X., and Xie, L. (2024). Mm-fi: Multi-modal non-intrusive 4d human dataset for versatile wireless sensing. Adv. Neural Inf. Process. Syst. 36](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref47)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "48. Zhang, X., Chowdhury, R.R., Gupta, R.K., and Shang, J. (2024). Large language models for time series: A survey. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2402.01801](https://doi.org/10.48550/arXiv.2402.01801)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "49. [Spathis, D., and Kawsar, F. (2024). The first step is the hardest: pitfalls of representing and tokenizing temporal data for large language models. J. Am. Med. Inf. Assoc. 31, 2151–2158](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref49)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "50. Singh, A.K., and Strouse, D. (2024). Tokenization counts: the impact of tokenization on arithmetic in frontier llms. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2402.14903](https://doi.org/10.48550/arXiv.2402.14903)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "51. [Krishnamurthi, R., Kumar, A., Gopinathan, D., Nayyar, A., and Qureshi, B. (2020). An overview of iot sensor data processing, fusion, and analysis techniques. Sensors 20, 6076](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref51)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "52. [Kim, D., and Heo, T.Y. (2022). Anomaly detection with feature extraction based on machine learning using hydraulic system iot sensor data. Sensors 22, 2479](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref52)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "53. [Wu, D., Shi, H., Wang, H., Wang, R., and Fang, H. (2019). A feature-based learning system for internet of things applications. IEEE Internet Things J. 6, 1928–1937](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref53)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "54. [Lin, J., Keogh, E., Wei, L., and Lonardi, S. (2007). Experiencing sax: a novel symbolic representation of time series. Data Min. Knowl. Discov. 15, 107–144](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref54)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "55. [Keogh, E., Chakrabarti, K., Pazzani, M., and Mehrotra, S. (2001). Dimensionality reduction for fast similarity search in large time series databases. Knowl. Inf. Syst. 3, 263–286](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref55)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "56. Poliakov, M., and Shvai, N. (2024). Multi-meta-rag: Improving rag for multi-hop queries using database filtering with llm-extracted metadata. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2406.13213](https://doi.org/10.48550/arXiv.2406.13213)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "57. [Park, J.S., O’Brien, J., Cai, C.J., Morris, M.R., Liang, P., and Bernstein, M.S. (2023). Generative agents: Interactive simulacra of human behavior. In Proceedings of the 36th annual acm symposium on user interface software and technology, pp. 1–22](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref57)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "58. [Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E.H., Le, Q.V., and Zhou, D. (2022). Chain-of-thought Prompting Elicits Reasoning in Large Language Models (NeurIPS)](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref58)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "59. Reyes-Ortiz, J., Anguita, D., Oneto, L., and Parra, X. (2015). Smartphonebased recognition of human activities and postural transitions. UCI Machine Learning Repository. [https://doi.org/10.24432/C54G7M](https://doi.org/10.24432/C54G7M)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "60. Helwig, N., Pignanelli, E., and Schtze, A. (2018). Condition monitoring of hydraulic systems. In UCI Machine Learning Repository. [https://doi.org/10.24432/C5CW21](https://doi.org/10.24432/C5CW21)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "61. [Zhuravchak, A., Kapshii, O., and Pournaras, E. (2022). Human activity recognition based on wi-fi csi data-a deep neural network approach. Procedia Comput. Sci. 198, 59–66](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref61)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "62. [Huang, H., Yang, J., Fang, X., Jiang, H., and Xie, L. (2023). Varifi: Variational inference for indoor pedestrian localization and tracking using imu and wifi rss. IEEE Internet Things J. 10, 9049–9061](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref62)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "63. Behdin, K., Dai, Y., Fatahibaarzi, A., Gupta, A., Song, Q., Tang, S., Sang, H., Dexter, G., Zhu, S., Zhu, S., et al. (2025). Efficient ai in practice: Training and deployment of efficient llms for industry applications. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2502.14305](https://doi.org/10.48550/arXiv.2502.14305)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "64. Fang, L., Yu, X., Cai, J., Chen, Y., Wu, S., Liu, Z., Yang, Z., Lu, H., Gong, X., Liu, Y., et al. (2025). Knowledge distillation and dataset distillation of large"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "language models: Emerging trends, challenges, and future directions. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2504.14772](https://doi.org/10.48550/arXiv.2504.14772)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "65. [Douzandeh Zenoozi, A., Erhan, L., Liotta, A., and Cavallaro, L. (2025). A comparative study of neural network pruning strategies for industrial applications. Front. Comput. Sci. 7, 1563942](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref65)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "66. [Lang, J., Guo, Z., and Huang, S. (2024). A comprehensive study on quantization techniques for large language models. In 2024 4th International Conference on Artificial Intelligence, Robotics, and Communication (ICAIRC) (IEEE), pp. 224–231](http://refhub.elsevier.com/S2666-3899%2825%2900277-6/sref66)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "67. An, T. (2025). Morpheus-an/iot-agent: cell patterns (v1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.17310907](https://doi.org/10.5281/zenodo.17310907)."
+    }
+  ]
+}

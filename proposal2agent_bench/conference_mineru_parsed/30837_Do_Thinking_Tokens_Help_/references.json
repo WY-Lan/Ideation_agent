@@ -1,0 +1,343 @@
+{
+  "source": "30837_Do_Thinking_Tokens_Help_.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Marah Abdin, Sahaj Agarwal, Ahmed Awadallah, Vidhisha Balachandran, Harkirat Behl, Lingjiao Chen, Gustavo de Rosa, Suriya Gunasekar, Mojan Javaheripi, Neel Joshi, et al. Phi-4-reasoning technical report, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Bang An, Sicheng Zhu, Ruiyi Zhang, Michael-Andrei Panaitescu-Liess, Yuancheng Xu, and Furong Huang. Automatic pseudo-harmful prompt generation for evaluating false refusals in large language models. In First Conference on Language Modeling, 2024. URL [https://openreview.net/forum?id=ljFgX6A8NL](https://openreview.net/forum?id=ljFgX6A8NL)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Cem Anil, Esin Durmus, Nina Panickssery, Mrinank Sharma, Joe Benton, Sandipan Kundu, Joshua Batson, Meg Tong, Jesse Mu, Daniel Ford, et al. Many-shot jailbreaking. Advances in Neural Information Processing Systems, 37:129696–129742, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ivan Arcuschin, Jett Janiak, Robert Krzyzanowski, Senthooran Rajamanoharan, Neel Nanda, and Arthur Conmy. Chain-of-thought reasoning in the wild is not always faithful. arXiv preprint arXiv:2503.08679, 2025. URL [https://arxiv.org/abs/2503.08679.](https://arxiv.org/abs/2503.08679)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, Carol Chen, Catherine Olsson, Christopher Olah, Danny Hernandez, Dawn Drain, Deep Ganguli, Dustin Li, Eli Tran-Johnson, Ethan Perez, Jamie Kerr, Jared Mueller, Jeffrey Ladish, Joshua Landau, Kamal Ndousse, Kamile Lukosuite, Liane Lovitt, Michael Sellitto, Nelson Elhage, Nicholas Schiefer, Noemi Mercado, Nova DasSarma, Robert Lasenby, Robin Larson, Sam Ringer, Scott Johnston, Shauna Kravec, Sheer El Showk, Stanislav Fort, Tamera Lanham, Timothy Telleen-Lawton, Tom Conerly, Tom Henighan, Tristan Hume, Samuel R. Bowman, Zac Hatfield-Dodds, Ben Mann, Dario Amodei, Nicholas Joseph, Sam McCandlish, Tom Brown, and Jared Kaplan. Constitutional ai: Harmlessness from ai feedback, 2022. URL [https://arxiv.org/abs/2212.08073.](https://arxiv.org/abs/2212.08073)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Bowen Baker, Joost Huizinga, Leo Gao, Zehao Dou, Melody Y. Guan, Aleksander Madry, Wojciech Zaremba, Jakub Pachocki, and David Farhi. Monitoring reasoning models for misbehavior and the risks of promoting obfuscation. arXiv preprint arXiv:2503.11926, 2025. URL [https://arxiv.org/abs/2503.11926](https://arxiv.org/abs/2503.11926)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Siddharth Boppana, Annabel Ma, Max Loeffler, Raphael Sarfati, Eric Bigelow, Atticus Geiger, Owen Lewis, and Jack Merullo. Reasoning theater: Disentangling model beliefs from chain-of-thought, 2026. URL [https://arxiv.org/abs/2603.05488.](https://arxiv.org/abs/2603.05488)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Faeze Brahman, Sachin Kumar, Vidhisha Balachandran, Pradeep Dasigi, Valentina Pyatkin, Abhilasha Ravichander, Sarah Wiegreffe, Nouha Dziri, Khyathi Chandu, Jack Hessel, et al. The art of saying no: Contextual noncompliance in language models. In Advances in Neural Information Processing Systems, 2024. URL [https://arxiv.org/abs/2407.12043.](https://arxiv.org/abs/2407.12043)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Kyle Cox, Darius Kianersi, and Adrià Garriga-Alonso. Decoding answers before chain-of-thought: Evidence from pre-cot probes and activation steering, 2026. URL [https://arxiv.org/abs/2603.01437](https://arxiv.org/abs/2603.01437)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ganqu Cui, Lifan Yuan, Ning Ding, Guanming Yao, Bingxiang He, Wei Zhu, Yuan Ni, Guotong Xie, Ruobing Xie, Yankai Lin, Zhiyuan Liu, and Maosong Sun. Ultrafeedback: Boosting language models with scaled ai feedback, 2023. URL [https://arxiv.org/abs/2310.01377.](https://arxiv.org/abs/2310.01377)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Justin Cui, Wei-Lin Chiang, Ion Stoica, and Cho-Jui Hsieh. OR-Bench: An over-refusal benchmark for large language models. In International Conference on Machine Learning, 2025. URL [https://arxiv.org/abs/2405.20947.](https://arxiv.org/abs/2405.20947)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "DeepSeek-AI. Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning, 2025. URL [https://arxiv.org/abs/2501.12948.](https://arxiv.org/abs/2501.12948)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Scott Emmons, Erik Jenner, David K. Elson, Rif A. Saurous, Senthooran Rajamanoharan, Heng Chen, Irhum Shafkat, and Rohin Shah. When chain of thought is necessary, language models struggle to evade monitors. arXiv preprint arXiv:2507.05246, 2025. URL [https://arxiv.org/abs/2507.05246](https://arxiv.org/abs/2507.05246)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Melody Y. Guan, Manas Joglekar, Eric Wallace, Saachi Jain, Boaz Barak, Alec Helyar, Rachel Dias, Andrea Vallone, Hongyu Ren, Jason Wei, Hyung Won Chung, Sam Toyer, Johannes Heidecke, Alex Beutel, and Amelia Glaese. Deliberative alignment: Reasoning enables safer language models. arXiv preprint arXiv:2412.16339, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Seungju Han, Kavel Rao, Allyson Ettinger, Liwei Jiang, Bill Yuchen Lin, Nathan Lambert, Yejin Choi, and Nouha Dziri. Wildguard: Open one-stop moderation tools for safety risks, jailbreaks, and refusals of llms. In Advances in Neural Information Processing Systems, volume 37, 2024. doi: 10.52202/079017-0261."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Maggie Huan, Yuetai Li, Tuney Zheng, Xiaoyu Xu, Seungone Kim, Minxin Du, Radha Poovendran, Graham Neubig, and Xiang Yue. Does math reasoning improve general LLM capabilities? understanding transferability of LLM reasoning. arXiv preprint arXiv:2507.00432, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "John Hughes, Sara Price, Aengus Lynch, Rylan Schaeffer, Fazl Barez, Sanmi Koyejo, Henry Sleight, Erik Jones, Ethan Perez, and Mrinank Sharma. Best-of-n jailbreaking. arXiv preprint arXiv:2412.03556, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Yeonjun In, Wonjoong Kim, Sangwu Park, and Chanyoung Park. R1-ACT: Efficient reasoning model safety alignment by activating safety knowledge, 2025. URL [https://arxiv.org/abs/2508.00324](https://arxiv.org/abs/2508.00324)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Wonje Jeung, Sangyeon Yoon, Minsuk Kahng, and Albert No. SAFEPATH: Preventing harmful reasoning in chain-of-thought via early alignment, 2025. URL [https://arxiv.org/abs/2505.14667](https://arxiv.org/abs/2505.14667)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Jiaming Ji, Donghai Hong, Borong Zhang, Boyuan Chen, Juntao Dai, Boren Zheng, Tianyi Qiu, Jiayi Zhou, Kaile Wang, Boxuan Li, Sirui Han, Yike Guo, and Yaodong Yang. Pku-saferlhf: Towards multi-level safety alignment for llms with human preference, 2024. URL [https://arxiv.org/abs/2406.15513](https://arxiv.org/abs/2406.15513)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Fengqing Jiang, Zhangchen Xu, Yuetai Li, Luyao Niu, Zhen Xiang, Bo Li, Bill Yuchen Lin, and Radha Poovendran. Safechain: Safety of language models with long chain-of-thought reasoning capabilities, 2025. URL [https://arxiv.org/abs/2502.12025.](https://arxiv.org/abs/2502.12025)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Liwei Jiang, Kavel Rao, Seungju Han, Allyson Ettinger, Faeze Brahman, Sachin Kumar, Niloofar Mireshghallah, Ximing Lu, Maarten Sap, Yejin Choi, and Nouha Dziri. WildTeaming at scale: From in-the-wild jailbreaks to (adversarially) safer language models. In Advances in Neural Information Processing Systems, 2024. URL [https://arxiv.org/abs/2406.18510.](https://arxiv.org/abs/2406.18510)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Su-Hyeon Kim, Hyundong Jin, Yejin Lee, and Yo-Sub Han. How does the thinking step influence model safety? an entropy-based safety reminder for LRMs, 2026. URL [https://arxiv.org/abs/2601.03662](https://arxiv.org/abs/2601.03662)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Taeyoun Kim, Fahim Tajwar, Aditi Raghunathan, and Aviral Kumar. Reasoning as an adaptive defense for safety. In NeurIPS 2025 Workshop: Reliable ML from Unreliable Data, 2025. URL [https://openreview.net/forum?id=fbqpswqlI5.](https://openreview.net/forum?id=fbqpswqlI5)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Christina Q. Knight, Kaustubh Deshpande, Ved Sirdeshmukh, Meher Mankikar, Scale Red Team, SEAL Research Team, and Julian Michael. Fortress: Frontier risk evaluation for national security and public safety, 2025. URL [https://arxiv.org/abs/2506.14922.](https://arxiv.org/abs/2506.14922)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Takeshi Kojima, Shixiang Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke Iwasawa. Large language models are zero-shot reasoners. In Advances in Neural Information Processing Systems, volume 35, 2022. URL [https://arxiv.org/abs/2205.11916.](https://arxiv.org/abs/2205.11916)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Tomek Korbak, Mikita Balesni, Elizabeth Barnes, Yoshua Bengio, et al. Chain of thought monitorability: A new and fragile opportunity for ai safety, 2025. URL [https://arxiv.org/abs/2507.11473](https://arxiv.org/abs/2507.11473)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, and Ion Stoica. Efficient memory management for large language model serving with pagedattention, 2023. URL [https://arxiv.org/abs/2309.06180.](https://arxiv.org/abs/2309.06180)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Tamera Lanham, Anna Chen, Ansh Radhakrishnan, Benoit Steiner, Carson Denison, et al. Measuring faithfulness in chain-of-thought reasoning. arXiv preprint arXiv:2307.13702, 2023. URL [https://arxiv.org/abs/2307.13702](https://arxiv.org/abs/2307.13702)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Seanie Lee, Sangwoo Park, Yumin Choi, Gyeongman Kim, Minki Kang, Jihun Yun, Dongmin Park, Jongho Park, and Sung Ju Hwang. THINKSAFE: Self-generated safety alignment for reasoning models, 2026. URL [https://arxiv.org/abs/2601.23143.](https://arxiv.org/abs/2601.23143)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Nathaniel Li, Ziwen Han, Ian Steneker, Willow Primack, Riley Goodside, Hugh Zhang, Zifan Wang, Cristina Menghini, and Summer Yue. Llm defenses are not robust to multi-turn human jailbreaks yet. arXiv preprint arXiv:2408.15221, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Shang Liu, Hanyu Pei, and Zeyan Liu. Shallowjail: Steering jailbreaks against large language models, 2026. URL [https://arxiv.org/abs/2602.07107.](https://arxiv.org/abs/2602.07107)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xiaogeng Liu, Nan Xu, Muhao Chen, and Chaowei Xiao. Autodan: Generating stealthy jailbreak prompts on aligned large language models. arXiv preprint arXiv:2310.04451, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yue Liu, Xiaoxin He, Miao Xiong, Jinlan Fu, Shumin Deng, and Bryan Hooi. Flipattack: Jailbreak llms via flipping. arXiv preprint arXiv:2410.02832, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Anay Mehrotra, Manolis Zampetakis, Paul Kassianik, Blaine Nelson, Hyrum Anderson, Yaron Singer, and Amin Karbasi. Tree of attacks: Jailbreaking black-box llms automatically. Advances in Neural Information Processing Systems, 37:61065–61105, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "OpenAI. gpt-oss-120b & gpt-oss-20b model card, 2025a. URL [https://openai.com/index/gpt-oss-model-card/](https://openai.com/index/gpt-oss-model-card/)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "OpenAI. Technical report: Performance and baseline evaluations of gpt-oss-safeguard-120b and gpt-oss-safeguard-20b. Technical report, OpenAI, October 2025b. URL [https://openai.com/index/gpt-oss-safeguard-technical-report/.](https://openai.com/index/gpt-oss-safeguard-technical-report/)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Inkit Padhi, Manish Nagireddy, Giandomenico Cornacchia, Subhajit Chaudhury, Tejaswini Pedapati, Pierre Dognin, Keerthiram Murugesan, Erik Miehling, Martín Santillán Cooper, Kieran Fraser, Giulio Zizzo, Muhammad Zaid Hameed, Mark Purcell, Michael Desmond, Qian Pan, Zahra Ashktorab, Inge Vejsbjerg, Elizabeth M. Daly, Michael Hind, Werner Geyer, Ambrish Rawat, Kush R. Varshney, and Prasanna Sattigeri. Granite guardian, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Fábio Perez and Ian Ribeiro. Ignore previous prompt: Attack techniques for language models. arXiv preprint arXiv:2211.09527, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Hoang Phan, Victor Li, and Qi Lei. Think twice, generate once: Safeguarding by progressive self-reflection, 2025. URL [https://arxiv.org/abs/2510.01270.](https://arxiv.org/abs/2510.01270)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xiangyu Qi, Ashwinee Panda, Kaifeng Lyu, Xiao Ma, Subhrajit Roy, Ahmad Beirami, Prateek Mittal, and Peter Henderson. Safety alignment should be made more than just a few tokens deep. In The Thirteenth International Conference on Learning Representations, 2025. URL [https://openreview.net/forum?id=6Mxhg9PtDE.](https://openreview.net/forum?id=6Mxhg9PtDE)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Qingyu Ren, Qianyu He, Bowei Zhang, Jie Zeng, Jiaqing Liang, Yanghua Xiao, Weikang Zhou, Zeye Sun, and Fei Yu. Beyond the trade-off: Self-supervised reinforcement learning for reasoning models’ instruction following, 2025. URL [https://arxiv.org/abs/2508.02150.](https://arxiv.org/abs/2508.02150)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y. K. Li, Y. Wu, and Daya Guo. Deepseekmath: Pushing the limits of mathematical reasoning in open language models, 2024. URL [https://arxiv.org/abs/2402.03300.](https://arxiv.org/abs/2402.03300)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Yunhao Tang, Sid Wang, Lovish Madaan, and Rémi Munos. Beyond verifiable rewards: Scaling reinforcement learning in language models to unverifiable data. In Advances in Neural Information Processing Systems, 2025. URL [https://openreview.net/forum?id=pc6M9h3T9m.](https://openreview.net/forum?id=pc6M9h3T9m)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Team OLMo. Olmo 3, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Miles Turpin, Julian Michael, Ethan Perez, and Samuel R. Bowman. Language models don’t always say what they think: Unfaithful explanations in chain-of-thought prompting. NeurIPS, 2023. URL [https://arxiv.org/abs/2305.04388.](https://arxiv.org/abs/2305.04388)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Cheng Wang, Yue Liu, Baolong Bi, Duzhen Zhang, Zhong-Zhi Li, Yingwei Ma, Yufei He, Shengju Yu, Xinfeng Li, Junfeng Fang, Jiaheng Zhang, and Bryan Hooi. Safety in large reasoning models: A survey, 2025a. URL [https://arxiv.org/abs/2504.17704.](https://arxiv.org/abs/2504.17704)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Yueyi Wang. Scaling laws of refusal robustness: Why bigger LMs are not necessarily safer, 2026. URL [https://openreview.net/forum?id=6x4DWjhMsH](https://openreview.net/forum?id=6x4DWjhMsH). ICLR 2026 desk-rejected submission, OpenReview."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Zijun Wang, Haoqin Tu, Yuhan Wang, Juncheng Wu, Yanqing Liu, Jieru Mei, Brian R. Bartoldson, Bhavya Kailkhura, and Cihang Xie. STAR-1: Safer alignment of reasoning LLMs with 1k data, 2025b. URL [https://arxiv.org/abs/2504.01903.](https://arxiv.org/abs/2504.01903)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Alexander Wei, Nika Haghtalab, and Jacob Steinhardt. Jailbroken: How does llm safety training fail? Advances in neural information processing systems, 36:80079–80110, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, and Denny Zhou. Chain-of-thought prompting elicits reasoning in large language models. In Advances in Neural Information Processing Systems, volume 35, 2022. URL [https://arxiv.org/abs/2201.11903](https://arxiv.org/abs/2201.11903)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Zeming Wei, Qiaosheng Zhang, Xia Hu, and Xingcheng Xu. RAPO: Risk-aware preference optimization for generalizable safe reasoning, 2026. URL [https://arxiv.org/abs/2602.04224.](https://arxiv.org/abs/2602.04224)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chang Gao, Chengen Huang, Chenxu Lv, et al. Qwen3 technical report, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Qingyu Yin, Chak Tou Leong, Linyi Yang, Wenxuan Huang, Wenjie Li, Xiting Wang, Jaehong Yoon, YunXing, XingYu, and Jinjin Gu. Refusal falls off a cliff: How safety alignment fails in reasoning?, 2025. URL [https://arxiv.org/abs/2510.06036.](https://arxiv.org/abs/2510.06036)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Jiahao Yu, Xingwei Lin, Zheng Yu, and Xinyu Xing. Gptfuzzer: Red teaming large language models with auto-generated jailbreak prompts. arXiv preprint arXiv:2309.10253, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Ping Yu, Jack Lanchantin, Tianlu Wang, Weizhe Yuan, Olga Golovneva, Ilia Kulikov, Sainbayar Sukhbaatar, Jason Weston, and Jing Xu. Cot-self-instruct: Building high-quality synthetic prompts for reasoning and non-reasoning tasks, 2025. URL [https://arxiv.org/abs/2507.23751.](https://arxiv.org/abs/2507.23751)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Haonan Zhang, Dongxia Wang, Yi Liu, Kexin Chen, Jiashui Wang, Xinlei Ying, Long Liu, and Wenhai Wang. Orfuzz: Fuzzing the \"other side\" of llm safety – testing over-refusal, 2025a. URL [https://arxiv.org/abs/2508.11222.](https://arxiv.org/abs/2508.11222)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Yichi Zhang, Siyuan Zhang, Yao Huang, Zeyu Xia, Zhengwei Fang, Xiao Yang, Ranjie Duan, Dong Yan, Yinpeng Dong, and Jun Zhu. STAIR: Improving safety alignment with introspective reasoning. In Forty-second International Conference on Machine Learning, 2025b. URL [https://openreview.net/forum?id=aHzPGyUhZa.](https://openreview.net/forum?id=aHzPGyUhZa)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Zhehao Zhang, Weijie Xu, Fanyou Wu, and Chandan K. Reddy. FalseReject: A resource for improving contextual safety and mitigating over-refusals in LLMs via structured reasoning. arXiv preprint arXiv:2505.08054, 2025c."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Haiquan Zhao, Chenhan Yuan, Fei Huang, Xiaomeng Hu, Yichang Zhang, An Yang, Bowen Yu, Dayiheng Liu, Jingren Zhou, Junyang Lin, et al. Qwen3guard technical report, 2025a."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Shiji Zhao, Ranjie Duan, Jiexi Liu, Xiaojun Jia, Fengxiang Wang, Cheng Wei, Ruoxi Cheng, Yong Xie, Chang Liu, Qing Guo, Jialing Tao, Hui Xue, and Xingxing Wei. Strata-sword: A hierarchical safety evaluation towards llms based on reasoning complexity of jailbreak instructions, 2025b. URL [https://arxiv.org/abs/2509.01444.](https://arxiv.org/abs/2509.01444)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Xuandong Zhao, Xianjun Yang, Tianyu Pang, Chao Du, Lei Li, Yu-Xiang Wang, and William Yang Wang. Weak-to-strong jailbreaking on large language models, 2025c. URL [https://arxiv.org/abs/2401.17256](https://arxiv.org/abs/2401.17256)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Denny Zhou, Nathanael Schärli, Le Hou, Jason Wei, Nathan Scales, Xuezhi Wang, Dale Schuurmans, Claire Cui, Olivier Bousquet, Quoc V. Le, and Ed H. Chi. Least-to-most prompting enables complex reasoning in large language models. In International Conference on Learning Representations, 2023. URL [https://openreview.net/forum?id=WZH7099tgfM.](https://openreview.net/forum?id=WZH7099tgfM)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Kaiwen Zhou, Chengzhi Liu, Xuandong Zhao, Shreedhar Jangam, Jayanth Srinivasa, Gaowen Liu, Dawn Song, and Xin Eric Wang. The hidden risks of large reasoning models: A safety assessment of r1, 2025a. URL [https://arxiv.org/abs/2502.12659.](https://arxiv.org/abs/2502.12659)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Kaiwen Zhou, Xuandong Zhao, Gaowen Liu, Jayanth Srinivasa, Aosong Feng, Dawn Song, and Xin Eric Wang. SafeKey: Amplifying aha-moment insights for safety reasoning, 2025b. URL [https://arxiv.org/abs/2505.16186.](https://arxiv.org/abs/2505.16186)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Lexin Zhou, Wout Schellaert, Fernando Martínez-Plumed, Yael Moros-Daval, Cèsar Ferri, and José Hernández-Orallo. Larger and more instructable language models become less reliable. Nature, 634:61–68, 2024. doi: 10.1038/s41586-024-07930-y. URL [https://www.nature.com/articles/s41586-024-07930-y](https://www.nature.com/articles/s41586-024-07930-y)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Andy Zou, Zifan Wang, Nicholas Carlini, Milad Nasr, J Zico Kolter, and Matt Fredrikson. Universal and transferable adversarial attacks on aligned language models. arXiv preprint arXiv:2307.15043, 2023."
+    }
+  ]
+}

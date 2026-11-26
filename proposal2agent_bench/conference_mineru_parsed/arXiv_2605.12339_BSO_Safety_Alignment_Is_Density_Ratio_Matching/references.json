@@ -1,0 +1,108 @@
+{
+  "source": "arXiv_2605.12339_BSO_Safety_Alignment_Is_Density_Ratio_Matching.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 9,
+      "type": "text",
+      "text": "Mohammad Gheshlaghi Azar, Zhaohan Daniel Guo, Bilal Piot, Remi Munos, Mark Rowland, Michal Valko, and Daniele Calandriello. A general theoretical paradigm to understand learning from"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "human preferences. In International Conference on Artificial Intelligence and Statistics, pages 4447–4455. PMLR, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Ralph Allan Bradley and Milton E Terry. Rank analysis of incomplete block designs: I. the method of paired comparisons. Biometrika, 39(3/4):324–345, 1952."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Lev M Bregman. The relaxation method of finding the common point of convex sets and its application to the solution of problems in convex programming. USSR computational mathematics and mathematical physics, 7(3):200–217, 1967."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Josef Dai, Xuehai Pan, Ruiyang Sun, Jiaming Ji, Xinbo Xu, Mickel Liu, Yizhou Wang, and Yaodong Yang. Safe rlhf: Safe reinforcement learning from human feedback. arXiv preprint arXiv:2310.12773, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Kawin Ethayarajh, Winnie Xu, Niklas Muennighoff, Dan Jurafsky, and Douwe Kiela. Kto: Model alignment as prospect theoretic optimization. arXiv preprint arXiv:2402.01306, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Michael U Gutmann and Aapo Hyvärinen. Noise-contrastive estimation of unnormalized statistical models, with applications to natural image statistics. Journal of machine learning research, 13(2), 2012."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Jiayuan Huang, Arthur Gretton, Karsten Borgwardt, Bernhard Schölkopf, and Alex Smola. Correcting sample selection bias by unlabeled data. Advances in neural information processing systems, 19, 2006."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Xinmeng Huang, Shuo Li, Edgar Dobriban, Osbert Bastani, Hamed Hassani, and Dongsheng Ding. One-shot safety alignment for large language models via optimal dualization. Advances in Neural Information Processing Systems, 37:84350–84383, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Geon-Hyeong Kim, Yu Jin Kim, Byoungjip Kim, Honglak Lee, Kyunghoon Bae, Youngsoo Jang, and Moontae Lee. SafeDPO: A simple approach to direct preference optimization with enhanced safety. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=PJdw4VBsXD.](https://openreview.net/forum?id=PJdw4VBsXD)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yeongmin Kim, Heesun Bae, Byeonghu Na, and Il-Chul Moon. Preference optimization by estimating the ratio of the data distribution. arXiv preprint arXiv:2505.19601, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Zixuan Liu, Xiaolin Sun, and Zizhan Zheng. Enhancing llm safety via constrained direct preference optimization. arXiv preprint arXiv:2403.02475, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Chenlin Meng, Kristy Choi, Jiaming Song, and Stefano Ermon. Concrete score matching: Generalized score matching for discrete data. Advances in Neural Information Processing Systems, 35:34532–34545, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yu Meng, Mengzhou Xia, and Danqi Chen. Simpo: Simple preference optimization with a referencefree reward. Advances in Neural Information Processing Systems, 37:124198–124235, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "XuanLong Nguyen, Martin J Wainwright, and Michael Jordan. Estimating divergence functionals and the likelihood ratio by penalized convex risk minimization. Advances in neural information processing systems, 20, 2007."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Long Ouyang, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, et al. Training language models to follow instructions with human feedback. Advances in neural information processing systems, 35:27730–27744, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Christopher D Manning, Stefano Ermon, and Chelsea Finn. Direct preference optimization: Your language model is secretly a reward model. Advances in neural information processing systems, 36:53728–53741, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal policy optimization algorithms. arXiv preprint arXiv:1707.06347, 2017."
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "text": "Masashi Sugiyama, Taiji Suzuki, and Takafumi Kanamori. Density-ratio matching under the bregman divergence: a unified framework of density-ratio estimation. Annals of the Institute of Statistical Mathematics, 64:1009–1044, October 2012. doi: 10.1007/s10463-011-0343-8. URL [https://doi.org/10.1007/s10463-011-0343-8.](https://doi.org/10.1007/s10463-011-0343-8)"
+    },
+    {
+      "page": 11,
+      "type": "text",
+      "text": "Akifumi Wachi, Thien Q Tran, Rei Sato, Takumi Tanabe, and Youhei Akimoto. Stepwise alignment for constrained language model policy optimization. Advances in Neural Information Processing Systems, 37:104471–104520, 2024."
+    }
+  ]
+}

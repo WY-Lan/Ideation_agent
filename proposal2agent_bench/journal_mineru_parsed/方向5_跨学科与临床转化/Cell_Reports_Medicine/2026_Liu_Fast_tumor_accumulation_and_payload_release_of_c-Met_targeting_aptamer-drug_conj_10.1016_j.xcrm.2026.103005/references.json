@@ -1,0 +1,408 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Liu_Fast_tumor_accumulation_and_payload_release_of_c-Met_targeting_aptamer-drug_conj_10.1016_j.xcrm.2026.103005.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "1. Skead, G., and Govender, D. (2015). Gene of the month: MET. J. Clin. Pathol. 68, 405–409. [https://doi.org/10.1136/jclinpath-2015-203050](https://doi.org/10.1136/jclinpath-2015-203050)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "2. Trusolino, L., Bertotti, A., and Comoglio, P.M. (2010). MET signalling: principles and functions in development, organ regeneration and cancer. Nat. Rev. Mol. Cell Biol. 11, 834–848. [https://doi.org/10.1038/nrm3012](https://doi.org/10.1038/nrm3012)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "3. Ho-Yen, C.M., Jones, J.L., and Kermorgant, S. (2015). The clinical and functional significance of c-Met in breast cancer: a review. Breast Cancer Res. 17, 52. [https://doi.org/10.1186/s13058-015-0547-6](https://doi.org/10.1186/s13058-015-0547-6)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "4. Bradley, C.A., Salto-Tellez, M., Laurent-Puig, P., Bardelli, A., Rolfo, C., Tabernero, J., Khawaja, H.A., Lawler, M., Johnston, P.G., and Schaeybroeck, S.V. (2017). Targeting c-MET in gastrointestinal tumours: rationale, opportunities and challenges. Nat. Rev. Clin. Oncol. 14, 562–576. [https://doi.org/10.1038/nrclinonc.2017.40](https://doi.org/10.1038/nrclinonc.2017.40)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "5. Chen, S., Zhu, Y., Cui, J., Wang, Y., Xia, Y., Song, J., Cheng, S., Zhou, C., Zhang, D., Zhang, B., and Shi, B. (2017). The role of c-Met in prognosis and clinicopathology of renal cell carcinoma: Results from a single-centre study and systematic review. Urol. Oncol.: Seminars and Original Investigations 35, 532.e15–532.e23. [https://doi.org/10.1016/j.urolonc.2017.03.027](https://doi.org/10.1016/j.urolonc.2017.03.027)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "6. Bouattour, M., Raymond, E., Qin, S., Cheng, A.L., Stammberger, U., Locatelli, G., and Faivre, S. (2018). Recent developments of c-Met as a therapeutic target in hepatocellular carcinoma. Hepatology 67, 1132–1149. [https://doi.org/10.1002/hep.29496](https://doi.org/10.1002/hep.29496)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "7. Pothula, S.P., Xu, Z., Goldstein, D., Pirola, R.C., Wilson, J.S., and Apte, M.V. (2020). Targeting HGF/c-MET Axis in Pancreatic Cancer. Int. J. Mol. Sci. 21, 9170. [https://doi.org/10.3390/ijms21239170](https://doi.org/10.3390/ijms21239170)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "8. Finocchiaro, G., Toschi, L., Gianoncelli, L., Baretti, M., and Santoro, A. (2015). Prognostic and predictive value of MET deregulation in non-small cell lung cancer. Ann. Transl. Med. 3, 83. [https://doi.org/10.3978/j.issn.2305-5839.2015.03.43](https://doi.org/10.3978/j.issn.2305-5839.2015.03.43)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "9. Salgia, R. (2017). MET in Lung Cancer: Biomarker Selection Based on Scientific Rationale. Mol. Cancer Ther. 16, 555–565. [https://doi.org/10.1158/1535-7163.Mct-16-0472](https://doi.org/10.1158/1535-7163.Mct-16-0472)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "10. Park, S., Choi, Y.L., Sung, C.O., An, J., Seo, J., Ahn, M.J., Ahn, J.S., Park, K., Shin, Y.K., Erkin, O.C., et al. (2012). High MET copy number and MET"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "overexpression: poor outcome in non-small cell lung cancer patients. Histol. Histopathol. 27, 197–207. [https://doi.org/10.14670/hh-27.197](https://doi.org/10.14670/hh-27.197)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "11. Schrock, A.B., Frampton, G.M., Suh, J., Chalmers, Z.R., Rosenzweig, M., Erlich, R.L., Halmos, B., Goldman, J., Forde, P., Leuenberger, K., et al. (2016). Characterization of 298 Patients with Lung Cancer Harboring MET Exon 14 Skipping Alterations. J. Thorac. Oncol. 11, 1493–1502. [https://doi.org/10.1016/j.jtho.2016.06.004](https://doi.org/10.1016/j.jtho.2016.06.004)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "12. Riedel, R., Fassunke, J., Scheel, A.H., Scheffler, M., Heydt, C., Nogova, L., Michels, S., Fischer, R.N., Eisert, A., Scharpenseel, H., et al. (2024). MET Fusions in NSCLC: Clinicopathologic Features and Response to MET Inhibition. J. Thorac. Oncol. 19, 160–165. [https://doi.org/10.1016/j.jtho.2023.06.020](https://doi.org/10.1016/j.jtho.2023.06.020)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "13. Spagnolo, C.C., Ciappina, G., Giovannetti, E., Squeri, A., Granata, B., Lazzari, C., Pretelli, G., Pasello, G., and Santarpia, M. (2023). Targeting MET in Non-Small Cell Lung Cancer (NSCLC): A New Old Story? Int. J. Mol. Sci. 24, 10119. [https://doi.org/10.3390/ijms241210119](https://doi.org/10.3390/ijms241210119)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "14. Pyo, J.S., Kang, G., Cho, W.J., and Choi, S.B. (2016). Clinicopathological significance and concordance analysis of c-MET immunohistochemistry in non-small cell lung cancers: A meta-analysis. Pathol. Res. Pract. 212, 710–716. [https://doi.org/10.1016/j.prp.2016.05.006](https://doi.org/10.1016/j.prp.2016.05.006)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "15. Gridelli, C., Rossi, A., Carbone, D.P., Guarize, J., Karachaliou, N., Mok, T., Petrella, F., Spaggiari, L., and Rosell, R. (2015). Non-small-cell lung cancer. Nat. Rev. Dis. Primers 1, 15009. [https://doi.org/10.1038/nrdp.2015.9](https://doi.org/10.1038/nrdp.2015.9)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "16. Bray, F., Laversanne, M., Sung, H., Ferlay, J., Siegel, R.L., Soerjomataram, I., and Jemal, A. (2024). Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J. Clin. 74, 229–263. [https://doi.org/10.3322/caac.21834](https://doi.org/10.3322/caac.21834)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "17. Spigel, D.R., Ervin, T.J., Ramlau, R.A., Daniel, D.B., Goldschmidt, J.H., Jr., Blumenschein, G.R., Jr., Krzakowski, M.J., Robinet, G., Godbert, B., Barlesi, F., et al. (2013). Randomized phase II trial of Onartuzumab in combination with erlotinib in patients with advanced non-small-cell lung cancer. J. Clin. Oncol. 31, 4105–4114. [https://doi.org/10.1200/jco.2012.47.4189](https://doi.org/10.1200/jco.2012.47.4189)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "18. Jun, H.T., Sun, J., Rex, K., Radinsky, R., Kendall, R., Coxon, A., and Burgess, T.L. (2007). AMG 102, a fully human anti-hepatocyte growth factor/scatter factor neutralizing antibody, enhances the efficacy of temozolomide or docetaxel in U-87 MG cells and xenografts. Clin. Cancer Res. 13, 6735–6742. [https://doi.org/10.1158/1078-0432.Ccr-06-2969](https://doi.org/10.1158/1078-0432.Ccr-06-2969)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "19. Drilon, A., Cappuzzo, F., Ou, S.H.I., and Camidge, D.R. (2017). Targeting MET in Lung Cancer: Will Expectations Finally Be MET? J. Thorac. Oncol. 12, 15–26. [https://doi.org/10.1016/j.jtho.2016.10.014](https://doi.org/10.1016/j.jtho.2016.10.014)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "20. Mer, A.H., Mirzaei, Y., Misamogooe, F., Bagheri, N., Bazyari, A., Keshtkaran, Z., Meyfour, A., Shahedi, A., Amirkhani, Z., Jafari, A., et al. (2024). Progress of antibody-drug conjugates (ADCs) targeting c-Met in cancer therapy; insights from clinical and preclinical studies. Drug Deliv. Transl. Res. 14, 2963–2988. [https://doi.org/10.1007/s13346-024-01564-3](https://doi.org/10.1007/s13346-024-01564-3)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "21. Liu, X., Wang, Q., Yang, G., Marando, C., Koblish, H.K., Hall, L.M., Fridman, J.S., Behshad, E., Wynn, R., Li, Y., et al. (2011). A novel kinase inhibitor, INCB28060, blocks c-MET-dependent signaling, neoplastic activities, and cross-talk with EGFR and HER-3. Clin. Cancer Res. 17, 7127–7138. [https://doi.org/10.1158/1078-0432.Ccr-11-1157](https://doi.org/10.1158/1078-0432.Ccr-11-1157)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "22. Schuler, M., Berardi, R., Lim, W.T., de Jonge, M., Bauer, T.M., Azaro, A., Gottfried, M., Han, J.Y., Lee, D.H., Wollner, M., et al. (2020). Molecular correlates of response to capmatinib in advanced non-small-cell lung cancer: clinical and biomarker results from a phase I trial. Ann. Oncol. 31, 789–797. [https://doi.org/10.1016/j.annonc.2020.03.293](https://doi.org/10.1016/j.annonc.2020.03.293)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "23. Paik, P.K., Felip, E., Veillon, R., Sakai, H., Cortot, A.B., Garassino, M.C., Mazieres, J., Viteri, S., Senellart, H., Van Meerbeeck, J., et al. (2020). Tepotinib in Non-Small-Cell Lung Cancer with MET Exon 14 Skipping Mutations. N. Engl. J. Med. 383, 931–943. [https://doi.org/10.1056/NEJMoa2004407](https://doi.org/10.1056/NEJMoa2004407)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "24. Markham, A. (2021). Savolitinib: First Approval. Drugs 81, 1665–1670. [https://doi.org/10.1007/s40265-021-01584-0](https://doi.org/10.1007/s40265-021-01584-0)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "25. Awad, M.M., Oxnard, G.R., Jackman, D.M., Savukoski, D.O., Hall, D., Shivdasani, P., Heng, J.C., Dahlberg, S.E., Jä nne, P.A., Verma, S., et al. (2016). MET Exon 14 Mutations in Non-Small-Cell Lung Cancer Are Associated With Advanced Age and Stage-Dependent MET Genomic Amplification and c-Met Overexpression. J. Clin. Oncol. 34, 721–730. [https://doi.org/10.1200/jco.2015.63.4600](https://doi.org/10.1200/jco.2015.63.4600)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "26. Wolf, J., Seto, T., Han, J.Y., Reguart, N., Garon, E.B., Groen, H.J.M., Tan, D.S.W., Hida, T., de Jonge, M., Orlov, S.V., et al. (2020). Capmatinib in MET Exon 14-Mutated or MET-Amplified Non-Small-Cell Lung Cancer. N. Engl. J. Med. 383, 944–957. [https://doi.org/10.1056/NEJMoa2002787](https://doi.org/10.1056/NEJMoa2002787)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "27. Frampton, G.M., Ali, S.M., Rosenzweig, M., Chmielecki, J., Lu, X., Bauer, T.M., Akimov, M., Bufill, J.A., Lee, C., Jentz, D., et al. (2015). Activation of MET via diverse exon 14 splicing alterations occurs in multiple tumor types and confers clinical sensitivity to MET inhibitors. Cancer Discov. 5, 850–859. [https://doi.org/10.1158/2159-8290.Cd-15-0285](https://doi.org/10.1158/2159-8290.Cd-15-0285)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "28. Hughes, V.S., and Siemann, D.W. (2018). Have Clinical Trials Properly Assessed c-Met Inhibitors? Trends Cancer 4, 94–97. [https://doi.org/10.1016/j.trecan.2017.11.009](https://doi.org/10.1016/j.trecan.2017.11.009)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "29. Pasquini, G., and Giaccone, G. (2018). C-MET inhibitors for advanced non-small cell lung cancer. Expert Opin. Investig. Drugs 27, 363–375. [https://doi.org/10.1080/13543784.2018.1462336](https://doi.org/10.1080/13543784.2018.1462336)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "30. Yang, C.Y., Wang, L., Sun, X., Tang, M., Quan, H.T., Zhang, L.S., Lou, L.G., and Gou, S.H. (2019). SHR-A1403, a novel c-Met antibody-drug conjugate, exerts encouraging anti-tumor activity in c-Met-overexpressing models. Acta Pharmacol. Sin. 40, 971–979. [https://doi.org/10.1038/s41401-018-0198-0](https://doi.org/10.1038/s41401-018-0198-0)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "31. Gymnopoulos, M., Betancourt, O., Blot, V., Fujita, R., Galvan, D., Lieuw, V., Nguyen, S., Snedden, J., Stewart, C., Villicana, J., et al. (2020). TR1801-ADC: a highly potent cMet antibody-drug conjugate with high activity in patient-derived xenograft models of solid tumors. Mol. Oncol. 14, 54–68. [https://doi.org/10.1002/1878-0261.12600](https://doi.org/10.1002/1878-0261.12600)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "32. Min, B., Jin, J., Kim, H., Her, N.G., Park, C., Kim, D., Yang, J., Hwang, J., Kim, E., Choi, M., et al. (2020). cIRCR201-dPBD, a Novel Pyrrolobenzodiazepine Dimer-Containing Site-Specific Antibody-Drug Conjugate Targeting c-Met Overexpression Tumors. ACS Omega 5, 25798–25809. [https://doi.org/10.1021/acsomega.0c03102](https://doi.org/10.1021/acsomega.0c03102)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "33. Jin, Y., Zhang, Z., Zou, S., Li, F., Chen, H., Peng, C., Deng, X., Wen, C., Shen, B., and Zhan, Q. (2021). A Novel c-MET-Targeting Antibody-Drug Conjugate for Pancreatic Cancer. Front. Oncol. 11, 634881. [https://doi.org/10.3389/fonc.2021.634881](https://doi.org/10.3389/fonc.2021.634881)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "34. Cazes, A., Betancourt, O., Esparza, E., Mose, E.S., Jaquish, D., Wong, E., Wascher, A.A., Tiriac, H., Gymnopoulos, M., and Lowy, A.M. (2021). A MET Targeting Antibody-Drug Conjugate Overcomes Gemcitabine Resistance in Pancreatic Cancer. Clin. Cancer Res. 27, 2100–2110. [https://doi.org/10.1158/1078-0432.Ccr-20-3210](https://doi.org/10.1158/1078-0432.Ccr-20-3210)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "35. DaSilva, J.O., Yang, K., Surriga, O., Nittoli, T., Kunz, A., Franklin, M.C., Delfino, F.J., Mao, S., Zhao, F., Giurleo, J.T., et al. (2021). A Biparatopic Antibody-Drug Conjugate to Treat MET-Expressing Cancers, Including Those that Are Unresponsive to MET Pathway Blockade. Mol. Cancer Ther. 20, 1966–1976. [https://doi.org/10.1158/1535-7163.Mct-21-0009](https://doi.org/10.1158/1535-7163.Mct-21-0009)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "36. Wang, J., Anderson, M.G., Oleksijew, A., Vaidya, K.S., Boghaert, E.R., Tucker, L., Zhang, Q., Han, E.K., Palma, J.P., Naumovski, L., and Reilly, E.B. (2017). ABBV-399, a c-Met Antibody-Drug Conjugate that Targets Both MET-Amplified and c-Met-Overexpressing Tumors, Irrespective of MET Pathway Dependence. Clin. Cancer Res. 23, 992–1000. [https://doi.org/10.1158/1078-0432.Ccr-16-1568](https://doi.org/10.1158/1078-0432.Ccr-16-1568)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "37. Blair, H.A. (2025). Telisotuzumab Vedotin: First Approval. Drugs 85, 1171–1176. [https://doi.org/10.1007/s40265-025-02210-z](https://doi.org/10.1007/s40265-025-02210-z)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "38. Cruz, E., and Kayser, V. (2019). Monoclonal antibody therapy of solid tumors: clinical limitations and novel strategies to enhance treatment efficacy. Biologics 13, 33–51. [https://doi.org/10.2147/btt.S166310](https://doi.org/10.2147/btt.S166310)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "39. Yang, Y., Wang, S., Ma, P., Jiang, Y., Cheng, K., Yu, Y., Jiang, N., Miao, H., Tang, Q., Liu, F., et al. (2023). Drug conjugate-based anticancer therapy -"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "Current status and perspectives. Cancer Lett. 552, 215969. [https://doi.org/10.1016/j.canlet.2022.215969](https://doi.org/10.1016/j.canlet.2022.215969)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "40. Maiti, R., Patel, B., Patel, N., Patel, M., Patel, A., and Dhanesha, N. (2023). Antibody drug conjugates as targeted cancer therapy: past development, present challenges and future opportunities. Arch Pharm. Res. (Seoul) 46, 361–388. [https://doi.org/10.1007/s12272-023-01447-0](https://doi.org/10.1007/s12272-023-01447-0)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "41. Matsuda, Y., and Mendelsohn, B.A. (2021). Recent Advances in Drug-Antibody Ratio Determination of Antibody-Drug Conjugates. Chem. Pharm. Bull. 69, 976–983. [https://doi.org/10.1248/cpb.c21-00258](https://doi.org/10.1248/cpb.c21-00258)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "42. Hamblett, K.J., Senter, P.D., Chace, D.F., Sun, M.M.C., Lenox, J., Cerveny, C.G., Kissler, K.M., Bernhardt, S.X., Kopcha, A.K., Zabinski, R.F., et al. (2004). Effects of drug loading on the antitumor activity of a monoclonal antibody drug conjugate. Clin. Cancer Res. 10, 7063–7070. [https://doi.org/10.1158/1078-0432.Ccr-04-0789](https://doi.org/10.1158/1078-0432.Ccr-04-0789)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "43. Adem, Y.T., Schwarz, K.A., Duenas, E., Patapoff, T.W., Galush, W.J., and Esue, O. (2014). Auristatin antibody drug conjugate physical instability and the role of drug payload. Bioconjug. Chem. 25, 656–664. [https://doi.org/10.1021/bc400439x](https://doi.org/10.1021/bc400439x)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "44. Bodily, T.A., Ramanathan, A., Wei, S., Karkisaval, A., Bhatt, N., Jerez, C., Haque, M.A., Ramil, A., Heda, P., Wang, Y., et al. (2023). In pursuit of degenerative brain disease diagnosis: Dementia biomarkers detected by DNA aptamer-attached portable graphene biosensor. Proc. Natl. Acad. Sci. USA 120, e2311565120. [https://doi.org/10.1073/pnas.2311565120](https://doi.org/10.1073/pnas.2311565120)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "45. Martı´nez-Jarquı´n, S., Begley, A., Lai, Y.H., Bartolomeo, G.L., Pru�ska, A., Rotach, C., and Zenobi, R. (2022). Aptapaper─An Aptamer-Functionalized Glass Fiber Paper Platform for Rapid Upconcentration and Detection of Small Molecules. Anal. Chem. 94, 5651–5657. [https://doi.org/10.1021/acs.analchem.2c00035](https://doi.org/10.1021/acs.analchem.2c00035)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "46. Liu, Y., Alkhamis, O., Liu, X., Yu, H., Canoura, J., and Xiao, Y. (2021). Aptamer-Integrated Multianalyte-Detecting Paper Electrochemical Device. ACS Appl. Mater. Interfaces 13, 17330–17339. [https://doi.org/10.1021/acsami.1c01822](https://doi.org/10.1021/acsami.1c01822)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "47. Roloff, A., Carlini, A.S., Callmann, C.E., and Gianneschi, N.C. (2017). Micellar Thrombin-Binding Aptamers: Reversible Nanoscale Anticoagulants. J. Am. Chem. Soc. 139, 16442–16445. [https://doi.org/10.1021/jacs.7b07799](https://doi.org/10.1021/jacs.7b07799)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "48. Sun, M., Liu, S., Song, T., Chen, F., Zhang, J., Huang, J.A., Wan, S., Lu, Y., Chen, H., Tan, W., et al. (2021). Spherical Neutralizing Aptamer Inhibits SARS-CoV-2 Infection and Suppresses Mutational Escape. J. Am. Chem. Soc. 143, 21541–21548. [https://doi.org/10.1021/jacs.1c08226](https://doi.org/10.1021/jacs.1c08226)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "49. Nimjee, S.M., White, R.R., Becker, R.C., and Sullenger, B.A. (2017). Aptamers as Therapeutics. Annu. Rev. Pharmacol. Toxicol. 57, 61–79. [https://doi.org/10.1146/annurev-pharmtox-010716-104558](https://doi.org/10.1146/annurev-pharmtox-010716-104558)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "50. Banik, M., Ledray, A.P., Wu, Y., and Lu, Y. (2024). Delivering DNA Aptamers Across the Blood-Brain Barrier Reveals Heterogeneous Decreased ATP in Different Brain Regions of Alzheimer’s Disease Mouse Models. ACS Cent. Sci. 10, 1585–1593. [https://doi.org/10.1021/acs-centsci.4c00563](https://doi.org/10.1021/acscentsci.4c00563)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "51. Wang, Q., Xiao, F., Su, H., Liu, H., Xu, J., Tang, H., Qin, S., Fang, Z., Lu, Z., Wu, J., et al. (2022). Inert Pepper aptamer-mediated endogenous mRNA recognition and imaging in living cells. Nucleic Acids Res. 50, e84. [https://doi.org/10.1093/nar/gkac368](https://doi.org/10.1093/nar/gkac368)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "52. Zhang, J., Wang, L., Jä schke, A., and Sunbul, M. (2021). A Color-Shifting Near-Infrared Fluorescent Aptamer-Fluorophore Module for Live-Cell RNA Imaging. Angew. Chem. Int. Ed. 60, 21441–21448. [https://doi.org/10.1002/anie.202107250](https://doi.org/10.1002/anie.202107250)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "53. Tang, Y., Liu, H., Chen, H., Chen, Z., Liu, Y., Jin, L., Deng, Y., Li, S., and He, N. (2020). Advances in Aptamer Screening and Drug Delivery. J. Biomed. Nanotechnol. 16, 763–788. [https://doi.org/10.1166/jbn.2020.2943](https://doi.org/10.1166/jbn.2020.2943)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "54. Zhang, P., Fischer, A., Ouyang, Y., Wang, J., Sohn, Y.S., Nechushtai, R., Pikarsky, E., Fan, C., and Willner, I. (2021). Aptamer-modified DNA tetrahedra-gated metal-organic framework nanoparticle carriers for enhanced"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "chemotherapy or photodynamic therapy. Chem. Sci. 12, 14473–14483. [https://doi.org/10.1039/d1sc04229g](https://doi.org/10.1039/d1sc04229g)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "55. Xiao, Y., Pan, T., Da, W., Liu, Y., Chen, S., Chen, D., Liu, K., Zheng, Y., Xie, D., Gao, Y., et al. (2024). Aptamer-drug conjugates-loaded bacteria for pancreatic cancer synergistic therapy. Signal Transduct. Target. Ther. 9, 272. [https://doi.org/10.1038/s41392-024-01973-3](https://doi.org/10.1038/s41392-024-01973-3)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "56. Xuan, W., Peng, Y., Deng, Z., Peng, T., Kuai, H., Li, Y., He, J., Jin, C., Liu, Y., Wang, R., and Tan, W. (2018). A basic insight into aptamer-drug conjugates (ApDCs). Biomaterials 182, 216–226. [https://doi.org/10.1016/j.biomaterials.2018.08.021](https://doi.org/10.1016/j.biomaterials.2018.08.021)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "57. Tuerk, C., and Gold, L. (1990). Systematic evolution of ligands by exponential enrichment: RNA ligands to bacteriophage T4 DNA polymerase. Science 249, 505–510. [https://doi.org/10.1126/science.2200121](https://doi.org/10.1126/science.2200121)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "58. He, J., Duan, Q., Ran, C., Fu, T., Liu, Y., and Tan, W. (2023). Recent progress of aptamer‒drug conjugates in cancer therapy. Acta Pharm. Sin. B 13, 1358–1370. [https://doi.org/10.1016/j.apsb.2023.01.017](https://doi.org/10.1016/j.apsb.2023.01.017)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "59. Rö thlisberger, P., and Hollenstein, M. (2018). Aptamer chemistry. Adv. Drug Deliv. Rev. 134, 3–21. [https://doi.org/10.1016/j.addr.2018.04.007](https://doi.org/10.1016/j.addr.2018.04.007)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "60. Li, F., Lu, J., Liu, J., Liang, C., Wang, M., Wang, L., Li, D., Yao, H., Zhang, Q., Wen, J., et al. (2017). A water-soluble nucleolin aptamer-paclitaxel conjugate for tumor-specific targeting in ovarian cancer. Nat. Commun. 8, 1390. [https://doi.org/10.1038/s41467-017-01565-6](https://doi.org/10.1038/s41467-017-01565-6)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "61. He, J., Peng, T., Peng, Y., Ai, L., Deng, Z., Wang, X.Q., and Tan, W. (2020). Molecularly Engineering Triptolide with Aptamers for High Specificity and Cytotoxicity for Triple-Negative Breast Cancer. J. Am. Chem. Soc. 142, 2699–2703. [https://doi.org/10.1021/jacs.9b10510](https://doi.org/10.1021/jacs.9b10510)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "62. Yang, Q., Deng, Z., Wang, D., He, J., Zhang, D., Tan, Y., Peng, T., Wang, X.Q., and Tan, W. (2020). Conjugating Aptamer and Mitomycin C with Reductant-Responsive Linker Leading to Synergistically Enhanced Anti-cancer Effect. J. Am. Chem. Soc. 142, 2532–2540. [https://doi.org/10.1021/jacs.9b12409](https://doi.org/10.1021/jacs.9b12409)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "63. Tan, Y., Peng, Y., Ai, L., Li, Y., Qu, Y.X., Wang, D., Su, Y., Deng, T., Fu, T., Zhao, Z., et al. (2020). Aptamer Enables Consistent Maytansine Delivery through Maintaining Receptor Homeostasis for HER2 Targeted Cancer Therapy. Bioconjug. Chem. 31, 1766–1774. [https://doi.org/10.1021/acs.bioconjchem.0c00250](https://doi.org/10.1021/acs.bioconjchem.0c00250)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "64. Huang, Z., Wang, D., Long, C.Y., Li, S.H., Wang, X.Q., and Tan, W. (2021). Regulating the Anticancer Efficacy of Sgc8-Combretastatin A4 Conjugates: A Case of Recognizing the Significance of Linker Chemistry for the Design of Aptamer-Based Targeted Drug Delivery Strategies. J. Am. Chem. Soc. 143, 8559–8564. [https://doi.org/10.1021/jacs.1c03013](https://doi.org/10.1021/jacs.1c03013)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "65. Yoon, S., Huang, K.W., Reebye, V., Spalding, D., Przytycka, T.M., Wang, Y., Swiderski, P., Li, L., Armstrong, B., Reccia, I., et al. (2017). Aptamer-Drug Conjugates of Active Metabolites of Nucleoside Analogs and Cytotoxic Agents Inhibit Pancreatic Tumor Cell Growth. Mol. Ther. Nucleic Acids 6, 80–88. [https://doi.org/10.1016/j.omtn.2016.11.008](https://doi.org/10.1016/j.omtn.2016.11.008)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "66. Ueki, R., and Sando, S. (2014). A DNA aptamer to c-Met inhibits cancer cell migration. Chem. Commun. (Camb) 50, 13131–13134. [https://doi.org/10.1039/c4cc06016d](https://doi.org/10.1039/c4cc06016d)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "67. Doronina, S.O., Toki, B.E., Torgov, M.Y., Mendelsohn, B.A., Cerveny, C.G., Chace, D.F., DeBlanc, R.L., Gearing, R.P., Bovee, T.D., Siegall, C.B., et al. (2003). Development of potent monoclonal antibody auristatin conjugates for cancer therapy. Nat. Biotechnol. 21, 778–784. [https://doi.org/10.1038/nbt832](https://doi.org/10.1038/nbt832)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "68. Dubowchik, G.M., Firestone, R.A., Padilla, L., Willner, D., Hofstead, S.J., Mosure, K., Knipe, J.O., Lasch, S.J., and Trail, P.A. (2002). Cathepsin B-labile dipeptide linkers for lysosomal release of doxorubicin from internalizing immunoconjugates: model studies of enzymatic drug release and antigen-specific in vitro anticancer activity. Bioconjug. Chem. 13, 855–869. [https://doi.org/10.1021/bc025536j](https://doi.org/10.1021/bc025536j)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "69. Strop, P., Tran, T.T., Dorywalska, M., Delaria, K., Dushin, R., Wong, O.K., Ho, W.H., Zhou, D., Wu, A., Kraynov, E., et al. (2016). RN927C, a Site-Specific Trop-2 Antibody-Drug Conjugate (ADC) with Enhanced Stability, Is Highly Efficacious in Preclinical Solid Tumor Models. Mol. Cancer Ther. 15, 2698–2708. [https://doi.org/10.1158/1535-7163.Mct-16-0431](https://doi.org/10.1158/1535-7163.Mct-16-0431)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "70. Sung, Y., Choi, Y., Kim, E.S., Ryu, J.H., and Kwon, I.C. (2025). Receptorligand interactions for optimized endocytosis in targeted therapies. J. Control. Release 380, 524–538. [https://doi.org/10.1016/j.jconrel.2025.01.060](https://doi.org/10.1016/j.jconrel.2025.01.060)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "71. Lesche, S., Lehmann, D., Nagel, F., Schmid, H.A., and Schulz, S. (2009). Differential Effects of Octreotide and Pasireotide on Somatostatin Receptor Internalization and Trafficking in Vitro. J. Clin. Endocrinol. Metab. 94, 654–661. [https://doi.org/10.1210/jc.2008-1919](https://doi.org/10.1210/jc.2008-1919)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "72. Wang, J., Zheng, M., Yang, X., Zhou, X., and Zhang, S. (2023). The Role of Cathepsin B in Pathophysiologies of Non-tumor and Tumor tissues: A Systematic Review. J. Cancer 14, 2344–2358. [https://doi.org/10.7150/jca.86531](https://doi.org/10.7150/jca.86531)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "73. Kratschmer, C., and Levy, M. (2018). Targeted Delivery of Auristatin-Modified Toxins to Pancreatic Cancer Using Aptamers. Mol. Ther. Nucleic Acids 10, 227–236. [https://doi.org/10.1016/j.omtn.2017.11.013](https://doi.org/10.1016/j.omtn.2017.11.013)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "74. Powell Gray, B., Kelly, L., Ahrens, D.P., Barry, A.P., Kratschmer, C., Levy, M., and Sullenger, B.A. (2018). Tunable cytotoxic aptamer-drug conjugates for the treatment of prostate cancer. Proc. Natl. Acad. Sci. USA 115, 4761–4766. [https://doi.org/10.1073/pnas.1717705115](https://doi.org/10.1073/pnas.1717705115)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "75. Zhang, H., Jin, C., Zhang, L., Peng, B., Zhang, Y., Liu, Y., Li, L., Ye, M., Xiong, W., and Tan, W. (2022). CD71-Specific Aptamer Conjugated with Monomethyl Auristatin E for the Treatment of Uveal Melanoma. ACS Appl. Mater. Interfaces 14, 32–40. [https://doi.org/10.1021/acsami.1c13980](https://doi.org/10.1021/acsami.1c13980)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "76. Dorywalska, M., Dushin, R., Moine, L., Farias, S.E., Zhou, D., Navaratnam, T., Lui, V., Hasa-Moreno, A., Casas, M.G., Tran, T.T., et al. (2016). Molecular Basis of Valine-Citrulline-PABC Linker Instability in Site-Specific ADCs and Its Mitigation by Linker Design. Mol. Cancer Ther. 15, 958–970. [https://doi.org/10.1158/1535-7163.Mct-15-1004](https://doi.org/10.1158/1535-7163.Mct-15-1004)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "77. Su, M., Liu, Y., Lin, H., Wang, X., Ying, D., Zhang, L., Yang, C., Jiang, M., Xu, L., Wang, X., et al. (2025). An aptamer-drug conjugate for promising cancer therapy with comprehensive evaluation from rodents to non-human primates. Signal Transduct. Target. Ther. 10, 316. [https://doi.org/10.1038/s41392-025-02399-1](https://doi.org/10.1038/s41392-025-02399-1)."
+    }
+  ]
+}

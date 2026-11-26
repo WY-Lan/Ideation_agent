@@ -1,0 +1,238 @@
+{
+  "source": "arXiv_2610.04510_ManifoldCache_Training_Free_Diffusion_Acceleration.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Sudhanshu Agrawal, Risheek Garrepalli, Raghavv Goel, Mingu Lee, Christopher Lott, and Fatih Porikli. Spiffy: Multiplying diffusion llm acceleration via lossless speculative decoding. arXiv e-prints, pages arXiv–2509, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Sherwin Bahmani, Tianchang Shen, Jiawei Ren, Jiahui Huang, Yifeng Jiang, Haithem Turki, Andrea Tagliasacchi, David B. Lindell, Zan Gojcic, Sanja Fidler, Huan Ling, Jun Gao, and Xuanchi Ren. Lyra: Generative 3d scene reconstruction via video diffusion model self-distillation. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=tIVCfVnIHo.](https://openreview.net/forum?id=tIVCfVnIHo)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Giulio Biroli, Tony Bonnaire, Valentin de Bortoli, and Marc Mézard. Dynamical regimes of diffusion models. Nature Communications, 15, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Muthu Chidambaram, Khashayar Gatmiry, Sitan Chen, Holden Lee, and Jianfeng Lu. What does guidance do? A fine-grained analysis in a simple setting. In Advances in Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Valentin De Bortoli, Alexandre Galashov, Arthur Gretton, and Arnaud Doucet. Accelerated diffusion models via speculative sampling. arXiv preprint arXiv:2501.05370, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zolnamar Dorjsembe, Hsing-Kuo Pao, Sodtavilan Odonchimed, and Furen Xiao. Conditional diffusion models for semantic 3d brain mri synthesis. IEEE Journal of Biomedical and Health Informatics, 28(7):4084–4093, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Gongfan Fang, Xinyin Ma, and Xinchao Wang. Structural pruning for diffusion models. In Thirty-seventh Conference on Neural Information Processing Systems, 2023. URL [https://openreview.net/forum?id=d4f40zJJIS.](https://openreview.net/forum?id=d4f40zJJIS)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Herbert Federer. Curvature measures. Transactions of the American mathematical Society, 93(3): 418–491, 1959."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Weilun Feng, Haotong Qin, Chuanguang Yang, Zhulin An, Libo Huang, Boyu Diao, Fei Wang, Renshuai Tao, Yongjun Xu, and Michele Magno. Mpq-dm: Mixed precision quantization for extremely low bit diffusion models. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 39, pages 16595–16603, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Thorben Frank, Winfried Ripken, Gregor Lied, Klaus Robert Muller, Oliver T. Unke, and Stefan Chmiela. Sampling 3d molecular conformers with diffusion transformers. In The Thirtyninth Annual Conference on Neural Information Processing Systems, 2025. URL [https://openreview.net/forum?id=tmbx9zGVWb.](https://openreview.net/forum?id=tmbx9zGVWb)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Weizhi Gao, Zhichao Hou, Junqi Yin, Feiyi Wang, Linyu Peng, and Xiaorui Liu. Modulated diffusion: Accelerating generative modeling with modulated quantization. In Forty-second International Conference on Machine Learning, 2025. URL [https://openreview.net/forum?id=y8hMadAgrz](https://openreview.net/forum?id=y8hMadAgrz)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Tomas Geffner, Kieran Didi, Zuobai Zhang, Danny Reidenbach, Zhonglin Cao, Jason Yim, Mario Geiger, Christian Dallago, Emine Kucukbenli, Arash Vahdat, and Karsten Kreis. Proteina: Scaling flow-based protein structure generative models. In The Thirteenth International Conference on Learning Representations, 2025. URL [https://openreview.net/forum?id=TVQLu34bdw.](https://openreview.net/forum?id=TVQLu34bdw)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Song Han, Jeff Pool, John Tran, and William Dally. Learning both weights and connections for efficient neural network. Advances in neural information processing systems, 28, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yefei He, Luping Liu, Jing Liu, Weijia Wu, Hong Zhou, and Bohan Zhuang. Ptqd: Accurate post-training quantization for diffusion models. Advances in Neural Information Processing Systems, 36:13237–13249, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jonathan Ho, Ajay Jain, and Pieter Abbeel. Denoising diffusion probabilistic models. Advances in neural information processing systems, 33:6840–6851, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jonathan Ho, Tim Salimans, Alexey Gritsenko, William Chan, Mohammad Norouzi, and David J Fleet. Video diffusion models. Advances in neural information processing systems, 35:8633–8646, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Yushi Huang, Ruihao Gong, Jing Liu, Tianlong Chen, and Xianglong Liu. Tfmq-dm: Temporal feature maintenance quantization for diffusion models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 7362–7371, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Rui Jiao, Wenbing Huang, Yu Liu, Deli Zhao, and Yang Liu. Space group constrained crystal generation. In The Twelfth International Conference on Learning Representations, 2024. URL [https://openreview.net/forum?id=jkvZ7v4OmP.](https://openreview.net/forum?id=jkvZ7v4OmP)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Kumara Kahatapitiya, Haozhe Liu, Sen He, Ding Liu, Menglin Jia, Chenyang Zhang, Michael S Ryoo, and Tian Xie. Adaptive caching for faster video generation with diffusion transformers. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 15240–15252, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Xiangzhe Kong, Zishen Zhang, Ziting Zhang, Rui Jiao, Jianzhu Ma, Wenbing Huang, Kai Liu, and Yang Liu. Unimomo: Unified generative modeling of 3d molecules for de novo binder design. In Forty-second International Conference on Machine Learning, 2025. URL [https://openreview.net/forum?id=KUN7A7Okb6.](https://openreview.net/forum?id=KUN7A7Okb6)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zhifeng Kong, Wei Ping, Jiaji Huang, Kexin Zhao, and Bryan Catanzaro. Diffwave: A versatile diffusion model for audio synthesis. arXiv preprint arXiv:2009.09761, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Marvin Li and Sitan Chen. Critical windows: Non-asymptotic theory for feature emergence in diffusion models. In International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Senmao Li, Taihang Hu, Joost van de Weijer, Fahad S Khan, Tao Liu, Linxuan Li, Shiqi Yang, Yaxing Wang, Ming-Ming Cheng, and Jian Yang. Faster diffusion: Rethinking the role of the encoder for diffusion model inference. Advances in Neural Information Processing Systems, 37:85203–85240, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Xiuyu Li, Yijiang Liu, Long Lian, Huanrui Yang, Zhen Dong, Daniel Kang, Shanghang Zhang, and Kurt Keutzer. Q-diffusion: Quantizing diffusion models. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 17535–17545, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Feng Liu, Shiwei Zhang, Xiaofeng Wang, Yujie Wei, Haonan Qiu, Yuzhong Zhao, Yingya Zhang, Qixiang Ye, and Fang Wan. Timestep embedding tells: It’s time to cache for video diffusion model. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 7353–7363, 2025a."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Gang Liu, Jie Chen, Yihan Zhu, Michael Sun, Tengfei Luo, Nitesh V Chawla, and Meng Jiang. Graph diffusion transformers are in-context molecular designers. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=lJ87GN5zJc](https://openreview.net/forum?id=lJ87GN5zJc)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Jiacheng Liu, Chang Zou, Yuanhuiyi Lyu, Junjie Chen, and Linfeng Zhang. From reusing to forecasting: Accelerating diffusion models with taylorseers. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 15853–15863, 2025b."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Joseph Liu, Joshua Geddes, Ziyu Guo, Haomiao Jiang, and Mahesh Kumar Nandwana. Smoothcache: A universal inference acceleration technique for diffusion transformers. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 3229–3238, 2025c."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Cheng Lu, Yuhao Zhou, Fan Bao, Jianfei Chen, Chongxuan Li, and Jun Zhu. Dpm-solver++: Fast solver for guided sampling of diffusion probabilistic models. Machine Intelligence Research, 22 (4):730–751, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zhengyao Lv, Chenyang Si, Junhao Song, Zhenyu Yang, Yu Qiao, Ziwei Liu, and Kwan-Yee K Wong. Fastercache: Training-free video diffusion model acceleration with high quality. arXiv preprint arXiv:2410.19355, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Xinyin Ma, Gongfan Fang, and Xinchao Wang. Deepcache: Accelerating diffusion models for free. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 15762–15772, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xinyin Ma, Runpeng Yu, Gongfan Fang, and Xinchao Wang. dKV-cache: The cache for diffusion language models. In The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025. URL [https://openreview.net/forum?id=Gppo2JImHs.](https://openreview.net/forum?id=Gppo2JImHs)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Gabriel Raya and Luca Ambrogioni. Spontaneous symmetry breaking in generative diffusion models. In Advances in Neural Information Processing Systems, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Björn Ommer. Highresolution image synthesis with latent diffusion models. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 10684–10695, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Pratheba Selvaraju, Tianyu Ding, Tianyi Chen, Ilya Zharkov, and Luming Liang. Fora: Fast-forward caching in diffusion transformer acceleration. arXiv preprint arXiv:2407.01425, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Kulin Shah, Sitan Chen, and Adam Klivans. Learning mixtures of Gaussians using the DDPM objective. In Advances in Neural Information Processing Systems, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yuzhang Shang, Zhihang Yuan, Bin Xie, Bingzhe Wu, and Yan Yan. Post-training quantization on diffusion models. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 1972–1981, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Junhyuk So, Jungwon Lee, and Eunhyeok Park. Frdiff: Feature reuse for universal training-free acceleration of diffusion models. In European Conference on Computer Vision, pages 328–344. Springer, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Johanna Sommer, John Rachwan, Nils Fleischmann, Stephan Günnemann, and Bertrand Charpentier. Predictive feature caching for training-free acceleration of molecular geometry generation. arXiv preprint arXiv:2510.04646, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Jiaming Song, Chenlin Meng, and Stefano Ermon. Denoising diffusion implicit models. arXiv preprint arXiv:2010.02502, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Jan Pawel Stanczuk, Georgios Batzolis, Teo Deveney, and Carola-Bibiane Schönlieb. Diffusion models encode the intrinsic dimension of data manifolds. In Forty-first International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Haoxuan Wang, Yuzhang Shang, Zhihang Yuan, Junyi Wu, Junchi Yan, and Yan Yan. Quest: Low-bit diffusion model quantization via efficient selective finetuning. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 15542–15551, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Chun-Han Yao, Yiming Xie, Vikram Voleti, Huaizu Jiang, and Varun Jampani. Sv4d 2.0: Enhancing spatio-temporal consistency in multi-view video diffusion for high-quality 4d generation. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 13248–13258, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Zichao Yu, Zhen Zou, Guojiang Shao, Chenwei Zhang, Shengze Xu, Jie Huang, Feng Zhao, Xiaodong Cun, and Wenyi Zhang. Ab-cache: Training-free acceleration of diffusion models via adamsbashforth cached feature reuse. In Proceedings of the 33rd ACM International Conference on Multimedia, pages 10408–10417, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xuanlei Zhao, Xiaolong Jin, Kai Wang, and Yang You. Real-time video generation with pyramid attention broadcast. In The Thirteenth International Conference on Learning Representations, 2025. URL [https://openreview.net/forum?id=hDBrQ4DApF.](https://openreview.net/forum?id=hDBrQ4DApF)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Chang Zou, Xuyang Liu, Ting Liu, Siteng Huang, and Linfeng Zhang. Accelerating diffusion transformers with token-wise feature caching. arXiv preprint arXiv:2410.05317, 2024."
+    }
+  ]
+}

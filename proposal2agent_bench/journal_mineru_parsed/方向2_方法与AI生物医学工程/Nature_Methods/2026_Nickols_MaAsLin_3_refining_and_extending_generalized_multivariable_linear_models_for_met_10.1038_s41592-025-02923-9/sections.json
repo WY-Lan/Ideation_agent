@@ -1,0 +1,197 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Methods/2026_Nickols_MaAsLin_3_refining_and_extending_generalized_multivariable_linear_models_for_met_10.1038_s41592-025-02923-9.pdf",
+  "sections": [
+    {
+      "heading": "MaAsLin 3: refining and extending generalized multivariable linear models for meta-omic association discovery",
+      "level": 1,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "MaAsLin 3 outperforms other DA methods",
+      "level": 2,
+      "page": 2,
+      "block_index": 11
+    },
+    {
+      "heading": "MaAsLin 3 improves accuracy beyond simpler regression frameworks",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "MaAsLin 3 approximates absolute associations using relative data",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "MaAsLin 3’s linear model extensions enable new experimental designs",
+      "level": 2,
+      "page": 6,
+      "block_index": 12
+    },
+    {
+      "heading": "MaAsLin 3 refines biomarker discovery in inflammatory bowel diseases",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 9,
+      "block_index": 3
+    },
+    {
+      "heading": "Online content",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 9,
+      "block_index": 11
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 12,
+      "block_index": 2
+    },
+    {
+      "heading": "MaAsLin 3 workflow",
+      "level": 2,
+      "page": 12,
+      "block_index": 4
+    },
+    {
+      "heading": "Benchmarking on simulated microbial community data",
+      "level": 2,
+      "page": 13,
+      "block_index": 9
+    },
+    {
+      "heading": "Benchmarking on real data",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 14,
+      "block_index": 12
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 14,
+      "block_index": 14
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 14,
+      "block_index": 16
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 15,
+      "block_index": 15
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 15,
+      "block_index": 17
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 15,
+      "block_index": 19
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 15,
+      "block_index": 21
+    },
+    {
+      "heading": "natureportfolio",
+      "level": 1,
+      "page": 26,
+      "block_index": 0
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 2,
+      "page": 26,
+      "block_index": 3
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 26,
+      "block_index": 5
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 26,
+      "block_index": 20
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 26,
+      "block_index": 27
+    },
+    {
+      "heading": "Research involving human participants, their data, or biological material",
+      "level": 2,
+      "page": 27,
+      "block_index": 2
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 27,
+      "block_index": 5
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 27,
+      "block_index": 6
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 28,
+      "block_index": 0
+    },
+    {
+      "heading": "Plants",
+      "level": 2,
+      "page": 28,
+      "block_index": 3
+    }
+  ]
+}

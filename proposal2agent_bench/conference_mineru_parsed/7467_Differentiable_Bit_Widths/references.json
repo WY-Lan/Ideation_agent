@@ -1,0 +1,223 @@
+{
+  "source": "7467_Differentiable_Bit_Widths.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Dzmitry Bahdanau, Kyunghyun Cho, and Yoshua Bengio. Neural machine translation by jointly learning to align and translate. International Conference on Learning Representations, 2015. 2"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Michel L Balinski and H Peyton Young. The quota method of apportionment. The American Mathematical Monthly, 1975. 3, 16"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Yash Bhalgat, Jinwon Lee, Markus Nagel, Tijmen Blankevoort, and Nojun Kwak. Lsq+: Improving low-bit quantization through learnable offsets and better initialization. In Conference on Computer Vision and Pattern Recognition, 2020. 3"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Yonatan Bisk, Rowan Zellers, Jianfeng Gao, Yejin Choi, et al. Piqa: Reasoning about physical commonsense in natural language. In Association for the Advancement of Artificial Intelligence, 2020. 6"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, and Christopher M De Sa. Quip: 2-bit quantization of large language models with guarantees. In Advances in Neural Information Processing Systems, 2023. 7"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Mengzhao Chen, Wenqi Shao, Peng Xu, Jiahao Wang, Peng Gao, Kaipeng Zhang, and Ping Luo. Efficientqat: Efficient quantization-aware training for large language models. In Association for Computational Linguistics, 2025. 9, 13"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Xiaodong Chen, Yuxuan Hu, Jing Zhang, Yanling Wang, Cuiping Li, and Hong Chen. Streamlining redundant layers to compress large language models. In International Conference on Learning Representations, 2025. 7"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord. Think you have solved question answering? try arc, the ai2 reasoning challenge. arXiv, 2018. 6"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Amy Yang, Angela Fan, et al. The llama 3 herd of models. arXiv, 2024. 7"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Steven K Esser, Jeffrey L McKinstry, Deepika Bablani, Rathinakumar Appuswamy, and Dharmendra S Modha. Learned step size quantization. In International Conference on Learning Representations, 2020. 3"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[11] Elias Frantar, Saleh Ashkboos, Torsten Hoefler, and Dan Alistarh. Gptq: Accurate post-training quantization for generative pre-trained transformers. International Conference on Learning Representations, 2023. 7, 9, 13"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[12] Wei Huang, Yangdong Liu, Haotong Qin, Ying Li, Shiming Zhang, Xianglong Liu, Michele Magno, and Xiaojuan Qi. Billm: Pushing the limit of post-training quantization for llms. In International Conference on Machine Learning, 2024. 2, 7, 9"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[13] Wei Huang, Haotong Qin, Yangdong Liu, Yawei Li, Qinshuo Liu, Xianglong Liu, Luca Benini, Michele Magno, Shiming Zhang, and Xiaojuan Qi. Slim-llm: Salience-driven mixed-precision quantization for large language models. In International Conference on Machine Learning, 2025. 6, 7, 13"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[14] Albert Q. Jiang, Alexandre Sablayrolles, Arthur Mensch, Chris Bamford, Devendra Singh Chaplot, Diego de las Casas, Florian Bressand, Gianna Lengyel, Guillaume Lample, Lucile Saulnier, Lélio Renard Lavaud, Marie-Anne Lachaux, Pierre Stock, Teven Le Scao, Thibaut Lavril, Thomas Wang, Timothée Lacroix, and William El Sayed. Mistral 7b. arXiv, 2023. 7"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[15] Guokun Lai, Qizhe Xie, Hanxiao Liu, Yiming Yang, and Eduard Hovy. Race: Large-scale reading comprehension dataset from examinations. In Empirical Methods in Natural Language Processing, 2017. 6"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[16] Yann LeCun, Léon Bottou, Yoshua Bengio, and Patrick Haffner. Gradient-based learning applied to document recognition. Proceedings of the IEEE, 1998. 2"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[17] Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, Wei-Ming Chen, Wei-Chen Wang, Guangxuan Xiao, Xingyu Dang, Chuang Gan, and Song Han. Awq: Activation-aware weight quantization for on-device llm compression and acceleration. In Machine Learning and Systems, 2024. 5, 7, 9, 14, 19"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[18] Xinyin Ma, Gongfan Fang, and Xinchao Wang. Llm-pruner: On the structural pruning of large language models. In Advances in Neural Information Processing Systems, 2023. 7"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher. Pointer sentinel mixture models. International Conference on Learning Representations, 2017. 6"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Asit Mishra, Jorge Albericio Latorre, Jeff Pool, Darko Stosic, Dusan Stosic, Ganesh Venkatesh, Chong Yu, and Paulius Micikevicius. Accelerating sparse deep neural networks. arXiv, 2021. 14"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Xu Ouyang, Tao Ge, Thomas Hartvigsen, Zhisong Zhang, Haitao Mi, and Dong Yu. Low-bit quantization favors undertrained llms. In Association for Computational Linguistics, 2025. 1"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Denis Paperno, Germán Kruszewski, Angeliki Lazaridou, Ngoc-Quan Pham, Raffaella Bernardi, Sandro Pezzelle, Marco Baroni, Gemma Boleda, and Raquel Fernández. The lambada dataset: Word prediction requiring a broad discourse context. In Association for Computational Linguistics, 2016. 6"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J Liu. Exploring the limits of transfer learning with a unified text-to-text transformer. Journal of Machine Learning Research, 2020. 6"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Olivier Roy and Martin Vetterli. The effective rank: A measure of effective dimensionality. In European Signal Processing Conference, 2007. 15"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Keisuke Sakaguchi, Ronan Le Bras, Chandra Bhagavatula, and Yejin Choi. Winogrande: An adversarial winograd schema challenge at scale. In Association for the Advancement of Artificial Intelligence, 2020. 6"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] Yuzhang Shang, Zhihang Yuan, Qiang Wu, and Zhen Dong. Pb-llm: Partially binarized large language models. In International Conference on Learning Representations, 2024. 7, 9"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[27] Wenqi Shao, Mengzhao Chen, Zhaoyang Zhang, Peng Xu, Lirui Zhao, Zhiqian Li, Kaipeng Zhang, Peng Gao, Yu Qiao, and Ping Luo. Omniquant: Omnidirectionally calibrated quantization for large language models. In International Conference on Learning Representations, 2024. 6, 7, 9, 13"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[28] Gemma Team, Thomas Mesnard, Cassidy Hardin, Robert Dadashi, Surya Bhupatiraju, Shreya Pathak, Laurent Sifre, Morgane Rivière, Mihir Sanjay Kale, Juliette Love, et al. Gemma: Open models based on gemini research and technology. arXiv, 2024. 7"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[29] Qwen Team. Qwen2.5 technical report. arXiv, 2025. 7"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[30] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothée Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, et al. Llama: Open and efficient foundation language models. arXiv, 2023. 1, 7"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[31] Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, et al. Llama 2: Open foundation and fine-tuned chat models. arXiv, 2023. 7"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[32] Mart Van Baalen, Christos Louizos, Markus Nagel, Rana Ali Amjad, Ying Wang, Tijmen Blankevoort, and Max Welling. Bayesian bits: Unifying quantization and pruning. Advances in Neural Information Processing Systems, 2020. 15"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[33] Xin Wang, Yu Zheng, Zhongwei Wan, and Mi Zhang. Svd-llm: Truncation-aware singular value decomposition for large language model compression. International Conference on Learning Representations, 2025. 1, 2, 7, 9"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[34] Yutong Wang, Haiyu Wang, and Sai Qian Zhang. Qsvd: Efficient low-rank approximation for unified querykey-value weight compression in low-precision vision-language models. Advances in Neural Information Processing Systems, 2025. 1"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[35] Maurice Weber, Dan Fu, Quentin Anthony, Yonatan Oren, Shane Adams, Anton Alexandrov, Xiaozhong Lyu, Huu Nguyen, Xiaozhe Yao, Virginia Adams, et al. Redpajama: an open dataset for training large language models. Advances in Neural Information Processing Systems, 2024. 6, 13"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[36] Wei Wen, Chunpeng Wu, Yandan Wang, Yiran Chen, and Hai Li. Learning structured sparsity in deep neural networks. Advances in Neural Information Processing Systems, 2016. 2"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[37] Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, and Song Han. Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning, 2023. 9"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[38] Hanqi Xiao, Yi-Lin Sung, Elias Stengel-Eskin, and Mohit Bansal. Task-circuit quantization: Leveraging knowledge localization and interpretability for compression. arXiv, 2025. 20"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[39] Zhihang Yuan, Yuzhang Shang, Yue Song, Qiang Wu, Yan Yan, and Guangyu Sun. Asvd: Activation-aware singular value decomposition for compressing large language models. arXiv, 2023. 1, 2, 7, 9"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[40] Rowan Zellers, Ari Holtzman, Yonatan Bisk, Ali Farhadi, and Yejin Choi. Hellaswag: Can a machine really finish your sentence? In Association for Computational Linguistics, 2019. 6"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[41] Jiaqi Zhao, Miao Zhang, Ming Wang, Yuzhang Shang, Kaihao Zhang, Weili Guan, Yaowei Wang, and Min Zhang. Ptq1. 61: Push the real limit of extremely low-bit post-training quantization methods for large language models. In Association for Computational Linguistics, 2025. 2, 6, 7, 9, 13"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] Changhai Zhou, Yuhua Zhou, Yibin Wang, Shijie Han, Qian Qiao, and Hongguang Li. Qpruner: Probabilistic decision quantization for structured pruning in large language models. In Nations of the Americas Chapter of the Association for Computational Linguistics, 2025. 15"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] Xunyu Zhu, Jian Li, Yong Liu, Can Ma, and Weiping Wang. A survey on model compression for large language models. Transactions of the Association for Computational Linguistics, 2024. 1"
+    }
+  ]
+}

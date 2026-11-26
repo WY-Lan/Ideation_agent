@@ -1,0 +1,168 @@
+{
+  "source": "16681_CompilerKV_Risk_Adaptive.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yushi Bai, Xin Lv, Jiajie Zhang, Hongchang Lyu, Jiankai Tang, Zhidian Huang, Zhengxiao Du, Xiao Liu, Aohan Zeng, Lei Hou, et al. Longbench: A bilingual, multitask benchmark for long context understanding. In Proceedings of the 62nd annual meeting of the association for computational linguistics (volume 1: Long papers), pages 3119–3137, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Payman Behnam, Yaosheng Fu, Ritchie Zhao, Po-An Tsai, Zhiding Yu, and Alexey Tumanov. RocketKV: Accelerating long-context LLM inference via two-stage KV cache compression. arXiv preprint arXiv:2502.14051, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ali Behrouz, Peilin Zhong, and Vahab Mirrokni. Titans: Learning to memorize at test time. arXiv preprint arXiv:2501.00663, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zefan Cai, Yichi Zhang, Bofei Gao, Yuliang Liu, Yucheng Li, Tianyu Liu, Keming Lu, Wayne Xiong, Yue Dong, Junjie Hu, et al. PyramidKV: Dynamic KV cache compression based on pyramidal information funneling. arXiv preprint arXiv:2406.02069, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zhuoming Chen, Ranajoy Sadhukhan, Zihao Ye, Yang Zhou, Jianyu Zhang, Niklas Nolte, Yuandong Tian, Matthijs Douze, Leon Bottou, Zhihao Jia, and Beidi Chen. MagicPIG: LSH sampling for efficient LLM serving. arXiv preprint arXiv:2410.16179, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Wenjie Du, Li Jiang, Keda Tao, Xue Liu, and Huan Wang. Which heads matter for reasoning? rl-guided kv cache compression. arXiv preprint arXiv:2510.08525, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yuan Feng, Junlin Lv, Yukun Cao, Xike Xie, and S Kevin Zhou. Ada-KV: Optimizing KV cache eviction by adaptive budget allocation for efficient LLM inference. arXiv preprint arXiv:2407.11550, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yu Fu, Zefan Cai, Abedelkadir Asi, Wayne Xiong, Yue Dong, and Wen Xiao. Not all heads matter: A head-level KV cache compression method with integrated retrieval and reasoning. arXiv preprint arXiv:2410.19258, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Tao Ge, Jing Hu, Lei Wang, Xun Wang, Si-Qing Chen, and Furu Wei. In-context autoencoder for context compression in a large language model. In International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zhiyu Guo, Hidetaka Kamigaito, and Taro Watanabe. Attention score is not all you need for token importance indicator in KV cache reduction: Value also matters. arXiv preprint arXiv:2406.12335, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, and Boris Ginsburg. Ruler: What’s the real context size of your long-context language models? arXiv preprint arXiv:2404.06654, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jang-Hyun Kim, Jinuk Kim, Sangwoo Kwon, Jae W. Lee, Sangdoo Yun, and Hyun Oh Song. KVzip: Query-agnostic KV cache compression with context reconstruction. arXiv preprint arXiv:2505.23416, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Tor Lattimore and Csaba Szepesvári. Bandit Algorithms. Cambridge University Press, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yuhong Li, Yingbing Huang, Bowen Yang, Bharat Venkitesh, Acyr Locatelli, Hanchen Ye, Tianle Cai, Patrick Lewis, and Deming Chen. SnapKV: LLM knows what you are looking for before generation. Advances in Neural Information Processing Systems, 37:22947–22970, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, and Karl Cobbe. Let’s verify step by step. arXiv preprint arXiv:2305.20050, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Xiang Liu, Zhenheng Tang, Peijie Dong, Zeyu Li, Yue Liu, Bo Li, Xuming Hu, and Xiaowen Chu. ChunkKV: Semantic-preserving KV cache compression for efficient long-context LLM inference. arXiv preprint arXiv:2502.00299, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zichang Liu, Jue Wang, Tri Dao, Tianyi Zhou, Binhang Yuan, Zhao Song, Anshumali Shrivastava, Ce Zhang, Yuandong Tian, Christopher Re, et al. Deja vu: Contextual sparsity for efficient LLMs at inference time. In International Conference on Machine Learning, pages 22137–22176. PMLR, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Bo Lv, Quan Zhou, Xuanang Ding, Yan Wang, and Zeming Ma. KVPruner: Structural pruning for faster and memory-efficient large language models. In ICASSP 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pages 1–5. IEEE, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Reiner Pope, Sholto Douglas, Aakanksha Chowdhery, Jacob Devlin, James Bradbury, Jonathan Heek, Kefan Xiao, Shivani Agrawal, and Jeff Dean. Efficiently scaling transformer inference. Proceedings of machine learning and systems, 5:606–624, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Ziran Qin, Yuchen Cao, Mingbao Lin, Wen Hu, Shixuan Fan, Ke Cheng, Weiyao Lin, and Jianguo Li. CAKE: Cascading and adaptive KV cache eviction with layer preferences. In International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Luka Ribar, Ivan Chelombiev, Luke Hudlass-Galley, Charlie Blake, Carlo Luschi, and Dominic Orr. SparQ attention: Bandwidth-efficient LLM inference. In International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Hanshi Sun, Li-Wen Chang, Wenlei Bao, Size Zheng, Ningxin Zheng, Xin Liu, Harry Dong, Yuejie Chi, and Beidi Chen. ShadowKV: KV cache in shadows for high-throughput long-context LLM inference. arXiv preprint arXiv:2410.21465, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Jiaming Tang, Yilong Zhao, Kan Zhu, Guangxuan Xiao, Baris Kasikci, and Song Han. Quest: Query-aware sparsity for efficient long-context LLM inference. arXiv preprint arXiv:2406.10774, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. Advances in neural information processing systems, 30, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Elena Voita, David Talbot, Fedor Moiseev, Rico Sennrich, and Ivan Titov. Analyzing multi-head self-attention: Specialized heads do the heavy lifting, the rest can be pruned. arXiv preprint arXiv:1905.09418, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, and Mike Lewis. Efficient streaming language models with attention sinks. arXiv preprint arXiv:2309.17453, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Guangxuan Xiao, Jiaming Tang, Jingwei Zuo, Junxian Guo, Shang Yang, Haotian Tang, Yao Fu, and Song Han. DuoAttention: Efficient long-context LLM inference with retrieval and streaming heads. arXiv preprint arXiv:2410.10819, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chang Gao, Chengen Huang, Chenxu Lv, et al. Qwen3 technical report. arXiv preprint arXiv:2505.09388, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zhenyu Zhang, Ying Sheng, Tianyi Zhou, Tianlong Chen, Lianmin Zheng, Ruisi Cai, Zhao Song, Yuandong Tian, Christopher Ré, Clark Barrett, et al. H2O: Heavy-hitter oracle for efficient generative inference of large language models. Advances in Neural Information Processing Systems, 36:34661–34710, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, Chuyue Sun, Jeff Huang, Cody Hao Yu, Shiyi Cao, Christos Kozyrakis, Ion Stoica, Joseph E. Gonzalez, Clark Barrett, and Ying Sheng. SGLang: Efficient execution of structured language model programs. arXiv preprint arXiv:2312.07104, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Meizhi Zhong, Xikai Liu, Chen Zhang, Yikun Lei, Yan Gao, Yao Hu, Kehai Chen, and Min Zhang. ZigZagKV: Dynamic KV cache compression for long-context modeling based on layer uncertainty. In Proceedings of the 31st International Conference on Computational Linguistics, pages 8897–8907, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xiabin Zhou, Wenbin Wang, Minyan Zeng, Jiaxian Guo, Xuebo Liu, Li Shen, Min Zhang, and Liang Ding. DynamicKV: Task-aware adaptive KV cache compression for long context LLMs. arXiv preprint arXiv:2412.14838, 2024."
+    }
+  ]
+}

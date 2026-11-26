@@ -1,0 +1,428 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Silva_de_Castro_Preferential_engagement_of_the_anti-inflammatory_ATP_adenosine_axis_by_HIV_vacci_10.1016_j.xcrm.2026.103022.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "1. Rerks-Ngarm, S., Pitisuttithum, P., Nitayaphan, S., Kaewkungwal, J., Chiu, J., Paris, R., Premsri, N., Namwat, C., de Souza, M., Adams, E., et al. (2009). Vaccination with ALVAC and AIDSVAX to prevent HIV-1 infection in Thailand. N. Engl. J. Med. 361, 2209–2220. [https://doi.org/10.1056/NEJMoa0908492](https://doi.org/10.1056/NEJMoa0908492)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "2. Robb, M.L., Rerks-Ngarm, S., Nitayaphan, S., Pitisuttithum, P., Kaewkungwal, J., Kunasol, P., Khamboonruang, C., Thongcharoen, P., Morgan, P., Benenson, M., et al. (2012). Risk behaviour and time as covariates for efficacy of the HIV vaccine regimen ALVAC-HIV (vCP1521) and AIDSVAX B/E: a post-hoc analysis of the Thai phase 3 efficacy trial RV 144. Lancet Infect. Dis. 12, 531–537. [https://doi.org/10.1016/S1473-3099(12)70088-9](https://doi.org/10.1016/S1473-3099%2812%2970088-9)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "3. Alam, S.M., Liao, H.X., Tomaras, G.D., Bonsignori, M., Tsao, C.Y., Hwang, K.K., Chen, H., Lloyd, K.E., Bowman, C., Sutherland, L., et al. (2013). Antigenicity and immunogenicity of RV144 vaccine AIDSVAX clade E envelope immunogen is enhanced by a gp120 N-terminal deletion. J. Virol. 87, 1554–1568. [https://doi.org/10.1128/JVI.00718-12](https://doi.org/10.1128/JVI.00718-12)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "4. Haynes, B.F., Gilbert, P.B., McElrath, M.J., Zolla-Pazner, S., Tomaras, G.D., Alam, S.M., Evans, D.T., Montefiori, D.C., Karnasuta, C., Sutthent, R., et al. (2012). Immune-correlates analysis of an HIV-1 vaccine efficacy trial. N. Engl. J. Med. 366, 1275–1286. [https://doi.org/10.1056/NEJMoa1113425](https://doi.org/10.1056/NEJMoa1113425)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "5. Gottardo, R., Bailer, R.T., Korber, B.T., Gnanakaran, S., Phillips, J., Shen, X., Tomaras, G.D., Turk, E., Imholte, G., Eckler, L., et al. (2013). Plasma IgG to linear epitopes in the V2 and V3 regions of HIV-1 gp120 correlate with a reduced risk of infection in the RV144 vaccine efficacy trial. PLoS One 8, e75665. [https://doi.org/10.1371/journal.pone.0075665](https://doi.org/10.1371/journal.pone.0075665)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "6. Tassaneetrithep, B., Tivon, D., Swetnam, J., Karasavvas, N., Michael, N.L., Kim, J.H., Marovich, M., and Cardozo, T. (2014). Cryptic determinant of alpha4beta7 binding in the V2 loop of HIV-1 gp120. PLoS One 9, e108446. [https://doi.org/10.1371/journal.pone.0108446](https://doi.org/10.1371/journal.pone.0108446)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "7. Guzzo, C., Ichikawa, D., Park, C., Phillips, D., Liu, Q., Zhang, P., Kwon, A., Miao, H., Lu, J., Rehm, C., et al. (2017). Virion incorporation of integrin"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "alpha4beta7 facilitates HIV-1 infection and intestinal homing. Sci. Immunol. 2, eaam7341. [https://doi.org/10.1126/sciimmunol.aam7341](https://doi.org/10.1126/sciimmunol.aam7341)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "8. Lertjuthaporn, S., Cicala, C., Van Ryk, D., Liu, M., Yolitz, J., Wei, D., Nawaz, F., Doyle, A., Horowitch, B., Park, C., et al. (2018). Select gp120 V2 domain specific antibodies derived from HIV and SIV infection and vaccination inhibit gp120 binding to alpha4beta7. PLoS Pathog. 14, e1007278. [https://doi.org/10.1371/journal.ppat.1007278](https://doi.org/10.1371/journal.ppat.1007278)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "9. Brenchley, J.M., Price, D.A., Schacker, T.W., Asher, T.E., Silvestri, G., Rao, S., Kazzaz, Z., Bornstein, E., Lambotte, O., Altmann, D., et al. (2006). Microbial translocation is a cause of systemic immune activation in chronic HIV infection. Nat. Med. 12, 1365–1371. [https://doi.org/10.1038/nm1511](https://doi.org/10.1038/nm1511)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "10. Karasavvas, N., Billings, E., Rao, M., Williams, C., Zolla-Pazner, S., Bailer, R.T., Koup, R.A., Madnote, S., Arworn, D., Shen, X., et al. (2012). The Thai Phase III HIV Type 1 Vaccine trial (RV144) regimen induces antibodies that target conserved regions within the V2 loop of gp120. AIDS Res. Hum. Retroviruses 28, 1444–1457. [https://doi.org/10.1089/aid.2012.0103](https://doi.org/10.1089/aid.2012.0103)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "11. Rolland, M., Edlefsen, P.T., Larsen, B.B., Tovanabutra, S., Sanders-Buell, E., Hertz, T., deCamp, A.C., Carrico, C., Menis, S., Magaret, C.A., et al. (2012). Increased HIV-1 vaccine efficacy against viruses with genetic signatures in Env V2. Nature 490, 417–420. [https://doi.org/10.1038/nature11519](https://doi.org/10.1038/nature11519)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "12. Arthos, J., Cicala, C., Martinelli, E., Macleod, K., Van Ryk, D., Wei, D., Xiao, Z., Veenstra, T.D., Conrad, T.P., Lempicki, R.A., et al. (2008). HIV-1 envelope protein binds to and signals through integrin alpha4beta7, the gut mucosal homing receptor for peripheral T cells. Nat. Immunol. 9, 301–309. [https://doi.org/10.1038/ni1566](https://doi.org/10.1038/ni1566)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "13. Goes, L.R., Sajani, A., Sivro, A., Olowojesiku, R., Ray, J.C., Perrone, I., Yolitz, J., Girard, A., Leyre, L., Wibmer, C.K., et al. (2020). The V2 loop of HIV gp120 delivers costimulatory signals to CD4(+) T cells through Integrin alpha4beta7 and promotes cellular activation and infection. Proc. Natl. Acad. Sci. USA 117, 32566–32573. [https://doi.org/10.1073/pnas.2011501117](https://doi.org/10.1073/pnas.2011501117)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "14. Vaccari, M., Gordon, S.N., Fourati, S., Schifanella, L., Liyanage, N.P.M., Cameron, M., Keele, B.F., Shen, X., Tomaras, G.D., Billings, E., et al. (2016). Adjuvant-dependent innate and adaptive immune signatures of risk of SIVmac251 acquisition. Nat. Med. 22, 762–770. [https://doi.org/10.1038/nm.4105](https://doi.org/10.1038/nm.4105)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "15. Vaccari, M., Fourati, S., Gordon, S.N., Brown, D.R., Bissa, M., Schifanella, L., Silva de Castro, I., Doster, M.N., Galli, V., Omsland, M., et al. (2018). HIV vaccine candidate activation of hypoxia and the inflammasome in CD14(+) monocytes is associated with a decreased risk of SIVmac251 acquisition. Nat. Med. 24, 847–856. [https://doi.org/10.1038/s41591-018-0025-7](https://doi.org/10.1038/s41591-018-0025-7)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "16. Bissa, M., Kim, S., Galli, V., Fourati, S., Sarkis, S., Arakelyan, A., de Castro, I.S., Rahman, M.A., Fujiwara, S., Vaccari, M., et al. (2023). HIV vaccine candidate efficacy in female macaques mediated by cAMP-dependent efferocytosis and V2-specific ADCC. Nat. Commun. 14, 575. [https://doi.org/10.1038/s41467-023-36109-8](https://doi.org/10.1038/s41467-023-36109-8)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "17. Gorini, G., Fourati, S., Vaccari, M., Rahman, M.A., Gordon, S.N., Brown, D.R., Law, L., Chang, J., Green, R., Barrenä s, F., et al. (2020). Engagement of monocytes, NK cells, and CD4+ Th1 cells by ALVAC-SIV vaccination results in a decreased risk of SIVmac251 vaginal acquisition. PLoS Pathog. 16, e1008377. [https://doi.org/10.1371/journal.ppat.1008377](https://doi.org/10.1371/journal.ppat.1008377)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "18. Rahman, M.A., Bissa, M., Silva de Castro, I., Helmold Hait, S., Stamos, J.D., Bhuyan, F., Hunegnaw, R., Sarkis, S., Gutowska, A., Doster, M.N., et al. (2023). Vaccine plus microbicide effective in preventing vaginal SIV transmission in macaques. Nat. Microbiol. 8, 905–918. [https://doi.org/10.1038/s41564-023-01353-7](https://doi.org/10.1038/s41564-023-01353-7)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "19. Silva de Castro, I., Gorini, G., Mason, R., Gorman, J., Bissa, M., Rahman, M.A., Arakelyan, A., Kalisz, I., Whitney, S., Becerra-Flores, M., et al. (2021). Anti-V2 antibodies virus vulnerability revealed by envelope V1 deletion in HIV vaccine candidates. iScience 24, 102047. [https://doi.org/10.1016/j.isci.2021.102047](https://doi.org/10.1016/j.isci.2021.102047)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "20. Rahman, M.A., Bissa, M., Scinto, H., Howe, S.E., Sarkis, S., Ma, Z.M., Gutowska, A., Jiang, X., Luo, C.C., Schifanella, L., et al. (2024). Loss of HIV candidate vaccine efficacy in male macaques by mucosal nanoparticle immunization rescued by V2-specific response. Nat. Commun. 15, 9102. [https://doi.org/10.1038/s41467-024-53359-2](https://doi.org/10.1038/s41467-024-53359-2)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "21. Rahman, M.A., Silva de Castro, I., Schifanella, L., Bissa, M., and Franchini, G. (2024). Vaccine induced mucosal and systemic memory NK/ILCs elicit decreased risk of SIV/SHIV acquisition. Front. Immunol. 15, 1441793. [https://doi.org/10.3389/fimmu.2024.1441793](https://doi.org/10.3389/fimmu.2024.1441793)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "22. Grunst, M.W., Ladd, R.A., Clark, N.M., Gil, H.M., Klenchin, V.A., Mason, R., Franchini, G., Roederer, M., and Evans, D.T. (2023). Antibody-dependent cellular cytotoxicity, infected cell binding and neutralization by anti-bodies to the SIV envelope glycoprotein. PLoS Pathog. 19, e1011407. [https://doi.org/10.1371/journal.ppat.1011407](https://doi.org/10.1371/journal.ppat.1011407)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "23. Stamos, J.D., Rahman, M.A., Gorini, G., Silva de Castro, I., Becerra-Flores, M., Van Wazer, D.J., N’Guessan, K.F., Clark, N.M., Bissa, M., Gutowska, A., et al. (2023). Effect of Passive Administration of Monoclonal Antibodies Recognizing Simian Immunodeficiency Virus (SIV) V2 in CH59-Like Coil/Helical or beta-Sheet Conformations on Time of SIV(- mac251) Acquisition. J. Virol. 97, e0186422. [https://doi.org/10.1128/jvi.01864-22](https://doi.org/10.1128/jvi.01864-22)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "24. Vaccari, M., Fourati, S., Brown, D.R., Silva de Castro, I., Bissa, M., Schifanella, L., Doster, M.N., Foulds, K.E., Roederer, M., Koup, R.A., et al. (2019). Myeloid Cell Crosstalk Regulates the Efficacy of the DNA/ALVAC/gp120 HIV Vaccine Candidate. Front. Immunol. 10, 1072. [https://doi.org/10.3389/fimmu.2019.01072](https://doi.org/10.3389/fimmu.2019.01072)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "25. Rahman, M.A., Woode, E.K., Moss, J.A., Bissa, M., Gunawardana, M., Gutowska, A., Schifanella, L., Silva de Castro, I., Brown, S., Stamos, J.D., et al. (2026). Sustained mucosal delivery of SAMT-247 via an intravaginal ring reduces the risk of SIV(mac251) acquisition in vaccinated macaques. Cell Rep. Med. 7, 102877. [https://doi.org/10.1016/j.xcrm.2026.102877](https://doi.org/10.1016/j.xcrm.2026.102877)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "26. Bradley, T., Pollara, J., Santra, S., Vandergrift, N., Pittala, S., Bailey-Kellogg, C., Shen, X., Parks, R., Goodman, D., Eaton, A., et al. (2017). Pentavalent HIV-1 vaccine protects against simian-human immunodeficiency virus challenge. Nat. Commun. 8, 15711. [https://doi.org/10.1038/ncomms15711](https://doi.org/10.1038/ncomms15711)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "27. Euler, Z., Bunnik, E.M., Burger, J.A., Boeser-Nunnink, B.D.M., Grijsen, M.L., Prins, J.M., and Schuitemaker, H. (2011). Activity of broadly neutralizing antibodies, including PG9, PG16, and VRC01, against recently transmitted subtype B HIV-1 variants from early and late in the epidemic. J. Virol. 85, 7236–7245. [https://doi.org/10.1128/JVI.00196-11](https://doi.org/10.1128/JVI.00196-11)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "28. Liao, H.X., Bonsignori, M., Alam, S.M., McLellan, J.S., Tomaras, G.D., Moody, M.A., Kozink, D.M., Hwang, K.K., Chen, X., Tsao, C.Y., et al. (2013). Vaccine induction of antibodies against a structurally heterogeneous site of immune pressure within HIV-1 envelope protein variable regions 1 and 2. Immunity 38, 176–186. [https://doi.org/10.1016/j.immuni.2012.11.011](https://doi.org/10.1016/j.immuni.2012.11.011)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "29. Mayr, L.M., Decoville, T., Schmidt, S., Laumond, G., Klingler, J., Ducloy, C., Bahram, S., Zolla-Pazner, S., and Moog, C. (2017). Non-neutralizing Antibodies Targeting the V1V2 Domain of HIV Exhibit Strong Antibody-Dependent Cell-mediated Cytotoxic Activity. Sci. Rep. 7, 12655. [https://doi.org/10.1038/s41598-017-12883-6](https://doi.org/10.1038/s41598-017-12883-6)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "30. Gray, G.E., Bekker, L.G., Laher, F., Malahleha, M., Allen, M., Moodie, Z., Grunenberg, N., Huang, Y., Grove, D., Prigmore, B., et al. (2021). Vaccine Efficacy of ALVAC-HIV and Bivalent Subtype C gp120-MF59 in Adults. N. Engl. J. Med. 384, 1089–1100. [https://doi.org/10.1056/NEJMoa2031499](https://doi.org/10.1056/NEJMoa2031499)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "31. Moodie, Z., Andersen-Nissen, E., Grunenberg, N., Dintwe, O.B., Omar, F.L., Kee, J.J., Bekker, L.G., Laher, F., Naicker, N., Jani, I., et al. (2024). Safety and immunogenicity of a subtype C ALVAC-HIV (vCP2438) vaccine prime plus bivalent subtype C gp120 vaccine boost adjuvanted with MF59 or alum in healthy adults without HIV (HVTN 107): A phase 1/2a randomized trial. PLoS Med. 21, e1004360. [https://doi.org/10.1371/journal.pmed.1004360](https://doi.org/10.1371/journal.pmed.1004360)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "32. Yates, N.L., deCamp, A.C., Korber, B.T., Liao, H.X., Irene, C., Pinter, A., Peacock, J., Harris, L.J., Sawant, S., Hraber, P., et al. (2018). HIV-1 Envelope Glycoproteins from Diverse Clades Differentiate Antibody Responses and Durability among Vaccinees. J. Virol. 92, e01843-17. [https://doi.org/10.1128/JVI.01843-17](https://doi.org/10.1128/JVI.01843-17)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "33. Bekker, L.G., Moodie, Z., Grunenberg, N., Laher, F., Tomaras, G.D., Co-hen, K.W., Allen, M., Malahleha, M., Mngadi, K., Daniels, B., et al. (2018). Subtype C ALVAC-HIV and bivalent subtype C gp120/MF59 HIV-1 vaccine in low-risk, HIV-uninfected, South African adults: a phase 1/2 trial. Lancet HIV 5, e366–e378. [https://doi.org/10.1016/S2352-3018(18)30071-7](https://doi.org/10.1016/S2352-3018%2818%2930071-7)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "34. Hauser, A.E., Debes, G.F., Arce, S., Cassese, G., Hamann, A., Radbruch, A., and Manz, R.A. (2002). Chemotactic responsiveness toward ligands for CXCR3 and CXCR4 is regulated on plasma blasts during the time course of a memory immune response. J. Immunol. 169, 1277–1282. [https://doi.org/10.4049/jimmunol.169.3.1277](https://doi.org/10.4049/jimmunol.169.3.1277)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "35. Palucka, K., and Banchereau, J. (1999). Dendritic cells: a link between innate and adaptive immunity. J. Clin. Immunol. 19, 12–25. [https://doi.org/10.1023/a:1020558317162](https://doi.org/10.1023/a:1020558317162)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "36. Moore, M.A. (2000). Umbilical cord blood: an expandable resource. J. Clin. Investig. 105, 855–856. [https://doi.org/10.1172/JCI9094](https://doi.org/10.1172/JCI9094)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "37. Comi, M., Avancini, D., Santoni de Sio, F., Villa, M., Uyeda, M.J., Floris, M., Tomasoni, D., Bulfone, A., Roncarolo, M.G., and Gregori, S. (2020). Coexpression of CD163 and CD141 identifies human circulating IL-10-producing dendritic cells (DC-10). Cell. Mol. Immunol. 17, 95–107. [https://doi.org/10.1038/s41423-019-0218-0](https://doi.org/10.1038/s41423-019-0218-0)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "38. Rahman, M.A., Ko, E.J., Enyindah-Asonye, G., Helmold Hait, S., Hogge, C., Hunegnaw, R., Venzon, D.J., Hoang, T., and Robert-Guroff, M. (2019). Differential Effect of Mucosal NKp44(+) Innate Lymphoid Cells and Deltagamma Cells on Simian Immunodeficiency Virus Infection Outcome in Rhesus Macaques. J. Immunol. 203, 2459–2471. [https://doi.org/10.4049/jimmunol.1900572](https://doi.org/10.4049/jimmunol.1900572)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "39. Witsch, E.J., Peiser, M., Hutloff, A., Bü chner, K., Dorner, B.G., Jonuleit, H., Mages, H.W., and Kroczek, R.A. (2002). ICOS and CD28 reversely regulate IL-10 on re-activation of human effector T cells with mature dendritic cells. Eur. J. Immunol. 32, 2680–2686. [https://doi.org/10.1002/1521-4141(200209)32:9<2680::AID-IMMU2680>3.0.CO;2-6](https://doi.org/10.1002/1521-4141%28200209%2932:9&lt;2680::AID-IMMU2680&gt;3.0.CO;2-6)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "40. Lö hning, M., Hutloff, A., Kallinich, T., Mages, H.W., Bonhagen, K., Radbruch, A., Hamelmann, E., and Kroczek, R.A. (2003). Expression of ICOS in vivo defines CD4+ effector T cells with high inflammatory potential and a strong bias for secretion of interleukin 10. J. Exp. Med. 197, 181–193. [https://doi.org/10.1084/jem.20020632](https://doi.org/10.1084/jem.20020632)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "41. Lingnau, M., Hö flich, C., Volk, H.D., Sabat, R., and Dö cke, W.D. (2007). Interleukin-10 enhances the CD14-dependent phagocytosis of bacteria and apoptotic cells by human monocytes. Hum. Immunol. 68, 730–738. [https://doi.org/10.1016/j.humimm.2007.06.004](https://doi.org/10.1016/j.humimm.2007.06.004)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "42. Proto, J.D., Doran, A.C., Gusarova, G., Yurdagul, A., Jr., Sozen, E., Subramanian, M., Islam, M.N., Rymond, C.C., Du, J., Hook, J., et al. (2018). Regulatory T Cells Promote Macrophage Efferocytosis during Inflammation Resolution. Immunity 49, 666–677.e6. [https://doi.org/10.1016/j.im-muni.2018.07.015](https://doi.org/10.1016/j.immuni.2018.07.015)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "43. Helmold Hait, S., Hogge, C.J., Rahman, M.A., Hunegnaw, R., Mushtaq, Z., Hoang, T., and Robert-Guroff, M. (2020). T(FH) Cells Induced by Vaccination and Following SIV Challenge Support Env-Specific Humoral Immunity in the Rectal-Genital Tract and Circulation of Female Rhesus Macaques. Front. Immunol. 11, 608003. [https://doi.org/10.3389/fimmu.2020.608003](https://doi.org/10.3389/fimmu.2020.608003)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "44. Bentebibel, S.E., Khurana, S., Schmitt, N., Kurup, P., Mueller, C., Obermoser, G., Palucka, A.K., Albrecht, R.A., Garcia-Sastre, A., Golding, H., and Ueno, H. (2016). ICOS(+)PD-1(+)CXCR3(+) T follicular helper cells contribute to the generation of high-avidity antibodies following influenza vaccination. Sci. Rep. 6, 26494. [https://doi.org/10.1038/srep26494](https://doi.org/10.1038/srep26494)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "45. Dragic, T., Litwin, V., Allaway, G.P., Martin, S.R., Huang, Y., Nagashima, K.A., Cayanan, C., Maddon, P.J., Koup, R.A., Moore, J.P., and Paxton, W.A. (1996). HIV-1 entry into CD4+ cells is mediated by the chemokine re-"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "ceptor CC-CKR-5. Nature 381, 667–673. [https://doi.org/10.1038/381667a0](https://doi.org/10.1038/381667a0)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "46. Deng, H., Liu, R., Ellmeier, W., Choe, S., Unutmaz, D., Burkhart, M., Di Marzio, P., Marmon, S., Sutton, R.E., Hill, C.M., et al. (1996). Identification of a major co-receptor for primary isolates of HIV-1. Nature 381, 661–666. [https://doi.org/10.1038/381661a0](https://doi.org/10.1038/381661a0)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "47. Lin, L., Roccuzzo, G., Yakymiv, Y., Marchisio, S., Ortolan, E., Funaro, A., Senetta, R., Pala, V., Bagot, M., de Masson, A., et al. (2025). The CD39/ CD73/Adenosine and NAD/CD38/CD203a/CD73 Axis in Cutaneous T-Cell Lymphomas. Cells 14, 309. [https://doi.org/10.3390/cells14040309](https://doi.org/10.3390/cells14040309)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "48. Chen, S., Saeed, A.F.U.H., Liu, Q., Jiang, Q., Xu, H., Xiao, G.G., Rao, L., and Duo, Y. (2023). Macrophages in immunoregulation and therapeutics. Signal Transduct. Target. Ther. 8, 207. [https://doi.org/10.1038/s41392-023-01452-1](https://doi.org/10.1038/s41392-023-01452-1)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "49. Moodie, Z., Dintwe, O., Sawant, S., Grove, D., Huang, Y., Janes, H., Heptinstall, J., Omar, F.L., Cohen, K., De Rosa, S.C., et al. (2022). Analysis of the HIV Vaccine Trials Network 702 Phase 2b-3 HIV-1 Vaccine Trial in South Africa Assessing RV144 Antibody and T-Cell Correlates of HIV-1 Acquisition Risk. J. Infect. Dis. 226, 246–257. [https://doi.org/10.1093/in-fdis/jiac260](https://doi.org/10.1093/infdis/jiac260)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "50. Murphy, P.S., Wang, J., Bhagwat, S.P., Munger, J.C., Janssen, W.J., Wright, T.W., and Elliott, M.R. (2017). CD73 regulates anti-inflammatory signaling between apoptotic cells and endotoxin-conditioned tissue macrophages. Cell Death Differ. 24, 559–570. [https://doi.org/10.1038/cdd.2016.159](https://doi.org/10.1038/cdd.2016.159)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "51. Stepanova, M., and Aherne, C.M. (2024). Adenosine in Intestinal Epithelial Barrier Function. Cells 13, 381. [https://doi.org/10.3390/cells13050381](https://doi.org/10.3390/cells13050381)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "52. Schena, F., Volpi, S., Faliti, C.E., Penco, F., Santi, S., Proietti, M., Schenk, U., Damonte, G., Salis, A., Bellotti, M., et al. (2013). Dependence of immunoglobulin class switch recombination in B cells on vesicular release of ATP and CD73 ectonucleotidase activity. Cell Rep. 3, 1824–1831. [https://doi.org/10.1016/j.celrep.2013.05.022](https://doi.org/10.1016/j.celrep.2013.05.022)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "53. Pettengill, M.A., and Levy, O. (2016). Circulating Human Neonatal Naive B Cells are Deficient in CD73 Impairing Purine Salvage. Front. Immunol. 7, 121. [https://doi.org/10.3389/fimmu.2016.00121](https://doi.org/10.3389/fimmu.2016.00121)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "54. Allard, D., Charlebois, R., Gilbert, L., Stagg, J., and Chrobak, P. (2018). CD73-A2a adenosine receptor axis promotes innate B cell antibody responses to pneumococcal polysaccharide vaccination. PLoS One 13, e0191973. [https://doi.org/10.1371/journal.pone.0191973](https://doi.org/10.1371/journal.pone.0191973)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "55. Carnathan, D.G., Wetzel, K.S., Yu, J., Lee, S.T., Johnson, B.A., Paiardini, M., Yan, J., Morrow, M.P., Sardesai, N.Y., Weiner, D.B., et al. (2015). Activated CD4+CCR5+ T cells in the rectum predict increased SIV acquisition in SIVGag/Tat-vaccinated rhesus macaques. Proc. Natl. Acad. Sci. USA 112, 518–523. [https://doi.org/10.1073/pnas.1407466112](https://doi.org/10.1073/pnas.1407466112)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "56. Hu, H., Eller, M.A., Zafar, S., Zhou, Y., Gu, M., Wei, Z., Currier, J.R., Marovich, M.A., Kibuuka, H.N., Bailer, R.T., et al. (2014). Preferential infection of human Ad5-specific CD4 T cells by HIV in Ad5 naturally exposed and recombinant Ad5-HIV vaccinated individuals. Proc. Natl. Acad. Sci. USA 111, 13439–13444. [https://doi.org/10.1073/pnas.1400446111](https://doi.org/10.1073/pnas.1400446111)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "57. Benlahrech, A., Harris, J., Meiser, A., Papagatsias, T., Hornig, J., Hayes, P., Lieber, A., Athanasopoulos, T., Bachy, V., Csomor, E., et al. (2009). Adenovirus vector vaccination induces expansion of memory CD4 T cells with a mucosal homing phenotype that are readily susceptible to HIV-1. Proc. Natl. Acad. Sci. USA 106, 19940–19945. [https://doi.org/10.1073/pnas.0907898106](https://doi.org/10.1073/pnas.0907898106)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "58. Li, Y., Gao, H., Clark, K.M., and Shan, L. (2023). IL-15 enhances HIV-1 infection by promoting survival and proliferation of CCR5+CD4+ T cells. JCI Insight 8, e166292. [https://doi.org/10.1172/jci.insight.166292](https://doi.org/10.1172/jci.insight.166292)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "59. Mueller, Y.M., Do, D.H., Altork, S.R., Artlett, C.M., Gracely, E.J., Katsetos, C.D., Legido, A., Villinger, F., Altman, J.D., Brown, C.R., et al. (2008). IL-15 treatment during acute simian immunodeficiency virus (SIV) infection increases viral set point and accelerates disease progression despite the induction of stronger SIV-specific CD8+ T cell responses. J. Immunol. 180, 350–360. [https://doi.org/10.4049/jimmunol.180.1.350](https://doi.org/10.4049/jimmunol.180.1.350)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "60. Shmelkov, E., Grigoryan, A., Krachmarov, C., Abagyan, R., and Cardozo, T. (2014). Sequence-conserved and antibody-accessible sites in the V1V2 domain of HIV-1 gp120 envelope protein. AIDS Res. Hum. Retroviruses 30, 927–931. [https://doi.org/10.1089/AID.2014.0034](https://doi.org/10.1089/AID.2014.0034)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "61. Derdeyn, C.A., Decker, J.M., Bibollet-Ruche, F., Mokili, J.L., Muldoon, M., Denham, S.A., Heil, M.L., Kasolo, F., Musonda, R., Hahn, B.H., et al. (2004). Envelope-constrained neutralization-sensitive HIV-1 after heterosexual transmission. Science 303, 2019–2022. [https://doi.org/10.1126/science.1093137](https://doi.org/10.1126/science.1093137)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "62. Cavrois, M., Neidleman, J., Santiago, M.L., Derdeyn, C.A., Hunter, E., and Greene, W.C. (2014). Enhanced fusion and virion incorporation for HIV-1 subtype C envelope glycoproteins with compact V1/V2 domains. J. Virol. 88, 2083–2094. [https://doi.org/10.1128/JVI.02308-13](https://doi.org/10.1128/JVI.02308-13)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "63. Wibmer, C.K., Richardson, S.I., Yolitz, J., Cicala, C., Arthos, J., Moore, P.L., and Morris, L. (2018). Common helical V1V2 conformations of HIV-1 Envelope expose the alpha4beta7 binding site on intact virions. Nat. Commun. 9, 4489. [https://doi.org/10.1038/s41467-018-06794-x](https://doi.org/10.1038/s41467-018-06794-x)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "64. Rahman, M.A., Becerra-Flores, M., Patskovsky, Y., Silva de Castro, I., Bissa, M., Basu, S., Shen, X., Williams, L.D., Sarkis, S., N’guessan, K.F., et al. (2023). Cholera toxin B scaffolded, focused SIV V2 epitope elicits antibodies that influence the risk of SIV(mac251) acquisition in macaques. Front. Immunol. 14, 1139402. [https://doi.org/10.3389/fimmu.2023.1139402](https://doi.org/10.3389/fimmu.2023.1139402)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "65. Bissa, M., Rahman, M.A., Schifanella, L., Goldfarbmuren, K.C., Silva de Castro, I., Woode, E.K., Gutowska, A., Doster, M.N., Brown, S., Sarkis, S., et al. (2025). HIV vaccine candidate DeltaV1gp120 formulated in ALFQA adjuvant augments mucosal immunity in female macaques. Nat. Commun. 16, 8571. [https://doi.org/10.1038/s41467-025-63610-z](https://doi.org/10.1038/s41467-025-63610-z)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "66. Van Ryk, D., Vimonpatranon, S., Hiatt, J., Ganesan, S., Chen, N., McMurry, J., Garba, S., Min, S., Goes, L.R., Girard, A., et al. (2023). The V2 domain of HIV gp120 mimics an interaction between CD4 and integrin ⍺4beta7. PLoS Pathog. 19, e1011860. [https://doi.org/10.1371/journal.ppat.1011860](https://doi.org/10.1371/journal.ppat.1011860)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "67. Grunst, M.W., Gil, H.M., Grandea, A.G., 3rd, Snow, B.J., Andrabi, R., Nedellec, R., Burton, I., Clark, N.M., Janaka, S.K., Keles, N.K., et al. (2024). Potent antibody-dependent cellular cytotoxicity of a V2-specific antibody is not sufficient for protection of macaques against SIV challenge. PLoS Pathog. 20, e1011819. [https://doi.org/10.1371/journal.ppat.1011819](https://doi.org/10.1371/journal.ppat.1011819)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "68. Romano, J.W., Williams, K.G., Shurtliff, R.N., Ginocchio, C., and Kaplan, M. (1997). NASBA technology: isothermal RNA amplification in qualitative and quantitative diagnostics. Immunol. Investig. 26, 15–28. [https://doi.org/10.3109/08820139709048912](https://doi.org/10.3109/08820139709048912)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "69. Flexner, J.B., Flexner, L.B., Church, A.C., Rainbow, T.C., and Brunswick, D.J. (1985). Blockade of beta 1- but not of beta 2-adrenergic receptors replicates propranolol’s suppression of the cerebral spread of an engram in mice. Proc. Natl. Acad. Sci. USA 82, 7458–7461. [https://doi.org/10.1073/pnas.82.21.7458](https://doi.org/10.1073/pnas.82.21.7458)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "70. Tomaras, G.D., Yates, N.L., Liu, P., Qin, L., Fouda, G.G., Chavez, L.L., Decamp, A.C., Parks, R.J., Ashley, V.C., Lucas, J.T., et al. (2008). Initial B-cell responses to transmitted human immunodeficiency virus type 1: virion-binding immunoglobulin M (IgM) and IgG antibodies followed by"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "plasma anti-gp41 antibodies with ineffective control of initial viremia. J. Virol. 82, 12449–12463. [https://doi.org/10.1128/JVI.01708-08](https://doi.org/10.1128/JVI.01708-08)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "71. Iyer, S.S., Gangadhara, S., Victor, B., Shen, X., Chen, X., Nabi, R., Kasturi, S.P., Sabula, M.J., Labranche, C.C., Reddy, P.B.J., et al. (2016). Virus-Like Particles Displaying Trimeric Simian Immunodeficiency Virus (SIV) Envelope gp160 Enhance the Breadth of DNA/Modified Vaccinia Virus Ankara SIV Vaccine-Induced Antibody Responses in Rhesus Macaques. J. Virol. 90, 8842–8854. [https://doi.org/10.1128/JVI.01163-16](https://doi.org/10.1128/JVI.01163-16)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "72. Montefiori, D.C. (2009). Measuring HIV neutralization in a luciferase reporter gene assay. Methods Mol. Biol. 485, 395–405. [https://doi.org/10.1007/978-1-59745-170-3\\_26](https://doi.org/10.1007/978-1-59745-170-3_26)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "73. Sarzotti-Kelsoe, M., Bailer, R.T., Turk, E., Lin, C.L., Bilska, M., Greene, K.M., Gao, H., Todd, C.A., Ozaki, D.A., Seaman, M.S., et al. (2014). Optimization and validation of the TZM-bl assay for standardized assessments of neutralizing antibodies against HIV-1. J. Immunol. Methods 409, 131–146. [https://doi.org/10.1016/j.jim.2013.11.022](https://doi.org/10.1016/j.jim.2013.11.022)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "74. Orlandi, C., Flinko, R., and Lewis, G.K. (2016). A new cell line for high throughput HIV-specific antibody-dependent cellular cytotoxicity (ADCC) and cell-to-cell virus transmission studies. J. Immunol. Methods 433, 51–58. [https://doi.org/10.1016/j.jim.2016.03.002](https://doi.org/10.1016/j.jim.2016.03.002)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "75. Shah, S.V., Manickam, C., Ram, D.R., Kroll, K., Itell, H., Permar, S.R., Barouch, D.H., Klatt, N.R., and Reeves, R.K. (2018). CMV Primes Functional Alternative Signaling in Adaptive Deltag NK Cells but Is Subverted by Lentivirus Infection in Rhesus Macaques. Cell Rep. 25, 2766–2774. [https://doi.org/10.1016/j.celrep.2018.11.020](https://doi.org/10.1016/j.celrep.2018.11.020)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "76. Diefenbach, A., Colonna, M., and Koyasu, S. (2014). Development, differentiation, and diversity of innate lymphoid cells. Immunity 41, 354–365. [https://doi.org/10.1016/j.immuni.2014.09.005](https://doi.org/10.1016/j.immuni.2014.09.005)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "77. Li, M., Wang, Z., Jiang, W., Lu, Y., and Zhang, J. (2023). The role of group 3 innate lymphoid cell in intestinal disease. Front. Immunol. 14, 1171826. [https://doi.org/10.3389/fimmu.2023.1171826](https://doi.org/10.3389/fimmu.2023.1171826)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "78. Bal, S.M., Golebski, K., and Spits, H. (2020). Plasticity of innate lymphoid cell subsets. Nat. Rev. Immunol. 20, 552–565. [https://doi.org/10.1038/s41577-020-0282-9](https://doi.org/10.1038/s41577-020-0282-9)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "79. Vaccari, M., Boasso, A., Ma, Z.M., Cecchinato, V., Venzon, D., Doster, M.N., Tsai, W.P., Shearer, G.M., Fuchs, D., Felber, B.K., et al. (2008). CD4+ T-cell loss and delayed expression of modulators of immune responses at mucosal sites of vaccinated macaques following SIV(mac251) infection. Mucosal Immunol. 1, 497–507. [https://doi.org/10.1038/mi.2008.60](https://doi.org/10.1038/mi.2008.60)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "80. Cecchinato, V., Tryniszewska, E., Ma, Z.M., Vaccari, M., Boasso, A., Tsai, W.P., Petrovas, C., Fuchs, D., Heraud, J.M., Venzon, D., et al. (2008). Immune activation driven by CTLA-4 blockade augments viral replication at mucosal sites in simian immunodeficiency virus infection. J. Immunol. 180, 5439–5447. [https://doi.org/10.4049/jimmunol.180.8.5439](https://doi.org/10.4049/jimmunol.180.8.5439)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "81. Assarsson, E., Lundberg, M., Holmquist, G., Bjö rkesten, J., Thorsen, S.B., Ekman, D., Eriksson, A., Rennel Dickens, E., Ohlsson, S., Edfeldt, G., et al. (2014). Homogenous 96-plex PEA immunoassay exhibiting high sensitivity, specificity, and excellent scalability. PLoS One 9, e95192. [https://doi.org/10.1371/journal.pone.0095192](https://doi.org/10.1371/journal.pone.0095192)."
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "source": "arXiv_2605.10870_Remember_the_Decision_Not_the_Description_A_Rate_D.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] David Abel, D. Ellis Hershkowitz, and Michael L. Littman. Near optimal behavior via approximate state abstraction, 2017. URL [https://arxiv.org/abs/1701.04113.](https://arxiv.org/abs/1701.04113)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] David Abel, Dilip Arumugam, Lucas Lehnert, and Michael Littman. State abstractions for lifelong reinforcement learning. In Proceedings of the 35th International Conference on Machine Learning, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Prateek Chhikara, Dev Khant, Saket Aryan, Taranjeet Singh, and Deshraj Yadav. Mem0: Building production-ready ai agents with scalable long-term memory, 2025. URL [https://arxiv.org/abs/2504.19413](https://arxiv.org/abs/2504.19413)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Pengfei Du. Memory for autonomous LLM agents:mechanisms, evaluation, and emerging frontiers, 2026. URL [https://arxiv.org/abs/2603.07670.](https://arxiv.org/abs/2603.07670)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Yiming Du, Baojun Wang, Yifan Xiang, Zhaowei Wang, Wenyu Huang, Boyang XUE, Bin Liang, Xingshan Zeng, Fei Mi, Haoli Bai, Lifeng Shang, Jeff Z. Pan, Yuxin Jiang, and Kam-Fai Wong. Memory-t1: Reinforcement learning for temporal reasoning in multi-session agents. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=vQf2YR2Kpd.](https://openreview.net/forum?id=vQf2YR2Kpd)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Norm Ferns, Prakash Panangaden, and Doina Precup. Bisimulation metrics for continuous markov decision processes. SIAM Journal on Computing, 40(6):1662–1714, 2011. doi: 10. 1137/10080484X. URL [https://doi.org/10.1137/10080484X.](https://doi.org/10.1137/10080484X)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Claudio Gentile, Shuai Li, and Giovanni Zappella. Online clustering of bandits, 2014. URL [https://arxiv.org/abs/1401.8257.](https://arxiv.org/abs/1401.8257)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Robert Givan, Thomas Dean, and Matthew Greig. Equivalence notions and model minimization in markov decision processes. Artificial Intelligence, 147(1):163–223, 2003. ISSN 0004-3702. doi: https://doi.org/10.1016/S0004-3702(02)00376-4. URL [https://www.sciencedirect.com/science/article/pii/S0004370202003764](https://www.sciencedirect.com/science/article/pii/S0004370202003764). Planning with Uncertainty and Incomplete Information."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Bernal Jiménez Gutiérrez, Yiheng Shu, Yu Gu, Michihiro Yasunaga, and Yu Su. Hipporag: Neurobiologically inspired long-term memory for large language models, 2025. URL [https://arxiv.org/abs/2405.14831](https://arxiv.org/abs/2405.14831)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Zexue He, Yu Wang, Churan Zhi, Yuanzhe Hu, Tzu-Ping Chen, Lang Yin, Ze Chen, Tong Arthur Wu, Siru Ouyang, Zihan Wang, Jiaxin Pei, Julian McAuley, Yejin Choi, and Alex Pentland. Memoryarena: Benchmarking agent memory in interdependent multi-session agentic tasks, 2026. URL [https://arxiv.org/abs/2602.16313.](https://arxiv.org/abs/2602.16313)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[11] Yuanzhe Hu, Yu Wang, and Julian McAuley. Evaluating memory in LLM agents via incremental multi-turn interactions. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=DT7JyQC3MR.](https://openreview.net/forum?id=DT7JyQC3MR)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[12] Yuyang Hu, Shichun Liu, Yanwei Yue, Guibin Zhang, Boyang Liu, Fangyi Zhu, Jiahang Lin, Honglin Guo, Shihan Dou, Zhiheng Xi, Senjie Jin, Jiejun Tan, Yanbin Yin, Jiongnan Liu, Zeyu Zhang, Zhongxiang Sun, Yutao Zhu, Hao Sun, Boci Peng, Zhenrong Cheng, Xuanbo Fan, Jiaxin Guo, Xinlei Yu, Zhenhong Zhou, Zewen Hu, Jiahao Huo, Junhao Wang, Yuwei Niu, Yu Wang, Zhenfei Yin, Xiaobin Hu, Yue Liao, Qiankun Li, Kun Wang, Wangchunshu Zhou, Yixin Liu, Dawei Cheng, Qi Zhang, Tao Gui, Shirui Pan, Yan Zhang, Philip Torr, Zhicheng Dou, Ji-Rong Wen, Xuanjing Huang, Yu-Gang Jiang, and Shuicheng Yan. Memory in the age of ai agents, 2026. URL [https://arxiv.org/abs/2512.13564.](https://arxiv.org/abs/2512.13564)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Yupeng Huo, Yaxi Lu, Zhong Zhang, Haotian Chen, and Yankai Lin. Atommem : Learnable dynamic agentic memory with atomic memory operation, 2026. URL [https://arxiv.org/abs/2601.08323](https://arxiv.org/abs/2601.08323)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Jiazheng Kang, Mingming Ji, Zhe Zhao, and Ting Bai. Memory OS of AI agent. In Christos Christodoulopoulos, Tanmoy Chakraborty, Carolyn Rose, and Violet Peng, editors, Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, pages 25961–25970, Suzhou, China, November 2025. Association for Computational Linguistics. ISBN 979-8-89176-332-6. doi: 10.18653/v1/2025.emnlp-main.1318. URL [https://aclanthology.org/2025.emnlp-main.1318/](https://aclanthology.org/2025.emnlp-main.1318/)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] LangChain AI. Langmem: Long-term memory sdk for LLM agents, 2024. URL [https://github.com/langchain-ai/langmem.](https://github.com/langchain-ai/langmem)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Chris Latimer, Nicoló Boschi, Andrew Neeser, Chris Bartholomew, Gaurav Srivastava, Xuan Wang, and Naren Ramakrishnan. Hindsight is 20/20: Building agent memory that retains, recalls, and reflects, 2025. URL [https://arxiv.org/abs/2512.12818.](https://arxiv.org/abs/2512.12818)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Yoonho Lee, Roshen Nair, Qizheng Zhang, Kangwook Lee, Omar Khattab, and Chelsea Finn. Meta-harness: End-to-end optimization of model harnesses, 2026. URL [https://arxiv.org/abs/2603.28052](https://arxiv.org/abs/2603.28052)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen tau Yih, Tim Rocktäschel, Sebastian Riedel, and Douwe Kiela. Retrieval-augmented generation for knowledge-intensive nlp tasks, 2021. URL [https://arxiv.org/abs/2005.11401.](https://arxiv.org/abs/2005.11401)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Lihong Li, Thomas J. Walsh, and Michael L. Littman. Towards a unified theory of state abstraction for mdps. In AI&M, 2006. URL [https://api.semanticscholar.org/CorpusID:245037](https://api.semanticscholar.org/CorpusID:245037)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Yifei Li, Weidong Guo, Lingling Zhang, Rongman Xu, Muye Huang, Hui Liu, Lijiao Xu, Yu Xu, and Jun Liu. Locomo-plus: Beyond-factual cognitive memory evaluation framework for LLM agents, 2026. URL [https://arxiv.org/abs/2602.10715.](https://arxiv.org/abs/2602.10715)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, and Percy Liang. Lost in the middle: How language models use long contexts, 2023. URL [https://arxiv.org/abs/2307.03172.](https://arxiv.org/abs/2307.03172)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Adyasha Maharana, Dong-Ho Lee, Sergey Tulyakov, Mohit Bansal, Francesco Barbieri, and Yuwei Fang. Evaluating very long-term conversational memory of LLM agents. In Lun-Wei Ku, Andre Martins, and Vivek Srikumar, editors, Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 13851–13870. Association for Computational Linguistics, August 2024. doi: 10.18653/v1/2024.acl-long.747. URL [https://aclanthology.org/2024.acl-long.747/.](https://aclanthology.org/2024.acl-long.747/)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] David W. Matula and Leland L. Beck. Smallest-last ordering and clustering and graph coloring algorithms. J. ACM, 30(3):417–427, July 1983. ISSN 0004-5411. doi: 10.1145/2402.322385. URL [https://doi.org/10.1145/2402.322385.](https://doi.org/10.1145/2402.322385)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Jiayan Nan, Wenquan Ma, Wenlong Wu, and Yize Chen. Nemori: Self-organizing agent memory inspired by cognitive science, 2025. URL [https://arxiv.org/abs/2508.03341.](https://arxiv.org/abs/2508.03341)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Anthony T. Nixon. The myhill-nerode theorem for bounded interaction: Canonical abstractions via agent-bounded indistinguishability, 2026. URL [https://arxiv.org/abs/2603.21399.](https://arxiv.org/abs/2603.21399)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] Vincent Pacelli and Anirudha Majumdar. Task-driven estimation and control via information bottlenecks. In 2019 International Conference on Robotics and Automation (ICRA), pages 2061–2067, 2019. doi: 10.1109/ICRA.2019.8794213."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[27] Charles Packer, Sarah Wooders, Kevin Lin, Vivian Fang, Shishir G. Patil, Ion Stoica, and Joseph E. Gonzalez. Memgpt: Towards LLMs as operating systems, 2024. URL [https://arxiv.org/abs/2310.08560](https://arxiv.org/abs/2310.08560)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Linyue Pan, Lexiao Zou, Shuo Guo, Jingchen Ni, and Hai-Tao Zheng. Natural-language agent harnesses, 2026. URL [https://arxiv.org/abs/2603.25723.](https://arxiv.org/abs/2603.25723)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Mofasshara Rafique and Laurent Bindschaedler. Clawvm: Harness-managed virtual memory for stateful tool-using LLM agents. 2026. URL [https://api.semanticscholar.org/CorpusID:287432731](https://api.semanticscholar.org/CorpusID:287432731)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Preston Rasmussen, Pavlo Paliychuk, Travis Beauvais, Jack Ryan, and Daniel Chalef. Zep: A temporal knowledge graph architecture for agent memory, 2025. URL [https://arxiv.org/abs/2501.13956](https://arxiv.org/abs/2501.13956)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Balaraman Ravindran and Andrew G Barto. Approximate homomorphisms: A framework for non-exact minimization in markov decision processes. 2004."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Sahand Rezaei-Shoshtari, Rosie Zhao, Prakash Panangaden, David Meger, and Doina Precup. Continuous mdp homomorphisms and homomorphic policy gradient, 2022. URL [https://arxiv.org/abs/2209.07364](https://arxiv.org/abs/2209.07364)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Yiting Shen, Kun Li, Wei Zhou, and Songlin Hu. Mem2actbench: A benchmark for evaluating long-term memory utilization in task-oriented autonomous agents, 2026. URL [https://arxiv.org/abs/2601.19935](https://arxiv.org/abs/2601.19935)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik Narasimhan, and Shunyu Yao. Reflexion: Language agents with verbal reinforcement learning, 2023. URL [https://arxiv.org/abs/2303.11366.](https://arxiv.org/abs/2303.11366)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Yiheng Shu, Saisri Padmaja Jonnalagedda, Xiang Gao, Bernal Jiménez Gutiérrez, Weijian Qi, Kamalika Das, Huan Sun, and Yu Su. REMem: Reasoning with episodic memory in language agent. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=fugnQxbvMm.](https://openreview.net/forum?id=fugnQxbvMm)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Thiago D. Simão, Marnix Suilen, and Nils Jansen. Safe policy improvement for pomdps via finite-state controllers, 2023. URL [https://arxiv.org/abs/2301.04939.](https://arxiv.org/abs/2301.04939)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Wei Sun. Decision-centric design for LLM systems. 2026. URL [https://api.semanticscholar.org/CorpusID:287021773.](https://api.semanticscholar.org/CorpusID:287021773)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Haoran Tan, Zeyu Zhang, Chen Ma, Xu Chen, Quanyu Dai, and Zhenhua Dong. Membench: Towards more comprehensive evaluation on the memory of LLM-based agents, 2025. URL [https://arxiv.org/abs/2506.21605.](https://arxiv.org/abs/2506.21605)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] Zihao Tang, Xin Yu, Ziyu Xiao, Zengxuan Wen, Zelin Li, Jiaxi Zhou, Hualei Wang, Haohua Wang, Haizhen Huang, Weiwei Deng, Feng Sun, and Qi Zhang. Mnemis: Dual-route retrieval on hierarchical graphs for long-term LLM memory, 2026. URL [https://arxiv.org/abs/2602.15313](https://arxiv.org/abs/2602.15313)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Weizhi Wang, Li Dong, Hao Cheng, Xiaodong Liu, Xifeng Yan, Jianfeng Gao, and Furu Wei. Augmenting language models with long-term memory. In A. Oh, T. Naumann, A. Globerson, K. Saenko, M. Hardt, and S. Levine, editors, Advances in Neural Information Processing Systems, volume 36, pages 74530–74543. Curran Associates, Inc., 2023. URL [https://proceedings.neurips.cc/paper\\_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf.](https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] Di Wu, Hongwei Wang, Wenhao Yu, Yuwei Zhang, Kai-Wei Chang, and Dong Yu. Longmemeval: Benchmarking chat assistants on long-term interactive memory, 2025. URL [https://arxiv.org/abs/2410.10813.](https://arxiv.org/abs/2410.10813)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] Wujiang Xu, Zujie Liang, Kai Mei, Hang Gao, Juntao Tan, and Yongfeng Zhang. A-mem: Agentic memory for LLM agents, 2025. URL [https://arxiv.org/abs/2502.12110.](https://arxiv.org/abs/2502.12110)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, and Yuan Cao. React: Synergizing reasoning and acting in language models, 2023. URL [https://arxiv.org/abs/2210.03629](https://arxiv.org/abs/2210.03629)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Yi Yu, Liuyi Yao, Yuexiang Xie, Qingquan Tan, Jiaqi Feng, Yaliang Li, and Libing Wu. Agentic memory: Learning unified long-term and short-term memory management for large language model agents, 2026. URL [https://arxiv.org/abs/2601.01885.](https://arxiv.org/abs/2601.01885)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Guibin Zhang, Haotian Ren, Chong Zhan, Zhenhong Zhou, Junhao Wang, He Zhu, Wangchunshu Zhou, and Shuicheng Yan. Memevolve: Meta-evolution of agent memory systems, 2025. URL [https://arxiv.org/abs/2512.18746.](https://arxiv.org/abs/2512.18746)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Guibin Zhang, Muxin Fu, and Shuicheng YAN. Memgen: Weaving generative latent memory for self-evolving agents. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=vI56m4Iu4e.](https://openreview.net/forum?id=vI56m4Iu4e)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Haozhen Zhang, Quanyu Long, Jianzhu Bao, Tao Feng, Weizhi Zhang, Haodong Yue, and Wenya Wang. Memskill: Learning and evolving memory skills for self-evolving agents, 2026. URL [https://arxiv.org/abs/2602.02474.](https://arxiv.org/abs/2602.02474)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Min Zhang, Hongyao Tang, Jianye Hao, and Yan Zheng. Towards a unified policy abstraction theory and representation learning approach in markov decision processes, 2022. URL [https://arxiv.org/abs/2209.07696](https://arxiv.org/abs/2209.07696)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] Yuxiang Zhang, Jiangming Shu, Ye Ma, Xueyuan Lin, Shangxi Wu, and Jitao Sang. Memory as action: Autonomous context curation for long-horizon agentic tasks, 2026. URL [https://arxiv.org/abs/2510.12635](https://arxiv.org/abs/2510.12635)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Zeyu Zhang, Xiaohe Bo, Chen Ma, Rui Li, Xu Chen, Quanyu Dai, Jieming Zhu, Zhenhua Dong, and Ji-Rong Wen. A survey on the memory mechanism of large language model based agents, 2024. URL [https://arxiv.org/abs/2404.13501.](https://arxiv.org/abs/2404.13501)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] Chenyu Zhou, Huacan Chai, Wenteng Chen, Zihan Guo, Rong Shan, Yuanyi Song, Tianyi Xu, Yingxuan Yang, Aofan Yu, Weiming Zhang, Congming Zheng, Jiachen Zhu, Zeyu Zheng, Zhuosheng Zhang, Xingyu Lou, Changwang Zhang, Zhihui Fu, Jun Wang, Weiwen Liu, Jianghao Lin, and Weinan Zhang. Externalization in LLM agents: A unified review of memory, skills, protocols and harness engineering, 2026. URL [https://arxiv.org/abs/2604.08224.](https://arxiv.org/abs/2604.08224)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Sizhe Zhou and Jiawei Han. A simple yet strong baseline for long-term conversational memory of LLM agents, 2025. URL [https://arxiv.org/abs/2511.17208.](https://arxiv.org/abs/2511.17208)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] Zijian Zhou, Ao Qu, Zhaoxuan Wu, Sunghwan Kim, Alok Prakash, Daniela Rus, Bryan Kian Hsiang Low, and Paul Pu Liang. MEM1: Learning to synergize memory and reasoning for efficient long-horizon agents. In The Fourteenth International Conference on Learning Representations, 2026. URL [https://openreview.net/forum?id=XY8AaxDSLb.](https://openreview.net/forum?id=XY8AaxDSLb)"
+    }
+  ]
+}

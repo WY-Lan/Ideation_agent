@@ -1,0 +1,153 @@
+{
+  "source": "10888_Post_ADC_Inference_Valid.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Donald R Jones, Matthias Schonlau, and William J Welch. Efficient global optimization of expensive black-box functions. Journal of Global optimization, 13(4):455–492, 1998."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Niranjan Srinivas, Andreas Krause, Sham Kakade, and Matthias Seeger. Gaussian process optimization in the bandit setting: no regret and experimental design. In Proceedings of the 27th International Conference on International Conference on Machine Learning, ICML’10, page 1015–1022, Madison, WI, USA, 2010. Omnipress."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] James Bergstra, Rémi Bardenet, Yoshua Bengio, and Balázs Kégl. Algorithms for hyperparameter optimization. In Advances in Neural Information Processing Systems 24, pages 2546–2554, 2011."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] Frank Hutter, Holger H. Hoos, and Kevin Leyton-Brown. Sequential model-based optimization for general algorithm configuration. In Carlos A. Coello Coello, editor, Learning and Intelligent Optimization, volume 6683 of Lecture Notes in Computer Science, pages 507–523. Springer, 2011."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] Peter I. Frazier. Bayesian optimization. In INFORMS TutORials in Operations Research: Recent Advances in Optimization and Modeling of Contemporary Problems, pages 255–278. INFORMS, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Yoav Benjamini, Ruth Heller, and Daniel Yekutieli. Selective inference in complex research. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 367(1906):4255–4271, 2009."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] William Fithian, Dennis Sun, and Jonathan Taylor. Optimal inference after model selection. arXiv preprint arXiv:1410.2597, 2014."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Jason D Lee, Dennis L Sun, Yuekai Sun, and Jonathan E Taylor. Exact post-selection inference, with application to the lasso. The Annals of Statistics, 44(3):907–927, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Ryan J Tibshirani, Jonathan Taylor, Richard Lockhart, and Robert Tibshirani. Exact post-selection inference for sequential regression procedures. Journal of the American Statistical Association, 111(514):600–620, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Jonathan Taylor and Robert Tibshirani. Post-selection inference for-penalized likelihood models. Canadian Journal of Statistics, 46(1):41–61, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Xiaoying Tian and Jonathan Taylor. Selective inference with a randomized response. The Annals of Statistics, 46(2):679–710, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Xiaoying Tian and Jonathan Taylor. Asymptotics of selective inference. Scandinavian Journal of Statistics, 44(2):480–499, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Fan Yang, Rina Foygel Barber, Prateek Jain, and John Lafferty. Selective inference for groupsparse linear models. In Advances in Neural Information Processing Systems, pages 2469–2477, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Keli Liu, Jelena Markovic, and Robert Tibshirani. More powerful post-selection inference, with application to the lasso. arXiv preprint arXiv:1801.09037, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Sangwon Hyun, Max G’sell, and Ryan J Tibshirani. Exact post-selection inference for the generalized lasso path. Electronic Journal of Statistics, 12(1):1053–1097, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Yoav Benjamini. Selective inference: The silent killer of replicability. 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Jonathan Taylor, Richard Lockhart, Ryan J Tibshirani, and Robert Tibshirani. Post-selection adaptive inference for least angle regression and the lasso. arXiv preprint arXiv:1401.3889, 354, 2014."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] William Fithian, Jonathan Taylor, Robert Tibshirani, and Ryan Tibshirani. Selective sequential model selection. arXiv preprint arXiv:1512.02565, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Lucy L Gao, Jacob Bien, and Daniela Witten. Selective inference for hierarchical clustering. Journal of the American Statistical Association, pages 1–11, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Vo Nguyen Le Duy, Shogo Iwazaki, and Ichiro Takeuchi. Quantifying statistical significance of neural network-based image segmentation by selective inference. Advances in Neural Information Processing Systems, 35:31627–31639, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Daiki Miwa, Duy Vo Nguyen Le, and Ichiro Takeuchi. Valid p-value for deep learning-driven salient region. In Proceedings of the 11th International Conference on Learning Representation, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] Tomohiro Shiraishi, Tatsuya Matsukawa, Shuichi Nishino, and Ichiro Takeuchi. Statistical test for feature selection pipelines by selective inference. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Tatsuya Matsukawa, Tomohiro Shiraishi, Shuichi Nishino, Teruyuki Katsuoka, and Ichiro Takeuchi. Statistical test for auto feature engineering by selective inference. In The 28th International Conference on Artificial Intelligence and Statistics, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Jelena Markovic, Lucy Xia, and Jonathan Taylor. Unifying approach to selective inference with applications to cross-validation. arXiv preprint arXiv:1703.06559, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Xinkun Nie, Xiaoying Tian, Jonathan Taylor, and James Zou. Why adaptively collected data have negative bias and how to correct for it. In Proceedings of the Twenty-First International Conference on Artificial Intelligence and Statistics, volume 84 of Proceedings of Machine Learning Research, pages 1261–1269. PMLR, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Tobias Freidling, Qingyuan Zhao, and Zijun Gao. Selective randomization inference for adaptive experiments. arXiv preprint arXiv:2405.07026, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Jiafeng Chen and Isaiah Andrews. Optimal conditional inference in adaptive experiments. arXiv preprint arXiv:2309.12162, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Danijel Kivaranovic and Hannes Leeb. A (tight) upper bound for the length of confidence intervals with conditional coverage. Electronic Journal of Statistics, 18(1):1677–1701, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Erich Leo Lehmann, Joseph P Romano, et al. Testing statistical hypotheses, volume 3. Springer, 1986."
+    }
+  ]
+}

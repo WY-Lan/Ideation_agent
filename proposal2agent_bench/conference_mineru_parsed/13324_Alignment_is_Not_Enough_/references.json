@@ -1,0 +1,218 @@
+{
+  "source": "13324_Alignment_is_Not_Enough_.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Luan Tran, Xiaoming Liu, Jiayu Zhou, and Rong Jin. Missing modalities imputation via cascaded residual autoencoder. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pages 1405–1414, 2017."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Zheng Lian, Lan Chen, Licai Sun, Bin Liu, and Jianhua Tao. Gcnet: Graph completion network for incomplete multimodal learning in conversation. IEEE Transactions on Pattern Analysis and Machine Intelligence, 45(7):8419–8432, 2023. doi: 10.1109/TPAMI.2023.3234553."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Yuanzhi Wang, Yong Li, and Zhen Cui. Incomplete multimodality-diffused emotion recognition. In Advances in Neural Information Processing Systems, volume 36, pages 17117–17128, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Yuanzhi Wang, Zhen Cui, and Yong Li. Distribution-consistent modal recovering for incomplete multimodal learning. In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), pages 22025–22034, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Harold Hotelling. Relations between two sets of variates. Biometrika, 28(3–4):321–377, 1936. doi: 10.1093/biomet/28.3-4.321."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Galen Andrew, Raman Arora, Jeff Bilmes, and Karen Livescu. Deep canonical correlation analysis. In Proceedings of the 30th International Conference on Machine Learning, volume 28 of Proceedings of Machine Learning Research, pages 1247–1255, 2013."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Weiran Wang, Raman Arora, Karen Livescu, and Jeff Bilmes. On deep multi-view representation learning. In Proceedings of the 32nd International Conference on Machine Learning, volume 37 of Proceedings of Machine Learning Research, pages 1083–1092, 2015."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Jun Sun, Xinxin Zhang, Shoukang Han, Yu-Ping Ruan, and Taihao Li. Redcore: Relative advantage aware cross-modal representation learning for missing modalities with imbalanced missing rates. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 38, pages 15173–15182, 2024. doi: 10.1609/aaai.v38i13.29440."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Yan Zhuang, Minhao Liu, Wei Bai, Yanru Zhang, Wei Li, Jiawen Deng, and Fuji Ren. Hypermodality enhancement for multimodal sentiment analysis with missing modalities. In Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Ronghao Lin, Qiaolin He, Sijie Mai, Ying Zeng, Aolin Xiong, Li Huang, Yap-Peng Tan, and Haifeng Hu. Cyin: Cyclic informative latent space for bridging complete and incomplete multimodal learning. In Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Zhihui Zhang, Luanyuan Dai, Qika Lin, Yunfeng Diao, Guangyin Jin, Yufei Guo, Jing Zhang, and Xiaoshuai Hao. Synergistic prompting for robust visual recognition with missing modalities. In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), pages 1881–1890, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Haoyu Zhang, Wenbin Wang, and Tianshu Yu. Towards robust multimodal sentiment analysis with incomplete data. In Advances in Neural Information Processing Systems, volume 37, pages 55943–55974, 2024. doi: 10.52202/079017-1779."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Zirun Guo, Tao Jin, and Zhou Zhao. Multimodal prompt learning with missing modalities for sentiment analysis and emotion recognition. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1726–1736, 2024. doi: 10.18653/v1/2024.acl-long.94."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Fan Xu, Pinyun Fu, Qi Huang, Bowei Zou, AiTi Aw, and Mingwen Wang. Leveraging contrastive learning and knowledge distillation for incomplete modality rumor detection. In Findings of the Association for Computational Linguistics: EMNLP 2023, pages 13492–13503, 2023. doi: 10.18653/v1/2023.findings-emnlp.900."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Jiajun Chen, Yangyang Wu, Xiaoye Miao, Mengying Zhu, and Meng Xi. Trisprompt: A hierarchical soft prompt model for multimodal rumor detection with incomplete modalities. In Findings of the Association for Computational Linguistics: EMNLP 2025, pages 21687–21699, 2025. doi: 10.18653/v1/2025.findings-emnlp.1183."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Xiang Li, Xianfu Cheng, Dezhuang Miao, Xiaoming Zhang, and Zhoujun Li. TF-mamba: Textenhanced fusion mamba with missing modalities for robust multimodal sentiment analysis. In Findings of the Association for Computational Linguistics: EMNLP 2025, pages 11252–11267, 2025. doi: 10.18653/v1/2025.findings-emnlp.602."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Yi-Lun Lee, Yi-Hsuan Tsai, Wei-Chen Chiu, and Chen-Yu Lee. Multimodal prompting with missing modalities for visual recognition. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 14943–14952, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Lianyu Hu, Tongkai Shi, Wei Feng, Fanhua Shang, and Liang Wan. Deep correlated prompting for visual recognition with missing modalities. In Advances in Neural Information Processing Systems, volume 37, pages 67446–67466, 2024. doi: 10.52202/079017-2153."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Yurii Nesterov. Introductory Lectures on Convex Optimization: A Basic Course, volume 87 of Applied Optimization. Springer, Boston, MA, 2004. doi: 10.1007/978-1-4419-8853-9."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] William James and Charles Stein. Estimation with quadratic loss. In Proceedings of the Fourth Berkeley Symposium on Mathematical Statistics and Probability, volume 1, pages 361–379. University of California Press, 1961."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Hai Pham, Paul Pu Liang, Thomas Manzini, Louis-Philippe Morency, and Barnabás Póczos. Found in translation: Learning robust joint representations by cyclic translations between modalities. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 33, pages 6892–6899, 2019. doi: 10.1609/aaai.v33i01.33016892."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Jinming Zhao, Ruichen Li, and Qin Jin. Missing modality imagination network for emotion recognition with uncertain missing modalities. In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), pages 2608–2618, 2021. doi: 10.18653/v1/2021.acl-long.203."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] AmirAli Bagher Zadeh, Paul Pu Liang, Soujanya Poria, Erik Cambria, and Louis-Philippe Morency. Multimodal language analysis in the wild: Cmu-mosei dataset and interpretable dynamic fusion graph. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 2236–2246, 2018. doi: 10.18653/ v1/P18-1208."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Carlos Busso, Murtaza Bulut, Chi-Chun Lee, Abe Kazemzadeh, Emily Mower, Samuel Kim, Jeannette N. Chang, Sungbok Lee, and Shrikanth S. Narayanan. Iemocap: Interactive emotional dyadic motion capture database. Language Resources and Evaluation, 42(4):335–359, 2008. doi: 10.1007/s10579-008-9076-6."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Zhiwei Jin, Juan Cao, Yongdong Zhang, Jianshe Zhou, and Qi Tian. Novel visual and statistical image features for microblogs news verification. IEEE Transactions on Multimedia, 19(3): 598–608, 2017. doi: 10.1109/TMM.2016.2617078."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Arkaitz Zubiaga, Geraldine Wong Sak Hoi, Maria Liakata, and Rob Procter. Pheme dataset of rumours and non-rumours, 2016."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Arkaitz Zubiaga, Maria Liakata, Rob Procter, Geraldine Wong Sak Hoi, and Peter Tolmie. Analysing how people orient to and spread rumours in social media by looking at conversational threads. PLOS ONE, 11(3):e0150989, 2016. doi: 10.1371/journal.pone.0150989."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Douwe Kiela, Hamed Firooz, Aravind Mohan, Vedanuj Goswami, Amanpreet Singh, Pratik Ringshia, and Davide Testuggine. The hateful memes challenge: Detecting hate speech in multimodal memes. In Advances in Neural Information Processing Systems, volume 33, pages 2611–2624, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Steffen Schneider, Alexei Baevski, Ronan Collobert, and Michael Auli. wav2vec: Unsupervised pre-training for speech recognition. In Interspeech 2019, pages 3465–3469, 2019. doi: 10. 21437/Interspeech.2019-1873."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Pengcheng He, Xiaodong Liu, Jianfeng Gao, and Weizhu Chen. Deberta: Decoding-enhanced BERT with disentangled attention. In International Conference on Learning Representations, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Zengqun Zhao, Qingshan Liu, and Shanmin Wang. Learning deep global multi-scale and local attention features for facial expression recognition in the wild. IEEE Transactions on Image Processing, 30:6544–6556, 2021. doi: 10.1109/TIP.2021.3093397."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. BERT: Pre-training of deep bidirectional transformers for language understanding. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), pages 4171–4186, 2019. doi: 10.18653/v1/N19-1423."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pages 770–778, 2016. doi: 10.1109/CVPR.2016.90."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever. Learning transferable visual models from natural language supervision. In Proceedings of the 38th International Conference on Machine Learning, volume 139 of Proceedings of Machine Learning Research, pages 8748–8763, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Ilya Loshchilov and Frank Hutter. Decoupled weight decay regularization. In International Conference on Learning Representations, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Yixuan Chen, Dongsheng Li, Peng Zhang, Jie Sui, Qin Lv, Lu Tun, and Li Shang. Cross-modal ambiguity learning for multimodal fake news detection. In Proceedings of the ACM Web Conference 2022, pages 2897–2905, 2022. doi: 10.1145/3485447.3511968."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Mudit Dhawan, Shakshi Sharma, Aditya Kadam, Rajesh Sharma, and Ponnurangam Kumaraguru. Game-on: Graph attention network based multimodal fusion for fake news detection. Social Network Analysis and Mining, 14(1):114, 2024. doi: 10.1007/s13278-024-01271-4."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Kaiyang Zhou, Jingkang Yang, Chen Change Loy, and Ziwei Liu. Learning to prompt for vision-language models. International Journal of Computer Vision, 130(9):2337–2348, 2022. doi: 10.1007/s11263-022-01653-1."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Muhammad Uzair Khattak, Hanoona Rasheed, Muhammad Maaz, Salman Khan, and Fahad Shahbaz Khan. MaPLe: Multi-modal prompt learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 19113–19122, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Ji Zhang, Shihan Wu, Lianli Gao, Heng Tao Shen, and Jingkuan Song. DePT: Decoupled prompt tuning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 12924–12933, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Ilya Loshchilov and Frank Hutter. SGDR: Stochastic gradient descent with warm restarts. In International Conference on Learning Representations, 2017."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Laurens van der Maaten and Geoffrey Hinton. Visualizing data using t-sne. Journal of Machine Learning Research, 9(86):2579–2605, 2008."
+    }
+  ]
+}

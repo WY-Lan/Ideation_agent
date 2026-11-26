@@ -1,0 +1,167 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2023_Gong_Supervised_Phenotype_Discovery_From_Multimodal_Brain_Imaging_10.1109_tmi.2022.3218720.pdf",
+  "sections": [
+    {
+      "heading": "Supervised Phenotype Discovery from Multimodal Brain Imaging",
+      "level": 1,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 9
+    },
+    {
+      "heading": "Index Terms",
+      "level": 2,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "I Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "In this paper, to address these issues, we developed “Supervised BigFLICA”",
+      "level": 2,
+      "page": 3,
+      "block_index": 6
+    },
+    {
+      "heading": "II Methods",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "A An overview of SuperBigFLICA",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "B SuperBigFLICA from an optimisation perspective",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "C SuperBigFLICA in a Bayesian framework",
+      "level": 2,
+      "page": 6,
+      "block_index": 10
+    },
+    {
+      "heading": "D Model parameter optimization",
+      "level": 2,
+      "page": 8,
+      "block_index": 6
+    },
+    {
+      "heading": "E Connection and comparison with existing (semi-)supervised approaches",
+      "level": 2,
+      "page": 8,
+      "block_index": 8
+    },
+    {
+      "heading": "III Experiments",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "A Brain imaging data",
+      "level": 2,
+      "page": 10,
+      "block_index": 7
+    },
+    {
+      "heading": "B Non-imaging derived phenotypes",
+      "level": 2,
+      "page": 10,
+      "block_index": 9
+    },
+    {
+      "heading": "C Confounding variables and missing values",
+      "level": 2,
+      "page": 11,
+      "block_index": 5
+    },
+    {
+      "heading": "D Imaging data pre-reduction using dictionary learning",
+      "level": 2,
+      "page": 11,
+      "block_index": 7
+    },
+    {
+      "heading": "E Baseline: nIDP prediciton using hand-curated IDPs and modes of BigFLICA",
+      "level": 2,
+      "page": 11,
+      "block_index": 9
+    },
+    {
+      "heading": "F Predicting nIDPs using single-task and multi-task SuperBigFLICA",
+      "level": 2,
+      "page": 12,
+      "block_index": 5
+    },
+    {
+      "heading": "G Evaluation of the generalisability of SuperBigFLICA modes on unseen nIDPs",
+      "level": 2,
+      "page": 12,
+      "block_index": 8
+    },
+    {
+      "heading": "IV Results",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "A Comparing SuperBigFLICA with hand-curated IDPs and modes of unsupervised BigFLICA",
+      "level": 2,
+      "page": 13,
+      "block_index": 6
+    },
+    {
+      "heading": "B Comparing with existing (semi-)supervised approaches",
+      "level": 2,
+      "page": 14,
+      "block_index": 8
+    },
+    {
+      "heading": "C Analysis of SuperBigFLICA algorithm",
+      "level": 2,
+      "page": 15,
+      "block_index": 6
+    },
+    {
+      "heading": "D Real data further qualitative analysis",
+      "level": 2,
+      "page": 17,
+      "block_index": 5
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 19,
+      "block_index": 6
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 19,
+      "block_index": 8
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "source": "arXiv_2512.23818_Energy_Tweedie_Score_meets_Score_Energy_meets_Ener.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[1] M. Balcerak, T. Amiranashvili, S. Shit, A. Terpin, S. Kaltenbach, P. Koumoutsakos, and B. Menze. Energy Matching: Unifying Flow Matching and Energy-Based Models for Generative Modeling, 2025. URL [http://arxiv.org/abs/2504.10612.](http://arxiv.org/abs/2504.10612) arXiv:2504.10612 [cs]."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[2] C. Berg. Stieltjes-Pick-Bernstein-Schoenberg and their connection to complete monotonicity. In J. Mateu and E. Porcu, editors, Positive Definite Functions: From Schoenberg to Space-Time Challenges, pages 15–45. 2008. ISBN 978-84-612-8282-1."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] M. Binkowski, D. J. Sutherland, M. Arbel, and A. Gretton. Demystifying MMD GANs. In ´ International Conference on Learning Representations, 2018. URL [https://openreview.net/forum?id=r1lUOzWCW](https://openreview.net/forum?id=r1lUOzWCW)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] S. P. Boyd and L. Vandenberghe. Convex optimization. Cambridge University Press, Cambridge, UK ; New York, 2004. ISBN 978-0-521-83378-3."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] O. Cappé, E. Moulines, and T. Rydén. Inference in hidden Markov models. Springer series in statistics. Springer, New York, 2005. ISBN 978-0-387-40264-2."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Y. Chen. Regularized Estimation of High-dimensional Covariance Matrices. Phd dissertation, University of Michigan, 2011. URL [https://deepblue.lib.umich.edu/items/ea4820ea-b19d-4917-8d22-869da3ba1611.](https://deepblue.lib.umich.edu/items/ea4820ea-b19d-4917-8d22-869da3ba1611)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] G. Daras, H. Chung, C.-H. Lai, Y. Mitsufuji, J. C. Ye, P. Milanfar, A. G. Dimakis, and M. Delbracio. A Survey on Diffusion Models for Inverse Problems, Sept. 2024. URL [https://arxiv.org/abs/2410.00083v1.](https://arxiv.org/abs/2410.00083v1)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] V. De Bortoli, A. Galashov, J. S. Guntupalli, G. Zhou, K. P. Murphy, A. Gretton, and A. Doucet. Distributional Diffusion Models with Scoring Rules. In Proceedings of the 42nd International Conference on Machine Learning, volume 267 of Proceedings of Machine Learning Research, pages 12632–12676. PMLR, July 2025. doi: 10.48550/arXiv.2502.02483. URL [https://proceedings.mlr.press/v267/de-bortoli25b.html.](https://proceedings.mlr.press/v267/de-bortoli25b.html) arXiv:2502.02483 [cs]."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] A. Dytso, R. Bustin, H. V. Poor, and S. Shamai. Analytical properties of generalized Gaussian distributions. Journal of Statistical Distributions and Applications, 5(1):6, Dec. 2018. ISSN 2195-5832. doi: 10.1186/s40488-018-0088-5. URL [https://doi.org/10.1186/s40488-018-0088-5](https://doi.org/10.1186/s40488-018-0088-5)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] B. Efron. Tweedie’s Formula and Selection Bias. Journal of the American Statistical Association, 106(496):1602–1614, Dec. 2011. ISSN 0162-1459, 1537-274X. doi: 10/fzt4zm. URL [https://www.jstor.org/stable/23239562](https://www.jstor.org/stable/23239562). Publisher: [American Statistical Association, Taylor & Francis, Ltd.]."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] W. Ehm and T. Gneiting. Local proper scoring rules of order two. The Annals of Statistics, 40(1):609–637, Feb. 2012. ISSN 0090-5364, 2168-8966. doi: 10.1214/12-AOS973. URL [https://projecteuclid.org/journals/annals-of-statistics/volume-40/issue-1/Local-proper-scoring-rules-of-order-two/10.1214/12-AOS973.full.](https://projecteuclid.org/journals/annals-of-statistics/volume-40/issue-1/Local-proper-scoring-rules-of-order-two/10.1214/12-AOS973.full)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] T. Gneiting and A. E. Raftery. Strictly Proper Scoring Rules, Prediction, and Estimation. Journal of the American Statistical Association, 102(477):359–378, Mar. 2007. ISSN 0162-1459, 1537-274X. doi: 10/c6758w. URL [http://www.tandfonline.com/doi/abs/10.1198/016214506000001437](http://www.tandfonline.com/doi/abs/10.1198/016214506000001437)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[13] A. Gretton, K. M. Borgwardt, M. J. Rasch, B. Schölkopf, and A. Smola. A Kernel Two-Sample Test. Journal of Machine Learning Research, 13(25):723–773, 2012. ISSN 1533-7928. URL [http://jmlr.org/papers/v13/gretton12a.html.](http://jmlr.org/papers/v13/gretton12a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[14] F. Guth, Z. Kadkhodaie, and E. P. Simoncelli. Learning normalized image densities via dual score matching, 2025. URL [http://arxiv.org/abs/2506.05310.](http://arxiv.org/abs/2506.05310) arXiv:2506.05310 [cs]."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[15] A. Hyvärinen. Estimation of Non-Normalized Statistical Models by Score Matching. Journal of Machine Learning Research, 6(24):695–709, 2005. ISSN 1533-7928. URL [http://jmlr.org/papers/v6/hyvarinen05a.html.](http://jmlr.org/papers/v6/hyvarinen05a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[16] P. Izmailov, P. Kirichenko, M. Finzi, and A. G. Wilson. Semi-Supervised Learning with Normalizing Flows. ICML, pages 4615–4630, 2020. doi: 10.48550/arXiv.1912.13025. URL [http://proceedings.mlr.press/v119/izmailov20a.html](http://proceedings.mlr.press/v119/izmailov20a.html). arXiv:1912.13025 [cs, stat]."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[17] K. Kim and J. C. Ye. Noise2Score: tweedie’s approach to self-supervised image denoising without clean images. In Proceedings of the 35th International Conference on Neural Information Processing Systems, NIPS ’21, pages 864–874, Red Hook, NY, USA, Dec. 2021. Curran Associates Inc. ISBN 978-1-71384-539-3."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[18] K. Kim, T. Kwon, and J. C. Ye. Noise Distribution Adaptive Self-Supervised Image Denoising using Tweedie Distribution and Score Matching. In 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 1998–2006, New Orleans, LA, USA, June 2022. IEEE. ISBN 978-1-66546-946-3. doi: 10.1109/CVPR52688.2022.00205. URL [https://ieeexplore.ieee.org/document/9879597/.](https://ieeexplore.ieee.org/document/9879597/)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[19] A. Leban. Distributional autoencoders know the score. In D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, and N. Chen, editors, Advances in Neural Information Processing Systems, volume 38, pages 113051–113086. Curran Associates, Inc., 2025. URL [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/a3edf86cbae26915b35ab24c253dfb96-Paper-Conference.pdf.](https://proceedings.neurips.cc/paper_files/paper/2025/file/a3edf86cbae26915b35ab24c253dfb96-Paper-Conference.pdf)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] Y. LeCun, L. Bottou, Y. Bengio, and P. Haffner. Gradient-based learning applied to document recognition. Proceedings of the IEEE, 86(11):2278–2324, 1998."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] T. A. Louis. Finding the Observed Information Matrix when Using the EM Algorithm. Journal of the Royal Statistical Society Series B: Statistical Methodology, 44(2):226–233, Jan. 1982. ISSN 1369-7412, 1467-9868. doi: 10/gjnmds. URL [https://www.jstor.org/stable/2345828](https://www.jstor.org/stable/2345828).Publisher: [Royal Statistical Society, Oxford University Press]."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] T. Martorella, A. Galashov, F. Krause, S. A. Baumann, V. De Bortoli, A. Gretton, and B. Ommer. Improved Distributional Diffusion Models, Sept. 2026. URL [http://arxiv.org/abs/2609.37147](http://arxiv.org/abs/2609.37147). arXiv:2609.37147 [cs.CV]."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] P. Milanfar and M. Delbracio. Denoising: A Powerful Building-Block for Imaging, Inverse Problems, and Machine Learning, 2024. URL [http://arxiv.org/abs/2409.06219](http://arxiv.org/abs/2409.06219).arXiv:2409.06219 [cs]."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] K. P. Murphy. Probabilistic machine learning: advanced topics. Adaptive computation and machine learning. The MIT Press, Cambridge, Massachusetts London, England, 2023. ISBN 978-0-262-37600-6 978-0-262-04843-9."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] G. Ohayon, P.-E. H. Fiquet, F. Guth, J. Ballé, and E. P. Simoncelli. Learning a distance measure from the information-estimation geometry of data, 2025. URL [http://arxiv.org/abs/2510.02514](http://arxiv.org/abs/2510.02514). arXiv:2510.02514 [eess]."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] K. Pandey, J. Pathak, Y. Xu, S. Mandt, M. Pritchard, A. Vahdat, and M. Mardani. Heavy-Tailed Diffusion Models. Oct. 2024. URL [https://openreview.net/forum?id=tozlOEN4qp.](https://openreview.net/forum?id=tozlOEN4qp)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] M. Parry, A. P. Dawid, and S. Lauritzen. Proper Local Scoring Rules. The Annals of Statistics, 40 (1):561–592, 2012. ISSN 0090-5364. URL [https://www.jstor.org/stable/41713645.](https://www.jstor.org/stable/41713645)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[28] W. H. Press, editor. Numerical recipes: the art of scientific computing. Cambridge University Press, Cambridge, UK ; New York, 3rd ed edition, 2007. ISBN 978-0-521-88068-8 978-0-521-88407-5 978-0-521-70685-8."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[29] H. Robbins. An Empirical Bayes Approach to Statistics. In Proceedings of the Third Berkeley Symposium on Mathematical Statistics and Probability, Volume 1: Contributions to the Theory of Statistics, volume 3.1, pages 157–164. University of California Press, Jan. 1956."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[30] G. Roeder, Y. Wu, and D. Duvenaud. Sticking the Landing: Simple, Lower-Variance Gradient Estimators for Variational Inference, 2017. URL [http://arxiv.org/abs/1703.09194](http://arxiv.org/abs/1703.09194).arXiv:1703.09194 [stat]."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[31] I. J. Schoenberg. Metric spaces and positive definite functions. Transactions of the American Mathematical Society, 44(3):522–536, 1938. ISSN 0002-9947, 1088-6850. doi: 10.1090/s0002-9947-1938-1501980-0. URL [https://www.ams.org/tran/1938-044-03/S0002-9947-1938-1501980-0/](https://www.ams.org/tran/1938-044-03/S0002-9947-1938-1501980-0/)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[32] D. Sejdinovic, B. Sriperumbudur, A. Gretton, and K. Fukumizu. Equivalence of distance-based and RKHS-based statistics in hypothesis testing. The Annals of Statistics, 41(5), Oct. 2013. ISSN 0090-5364. doi: 10.1214/13-AOS1140. URL [http://arxiv.org/abs/1207.6076](http://arxiv.org/abs/1207.6076).arXiv:1207.6076 [stat]."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[33] D. Shariatian, U. Simsekli, and A. Durmus. Heavy-Tailed Diffusion with Denoising Lévy Probabilistic Models, June 2025. URL [http://arxiv.org/abs/2407.18609](http://arxiv.org/abs/2407.18609). arXiv:2407.18609 [cs]."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[34] X. Shen and N. Meinshausen. Distributional Principal Autoencoders, Apr. 2024. URL [http://arxiv.org/abs/2404.13649](http://arxiv.org/abs/2404.13649). arXiv:2404.13649 [cs, stat]."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[35] X. Shen and N. Meinshausen. Engression: extrapolation through the lens of distributional regression. Journal of the Royal Statistical Society Series B: Statistical Methodology, 87 (3):653–677, July 2025. ISSN 1369-7412, 1467-9868. doi: 10.1093/jrsssb/qkae108. URL [https://doi.org/10.1093/jrsssb/qkae108.](https://doi.org/10.1093/jrsssb/qkae108)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[36] X. Shen, N. Meinshausen, and T. Zhang. Reverse Markov Learning: Multi-Step Generative Models for Complex Distributions, 2025. URL [http://arxiv.org/abs/2502.13747](http://arxiv.org/abs/2502.13747).arXiv:2502.13747 [cs]."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] Y. Song and S. Ermon. Generative modeling by estimating gradients of the data distribution. In Advances in Neural Information Processing Systems, volume 32. Curran Associates, Inc., 2019. URL [https://papers.neurips.cc/paper\\_files/paper/2019/hash/3001ef257407d5a371a96dcd947c7d93-Abstract.html.](https://papers.neurips.cc/paper_files/paper/2019/hash/3001ef257407d5a371a96dcd947c7d93-Abstract.html)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] Y. Song, S. Garg, J. Shi, and S. Ermon. Sliced Score Matching: A Scalable Approach to Density and Score Estimation, June 2019. URL [http://arxiv.org/abs/1905.07088](http://arxiv.org/abs/1905.07088).arXiv:1905.07088 [cs, stat]."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Y. Song, J. Sohl-Dickstein, D. P. Kingma, A. Kumar, S. Ermon, and B. Poole. Score-Based Generative Modeling through Stochastic Differential Equations. In International Conference on Learning Representations, 2021. doi: 10.48550/arXiv.2011.13456. URL [https://openreview.net/forum?id=PxTIG12RRHS.](https://openreview.net/forum?id=PxTIG12RRHS) arXiv:2011.13456 [cs, stat]."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] C. M. Stein. Estimation of the Mean of a Multivariate Normal Distribution. The Annals of Statistics, 9(6):1135–1151, Nov. 1981. ISSN 0090-5364. doi: 10/bwrkj4. URL [https://projecteuclid.org/journals/annals-of-statistics/volume-9/issue-6/Estimation-of-the-Mean-of-a-Multivariate-Normal-Distribution/10.1214/aos/1176345632.full](https://projecteuclid.org/journals/annals-of-statistics/volume-9/issue-6/Estimation-of-the-Mean-of-a-Multivariate-Normal-Distribution/10.1214/aos/1176345632.full). Publisher: Institute of Mathematical Statistics."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] G. J. Székely and M. L. Rizzo. A new test for multivariate normality. Journal of Multivariate Analysis, 93(1):58–80, Mar. 2005. ISSN 0047259X. doi: 10.1016/j.jmva.2003.12.002. URL [https://www.sciencedirect.com/science/article/pii/S0047259X03002124.](https://www.sciencedirect.com/science/article/pii/S0047259X03002124)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[42] G. J. Székely and M. L. Rizzo. The Energy of Data. Annual Review of Statistics and Its Application, 4(1):447–479, Mar. 2017. ISSN 2326-8298, 2326-831X. doi: 10.1146/ annurev-statistics-060116-054026. URL [https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-060116-054026.](https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-060116-054026)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[43] J. Tachella, M. Davies, and L. Jacques. UNSURE: self-supervised learning with Unknown Noise level and Stein’s Unbiased Risk Estimate. Oct. 2024. URL [https://openreview.net/forum?id=ScVnYBaSEw](https://openreview.net/forum?id=ScVnYBaSEw)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[44] A. W. V. D. Vaart. Asymptotic Statistics. Cambridge University Press, 1 edition, Oct. 1998. ISBN 978-0-511-80225-6 978-0-521-49603-2 978-0-521-78450-4. doi: 10.1017/ CBO9780511802256. URL [https://www.cambridge.org/core/product/identifier/9780511802256/type/book](https://www.cambridge.org/core/product/identifier/9780511802256/type/book)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[45] P. Vincent. A Connection Between Score Matching and Denoising Autoencoders. Neural Computation, 23(7):1661–1674, July 2011. ISSN 0899-7667, 1530-888X. doi: 10/d7h7bn. URL [https://doi.org/10.1162/NECO\\_a\\_00142.](https://doi.org/10.1162/NECO_a_00142)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[46] P. Vincent, H. Larochelle, Y. Bengio, and P.-A. Manzagol. Extracting and composing robust features with denoising autoencoders. In Proceedings of the 25th international conference on Machine learning - ICML ’08, pages 1096–1103, Helsinki, Finland, 2008. ACM Press. ISBN 978-1-60558-205-4. doi: 10/d7sp6f. URL [http://portal.acm.org/citation.cfm?doid=1390156.1390294](http://portal.acm.org/citation.cfm?doid=1390156.1390294)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[47] E. Yoon, K. Park, S. Kim, and S. Lim. Score-based Generative Models with Lévy Processes. Nov. 2023. URL [https://openreview.net/forum?id=0Wp3VHX0Gm.](https://openreview.net/forum?id=0Wp3VHX0Gm)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[48] T. Zhang, A. Wiesel, and M. S. Greco. Multivariate Generalized Gaussian Distribution: Convexity and Graphical Models. IEEE Transactions on Signal Processing, 61(16):4141–4148, Aug. 2013. ISSN 1053-587X, 1941-0476. doi: 10.1109/TSP.2013.2267740. URL [http://arxiv.org/abs/1304.3206.](http://arxiv.org/abs/1304.3206) arXiv:1304.3206 [stat]."
+    }
+  ]
+}

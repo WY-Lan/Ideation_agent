@@ -1,0 +1,368 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Helal_Tumor-on-chip_as_a_personalized_platform_for_rapid_drug_testing_in_breast_cancer_10.1016_j.xcrm.2026.103011.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "1. Bray, F., Laversanne, M., Sung, H., Ferlay, J., Siegel, R.L., Soerjomataram, I., and Jemal, A. (2024). Global Cancer Statistics 2022: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries. CA Cancer J. Clin. 74, 229–263. [https://doi.org/10.3322/caac.21834](https://doi.org/10.3322/caac.21834)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "2. Kim, J., Harper, A., McCormack, V., Sung, H., Houssami, N., Morgan, E., Mutebi, M., Garvey, G., Soerjomataram, I., and Fidler-Benaoudia, M.M. (2025). Global Patterns and Trends in Breast Cancer Incidence and Mortality Across 185 Countries. Nat. Med. 31, 1154–1162. [https://doi.org/10.1038/s41591-025-03502-3](https://doi.org/10.1038/s41591-025-03502-3)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "3. Allison, K.H., Hammond, M.E.H., Dowsett, M., McKernin, S.E., Carey, L.A., Fitzgibbons, P.L., Hayes, D.F., Lakhani, S.R., Chavez-MacGregor, M., Perlmutter, J., et al. (2020). Estrogen and Progesterone Receptor Testing in Breast Cancer: ASCO/CAP Guideline Update. J. Clin. Oncol. 38, 1346–1366. [https://doi.org/10.1200/JCO.19.02309](https://doi.org/10.1200/JCO.19.02309)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "4. Burstein, H.J., DeMichele, A., Fallowfield, L., Somerfield, M.R., and Henry, N.L.Biomarker Testing and Endocrine and Targeted Therapy in Metastatic Breast Cancer Expert Panels; Biomarker Testing and Endocrine and Targeted Therapy in Metastatic Breast Cancer Expert Panels for the Endocrine and Targeted Therapy in Metastatic Breast Cancer Expert Panel (2024). Endocrine and Targeted Therapy for Hormone Receptor– Positive, Human Epidermal Growth Factor Receptor 2–Negative Metastatic Breast Cancer—Capivasertib-Fulvestrant: ASCO Rapid Recommendation Update. J. Clin. Oncol. 42, 1450–1453. [https://doi.org/10.1200/JCO.24.00248](https://doi.org/10.1200/JCO.24.00248)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "5. Agostinetto, E., Curigliano, G., and Piccart, M. (2024). Emerging Treatments in HER2-Positive Advanced Breast Cancer: Keep Raising the Bar. Cell Rep. Med. 5, 101575. [https://doi.org/10.1016/j.xcrm.2024.101575](https://doi.org/10.1016/j.xcrm.2024.101575)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "6. Denkert, C., Liedtke, C., Tutt, A., and von Minckwitz, G. (2017). Molecular Alterations in Triple-Negative Breast Cancer—the Road to New Treatment Strategies. Lancet 389, 2430–2442. [https://doi.org/10.1016/S0140-6736(16)32454-0](https://doi.org/10.1016/S0140-6736%2816%2932454-0)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "7. Carvalho, E., Canberk, S., Schmitt, F., and Vale, N. (2025). Molecular Subtypes and Mechanisms of Breast Cancer: Precision Medicine Approaches for Targeted Therapies. Cancers 17, 1102. [https://doi.org/10.3390/cancers17071102](https://doi.org/10.3390/cancers17071102)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "8. Hanna, K., and Mayden, K. (2021). Chemotherapy Treatment Considerations in Metastatic Breast Cancer. JADPRO 12, 6–12. [https://doi.org/10.6004/jadpro.2021.12.2.11](https://doi.org/10.6004/jadpro.2021.12.2.11)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "9. Le Tourneau, C., Delord, J.-P., Gonç alves, A., Gavoille, C., Dubot, C., Isambert, N., Campone, M., Tré dan, O., Massiani, M.A., Mauborgne, C., et al. (2015). Molecularly Targeted Therapy Based on Tumour Molecular Profiling Versus Conventional Therapy for Advanced Cancer (SHIVA): A Multicentre, Open-Label, Proof-of-Concept, Randomised, Controlled Phase 2 Trial. Lancet Oncol. 16, 1324–1334. [https://doi.org/10.1016/S1470-2045(15)00188-6](https://doi.org/10.1016/S1470-2045%2815%2900188-6)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "10. Massard, C., Michiels, S., Ferté , C., Le Deley, M.C., Lacroix, L., Hollebecque, A., Verlingue, L., Ileana, E., Rosellini, S., Ammari, S., et al. (2017). High-Throughput Genomics and Clinical Outcome in Hard-to-Treat Advanced Cancers: Results of the MOSCATO 01 Trial. Cancer Discov. 7, 586–595. [https://doi.org/10.1158/2159-8290.CD-16-1396](https://doi.org/10.1158/2159-8290.CD-16-1396)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "11. Sicklick, J.K., Kato, S., Okamura, R., Schwaederle, M., Hahn, M.E., Williams, C.B., De, P., Krie, A., Piccioni, D.E., Miller, V.A., et al. (2019). Molecular Profiling of Cancer Patients Enables Personalized Combination Therapy: The i-PREDICT Study. Nat. Med. 25, 744–750. [https://doi.org/10.1038/s41591-019-0407-5](https://doi.org/10.1038/s41591-019-0407-5)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "12. Chen, P., Zhang, X., Ding, R., Yang, L., Lyu, X., Zeng, J., Lei, J.H., Wang, L., Bi, J., Shao, N., et al. (2021). Patient-Derived Organoids Can Guide Personalized-Therapies for Patients with Advanced Breast Cancer. Adv. Sci. 8, 2101176. [https://doi.org/10.1002/advs.202101176](https://doi.org/10.1002/advs.202101176)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "13. Meric-Bernstam, F., Ford, J.M., O’Dwyer, P.J., Shapiro, G.I., McShane, L.M., Freidlin, B., O’Cearbhaill, R.E., George, S., Glade-Bender, J., Lyman, G.H., et al. (2023). National Cancer Institute Combination Therapy Platform Trial with Molecular Analysis for Therapy Choice (ComboMATCH). Clin. Cancer Res. 29, 1412–1422. [https://doi.org/10.1158/1078-0432.CCR-22-3334](https://doi.org/10.1158/1078-0432.CCR-22-3334)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "14. Kinnersley, B., Sud, A., Everall, A., Cornish, A.J., Chubb, D., Culliford, R., Gruber, A.J., Lärkeryd, A., Mitsopoulos, C., Wedge, D., and Houlston, R. (2024). Analysis of 10,478 Cancer Genomes Identifies Candidate Driver"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Genes and Opportunities for Precision Oncology. Nat. Genet. 56, 1868–1877. [https://doi.org/10.1038/s41588-024-01785-9](https://doi.org/10.1038/s41588-024-01785-9)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "15. Bai, J., Gao, Y., and Zhang, G. (2025). The Treatment of Breast Cancer in the Era of Precision Medicine. Cancer Biol. Med. 22, 322–347. [https://doi.org/10.20892/j.issn.2095-3941.2024.0510](https://doi.org/10.20892/j.issn.2095-3941.2024.0510)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "16. Masucci, M., Karlsson, C., Blomqvist, L., and Ernberg, I. (2024). Bridging the Divide: A Review on the Implementation of Personalized Cancer Medicine. J. Pers. Med. 14, 561. [https://doi.org/10.3390/jpm14060561](https://doi.org/10.3390/jpm14060561)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "17. Abdolahi, S., Ghazvinian, Z., Muhammadnejad, S., Saleh, M., Asadzadeh Aghdaei, H., and Baghaei, K. (2022). Patient-Derived Xenograft (PDX) Models, Applications and Challenges in Cancer Research. J. Transl. Med. 20, 206. [https://doi.org/10.1186/s12967-022-03405-8](https://doi.org/10.1186/s12967-022-03405-8)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "18. Shi, Y., Guan, Z., Cai, G., Nie, Y., Zhang, C., Luo, W., and Liu, J. (2024). Patient-Derived Organoids: A Promising Tool for Breast Cancer Research. Front. Oncol. 14, 1350935–1352024. [https://doi.org/10.3389/fonc.2024.1350935](https://doi.org/10.3389/fonc.2024.1350935)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "19. Letai, A., Bhola, P., and Welm, A.L. (2022). Functional Precision Oncology: Testing Tumors with Drugs to Identify Vulnerabilities and Novel Combinations. Cancer Cell 40, 26–35. [https://doi.org/10.1016/j.ccell.2021.12.004](https://doi.org/10.1016/j.ccell.2021.12.004)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "20. DeRose, Y.S., Wang, G., Lin, Y.-C., Bernard, P.S., Buys, S.S., Ebbert, M.T.W., Factor, R., Matsen, C., Milash, B.A., Nelson, E., et al. (2011). Tumor Grafts Derived from Women with Breast Cancer Authentically Reflect Tumor Pathology, Growth, Metastasis and Disease Outcomes. Nat. Med. 17, 1514–1520. [https://doi.org/10.1038/nm.2454](https://doi.org/10.1038/nm.2454)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "21. Liu, Y., Wu, W., Cai, C., Zhang, H., Shen, H., and Han, Y. (2023). Patient-Derived Xenograft Models in Cancer Therapy: Technologies and Applications. Signal Transduct. Target. Ther. 8, 160. [https://doi.org/10.1038/s41392-023-01419-2](https://doi.org/10.1038/s41392-023-01419-2)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "22. Cottu, P., Marangoni, E., Assayag, F., de Cremoux, P., Vincent-Salomon, A., Guyader, C., de Plater, L., Elbaz, C., Karboul, N., Fontaine, J.J., et al. (2012). Modeling of Response to Endocrine Therapy in a Panel of Human Luminal Breast Cancer Xenografts. Breast Cancer Res. Treat. 133, 595–606. [https://doi.org/10.1007/s10549-011-1815-5](https://doi.org/10.1007/s10549-011-1815-5)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "23. Marangoni, E., Vincent-Salomon, A., Auger, N., Degeorges, A., Assayag, F., de Cremoux, P., de Plater, L., Guyader, C., De Pinieux, G., Judde, J.G., et al. (2007). A New Model of Patient Tumor-Derived Breast Cancer Xenografts for Preclinical Assays. Clin. Cancer Res. 13, 3989–3998. [https://doi.org/10.1158/1078-0432.CCR-07-0078](https://doi.org/10.1158/1078-0432.CCR-07-0078)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "24. Zhang, X., Claerhout, S., Prat, A., Dobrolecki, L.E., Petrovic, I., Lai, Q., Landis, M.D., Wiechmann, L., Schiff, R., Giuliano, M., et al. (2013). A Renewable Tissue Resource of Phenotypically Stable, Biologically and Ethnically Diverse, Patient-Derived Human Breast Cancer Xenograft Models. Cancer Res. 73, 4885–4897. [https://doi.org/10.1158/0008-5472.CAN-12-4081](https://doi.org/10.1158/0008-5472.CAN-12-4081)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "25. Kabos, P., Finlay-Schultz, J., Li, C., Kline, E., Finlayson, C., Wisell, J., Manuel, C.A., Edgerton, S.M., Harrell, J.C., Elias, A., and Sartorius, C.A. (2012). Patient-Derived Luminal Breast Cancer Xenografts Retain Hormone Receptor Heterogeneity and Help Define Unique Estrogen-Dependent Gene Signatures. Breast Cancer Res. Treat. 135, 415–432. [https://doi.org/10.1007/s10549-012-2164-8](https://doi.org/10.1007/s10549-012-2164-8)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "26. Tong, L., Cui, W., Zhang, B., Fonseca, P., Zhao, Q., Zhang, P., Xu, B., Zhang, Q., Li, Z., Seashore-Ludlow, B., et al. (2024). Patient-Derived Organoids in Precision Cancer Medicine. Med 5, 1351–1377. [https://doi.org/10.1016/j.medj.2024.08.010](https://doi.org/10.1016/j.medj.2024.08.010)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "27. Kim, S.-C., Park, J.W., Seo, H.-Y., Kim, M., Park, J.H., Kim, G.H., Lee, J.O., Shin, Y.K., Bae, J.M., Koo, B.K., et al. (2022). Multifocal Organoid Capturing of Colon Cancer Reveals Pervasive Intratumoral Heterogenous Drug Responses. Adv. Sci. 9, 2103360. [https://doi.org/10.1002/advs.202103360](https://doi.org/10.1002/advs.202103360)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "28. Cartry, J., Bedja, S., Boilè ve, A., Mathieu, J.R.R., Gontran, E., Annereau, M., Job, B., Mouawia, A., Mathias, P., De Baère, T., et al. (2023). Implementing Patient Derived Organoids in Functional Precision Medicine for Patients with Advanced Colorectal Cancer. J. Exp. Clin. Cancer Res. 42, 281. [https://doi.org/10.1186/s13046-023-02853-4](https://doi.org/10.1186/s13046-023-02853-4)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "29. Wensink, G.E., Elias, S.G., Mullenders, J., Koopman, M., Boj, S.F., Kranenburg, O.W., and Roodhart, J.M.L. (2021). Patient-Derived Organoids as a Predictive Biomarker for Treatment Response in Cancer Patients. npj Precis. Oncol. 5, 30. [https://doi.org/10.1038/s41698-021-00168-1](https://doi.org/10.1038/s41698-021-00168-1)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "30. Boilè ve, A., Cartry, J., Goudarzi, N., Bedja, S., Mathieu, J.R.R., Bani, M.A., Nicolle, R., Mouawia, A., Bouyakoub, R., Nicotra, C., et al. (2024). Organoids for Functional Precision Medicine in Advanced Pancreatic Cancer. Gastroenterology 167, 961–976.e13. [https://doi.org/10.1053/j.gastro.2024.05.032](https://doi.org/10.1053/j.gastro.2024.05.032)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "31. Sachs, N., de Ligt, J., Kopper, O., Gogola, E., Bounova, G., Weeber, F., Balgobind, A.V., Wind, K., Gracanin, A., Begthel, H., et al. (2018). A Living Biobank of Breast Cancer Organoids Captures Disease Heterogeneity. Cell 172, 373–386.e10. [https://doi.org/10.1016/j.cell.2017.11.010](https://doi.org/10.1016/j.cell.2017.11.010)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "32. Taurin, S., Alzahrani, R., Aloraibi, S., Ashi, L., Alharmi, R., and Hassani, N. (2025). Patient-Derived Tumor Organoids: A Preclinical Platform for Personalized Cancer Therapy. Transl. Oncol. 51, 102226. [https://doi.org/10.1016/j.tranon.2024.102226](https://doi.org/10.1016/j.tranon.2024.102226)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "33. Lo, Y.-H., Karlsson, K., and Kuo, C.J. (2020). Applications of Organoids for Cancer Biology and Precision Medicine. Nat. Cancer 1, 761–773. [https://doi.org/10.1038/s43018-020-0102-y](https://doi.org/10.1038/s43018-020-0102-y)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "34. Bouquerel, C., Dubrova, A., Hofer, I., Phan, D.T.T., Bernheim, M., Ladaigue, S., Cavaniol, C., Maddalo, D., Cabel, L., Mechta-Grigoriou, F., et al. (2023). Bridging the Gap Between Tumor-on-Chip and Clinics: A Systematic Review of 15 Years of Studies. Lab Chip 23, 3906–3935. [https://doi.org/10.1039/D3LC00531C](https://doi.org/10.1039/D3LC00531C)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "35. Tsai, H.-F., Trubelja, A., Shen, A.Q., and Bao, G. (2017). Tumour-on-a-Chip: Microfluidic Models of Tumour Morphology, Growth and Microenvironment. J. R. Soc. Interface 14, 20170137. [https://doi.org/10.1098/rsif.2017.0137](https://doi.org/10.1098/rsif.2017.0137)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "36. Johnson, A., Reimer, S., Childres, R., Cupp, G., Kohs, T.C.L., McCarty, O.J.T., and Kang, Y.A. (2023). The Applications and Challenges of the Development of in Vitro Tumor Microenvironment Chips. Cell. Mol. Bioeng. 16, 3–21. [https://doi.org/10.1007/s12195-022-00755-7](https://doi.org/10.1007/s12195-022-00755-7)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "37. Nguyen, M., De Ninno, A., Mencattini, A., Mermet-Meillon, F., Fornabaio, G., Evans, S.S., Cossutta, M., Khira, Y., Han, W., Sirven, P., et al. (2018). Dissecting Effects of Anti-Cancer Drugs and Cancer-Associated Fibroblasts by on-Chip Reconstitution of Immunocompetent Tumor Microenvironments. Cell Rep. 25, 3884–3893.e3. [https://doi.org/10.1016/j.celrep.2018.12.015](https://doi.org/10.1016/j.celrep.2018.12.015)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "38. Veith, I., Nurmik, M., Mencattini, A., Damei, I., Lansche, C., Brosseau, S., Gropplero, G., Corgnac, S., Filippi, J., Poté , N., et al. (2024). Assessing Personalized Responses to Anti-PD-1 Treatment Using Patient-Derived Lung Tumor-on-Chip. Cell Rep. Med. 5, 101549. [https://doi.org/10.1016/j.xcrm.2024.101549](https://doi.org/10.1016/j.xcrm.2024.101549)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "39. Nurmik, M., Ladaigue, S., Hofer, I., Debache, A., Veith, I., Mechta-Grigoriou, F., Descroix, S., Zalcman, G., and Parrini, M.C. (2025). Protocol for the Biofabrication of Immunocompetent Tumor-on-Chip Models from Patient Solid Tumors for Assessment of Anticancer Therapies. STAR Protoc. 6, 103895. [https://doi.org/10.1016/j.xpro.2025.103895](https://doi.org/10.1016/j.xpro.2025.103895)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "40. Horowitz, L.F., Rodriguez, A.D., Au-Yeung, A., Bishop, K.W., Barner, L.A., Mishra, G., Raman, A., Delgado, P., Liu, J.T.C., Gujral, T.S., et al. (2021). Microdissected ‘Cuboids’ for Microfluidic Drug Testing of Intact Tissues. Lab Chip 21, 122–142. [https://doi.org/10.1039/D0LC00801J](https://doi.org/10.1039/D0LC00801J)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "41. Chakrabarty, S., Quiros-Solano, W.F., Kuijten, M.M.P., Haspels, B., Mallya, S., Lo, C.S.Y., Othman, A., Silvestri, C., van de Stolpe, A., Gaio, N., et al. (2022). A Microfluidic Cancer-on-Chip Platform Predicts Drug Response Using Organotypic Tumor Slice Culture. Cancer Res. 82, 510–520. [https://doi.org/10.1158/0008-5472.CAN-21-0799](https://doi.org/10.1158/0008-5472.CAN-21-0799)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "42. Ladan, M.M., Meijer, T.G., Verkaik, N.S., de Monye, C., Koppert, L.B., Oomen-de Hoop, E., van Deurzen, C.H.M., Kanaar, R., Nonnekens, J., van Gent, D.C., and Jager, A. (2023). Proof-of-Concept Study Linking Ex Vivo Sensitivity Testing to Neoadjuvant Anthracycline-Based Chemotherapy Response in Breast Cancer Patients. Npj Breast Cancer 9, 80. [https://doi.org/10.1038/s41523-023-00583-6](https://doi.org/10.1038/s41523-023-00583-6)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "43. Ong, L.J.Y., Chia, S., Wong, S.Q.R., Zhang, X., Chua, H., Loo, J.M., Chua, W.Y., Chua, C., Tan, E., Hentze, H., et al. (2022). A Comparative Study of Tumour-on-Chip Models with Patient-Derived Xenografts for Predicting Chemotherapy Efficacy in Colorectal Cancer Patients. Front. Bioeng. Biotechnol. 10, 952726. [https://doi.org/10.3389/fbioe.2022.952726](https://doi.org/10.3389/fbioe.2022.952726)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "44. Steinberg, E., Friedman, R., Goldstein, Y., Friedman, N., Beharier, O., Demma, J.A., Zamir, G., Hubert, A., and Benny, O. (2023). A Fully 3D-Printed Versatile Tumor-on-a-Chip Allows Multi-Drug Screening and Correlation with Clinical Outcomes for Personalized Medicine. Commun. Biol. 6, 1157. [https://doi.org/10.1038/s42003-023-05531-5](https://doi.org/10.1038/s42003-023-05531-5)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "45. Zhang, M., and Zhang, B. (2025). Extracellular Matrix Stiffness: Mechanisms in Tumor Progression and Therapeutic Potential in Cancer. Exp. Hematol. Oncol. 14, 54. [https://doi.org/10.1186/s40164-025-00647-2](https://doi.org/10.1186/s40164-025-00647-2)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "46. Northey, J.J., Liphardt, J.T., Shepherd, J.A., Hwang, E.S., Chen, Y.Y., Hansen, K.C., Littlepage, L.E., and Weaver, V.M. (2020). Stiff Stroma Increases Breast Cancer Risk by Inducing the Oncogene ZNF217. J. Clin. Investig. 130, 5721–5737. [https://doi.org/10.1172/JCI129249](https://doi.org/10.1172/JCI129249)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "47. Jeong, J.-H. (2016). Co-Culture of Tumor Spheroids and Fibroblasts in a Collagen Matrix-Incorporated Microfluidic Chip Mimics Reciprocal Activation in Solid Tumor Microenvironment. PLoS One 11, 1–17. [https://doi.org/10.1371/journal.pone.0159013](https://doi.org/10.1371/journal.pone.0159013)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "48. Alamá n-Dı´ez, P., Borau, C., Guerrero, P.E., Amaveda, H., Mora, M., Fraile, J.M., Garcı´a-Gareta, E., Garcı´a-Aznar, J.M., and Pérez, M.Á . (2023). Collagen-Laponite Nanoclay Hydrogels for Tumor Spheroid Growth. Biomacromolecules 24, 2879–2891. [https://doi.org/10.1021/acs.biomac.3c00257](https://doi.org/10.1021/acs.biomac.3c00257)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "49. Polidoro, M.A., Ferrari, E., Soldani, C., Franceschini, B., Saladino, G., Rosina, A., Mainardi, A., D’Autilia, F., Pugliese, N., Costa, G., et al. (2024). Cholangiocarcinoma-on-a-Chip: A Human 3D Platform for Personalised Medicine. JHEP Rep. 6, 100910. [https://doi.org/10.1016/j.jhepr.2023.100910](https://doi.org/10.1016/j.jhepr.2023.100910)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "50. Herná ndez-Hatibi, S., Guerrero, P.E., Garcı´a-Aznar, J.M., and Garcı´a-Gareta, E. (2024). Polydopamine Interfacial Coating for Stable Tumor-on-a-Chip Models: Application for Pancreatic Ductal Adenocarcinoma. Biomacromolecules 25, 5169–5180. [https://doi.org/10.1021/acs.biomac.4c00551](https://doi.org/10.1021/acs.biomac.4c00551)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "51. Meric-Bernstam, F., Lloyd, M.W., Koc, S., Evrard, Y.A., McShane, L.M., Lewis, M.T., Evans, K.W., Li, D., Rubinstein, L., Welm, A., et al. (2024). Assessment of Patient-Derived Xenograft Growth and Antitumor Activity: The NCI PDXNet Consensus Recommendations. Mol. Cancer Ther. 23, 924–938. [https://doi.org/10.1158/1535-7163.MCT-23-0471](https://doi.org/10.1158/1535-7163.MCT-23-0471)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "52. Trapani, D., Diogo, M.-B., Giuseppe, C., Alessandra, G., George, P., and Nadia, H. (2025). Updated Treatment Recommendations for Systemic Treatment: From the ESMO Metastatic Breast Cancer Living Guideline. Ann. Oncol. 36, 1414–1418. [https://doi.org/10.1016/j.annonc.2025.07.017](https://doi.org/10.1016/j.annonc.2025.07.017)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "53. Liston, D.R., and Davis, M. (2017). Clinically Relevant Concentrations of Anticancer Drugs: A Guide for Nonclinical Studies. Clin. Cancer Res. 23, 3489–3498. [https://doi.org/10.1158/1078-0432.CCR-16-3083](https://doi.org/10.1158/1078-0432.CCR-16-3083)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "54. Pettinato, M.C. (2021). Introduction to Antibody-Drug Conjugates. Anti-bodies 10, 42. [https://doi.org/10.3390/antib10040042](https://doi.org/10.3390/antib10040042)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "55. Takahashi, S., Karayama, M., Takahashi, M., Watanabe, J., Minami, H., Yamamoto, N., Kinoshita, I., Lin, C.C., Im, Y.H., Achiwa, I., et al. (2021). Pharmacokinetics, Safety, and Efficacy of Trastuzumab Deruxtecan with Concomitant Ritonavir or Itraconazole in Patients with HER2-Expressing Advanced Solid Tumors. Clin. Cancer Res. 27, 5771–5780. [https://doi.org/10.1158/1078-0432.CCR-21-1560](https://doi.org/10.1158/1078-0432.CCR-21-1560)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "56. Yin, O., Xiong, Y., Endo, S., Yoshihara, K., Garimella, T., AbuTarif, M., Wada, R., LaCreta, F., and Seiko Endo. (2021). Population Pharmacokinetics of Trastuzumab Deruxtecan in Patients with HER2-Positive Breast Cancer and Other Solid Tumors. Clin. Pharmacol. Ther. 109, 1314–1325. [https://doi.org/10.1002/cpt.2096](https://doi.org/10.1002/cpt.2096)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "57. Vasalou, C., Proia, T.A., Kazlauskas, L., Przybyla, A., Sung, M., Mamidi, S., Maratea, K., Griffin, M., Sargeant, R., Urosevic, J., et al. (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Quantitative Evaluation of Trastuzumab Deruxtecan Pharmacokinetics and Pharmacodynamics in Mouse Models of Varying Degrees of HER2 Expression. CPT Pharmacometrics Syst. Pharmacol. 13, 994–1005. [https://doi.org/10.1002/psp4.13133](https://doi.org/10.1002/psp4.13133)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "58. Schmid, P., Cortes, J., Pusztai, L., McArthur, H., Kü mmel, S., Bergh, J., Denkert, C., Park, Y.H., Hui, R., Harbeck, N., et al. (2020). Pembrolizumab for Early Triple-Negative Breast Cancer. N. Engl. J. Med. 382, 810–821. [https://doi.org/10.1056/NEJMoa1910549](https://doi.org/10.1056/NEJMoa1910549)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "59. Wang, E., Xiang, K., Zhang, Y., and Wang, X.-F. (2022). Patient-Derived Organoids (PDOs) and PDO-Derived Xenografts (PDOXs): New Opportunities in Establishing Faithful Pre-Clinical Cancer Models. J. Natl. Cancer Cent. 2, 263–276. [https://doi.org/10.1016/j.jncc.2022.10.001](https://doi.org/10.1016/j.jncc.2022.10.001)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "60. Martı´n, M., Pandiella, A., Vargas-Castrilló n, E., Dı´az-Rodrı´guez, E., Iglesias-Hernangó mez, T., Martı´nez Cano, C., Ferná ndez-Cuesta, I., Winkow, E., and Perelló , M.F. (2024). Trastuzumab Deruxtecan in Breast Cancer. Crit. Rev. Oncol. Hematol. 198, 104355. [https://doi.org/10.1016/j.cri-trevonc.2024.104355](https://doi.org/10.1016/j.critrevonc.2024.104355)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "61. Tsao, L.-C., Wang, J.S., Ma, X., Sodhi, S., Ragusa, J.V., Liu, B., McBane, J., Wang, T., Wei, J., Liu, C.X., et al. (2025). Effective Extracellular Payload Release and Immunomodulatory Interactions Govern the Therapeutic Effect of Trastuzumab Deruxtecan (t-DXd). Nat. Commun. 16, 3167. [https://doi.org/10.1038/s41467-025-58266-8](https://doi.org/10.1038/s41467-025-58266-8)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "62. Ogitani, Y., Hagihara, K., Oitate, M., Naito, H., and Agatsuma, T. (2016). Bystander Killing Effect of DS-8201a, a Novel Anti-Human Epidermal Growth Factor Receptor 2 Antibody–Drug Conjugate, in Tumors with Human Epidermal Growth Factor Receptor 2 Heterogeneity. Cancer Sci. 107, 1039–1046. [https://doi.org/10.1111/cas.12966](https://doi.org/10.1111/cas.12966)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "63. Hofer, I., Kieffer, Y., Mencattini, A., Croizer, H., Mhaidly, R., Descroix, S., Le Tourneau, C., Kamal, M., Lamy, C., Bonneau, C., et al. (2026). An Extracellular Matrix–Producing Subset of Cancer-Associated Fibroblasts Drives Chemoresistance in Breast Cancer via SRC Activation and G0S2 Upregulation. Cancer Res. 86, 1054–1072. [https://doi.org/10.1158/0008-5472.CAN-25-0966](https://doi.org/10.1158/0008-5472.CAN-25-0966)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "64. Servant, R., Garioni, M., Vlajnic, T., Blind, M., Pueschel, H., Mü ller, D.C., Zellweger, T., Templeton, A.J., Garofoli, A., Maletti, S., et al. (2021). Prostate Cancer Patient-Derived Organoids: Detailed Outcome from a Prospective Cohort of 81 Clinical Specimens. J. Pathol. 254, 543–555. [https://doi.org/10.1002/path.5698](https://doi.org/10.1002/path.5698)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "65. R Core Team (2021). R: A Language and Environment for Statistical Computing (R Foundation for Statistical Computing). [https://www.R-project.org/](https://www.R-project.org/)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "66. Schindelin, J., Arganda-Carreras, I., Frise, E., Kaynig, V., Longair, M., Pietzsch, T., Preibisch, S., Rueden, C., Saalfeld, S., Schmid, B., et al. (2012). Fiji: An Open-Source Platform for Biological-Image Analysis. Nat. Methods 9, 676–682. [https://doi.org/10.1038/nmeth.2019](https://doi.org/10.1038/nmeth.2019)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "67. Marangoni, E., Cé cile, L., Coussy, F., El-Botty, R., Châ teau-Joubert, S., Servely, J.L., de Plater, L., Assayag, F., Dahmani, A., Montaudon, E., et al. (2018). Capecitabine Efficacy Is Correlated with TYMP and RB1 Expression in PDX Established from Triple-Negative Breast Cancers. Clin. Cancer Res. 24, 2605–2615. [https://doi.org/10.1158/1078-0432.CCR-17-3490](https://doi.org/10.1158/1078-0432.CCR-17-3490)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "68. Ter Brugge, P., Moser, S.C., Biè che, I., Kristel, P., Ibadioune, S., Eeckhoutte, A., de Bruijn, R., van der Burg, E., Lutz, C., Annunziato, S., et al. (2023). Homologous Recombination Deficiency Derived from Whole-Genome Sequencing Predicts Platinum Response in Triple-Negative Breast Cancers. Nat. Commun. 14, 1958. [https://doi.org/10.1038/s41467-023-37537-2](https://doi.org/10.1038/s41467-023-37537-2)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "69. Coussy, F., El Botty, R., Lavigne, M., Gu, C., Fuhrmann, L., Briaux, A., de Koning, L., Dahmani, A., Montaudon, E., Morisset, L., et al. (2020). Combination of PI3K and MEK Inhibitors Yields Durable Remission in PDX Models of PIK3CA-Mutated Metaplastic Breast Cancers. J. Hematol. Oncol. 13, 13. [https://doi.org/10.1186/s13045-020-0846-y](https://doi.org/10.1186/s13045-020-0846-y)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "70. Coussy, F., El-Botty, R., Châ teau-Joubert, S., Dahmani, A., Montaudon, E., Leboucher, S., Morisset, L., Painsec, P., Sourd, L., Huguet, L., et al. (2020). BRCAness, SLFN11, and RB1 Loss Predict Response to Topoisomerase i Inhibitors in Triple-Negative Breast Cancers. Sci. Transl. Med. 12, eaax2625. [https://doi.org/10.1126/scitranslmed.aax2625](https://doi.org/10.1126/scitranslmed.aax2625)."
+    }
+  ]
+}

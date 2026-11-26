@@ -1,0 +1,448 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Wang_Multimodal_integrated_knowledge_transfer_to_large_language_models_through_prefer_10.1016_j.patter.2026.101544.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "1. [Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., Cistac, P., Rault, T., Louf, R., Funtowicz, M., and Brew, J. (2019). Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing, pp. 38–45](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref1)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "2. [Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.N., Kaiser, Ł., and Polosukhin, I. (2017). Attention is all you need. Adv. Neural Inf. Process. Syst. 30, 6000–6010](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref2)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "3. [McKinzie, B., Gan, Z., Fauconnier, J.-P., Dodge, S., Zhang, B., Dufter, P., Shah, D., Du, X., Peng, F., and Belyi, A. (2024). MM1: methods, analysis and insights from multimodal LLM pre-training. In Computer Vision – ECCV 2024 (Springer), pp. 304–323](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref3)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "4. [Tirumala, K., Simig, D., Aghajanyan, A., and Morcos, A. (2023). D4: Improving LLM pretraining via document de-duplication and diversification. Adv. Neural Inf. Process. Syst. 36, 53983–53995](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref4)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "5. Shi, W., Ajith, A., Xia, M., Huang, Y., Liu, D., Blevins, T., Chen, D., and Zettlemoyer, L. (2023). Detecting pretraining data from large language models. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2310.16789](https://doi.org/10.48550/arXiv.2310.16789)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "6. Devlin, J., Chang, M.-W., Lee, K., and Toutanova, K. (2018). Bert: Pre-training of deep bidirectional transformers for language understanding. Preprint at arXiv. [https://doi.org/10.48550/arXiv.1810.04805](https://doi.org/10.48550/arXiv.1810.04805)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "7. Dubey, A., Jauhri, A., Pandey, A., Kadian, A., Al-Dahle, A., Letman, A., Mathur, A., Schelten, A., Yang, A., and Fan, A. (2024). The Llama 3 herd of models. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2407.21783](https://doi.org/10.48550/arXiv.2407.21783)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "8. Meta (2024). Llama 3.2 Model Card.[https://github.com/meta-llama/llama-models/blob/main/models/llama3\\_2/MODEL\\_CARD.md](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "9. Meta (2024). Llama 3.3 Model Card.[https://github.com/meta-llama/llama-models/blob/main/models/llama3\\_3/MODEL\\_CARD.md](https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "10. Liu, A., Feng, B., Xue, B., Wang, B., Wu, B., Lu, C., Zhao, C., Deng, C., Zhang, C., and Ruan, C. (2024). DeepSeek-V3 technical report. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2412.19437](https://doi.org/10.48550/arXiv.2412.19437)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "11. Guo, D., Yang, D., Zhang, H., Song, J., Zhang, R., Xu, R., Zhu, Q., Ma, S., Wang, P., and Bi, X. (2025). DeepSeek-R1: Incentivizing reasoning capability in LLMs via reinforcement learning. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2501.12948](https://doi.org/10.48550/arXiv.2501.12948)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "12. [Afantenos, S., Karkaletsis, V., and Stamatopoulos, P. (2005). Summarization from medical documents: a survey. Artif. Intell. Med. 33, 157–177](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref12)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "13. [Mamykina, L., Vawdrey, D.K., Stetson, P.D., Zheng, K., and Hripcsak, G. (2012). Clinical documentation: composition or synthesis? J. Am. Med. Inform. Assoc. 19, 1025–1031](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref13)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "14. [Mishra, R., Bian, J., Fiszman, M., Weir, C.R., Jonnalagadda, S., Mostafa, J., and Del Fiol, G. (2014). Text summarization in the biomedical domain: a systematic review of recent research. J. Biomed. Inform. 52, 457–467](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref14)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "15. Gulden, C., Kirchner, M., Schü ttler, C., Hinderer, M., Kampf, M., Prokosch, H.-U., and Toddenroth, D. (2019). Extractive summarization of clinical tria [descriptions. Int. J. Med. Inform. 129, 114–121](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref15)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "16. [Tripathi, S., Sukumaran, R., and Cook, T.S. (2024). Efficient healthcare with large language models: optimizing clinical workflow and enhancing patient care. J. Am. Med. Inform. Assoc. 31, 1436–1440](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref16)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "17. [Qiu, J., Lam, K., Li, G., Acharya, A., Wong, T.Y., Darzi, A., Yuan, W., and Topol, E.J. (2024). LLM-based agentic systems in medicine and healthcare. Nat. Mach. Intell. 6, 1418–1420](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref17)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "18. Gebreab, S.A., Salah, K., Jayaraman, R., ur Rehman, M.H., and Ellaham, S. (2024). LLM-based framework for administrative task automation in healthcare. In 12th International Symposium on Digital Forensics and Security (ISDFS) (IEEE), pp. 1–7. [https://doi.org/10.1109/ISDFS60797.2024.10527275](https://doi.org/10.1109/ISDFS60797.2024.10527275)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "19. Kim, J., Wang, K., Weng, C., and Liu, C. (2024). Assessing the utility of large language models for phenotype-driven gene prioritization in the diagnosis of rare genetic disease. Am. J. Hum. Genet. 111, 2190–2202. [https://doi.org/10.1016/j.ajhg.2024.08.010](https://doi.org/10.1016/j.ajhg.2024.08.010)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "20. do Olmo, J., Logroñ o, J., Mascı´as, C., Martı´nez, M., and Isla, J. (2024). Assessing DxGPT: Diagnosing Rare Diseases with Various Large Language Models. Preprint at medRxiv. [https://doi.org/10.1101/2024.05.08.24307062](https://doi.org/10.1101/2024.05.08.24307062)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "21. Gunel, B., Du, J., Conneau, A., and Stoyanov, V. (2020). Supervised contrastive learning for pre-trained language model fine-tuning. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2011.01403](https://doi.org/10.48550/arXiv.2011.01403)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "22. [Chen, T., Liu, S., Chang, S., Cheng, Y., Amini, L., and Wang, Z. (2020). Adversarial robustness: From self-supervised pre-training to fine-tuning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 699–708](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref22)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "23. Al-Moslmi, T., Ocañ a, M.G., L Opdahl, A., and Veres, C. (2020). Named en[tity extraction for knowledge graphs: A literature overview. IEEE Access 8, 32862–32881](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref23)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "24. [Etzioni, O., Cafarella, M., Downey, D., Popescu, A.-M., Shaked, T., Soderland, S., Weld, D.S., and Yates, A. (2005). Unsupervised named-entity extraction from the web: An experimental study. Artif. Intell. 165, 91–134](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref24)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "25. [Daiber, J., Jakob, M., Hokamp, C., and Mendes, P.N. (2013). Improving efficiency and accuracy in multilingual entity extraction. In Proceedings of the 9th International Conference on Semantic Systems, pp. 121–124](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref25)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "26. [Yang, J., Liu, C., Deng, W., Wu, D., Weng, C., Zhou, Y., and Wang, K. (2024). Enhancing phenotype recognition in clinical notes using large language models: PhenoBCBERT and PhenoGPT. Patterns 5, 100887](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref26)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "27. [Wu, D., Yang, J., and Wang, K. (2024). Exploring the reversal curse and other deductive logical reasoning in BERT and GPT-based large language models. Patterns 5, 101030](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref27)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "28. Berglund, L., Tong, M., Kaufmann, M., Balesni, M., Stickland, A.C., Korbak, T., and Evans, O. (2023). The Reversal Curse: LLMs trained on ‘‘A is B’’ fail to learn ‘‘B is A’’. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2309.12288](https://doi.org/10.48550/arXiv.2309.12288)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "29. [Zhu, H., Huang, B., Zhang, S., Jordan, M., Jiao, J., Tian, Y., and Russell, S.J. (2024). Towards a Theoretical Understanding of the ‘Reversal Curse’ via Training Dynamics. Adv. Neural Inf. Process. Syst. 37, 90473–90513](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref29)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "30. Huang, T., Hu, S., Ilhan, F., Tekin, S.F., and Liu, L. (2024). Harmful fine-tuning attacks and defenses for large language models: A survey. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2409.18169](https://doi.org/10.48550/arXiv.2409.18169)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "31. Qi, X., Zeng, Y., Xie, T., Chen, P.-Y., Jia, R., Mittal, P., and Henderson, P. (2023). Fine-tuning aligned language models compromises safety, even"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "when users do not intend to. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2310.03693](https://doi.org/10.48550/arXiv.2310.03693)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "32. [Vrbanci � c, � G., and Podgorelec, V. (2020). Transfer learning with adaptive fine-tuning. IEEE Access 8, 196197–196211](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref32)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "33. [Wortsman, M., Ilharco, G., Li, M., Kim, J.W., Hajishirzi, H., Farhadi, A., Namkoong, H., and Schmidt, L. (2021). Robust fine-tuning of zero-shot models. In 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 7949–7961](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref33)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "34. [Rafailov, R., Sharma, A., Mitchell, E., Manning, C.D., Ermon, S., and Finn, C. (2024). Direct preference optimization: Your language model is secretly a reward model. Adv. Neural Inf. Process. Syst. 36](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref34)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "35. [Hong, J., Lee, N., and Thorne, J. (2024). ORPO: Monolithic preference optimization without reference model. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, pp. 11170–11189](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref35)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "36. Wu, D., Yang, J., Liu, C., Hsieh, T.-C., Marchi, E., Blair, J., Krawitz, P., Weng, C., Chung, W., and Lyon, G.J. (2024). GestaltMML: Enhancing Rare Genetic Disease Diagnosis through Multimodal Machine Learning Combining Facial Images and Clinical Texts. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2312.15320](https://doi.org/10.48550/arXiv.2312.15320)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "37. Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Kü ttler, H., Lewis, M., Yih, W.-t., and Rocktä schel, T. (2020). Retrieval-augmented [generation for knowledge-intensive NLP tasks. Adv. Neural Inf. Process. Syst. 33, 9459–9474](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref37)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "38. Gao, Y., Xiong, Y., Gao, X., Jia, K., Pan, J., Bi, Y., Dai, Y., Sun, J., and Wang, H. (2023). Retrieval-augmented generation for large language models: A survey. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2312.10997](https://doi.org/10.48550/arXiv.2312.10997)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "39. Jiang, Z., Xu, F.F., Gao, L., Sun, Z., Liu, Q., Dwivedi-Yu, J., Yang, Y., Callan, J., and Neubig, G. (2023). Active retrieval augmented generation. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2305.06983](https://doi.org/10.48550/arXiv.2305.06983)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "40. [Gamper, J., Alemi Koohbanani, N., Benet, K., Khuram, A., and Rajpoot, N. (2019). PanNuke: an open pan-cancer histology dataset for nuclei instance segmentation and classification. In Digital Pathology, C. Reyes-Aldasoro, A. Janowczyk, M. Veta, P. Bankhead, and K. Sirinukunwattana, eds. (Springer), pp. 11–19](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref40)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "41. Gamper, J., Koohbanani, N.A., Benes, K., Graham, S., Jahanifar, M., Khurram, S.A., Azam, A., Hewitt, K., and Rajpoot, N. (2020). PanNuke dataset extension, insights and baselines. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2003.10778](https://doi.org/10.48550/arXiv.2003.10778)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "42. [Huang, Z., Bianchi, F., Yuksekgonul, M., Montine, T.J., and Zou, J. (2023). A visual–language foundation model for pathology image analysis using medical Twitter. Nat. Med. 29, 2307–2316](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref42)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "43. Zemojtel, T., Kö hler, S., Mackenroth, L., Jä ger, M., Hecht, J., Krawitz, P., [Graul-Neumann, L., Doelken, S., Ehmke, N., Spielmann, M., et al. (2014). Effective diagnosis of genetic disease by computational phenotype analysis of the disease-associated genome. Sci. Transl. Med. 6, 252ra123](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref43)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "44. [Jacobsen, J.O.B., Kelly, C., Cipriani, V., Research Consortium, G.E., Mungall, C.J., Reese, J., Danis, D., Robinson, P.N., and Smedley, D. (2022). Phenotype-driven approaches to enhance variant prioritization and diagnosis of rare disease. Hum. Mutat. 43, 1071–1081](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref44)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "45. Trakadis, Y.J., Buote, C., Therriault, J.-F., Jacques, P.É ., Larochelle, H., and Lé vesque, S. (2014). PhenoVar: a phenotype-driven approach in clin[ical genomics for the diagnosis of polymalformative syndromes. BMC Med. Genom. 7, 22](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref45)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "46. [Smedley, D., and Robinson, P.N. (2015). Phenotype-driven strategies for exome prioritization of human Mendelian disease genes. Genome Med. 7, 81](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref46)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "47. [Ferreira, C.R. (2019). The burden of rare diseases. Am. J. Med. Genet. 179, 885–892](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref47)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "48. [Bauskis, A., Strange, C., Molster, C., and Fisher, C. (2022). The diagnostic odyssey: insights from parents of children living with an undiagnosed condition. Orphanet J. Rare Dis. 17, 233](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref48)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "49. Hustinx, A., Hellmann, F., Sü mer, Ö ., Javanmardi, B., André , E., Krawitz, [P., and Hsieh, T.-C. (2023). Improving Deep Facial Phenotyping for Ultra-rare Disorder Verification Using Model Ensembles. In Proceedings](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref49)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[of the IEEE/CVF Winter Conference on Applications of Computer Vision, pp. 5018–5028](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref49)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "50. Lesmann, H., Lyon, G.J., Caro, P., Abdelrazek, I.M., Moosa, S., Pantel, J.T., Ten Hagen, M., Rosnev, S., Kamphans, T., and Meiswinkel, W. (2023). GestaltMatcher Database - a FAIR database for medical imaging data of rare disorders. Preprint at medRxiv. [https://doi.org/10.1101/2023.06.06.23290887](https://doi.org/10.1101/2023.06.06.23290887)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "51. [Kim, W., Son, B., and Kim, I. (2021). ViLT: vision-and-language transformer without convolution or region supervision. In Proceedings of the 38th International Conference on Machine Learning (PMLR 139) (PMLR), pp. 5583–5594](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref51)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "52. [Hsieh, T.-C., Bar-Haim, A., Moosa, S., Ehmke, N., Gripp, K.W., Pantel, J.T., Danyel, M., Mensah, M.A., Horn, D., Rosnev, S., et al. (2022). GestaltMatcher facilitates rare disease matching using facial phenotype descriptors. Nat. Genet. 54, 349–357](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref52)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "53. [Radford, A., Kim, J.W., Hallacy, C., Ramesh, A., Goh, G., Agarwal, S., Sastry, G., Askell, A., Mishkin, P., and Clark, J. (2021). Learning transferable visual models from natural language supervision. In Proceedings of the 38th International Conference on Machine Learning (PMLR 139) (PMLR)), pp. 8748–8763](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref53)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "54. Sellergren, A., Kazemzadeh, S., Jaroensri, T., Kiraly, A., Traverse, M., Kohlberger, T., Xu, S., Jamil, F., Hughes, C., and Lau, C. (2025). MedGemma technical report. Preprint at arXiv. [https://arxiv.org/html/2507.05201v3](https://arxiv.org/html/2507.05201v3)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "55. Hendrycks, D., Burns, C., Basart, S., Zou, A., Mazeika, M., Song, D., and Steinhardt, J. (2020). Measuring massive multitask language understanding. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2009.03300](https://doi.org/10.48550/arXiv.2009.03300)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "56. Lin, S., Hilton, J., and Evans, O. (2021). TruthfulQA: Measuring how models mimic human falsehoods. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2109.07958](https://doi.org/10.48550/arXiv.2109.07958)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "57. Zellers, R., Holtzman, A., Bisk, Y., Farhadi, A., and Choi, Y. (2019). HellaSwag: Can a machine really finish your sentence?. Preprint at arXiv. [https://doi.org/10.48550/arXiv.1905.07830](https://doi.org/10.48550/arXiv.1905.07830)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "58. Chollet, F. (2019). On the measure of intelligence. Preprint at arXiv. [https://doi.org/10.48550/arXiv.1911.01547](https://doi.org/10.48550/arXiv.1911.01547)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "59. Cobbe, K., Kosaraju, V., Bavarian, M., Chen, M., Jun, H., Kaiser, L., Plappert, M., Tworek, J., Hilton, J., and Nakano, R. (2021). Training verifiers to solve math word problems. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2110.14168](https://doi.org/10.48550/arXiv.2110.14168)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "60. Wang, Z., Wu, D., Nguyen, Q., and Wang, K. (2026). Integrating Chain-of-Thought and Retrieval Augmented Generation Enhances Rare Disease Diagnosis from Clinical Notes. Med. Bull. 2, 167–183. [https://doi.org/10.1002/mdb2.70033](https://doi.org/10.1002/mdb2.70033)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "61. Li, B., Wang, R., Wang, G., Ge, Y., Ge, Y., and Shan, Y. (2023). SEED-Bench: Benchmarking multimodal LLMs with generative comprehension. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2307.16125](https://doi.org/10.48550/arXiv.2307.16125)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "62. [Zonios, G.I., Cothren, R.M., Arendt, J.T., Wu, J., Van Dam, J., Crawford, J.M., Manoharan, R., and Feld, M.S. (1996). Morphological model of human colon tissue fluorescence. IEEE Trans. Biomed. Eng. 43, 113–122](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref62)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "63. [Akwari, O.E., Van Heerden, J.A., Foulk, W.T., and Baggenstoss, A.H. (1975). Cancer of the bile ducts associated with ulcerative colitis. Ann. Surg. 181, 303–309](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref63)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "64. [Mir-Madjlessi, S.H., Farmer, R.G., and Sivak, M.V. (1987). Bile duct carcinoma in patients with ulcerative colitis: Relationship to sclerosing cholangitis: Report of six cases and review of the literature. Dig. Dis. Sci. 32, 145–154](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref64)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "65. [Nakanuma, Y., Tsuneyama, K., and Harada, K. (2001). Pathology and pathogenesis of intrahepatic bile duct loss. J. Hepatobiliary. Pancreat. Surg. 8, 303–315](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref65)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "66. Hinck, L., and Nä thke, I. (2014). Changes in cell and tissue organization in [cancer of the breast and colon. Curr. Opin. Cell Biol. 26, 87–95](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref66)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "67. [Schomacker, K.T., Frisoli, J.K., Compton, C.C., Flotte, T.J., Richter, J.M., Nishioka, N.S., and Deutsch, T.F. (1992). Ultraviolet laser-induced fluores-](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref67)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[cence of colonic tissue: basic biology and diagnostic potential. Lasers Surg. Med. 12, 63–78](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref67)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "68. [Yasuda, T., and Shiozaki, H. (2011). Esophageal reconstruction with colon tissue. Surg. Today 41, 745–753](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref68)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "69. [Das, K.M., Vecchi, M., and Sakamaki, S. (1990). A shared and unique epitope(s) on human colon, skin, and biliary epithelium detected by a monoclonal antibody. Gastroenterology 98, 464–469](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref69)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "70. [Kline, A.D., Grados, M., Sponseller, P., Levy, H.P., Blagowidow, N., Schoedel, C., Rampolla, J., Clemens, D.K., Krantz, I., Kimball, A., et al. (2007). Natural history of aging in Cornelia de Lange syndrome. Am. J. Med. Genet. C Semin. Med. Genet. 145c, 248–260](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref70)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "71. [Chen, W., Ring, J., and Happle, R. (2015). Congenital generalized hypertrichosis terminalis: a proposed classification and a plea to avoid the ambiguous term ‘‘Ambras syndrome’’. Eur. J. Dermatol. 25, 223–227](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref71)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "72. [Jackson, L., Kline, A.D., Barr, M.A., and Koch, S. (1993). de Lange syndrome: a clinical review of 310 individuals. Am. J. Med. Genet. 47, 940–946](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref72)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "73. Nguyen, Q., Ahsan, M.U., Wang, Z., and Wang, K. (2025). PhenoGPT2: a multimodal fine-tuned large language models for phenotype extraction and normalization from clinical text and facial images. In Proceedings of the 16th ACM International Conference on Bioinformatics, Computational Biology, and Health Informatics. [https://doi.org/10.1145/3765612.3767763](https://doi.org/10.1145/3765612.3767763)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "74. [Gurovich, Y., Hanani, Y., Bar, O., Nadav, G., Fleischer, N., Gelbman, D., Basel-Salmon, L., Krawitz, P.M., Kamphausen, S.B., Zenker, M., et al. (2019). Identifying facial phenotypes of genetic disorders using deep learning. Nat. Med. 25, 60–64](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref74)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "75. [Sakaguchi, K., Bras, R.L., Bhagavatula, C., and Choi, Y. (2021). Winogrande: An adversarial Winograd schema challenge at scale. Commun. ACM 64, 99–106](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref75)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "76. [Sree Ram Kiran Nag, M., Srinivas, G., Venkata Rao, K., Vakkalanka, S., and Nagendram, S. (2022). An efficient procedure for identifying the similarity between French and English languages with sequence matcher technique. In Advances in Data Science and Management: Proceedings of ICDSM 2021 (Springer), pp. 29–40](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref76)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "77. Hu, E.J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., and Chen, W. (2021). Lora: Low-rank adaptation of large language models. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2106.09685](https://doi.org/10.48550/arXiv.2106.09685)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "78. Liu, J. (2022). LlamaIndex. [https://github.com/jerryjliu/llama\\_index](https://github.com/jerryjliu/llama_index)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "79. [Zeeberg, B.R., Qin, H., Narasimhan, S., Sunshine, M., Cao, H., Kane, D.W., Reimers, M., Stephens, R.M., Bryant, D., Burt, S.K., et al. (2005). High-Throughput GoMiner, an ’industrial-strength’ integrative gene ontology tool for interpretation of multiple-microarray experiments, with application to studies of Common Variable Immune Deficiency (CVID). BMC Bioinf. 6, 168](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref79)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "80. [Zhong, S., Storch, K.F., Lipan, O., Kao, M.C.J., Weitz, C.J., and Wong, W.H. (2004). GoSurfer: a graphical interactive tool for comparative analysis of large gene sets in Gene Ontology space. Appl. Bioinf. 3, 261–264](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref80)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "81. [Gu, Y., Tinn, R., Cheng, H., Lucas, M., Usuyama, N., Liu, X., Naumann, T., Gao, J., and Poon, H. (2021). Domain-specific language model pretraining for biomedical natural language processing. ACM Trans. Comput. Healthc. 3, 1–23](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref81)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "82. [Yu, C., Velu, A., Vinitsky, E., Gao, J., Wang, Y., Bayen, A., and Wu, Y. (2022). The surprising effectiveness of ppo in cooperative multi-agent games. Adv. Neural Inf. Process. Syst. 35, 24611–24624](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref82)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "83. Engstrom, L., Ilyas, A., Santurkar, S., Tsipras, D., Janoos, F., Rudolph, L., and Madry, A. (2020). Implementation matters in deep policy gradients: A case study on PPO and TRPO. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2005.12729](https://doi.org/10.48550/arXiv.2005.12729)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "84. [Huang, Z., Li, F., Wang, Z., and Wang, Z. (2022). Interpretability of deep learning. Int. J. Future Comput. Commun 11, 34–39](http://refhub.elsevier.com/S2666-3899%2826%2900053-X/sref84)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "85. Wang, Z. (2026). MINT-LLM (figshare). [https://doi.org/10.6084/m9.figshare.31595185.v1](https://doi.org/10.6084/m9.figshare.31595185.v1)."
+    }
+  ]
+}

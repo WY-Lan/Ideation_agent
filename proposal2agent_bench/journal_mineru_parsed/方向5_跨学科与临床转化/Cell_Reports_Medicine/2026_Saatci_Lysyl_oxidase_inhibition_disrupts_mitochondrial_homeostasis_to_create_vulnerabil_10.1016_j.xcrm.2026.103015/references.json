@@ -1,0 +1,498 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Saatci_Lysyl_oxidase_inhibition_disrupts_mitochondrial_homeostasis_to_create_vulnerabil_10.1016_j.xcrm.2026.103015.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "1. Dixon, S.J., Lemberg, K.M., Lamprecht, M.R., Skouta, R., Zaitsev, E.M., Gleason, C.E., Patel, D.N., Bauer, A.J., Cantley, A.M., Yang, W.S., et al. (2012). Ferroptosis: an iron-dependent form of nonapoptotic cell death. Cell 149, 1060–1072. [https://doi.org/10.1016/j.cell.2012.03.042](https://doi.org/10.1016/j.cell.2012.03.042)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "2. Wahida, A., and Conrad, M. (2025). Decoding ferroptosis for cancer therapy. Nat. Rev. Cancer 25, 910–924. [https://doi.org/10.1038/s41568-025-00864-1](https://doi.org/10.1038/s41568-025-00864-1)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "3. Du, J., Wang, X., Li, Y., Ren, X., Zhou, Y., Hu, W., Zhou, C., Jing, Q., Yang, C., Wang, L., et al. (2021). DHA exhibits synergistic therapeutic efficacy with cisplatin to induce ferroptosis in pancreatic ductal adenocarcinoma via modulation of iron metabolism. Cell Death Dis. 12, 705. [https://doi.org/10.1038/s41419-021-03996-y](https://doi.org/10.1038/s41419-021-03996-y)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "4. Lei, G., and Gan, B. (2024). Exploring Ferroptosis-Inducing Therapies for Cancer Treatment: Challenges and Opportunities. Cancer Res. 84, 961–964. [https://doi.org/10.1158/0008-5472.CAN-23-4042](https://doi.org/10.1158/0008-5472.CAN-23-4042)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "5. Yang, W.S., SriRamaratnam, R., Welsch, M.E., Shimada, K., Skouta, R., Viswanathan, V.S., Cheah, J.H., Clemons, P.A., Shamji, A.F., Clish, C.B., et al. (2014). Regulation of ferroptotic cancer cell death by GPX4. Cell 156, 317–331. [https://doi.org/10.1016/j.cell.2013.12.010](https://doi.org/10.1016/j.cell.2013.12.010)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "6. Koppula, P., Lei, G., Zhang, Y., Yan, Y., Mao, C., Kondiparthi, L., Shi, J., Liu, X., Horbath, A., Das, M., et al. (2022). A targetable CoQ-FSP1 axis drives ferroptosis- and radiation-resistance in KEAP1 inactive lung cancers. Nat. Commun. 13, 2206. [https://doi.org/10.1038/s41467-022-29905-1](https://doi.org/10.1038/s41467-022-29905-1)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "7. Zhu, Y., Jiang, C., He, J., He, C., Zhou, X., Huang, X., Shen, Y., Wu, L., Li, Y., Feng, B., et al. (2024). Cirbp suppression compromises DHODH-mediated ferroptosis defense and attenuates hypothermic cardioprotection in an aged donor transplantation model. J. Clin. Investig. 134, e175645. [https://doi.org/10.1172/JCI175645](https://doi.org/10.1172/JCI175645)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "8. Zou, Y., and Schreiber, S.L. (2020). Progress in Understanding Ferroptosis and Challenges in Its Targeting for Therapeutic Benefit. Cell Chem. Biol. 27, 463–471. [https://doi.org/10.1016/j.chembiol.2020.03.015](https://doi.org/10.1016/j.chembiol.2020.03.015)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "9. Wang, J., Guo, D., Jiang, S., Wu, W., and Gao, X. (2026). Targeting ferroptosis in cancer: from mechanistic insights to therapeutic approaches. Mol. Biomed. 7, 20. [https://doi.org/10.1186/s43556-026-00416-5](https://doi.org/10.1186/s43556-026-00416-5)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "10. Vercellino, I., and Sazanov, L.A. (2022). The assembly, regulation and function of the mitochondrial respiratory chain. Nat. Rev. Mol. Cell Biol. 23, 141–161. [https://doi.org/10.1038/s41580-021-00415-0](https://doi.org/10.1038/s41580-021-00415-0)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "11. Picard, M., McEwen, B.S., Epel, E.S., and Sandi, C. (2018). An energetic view of stress: Focus on mitochondria. Front. Neuroendocrinol. 49, 72–85. [https://doi.org/10.1016/j.yfrne.2018.01.001](https://doi.org/10.1016/j.yfrne.2018.01.001)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "12. Csordá s, G., Weaver, D., and Hajnó czky, G. (2018). Endoplasmic Reticulum-Mitochondrial Contactology: Structure and Signaling Functions. Trends Cell Biol. 28, 523–540. [https://doi.org/10.1016/j.tcb.2018.02.009](https://doi.org/10.1016/j.tcb.2018.02.009)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "13. Zong, Y., Li, H., Liao, P., Chen, L., Pan, Y., Zheng, Y., Zhang, C., Liu, D., Zheng, M., and Gao, J. (2024). Mitochondrial dysfunction: mechanisms and advances in therapy. Signal Transduct. Target. Ther. 9, 124. [https://doi.org/10.1038/s41392-024-01839-8](https://doi.org/10.1038/s41392-024-01839-8)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "14. Adebayo, M., Singh, S., Singh, A.P., and Dasgupta, S. (2021). Mitochondrial fusion and fission: The fine-tune balance for cellular homeostasis. FA-SEB J. 35, e21620. [https://doi.org/10.1096/fj.202100067R](https://doi.org/10.1096/fj.202100067R)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "15. Mishra, P., Carelli, V., Manfredi, G., and Chan, D.C. (2014). Proteolytic cleavage of Opa1 stimulates mitochondrial inner membrane fusion and couples fusion to oxidative phosphorylation. Cell Metab. 19, 630–641. [https://doi.org/10.1016/j.cmet.2014.03.011](https://doi.org/10.1016/j.cmet.2014.03.011)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "16. Ashrafi, G., and Schwarz, T.L. (2013). The pathways of mitophagy for quality control and clearance of mitochondria. Cell Death Differ. 20, 31–42. [https://doi.org/10.1038/cdd.2012.81](https://doi.org/10.1038/cdd.2012.81)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "17. Lemasters, J.J. (2005). Selective mitochondrial autophagy, or mitophagy, as a targeted defense against oxidative stress, mitochondrial dysfunction, and aging. Rejuvenation Res. 8, 3–5. [https://doi.org/10.1089/rej.2005.8.3](https://doi.org/10.1089/rej.2005.8.3)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "18. Vasan, K., Werner, M., and Chandel, N.S. (2020). Mitochondrial Metabolism as a Target for Cancer Therapy. Cell Metab. 32, 341–352. [https://doi.org/10.1016/j.cmet.2020.06.019](https://doi.org/10.1016/j.cmet.2020.06.019)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "19. Gao, M., Yi, J., Zhu, J., Minikes, A.M., Monian, P., Thompson, C.B., and Jiang, X. (2019). Role of Mitochondria in Ferroptosis. Mol. Cell 73, 354–363.e3. [https://doi.org/10.1016/j.molcel.2018.10.042](https://doi.org/10.1016/j.molcel.2018.10.042)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "20. Kagan, H.M., and Li, W. (2003). Lysyl oxidase: properties, specificity, and biological roles inside and outside of the cell. J. Cell. Biochem. 88, 660–672. [https://doi.org/10.1002/jcb.10413](https://doi.org/10.1002/jcb.10413)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "21. Pinnell, S.R., and Martin, G.R. (1968). The cross-linking of collagen and elastin: enzymatic conversion of lysine in peptide linkage to alpha-aminoadipic-delta-semialdehyde (allysine) by an extract from bone. Proc. Natl. Acad. Sci. USA 61, 708–716. [https://doi.org/10.1073/pnas.61.2.708](https://doi.org/10.1073/pnas.61.2.708)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "22. [Siegel, R.C., and Fu, J.C. (1976). Collagen cross-linking. Purification and substrate specificity of lysyl oxidase. J. Biol. Chem. 251, 5779–5785](http://refhub.elsevier.com/S2666-3791%2826%2900432-5/sref22)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "23. Erler, J.T., Bennewith, K.L., Cox, T.R., Lang, G., Bird, D., Koong, A., Le, Q.T., and Giaccia, A.J. (2009). Hypoxia-induced lysyl oxidase is a critical mediator of bone marrow cell recruitment to form the premetastatic niche. Cancer Cell 15, 35–44. [https://doi.org/10.1016/j.ccr.2008.11.012](https://doi.org/10.1016/j.ccr.2008.11.012)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "24. Erler, J.T., and Giaccia, A.J. (2006). Lysyl Oxidase Mediates Hypoxic Control of Metastasis. Cancer Res. 66, 10238–10241. [https://doi.org/10.1158/0008-5472.Can-06-3197](https://doi.org/10.1158/0008-5472.Can-06-3197)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "25. Leo, C., Cotic, C., Pomp, V., Fink, D., and Varga, Z. (2018). Overexpression of Lox in triple-negative breast cancer. Ann. Diagn. Pathol. 34, 98–102. [https://doi.org/10.1016/j.anndiagpath.2018.03.009](https://doi.org/10.1016/j.anndiagpath.2018.03.009)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "26. Saatci, O., Kaymak, A., Raza, U., Ersan, P.G., Akbulut, O., Banister, C.E., Sikirzhytski, V., Tokat, U.M., Aykut, G., Ansari, S.A., et al. (2020). Targeting lysyl oxidase (LOX) overcomes chemotherapy resistance in triple negative breast cancer. Nat. Commun. 11, 2416. [https://doi.org/10.1038/s41467-020-16199-4](https://doi.org/10.1038/s41467-020-16199-4)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "27. Pickup, M.W., Laklai, H., Acerbi, I., Owens, P., Gorska, A.E., Chytil, A., Aakre, M., Weaver, V.M., and Moses, H.L. (2013). Stromally derived lysyl oxidase promotes metastasis of transforming growth factor-beta-deficient mouse mammary carcinomas. Cancer Res. 73, 5336–5346. [https://doi.org/10.1158/0008-5472.CAN-13-0012](https://doi.org/10.1158/0008-5472.CAN-13-0012)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "28. Cetin, M., Saatci, O., Rezaeian, A.H., Rao, C.N., Beneker, C., Sreenivas, K., Taylor, H., Pederson, B., Chatzistamou, I., Buckley, B., et al. (2024). A highly potent bi-thiazole inhibitor of LOX rewires collagen architecture and enhances chemoresponse in triple-negative breast cancer. Cell Chem. Biol. 31, 1926–1941.e11. [https://doi.org/10.1016/j.chembiol.2024.06.012](https://doi.org/10.1016/j.chembiol.2024.06.012)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "29. Smith-Mungo, L.I., and Kagan, H.M. (1998). Lysyl oxidase: properties, regulation and multiple functions in biology. Matrix Biol. 16, 387–398. [https://doi.org/10.1016/s0945-053x(98)90012-9](https://doi.org/10.1016/s0945-053x%2898%2990012-9)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "30. Lee, V.S., Halabi, C.M., Hoffman, E.P., Carmichael, N., Leshchiner, I., Lian, C.G., Bierhals, A.J., Vuzman, D., , et al.; Brigham Genomic Medicine; and Mecham, R.P. (2016). Loss of function mutation in LOX causes thoracic aortic aneurysm and dissection in humans. Proc. Natl. Acad. Sci. USA 113, 8759–8764. [https://doi.org/10.1073/pnas.1601442113](https://doi.org/10.1073/pnas.1601442113)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "31. Urrutia, A.A., Mesa-Ciller, C., Guajardo-Grence, A., Alkan, H.F., Soro-Arná iz, I., Vandekeere, A., Ferreira Campos, A.M., Igelmann, S., Ferná ndez-Arroyo, L., Rinaldi, G., et al. (2024). HIF1α-dependent uncoupling of glycolysis suppresses tumor cell proliferation. Cell Rep. 43, 114103. [https://doi.org/10.1016/j.celrep.2024.114103](https://doi.org/10.1016/j.celrep.2024.114103)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "32. Maxwell, P.H., Wiesener, M.S., Chang, G.W., Clifford, S.C., Vaux, E.C., Cockman, M.E., Wykoff, C.C., Pugh, C.W., Maher, E.R., and Ratcliffe, P.J. (1999). The tumour suppressor protein VHL targets hypoxia-inducible factors for oxygen-dependent proteolysis. Nature 399, 271–275. [https://doi.org/10.1038/20459](https://doi.org/10.1038/20459)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "33. Riley, B.E., Lougheed, J.C., Callaway, K., Velasquez, M., Brecht, E., Nguyen, L., Shaler, T., Walker, D., Yang, Y., Regnstrom, K., et al. (2013). Structure and function of Parkin E3 ubiquitin ligase reveals aspects of RING and HECT ligases. Nat. Commun. 4, 1982. [https://doi.org/10.1038/ncomms2982](https://doi.org/10.1038/ncomms2982)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "34. Liu, J., Zhang, C., Zhao, Y., Yue, X., Wu, H., Huang, S., Chen, J., Tomsky, K., Xie, H., Khella, C.A., et al. (2017). Parkin targets HIF-1alpha for ubiquitination and degradation to inhibit breast tumor progression. Nat. Commun. 8, 1823. [https://doi.org/10.1038/s41467-017-01947-w](https://doi.org/10.1038/s41467-017-01947-w)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "35. Lucero, H.A., and Kagan, H.M. (2006). Lysyl oxidase: an oxidative enzyme and effector of cell function. Cell. Mol. Life Sci. 63, 2304–2316. [https://doi.org/10.1007/s00018-006-6149-9](https://doi.org/10.1007/s00018-006-6149-9)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "36. Gabay Yehezkely, R., Zaffryar-Eilot, S., Kaganovsky, A., Fainshtain Malka, N., Aviram, R., Livneh, I., and Hasson, P. (2020). Intracellular Role for the Matrix-Modifying Enzyme Lox in Regulating Transcription Factor Subcellular Localization and Activity in Muscle Regeneration. Dev. Cell 53, 406–417.e5. [https://doi.org/10.1016/j.devcel.2020.04.002](https://doi.org/10.1016/j.devcel.2020.04.002)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "37. Poole, A.C., Thomas, R.E., Yu, S., Vincow, E.S., and Pallanck, L. (2010). The mitochondrial fusion-promoting factor mitofusin is a substrate of the PINK1/parkin pathway. PLoS One 5, e10054. [https://doi.org/10.1371/journal.pone.0010054](https://doi.org/10.1371/journal.pone.0010054)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "38. Yoshii, S.R., Kishi, C., Ishihara, N., and Mizushima, N. (2011). Parkin mediates proteasome-dependent protein degradation and rupture of the outer mitochondrial membrane. J. Biol. Chem. 286, 19630–19640. [https://doi.org/10.1074/jbc.M110.209338](https://doi.org/10.1074/jbc.M110.209338)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "39. Levi-D’Ancona, E., Sidarala, V., and Soleimanpour, S.A. (2023). Complementary Approaches to Interrogate Mitophagy Flux in Pancreatic beta-Cells. J. Vis. Exp. 199:e65789. [https://doi.org/10.3791/65789](https://doi.org/10.3791/65789)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "40. Chan, D.A., Sutphin, P.D., Yen, S.E., and Giaccia, A.J. (2005). Coordinate regulation of the oxygen-dependent degradation domains of hypoxiainducible factor 1 alpha. Mol. Cell Biol. 25, 6415–6426. [https://doi.org/10.1128/MCB.25.15.6415-6426.2005](https://doi.org/10.1128/MCB.25.15.6415-6426.2005)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "41. Vallese, F., Catoni, C., Cieri, D., Barazzuol, L., Ramirez, O., Calore, V., Bonora, M., Giamogante, F., Pinton, P., Brini, M., and Calı\\`, T. (2020). An expanded palette of improved SPLICS reporters detects multiple organelle contacts in vitro and in vivo. Nat. Commun. 11, 6069. [https://doi.org/10.1038/s41467-020-19892-6](https://doi.org/10.1038/s41467-020-19892-6)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "42. [Trackman, P.C., Bedell-Hogan, D., Tang, J., and Kagan, H.M. (1992). Post-translational glycosylation and proteolytic processing of a lysyl oxidase precursor. J. Biol. Chem. 267, 8666–8671](http://refhub.elsevier.com/S2666-3791%2826%2900432-5/sref42)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "43. Macia, E., Ehrlich, M., Massol, R., Boucrot, E., Brunner, C., and Kirchhausen, T. (2006). Dynasore, a cell-permeable inhibitor of dynamin. Dev. Cell 10, 839–850. [https://doi.org/10.1016/j.devcel.2006.04.002](https://doi.org/10.1016/j.devcel.2006.04.002)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "44. von Kleist, L., Stahlschmidt, W., Bulut, H., Gromova, K., Puchkov, D., Robertson, M.J., MacGregor, K.A., Tomilin, N., Pechstein, A., Chau, N., et al. (2011). Role of the clathrin terminal domain in regulating coated pit dynamics revealed by small molecule inhibition. Cell 146, 471–484. [https://doi.org/10.1016/j.cell.2011.06.025](https://doi.org/10.1016/j.cell.2011.06.025)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "45. Park, H.K., Lee, J.E., Lim, J., and Kang, B.H. (2014). Mitochondrial Hsp90s suppress calcium-mediated stress signals propagating from mitochondria to the ER in cancer cells. Mol. Cancer 13, 148. [https://doi.org/10.1186/1476-4598-13-148](https://doi.org/10.1186/1476-4598-13-148)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "46. Ashrafi, G., de Juan-Sanz, J., Farrell, R.J., and Ryan, T.A. (2020). Molecular Tuning of the Axonal Mitochondrial Ca(2+) Uniporter Ensures Metabolic Flexibility of Neurotransmission. Neuron 105, 678–687.e675. [https://doi.org/10.1016/j.neuron.2019.11.020](https://doi.org/10.1016/j.neuron.2019.11.020)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "47. de Juan-Sanz, J., Holt, G.T., Schreiter, E.R., de Juan, F., Kim, D.S., and Ryan, T.A. (2017). Axonal Endoplasmic Reticulum Ca(2+) Content Controls Release Probability in CNS Nerve Terminals. Neuron 93, 867–881.e866. [https://doi.org/10.1016/j.neuron.2017.01.010](https://doi.org/10.1016/j.neuron.2017.01.010)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "48. Bajzikova, M., Kovarova, J., Coelho, A.R., Boukalova, S., Oh, S., Rohlenova, K., Svec, D., Hubackova, S., Endaya, B., Judasova, K., et al. (2019). Reactivation of Dihydroorotate Dehydrogenase-Driven Pyrimidine Biosynthesis Restores Tumor Growth of Respiration-Deficient Cancer Cells. Cell Metab. 29, 399–416.e10. [https://doi.org/10.1016/j.cmet.2018.10.014](https://doi.org/10.1016/j.cmet.2018.10.014)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "49. Sullivan, L.B., Gui, D.Y., Hosios, A.M., Bush, L.N., Freinkman, E., and Vander Heiden, M.G. (2015). Supporting Aspartate Biosynthesis Is an Essential Function of Respiration in Proliferating Cells. Cell 162, 552–563. [https://doi.org/10.1016/j.cell.2015.07.017](https://doi.org/10.1016/j.cell.2015.07.017)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "50. Lane, A.N., and Fan, T.W.M. (2015). Regulation of mammalian nucleotide metabolism and biosynthesis. Nucleic Acids Res. 43, 2466–2485. [https://doi.org/10.1093/nar/gkv047](https://doi.org/10.1093/nar/gkv047)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "51. Sykes, D.B., Kfoury, Y.S., Mercier, F.E., Wawer, M.J., Law, J.M., Haynes, M.K., Lewis, T.A., Schajnovitz, A., Jain, E., Lee, D., et al. (2016). Inhibition of Dihydroorotate Dehydrogenase Overcomes Differentiation Blockade in Acute Myeloid Leukemia. Cell 167, 171–186.e15. [https://doi.org/10.1016/j.cell.2016.08.057](https://doi.org/10.1016/j.cell.2016.08.057)."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "52. Mailloux, R.J., Singh, R., Brewer, G., Auger, C., Lemire, J., and Appanna, V.D. (2009). Alpha-ketoglutarate dehydrogenase and glutamate dehydrogenase work in tandem to modulate the antioxidant alpha-ketoglutarate"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "during oxidative stress in Pseudomonas fluorescens. J. Bacteriol. 191, 3804–3810. [https://doi.org/10.1128/JB.00046-09](https://doi.org/10.1128/JB.00046-09)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "53. Zhang, C., Wu, Q., Yang, H., Zhang, H., Liu, C., Yang, B., and Hu, Q. (2024). Ferroptosis-related gene signature for predicting prognosis and identifying potential therapeutic drug in EGFR wild-type lung adenocarcinoma. Commun. Biol. 7, 1416. [https://doi.org/10.1038/s42003-024-07117-1](https://doi.org/10.1038/s42003-024-07117-1)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "54. Kim, C., Gao, R., Sei, E., Brandt, R., Hartman, J., Hatschek, T., Crosetto, N., Foukakis, T., and Navin, N.E. (2018). Chemoresistance Evolution in Triple-Negative Breast Cancer Delineated by Single-Cell Sequencing. Cell 173, 879–893.e13. [https://doi.org/10.1016/j.cell.2018.03.041](https://doi.org/10.1016/j.cell.2018.03.041)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "55. Saatci, O., Akbulut, O., Cetin, M., Sikirzhytski, V., Uner, M., Lengerli, D., O’Quinn, E.C., Romeo, M.J., Caliskan, B., Banoglu, E., et al. (2023). Targeting TACC3 represents a novel vulnerability in highly aggressive breast cancers with centrosome amplification. Cell Death Differ. 30, 1305–1319. [https://doi.org/10.1038/s41418-023-01140-1](https://doi.org/10.1038/s41418-023-01140-1)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "56. Greene, S., Watanabe, K., Braatz-Trulson, J., and Lou, L. (1995). Inhibition of dihydroorotate dehydrogenase by the immunosuppressive agent leflunomide. Biochem. Pharmacol. 50, 861–867. [https://doi.org/10.1016/0006-2952(95)00255-x](https://doi.org/10.1016/0006-2952%2895%2900255-x)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "57. Kanoura, A., Giakountis, A., Filippopoulou, C., Karagiota, A., Stamatakis, G., Samiotaki, M., Panayotou, G., Simos, G., and Chachami, G. (2025). Interaction of TFAP2A with the Ku70/80 complex is crucial for HIF-dependent activation of hypoxia-inducible genes. FEBS J. 292, 4333–4352. [https://doi.org/10.1111/febs.70025](https://doi.org/10.1111/febs.70025)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "58. Liu, L., Li, Y., Chen, G., and Chen, Q. (2023). Crosstalk between mitochondrial biogenesis and mitophagy to maintain mitochondrial homeostasis. J. Biomed. Sci. 30, 86. [https://doi.org/10.1186/s12929-023-00975-7](https://doi.org/10.1186/s12929-023-00975-7)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "59. Katona, M., Bartó k, Á ., Nichtova, Z., Csordá s, G., Berezhnaya, E., Weaver, D., Ghosh, A., Várnai, P., Yule, D.I., and Hajnó czky, G. (2022). Capture at the ER-mitochondrial contacts licenses IP(3) receptors to stimulate local Ca(2+) transfer and oxidative metabolism. Nat. Commun. 13, 6779. [https://doi.org/10.1038/s41467-022-34365-8](https://doi.org/10.1038/s41467-022-34365-8)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "60. Han, S., Zhao, F., Hsia, J., Ma, X., Liu, Y., Torres, S., Fujioka, H., and Zhu, X. (2021). The role of Mfn2 in the structure and function of endoplasmic reticulum-mitochondrial tethering in vivo. J. Cell Sci. 134, jcs253443. [https://doi.org/10.1242/jcs.253443](https://doi.org/10.1242/jcs.253443)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "61. Sun, Y., Vashisht, A.A., Tchieu, J., Wohlschlegel, J.A., and Dreier, L. (2012). Voltage-dependent anion channels (VDACs) recruit Parkin to defective mitochondria to promote mitochondrial autophagy. J. Biol. Chem. 287, 40652–40660. [https://doi.org/10.1074/jbc.M112.419721](https://doi.org/10.1074/jbc.M112.419721)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "62. Zhou, Q., Meng, Y., Li, D., Yao, L., Le, J., Liu, Y., Sun, Y., Zeng, F., Chen, X., and Deng, G. (2024). Ferroptosis in cancer: From molecular mechanisms to therapeutic strategies. Signal Transduct. Target. Ther. 9, 55. [https://doi.org/10.1038/s41392-024-01769-5](https://doi.org/10.1038/s41392-024-01769-5)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "63. Mao, C., Liu, X., Zhang, Y., Lei, G., Yan, Y., Lee, H., Koppula, P., Wu, S., Zhuang, L., Fang, B., et al. (2021). DHODH-mediated ferroptosis defence is a targetable vulnerability in cancer. Nature 593, 586–590. [https://doi.org/10.1038/s41586-021-03539-7](https://doi.org/10.1038/s41586-021-03539-7)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "64. Wu, S., Mao, C., Kondiparthi, L., Poyurovsky, M.V., Olszewski, K., and Gan, B. (2022). A ferroptosis defense mechanism mediated by glycerol-3-phosphate dehydrogenase 2 in mitochondria. Proc. Natl. Acad. Sci. USA 119, e2121987119. [https://doi.org/10.1073/pnas.2121987119](https://doi.org/10.1073/pnas.2121987119)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "65. Wu, Q., Ba-Alawi, W., Deblois, G., Cruickshank, J., Duan, S., Lima-Fernandes, E., Haight, J., Tonekaboni, S.A.M., Fortier, A.M., Kuasne, H., et al. (2020). GLUT1 inhibition blocks growth of RB1-positive triple negative breast cancer. Nat. Commun. 11, 4205. [https://doi.org/10.1038/s41467-020-18020-8](https://doi.org/10.1038/s41467-020-18020-8)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "66. Chitty, J.L., Yam, M., Perryman, L., Parker, A.L., Skhinas, J.N., Setargew, Y.F.I., Mok, E.T.Y., Tran, E., Grant, R.D., Latham, S.L., et al. (2023). A firstin-class pan-lysyl oxidase inhibitor impairs stromal remodeling and enhances gemcitabine response and survival in pancreatic cancer. Nat. Cancer 4, 1326–1344. [https://doi.org/10.1038/s43018-023-00614-y](https://doi.org/10.1038/s43018-023-00614-y)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "67. Miller, B.W., Morton, J.P., Pinese, M., Saturno, G., Jamieson, N.B., McGhee, E., Timpson, P., Leach, J., McGarry, L., Shanks, E., et al. (2015). Targeting the LOX/hypoxia axis reverses many of the features that make pancreatic cancer deadly: inhibition of LOX abrogates metastasis and enhances drug efficacy. EMBO Mol. Med. 7, 1063–1076. [https://doi.org/10.15252/emmm.201404827](https://doi.org/10.15252/emmm.201404827)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "68. De Santis, M.C., Bockorny, B., Hirsch, E., Cappello, P., and Martini, M. (2024). Exploiting pancreatic cancer metabolism: challenges and opportunities. Trends Mol. Med. 30, 592–604. [https://doi.org/10.1016/j.molmed.2024.03.008](https://doi.org/10.1016/j.molmed.2024.03.008)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "69. Zhang, H., Santana-Codina, N., Yu, Q., Poupault, C., Campos, C., Qin, X., Sindoni, N., Ciscar, M., Padhye, A., Kuljanin, M., et al. (2025). De novo pyrimidine biosynthesis inhibition synergizes with BCL-X(L) targeting in pancreatic cancer. Nat. Commun. 16, 6987. [https://doi.org/10.1038/s41467-025-61242-x](https://doi.org/10.1038/s41467-025-61242-x)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "70. Santana-Codina, N., Roeth, A.A., Zhang, Y., Yang, A., Mashadova, O., Asara, J.M., Wang, X., Bronson, R.T., Lyssiotis, C.A., Ying, H., and Kimmelman, A.C. (2018). Oncogenic KRAS supports pancreatic cancer through regulation of nucleotide synthesis. Nat. Commun. 9, 4945. [https://doi.org/10.1038/s41467-018-07472-8](https://doi.org/10.1038/s41467-018-07472-8)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "71. Vachhani, P., Tan, P., Watson, A.M., Wu, S.J., Baker, R., Cheung, S., Lee, S.E., Chen, C.C., Chen, T.Y., Hsiao, H.H., et al. (2025). A phase I/IIa trial of PXS-5505, a novel pan-lysyl oxidase inhibitor, in advanced myelofibrosis. Haematologica 110, 2376–2387. [https://doi.org/10.3324/haematol.2024.287231](https://doi.org/10.3324/haematol.2024.287231)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "72. Bell, J.A., Davies, E.R., Brereton, C.J., Vukmirovic, M., Roberts, J.J.W., Lunn, K., Wickens, L., Conforti, F., Ridley, R.A., Ceccato, J., et al. (2024). Spatial transcriptomic validation of a biomimetic model of fibrosis enables re-evaluation of a therapeutic antibody targeting LOXL2. Cell Rep. Med. 5, 101695. [https://doi.org/10.1016/j.xcrm.2024.101695](https://doi.org/10.1016/j.xcrm.2024.101695)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "73. Perez-Riverol, Y., Bandla, C., Kundu, D.J., Kamatchinathan, S., Bai, J., Hewapathirana, S., John, N., Prakash, A., Walzer, M., Wang, S., and Vizcaı´no, J. (2024). The PRIDE database at 20 years: 2025 update. Nucleic Acids Res. 53, D543–D553. [https://doi.org/10.1093/nar/gkae1011](https://doi.org/10.1093/nar/gkae1011)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "74. Sud, M., Fahy, E., Cotter, D., Azam, K., Vadivelu, I., Burant, C., Edison, A., Fiehn, O., Higashi, R., Nair, K.S., et al. (2016). Metabolomics Workbench: An international repository for metabolomics data and metadata, metabolite standards, protocols, tutorials and training, and analysis tools. Nucleic Acids Res. 44, D463–D470. [https://doi.org/10.1093/nar/gkv1042](https://doi.org/10.1093/nar/gkv1042)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "75. Curtis, C., Shah, S.P., Chin, S.F., Turashvili, G., Rueda, O.M., Dunning, M.J., Speed, D., Lynch, A.G., Samarajiwa, S., Yuan, Y., et al. (2012). The genomic and transcriptomic architecture of 2,000 breast tumours reveals novel subgroups. Nature 486, 346–352. [https://doi.org/10.1038/nature10983](https://doi.org/10.1038/nature10983)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "76. Edgar, R., Domrachev, M., and Lash, A.E. (2002). Gene Expression Omnibus: NCBI gene expression and hybridization array data repository. Nucleic Acids Res. 30, 207–210. [https://doi.org/10.1093/nar/30.1.207](https://doi.org/10.1093/nar/30.1.207)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "77. Sabatier, R., Finetti, P., Adelaide, J., Guille, A., Borg, J.P., Chaffanet, M., Lane, L., Birnbaum, D., and Bertucci, F. (2011). Down-regulation of ECRG4, a candidate tumor suppressor gene, in human breast cancer. PLoS One 6, e27656. [https://doi.org/10.1371/journal.pone.0027656](https://doi.org/10.1371/journal.pone.0027656)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "78. Burstein, M.D., Tsimelzon, A., Poage, G.M., Covington, K.R., Contreras, A., Fuqua, S.A.W., Savage, M.I., Osborne, C.K., Hilsenbeck, S.G., Chang, J.C., et al. (2015). Comprehensive genomic analysis identifies novel subtypes and targets of triple-negative breast cancer. Clin. Cancer Res. 21, 1688–1698. [https://doi.org/10.1158/1078-0432.CCR-14-0432](https://doi.org/10.1158/1078-0432.CCR-14-0432)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "79. Posta, M., and Gyorffy, } B. (2025). Pathway-level mutational signatures predict breast cancer outcomes and reveal therapeutic targets. Br. J. Pharmacol. 182, 5734–5747. [https://doi.org/10.1111/bph.70215](https://doi.org/10.1111/bph.70215)."
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "80. Gruosso, T., Gigoux, M., Manem, V.S.K., Bertos, N., Zuo, D., Perlitch, I., Saleh, S.M.I., Zhao, H., Souleimanova, M., Johnson, R.M., et al. (2019). Spatially distinct tumor immune microenvironments stratify triple-negative breast cancers. J. Clin. Investig. 129, 1785–1800. [https://doi.org/10.1172/JCI96313](https://doi.org/10.1172/JCI96313)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "81. Wofford, W., Kim, J., Kim, D., Janneh, A.H., Lee, H.G., Atilgan, F.C., Oleinik, N., Kassir, M.F., Saatci, O., Chakraborty, P., et al. (2024). Alterations of ceramide synthesis induce PD-L1 internalization and signaling to regulate tumor metastasis and immunotherapy response. Cell Rep. 43, 114532. [https://doi.org/10.1016/j.celrep.2024.114532](https://doi.org/10.1016/j.celrep.2024.114532)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "82. George, J., Mittal, S., Kadamberi, I.P., Pradeep, S., and Chaluvally-Raghavan, P. (2022). Optimized proximity ligation assay (PLA) for detection of RNA-protein complex interactions in cell lines. STAR Protoc. 3, 101340. [https://doi.org/10.1016/j.xpro.2022.101340](https://doi.org/10.1016/j.xpro.2022.101340)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "83. Saatci, O., Alam, R., Huynh-Dam, K.T., Isik, A., Uner, M., Belder, N., Ersan, P.G., Tokat, U.M., Ulukan, B., Cetin, M., et al. (2024). Targeting LINC00152 activates cAMP/Ca(2+)/ferroptosis axis and overcomes tamoxifen resistance in ER+ breast cancer. Cell Death Dis. 15, 418. [https://doi.org/10.1038/s41419-024-06814-3](https://doi.org/10.1038/s41419-024-06814-3)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "84. Borozan, L., Rojas Ringeling, F., Kao, S.Y., Nikonova, E., Monteagudo-Mesas, P., Matijevic, � D., Spletter, M.L., and Canzar, S. (2023). Counting pseudoalignments to novel splicing events. Bioinformatics 39, btad419. [https://doi.org/10.1093/bioinformatics/btad419](https://doi.org/10.1093/bioinformatics/btad419)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "85. Soneson, C., Love, M.I., and Robinson, M.D. (2015). Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences. F1000Res. 4, 1521. [https://doi.org/10.12688/f1000research.7563.2](https://doi.org/10.12688/f1000research.7563.2)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "86. Ignatiadis, N., Klaus, B., Zaugg, J.B., and Huber, W. (2016). Data-driven hypothesis weighting increases detection power in genome-scale multiple testing. Nat. Methods 13, 577–580. [https://doi.org/10.1038/nmeth.3885](https://doi.org/10.1038/nmeth.3885)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "87. Adnani, L., Meehan, B., Kim, M., Choi, D., Rudd, C.E., Riazalhosseini, Y., and Rak, J. (2025). Immune cell infiltration into brain tumor microenvironment is mediated by Rab27-regulated vascular wall integrity. Sci. Adv. 11, eadr6940. [https://doi.org/10.1126/sciadv.adr6940](https://doi.org/10.1126/sciadv.adr6940)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "88. Liberzon, A., Birger, C., Thorvaldsdó ttir, H., Ghandi, M., Mesirov, J.P., and Tamayo, P. (2015). The Molecular Signatures Database (MSigDB) hallmark gene set collection. Cell Syst. 1, 417–425. [https://doi.org/10.1016/j.cels.2015.12.004](https://doi.org/10.1016/j.cels.2015.12.004)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "89. Akbulut, O., Lengerli, D., Saatci, O., Duman, E., Seker, U.O.S., Isik, A., Akyol, A., Caliskan, B., Banoglu, E., and Sahin, O. (2020). A Highly Potent"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "TACC3 Inhibitor as a Novel Anticancer Drug Candidate. Mol. Cancer Ther. 19, 1243–1254. [https://doi.org/10.1158/1535-7163.MCT-19-0957](https://doi.org/10.1158/1535-7163.MCT-19-0957)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "90. Gedik, M.E., Saatci, O., Oberholtzer, N., Uner, M., Akbulut-Caliskan, O., Cetin, M., Aras, M., Ibis, K., Caliskan, B., Banoglu, E., et al. (2024). Targeting TACC3 induces immunogenic cell death and enhances T-DM1 response in HER2-positive breast cancer. Cancer Res. 84, 1475–1490. [https://doi.org/10.1158/0008-5472.CAN-23-2812](https://doi.org/10.1158/0008-5472.CAN-23-2812)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "91. Mishra, R.R., Belder, N., Ansari, S.A., Kayhan, M., Bal, H., Raza, U., Ersan, P.G., Tokat, Ü .M., Eyü poglu, � E., Saatci, Ö ., et al. (2018). Reactivation of cAMP Pathway by PDE4D Inhibition Represents a Novel Druggable Axis for Overcoming Tamoxifen Resistance in ER-positive Breast Cancer. Clin. Cancer Res. 24, 1987–2001. [https://doi.org/10.1158/1078-0432.CCR-17-2776](https://doi.org/10.1158/1078-0432.CCR-17-2776)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "92. Berg, E.A., and Fishman, J.B. (2020). Biotinylating Antibodies Using Biotin-Long Chain (LC) Hydrazide. Cold Spring Harb. Protoc. 2020, 099275. [https://doi.org/10.1101/pdb.prot099275](https://doi.org/10.1101/pdb.prot099275)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "93. Gatie, M.I., and Kelly, G.M. (2018). Metabolic profile and differentiation potential of extraembryonic endoderm-like cells. Cell Death Discov. 4, 42. [https://doi.org/10.1038/s41420-018-0102-1](https://doi.org/10.1038/s41420-018-0102-1)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "94. Shiratori, R., Furuichi, K., Yamaguchi, M., Miyazaki, N., Aoki, H., Chibana, H., Ito, K., and Aoki, S. (2019). Glycolytic suppression dramatically changes the intracellular metabolic profile of multiple cancer cell lines in a mitochondrial metabolism-dependent manner. Sci. Rep. 9, 18699. [https://doi.org/10.1038/s41598-019-55296-3](https://doi.org/10.1038/s41598-019-55296-3)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "95. Szklarczyk, D., Franceschini, A., Wyder, S., Forslund, K., Heller, D., Huerta-Cepas, J., Simonovic, M., Roth, A., Santos, A., Tsafou, K.P., et al. (2015). STRING v10: protein-protein interaction networks, integrated over the tree of life. Nucleic Acids Res. 43, D447–D452. [https://doi.org/10.1093/nar/gku1003](https://doi.org/10.1093/nar/gku1003)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "96. Pang, Z., Xu, L., Viau, C., Lu, Y., Salavati, R., Basu, N., and Xia, J. (2024). MetaboAnalystR 4.0: a unified LC-MS workflow for global metabolomics. Nat. Commun. 15, 3675. [https://doi.org/10.1038/s41467-024-48009-6](https://doi.org/10.1038/s41467-024-48009-6)."
+    }
+  ]
+}

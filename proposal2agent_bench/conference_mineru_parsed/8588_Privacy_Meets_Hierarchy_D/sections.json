@@ -1,0 +1,347 @@
+{
+  "source": "8588_Privacy_Meets_Hierarchy_D.pdf",
+  "sections": [
+    {
+      "heading": "Privacy Meets Hierarchy: Differentially Private Distributed Trilevel Learning",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 3,
+      "block_index": 2
+    },
+    {
+      "heading": "2.1 Differential Privacy",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "2.2 Trilevel Optimization",
+      "level": 2,
+      "page": 3,
+      "block_index": 7
+    },
+    {
+      "heading": "3 Method",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "3.1 Value-Function-Embedded Privacy-Preserving Cutting Plane Relaxation",
+      "level": 2,
+      "page": 4,
+      "block_index": 4
+    },
+    {
+      "heading": "3.1.1 Inner-Level Value Function Reformulation",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "3.1.2 Outer-Level Cutting Plane Relaxation",
+      "level": 2,
+      "page": 5,
+      "block_index": 0
+    },
+    {
+      "heading": "3.2 Differentially Private Distributed Optimization",
+      "level": 2,
+      "page": 6,
+      "block_index": 5
+    },
+    {
+      "heading": "4 Theoretical Analysis",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "5 Experiment",
+      "level": 2,
+      "page": 8,
+      "block_index": 12
+    },
+    {
+      "heading": "5.1 Distributed Distributionally Robust Optimization (DDRO)",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "5.2 Distributed Robust Hyperparameter Optimization (DRHO)",
+      "level": 2,
+      "page": 9,
+      "block_index": 10
+    },
+    {
+      "heading": "6 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 8
+    },
+    {
+      "heading": "A Experimental Setting & Additional Results",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    },
+    {
+      "heading": "A.1 DDRO",
+      "level": 2,
+      "page": 18,
+      "block_index": 8
+    },
+    {
+      "heading": "A.2 DRHO",
+      "level": 2,
+      "page": 19,
+      "block_index": 8
+    },
+    {
+      "heading": "B Motivating Applications & Threat Model",
+      "level": 2,
+      "page": 20,
+      "block_index": 8
+    },
+    {
+      "heading": "B.1 Robust Hyperparameter Optimization in Healthcare",
+      "level": 2,
+      "page": 21,
+      "block_index": 7
+    },
+    {
+      "heading": "B.2 Domain Adaptation for Pretraining and Finetuning in Finance",
+      "level": 2,
+      "page": 21,
+      "block_index": 9
+    },
+    {
+      "heading": "B.3 Robust OOD Generalization for Time Series Anomaly Detection",
+      "level": 2,
+      "page": 22,
+      "block_index": 0
+    },
+    {
+      "heading": "B.4 Threat Model",
+      "level": 2,
+      "page": 22,
+      "block_index": 2
+    },
+    {
+      "heading": "C Discussion",
+      "level": 2,
+      "page": 22,
+      "block_index": 4
+    },
+    {
+      "heading": "D Proof of Theorem 4.3",
+      "level": 2,
+      "page": 23,
+      "block_index": 4
+    },
+    {
+      "heading": "E Proof of Theorem 4.4",
+      "level": 2,
+      "page": 29,
+      "block_index": 1
+    },
+    {
+      "heading": "Proof:",
+      "level": 2,
+      "page": 29,
+      "block_index": 5
+    },
+    {
+      "heading": "Proof of Lemma E.2:",
+      "level": 2,
+      "page": 31,
+      "block_index": 2
+    },
+    {
+      "heading": "Proof of Lemma E.3:",
+      "level": 2,
+      "page": 37,
+      "block_index": 3
+    },
+    {
+      "heading": "F Proof of Theorem 4.5",
+      "level": 2,
+      "page": 39,
+      "block_index": 5
+    },
+    {
+      "heading": "G Proof of Theorem 4.6",
+      "level": 2,
+      "page": 41,
+      "block_index": 10
+    },
+    {
+      "heading": "Proof:",
+      "level": 2,
+      "page": 42,
+      "block_index": 0
+    },
+    {
+      "heading": "H Limitations",
+      "level": 2,
+      "page": 42,
+      "block_index": 9
+    },
+    {
+      "heading": "I Broader Impacts",
+      "level": 2,
+      "page": 42,
+      "block_index": 11
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 43,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 43,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 43,
+      "block_index": 9
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 43,
+      "block_index": 22
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 44,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 44,
+      "block_index": 21
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 45,
+      "block_index": 2
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 45,
+      "block_index": 11
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 45,
+      "block_index": 19
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 46,
+      "block_index": 3
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 46,
+      "block_index": 12
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 46,
+      "block_index": 20
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 47,
+      "block_index": 3
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 47,
+      "block_index": 12
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 48,
+      "block_index": 1
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 48,
+      "block_index": 10
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 48,
+      "block_index": 17
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 48,
+      "block_index": 25
+    },
+    {
+      "heading": "Answer: [N/A]",
+      "level": 2,
+      "page": 49,
+      "block_index": 1
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 49,
+      "block_index": 3
+    }
+  ]
+}

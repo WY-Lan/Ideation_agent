@@ -1,0 +1,275 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Methods/2026_Bilous_Resolving_sensitivity,_specificity_and_signal_contamination_in_Xenium_spatial_tr_10.1038_s41592-026-03089-8.pdf",
+  "sections": [
+    {
+      "heading": "Resolving sensitivity, specificity and signal contamination in Xenium spatial transcriptomics",
+      "level": 1,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "Data and experimental overview",
+      "level": 2,
+      "page": 2,
+      "block_index": 10
+    },
+    {
+      "heading": "Xenium data show great consistency across patients and technical replicates",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "Targeted gene panels outperform the 5K panel in sensitivity",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "Targeted and 5K panels show high concordance in cell-type composition",
+      "level": 2,
+      "page": 4,
+      "block_index": 14
+    },
+    {
+      "heading": "Targeted gene panels provide extensive information for defining major cell types",
+      "level": 2,
+      "page": 4,
+      "block_index": 17
+    },
+    {
+      "heading": "Xenium data exhibit substantial transcript spillover",
+      "level": 2,
+      "page": 4,
+      "block_index": 20
+    },
+    {
+      "heading": "Signal decomposition reduces spillover and enhances cell-type purity",
+      "level": 2,
+      "page": 6,
+      "block_index": 5
+    },
+    {
+      "heading": "Fi 3 | Transcript spillover in X ni m d t and the SPLIT rifi ti n g. e u a a pu ca o",
+      "level": 2,
+      "page": 6,
+      "block_index": 7
+    },
+    {
+      "heading": "SPLIT compares favorably to other correction methods",
+      "level": 2,
+      "page": 6,
+      "block_index": 13
+    },
+    {
+      "heading": "T cells near malignant cells exhibit increased exhaustion signatures",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "Online content",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 8
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 12,
+      "block_index": 2
+    },
+    {
+      "heading": "Human samples",
+      "level": 2,
+      "page": 12,
+      "block_index": 3
+    },
+    {
+      "heading": "Datasets",
+      "level": 2,
+      "page": 12,
+      "block_index": 5
+    },
+    {
+      "heading": "Data preprocessing and QC",
+      "level": 2,
+      "page": 12,
+      "block_index": 10
+    },
+    {
+      "heading": "Downstream analyses",
+      "level": 2,
+      "page": 12,
+      "block_index": 20
+    },
+    {
+      "heading": "Comparing segmentations and count correction methods",
+      "level": 2,
+      "page": 14,
+      "block_index": 4
+    },
+    {
+      "heading": "Assessment of cell-type separation and batch effect strength",
+      "level": 2,
+      "page": 14,
+      "block_index": 6
+    },
+    {
+      "heading": "Assessment of specificity and potential contamination",
+      "level": 2,
+      "page": 14,
+      "block_index": 8
+    },
+    {
+      "heading": "Assessment of sensitivity and data quality",
+      "level": 2,
+      "page": 14,
+      "block_index": 15
+    },
+    {
+      "heading": "Statistics and reproducibility",
+      "level": 2,
+      "page": 14,
+      "block_index": 19
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 14,
+      "block_index": 23
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 14,
+      "block_index": 25
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 15,
+      "block_index": 2
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 15,
+      "block_index": 4
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 15,
+      "block_index": 11
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 15,
+      "block_index": 13
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 15,
+      "block_index": 16
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 15,
+      "block_index": 18
+    },
+    {
+      "heading": "natureportfolio",
+      "level": 1,
+      "page": 28,
+      "block_index": 1
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 2,
+      "page": 28,
+      "block_index": 4
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 28,
+      "block_index": 6
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 28,
+      "block_index": 20
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 28,
+      "block_index": 27
+    },
+    {
+      "heading": "Research involving human participants, their data, or biological material",
+      "level": 2,
+      "page": 29,
+      "block_index": 3
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 29,
+      "block_index": 5
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 29,
+      "block_index": 11
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 29,
+      "block_index": 13
+    },
+    {
+      "heading": "Antibodies",
+      "level": 2,
+      "page": 30,
+      "block_index": 1
+    },
+    {
+      "heading": "Animals and other research organisms",
+      "level": 2,
+      "page": 30,
+      "block_index": 3
+    },
+    {
+      "heading": "Plants",
+      "level": 2,
+      "page": 30,
+      "block_index": 5
+    }
+  ]
+}

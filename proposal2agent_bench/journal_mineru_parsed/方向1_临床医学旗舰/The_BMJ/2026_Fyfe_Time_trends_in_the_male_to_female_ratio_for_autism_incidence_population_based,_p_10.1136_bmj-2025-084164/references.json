@@ -1,0 +1,23 @@
+{
+  "source": "方向1_临床医学旗舰/The_BMJ/2026_Fyfe_Time_trends_in_the_male_to_female_ratio_for_autism_incidence_population_based,_p_10.1136_bmj-2025-084164.pdf",
+  "references_heading_detected": false,
+  "mineru_reference_blocks_detected": false,
+  "bibliographic_footnotes_detected": true,
+  "entries": [
+    {
+      "page": 6,
+      "type": "page_footnote",
+      "text": "1 Holford TR. The estimation of age, period and cohort effects of vital rates. Biometrics. 1983;39(2):311-24."
+    },
+    {
+      "page": 6,
+      "type": "page_footnote",
+      "text": "2 Carstensen B. Age-period–cohort models for the Lexis diagram. Stat Med. 2007 Jul 10;26(15):3018–45."
+    },
+    {
+      "page": 8,
+      "type": "page_footnote",
+      "text": "3 Chia K.-S., Reilly M., Chuen-Seng T., Lee J., Pawitan Y., Adami H.-O., Hall P., Mow B. \"Profound changes in breast cancer incidence may reflect changes into a westernized lifestyle: A comparative population based study in Singapore and Sweden.\" Int. J Cancer: 113, 302-306 (2005)."
+    }
+  ]
+}

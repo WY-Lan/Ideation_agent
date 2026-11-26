@@ -1,0 +1,155 @@
+{
+  "source": "arXiv_2608.04382_Non_asymptotic_implicit_bias_of_logistic_regressio.pdf",
+  "sections": [
+    {
+      "heading": "Non-asymptotic implicit bias of logistic regression at early-stage gradient descent dynamics",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "1.1 Setup",
+      "level": 2,
+      "page": 2,
+      "block_index": 3
+    },
+    {
+      "heading": "1.2 Related work",
+      "level": 2,
+      "page": 3,
+      "block_index": 5
+    },
+    {
+      "heading": "1.3 Review of asymptotic gradient descent dynamics",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "2 Structural properties on radial and tangential flows",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "3 Main result",
+      "level": 2,
+      "page": 5,
+      "block_index": 12
+    },
+    {
+      "heading": "3.1 Proof of Theorem 8",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "3.2 Lower bound",
+      "level": 2,
+      "page": 8,
+      "block_index": 8
+    },
+    {
+      "heading": "3.3 Case of logistic loss",
+      "level": 2,
+      "page": 8,
+      "block_index": 13
+    },
+    {
+      "heading": "4 Discrete-time analysis",
+      "level": 2,
+      "page": 9,
+      "block_index": 11
+    },
+    {
+      "heading": "5 Discussion and open question",
+      "level": 2,
+      "page": 10,
+      "block_index": 5
+    },
+    {
+      "heading": "Acknowledgment",
+      "level": 2,
+      "page": 10,
+      "block_index": 8
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 10
+    },
+    {
+      "heading": "A Technicalities in Section 3.1",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "B Auxiliary lemmas",
+      "level": 2,
+      "page": 13,
+      "block_index": 19
+    },
+    {
+      "heading": "C Continuous-time lower bound proof",
+      "level": 2,
+      "page": 14,
+      "block_index": 9
+    },
+    {
+      "heading": "D Extension to logistic loss",
+      "level": 2,
+      "page": 15,
+      "block_index": 9
+    },
+    {
+      "heading": "D.1 Weak alignment result (Proof of Corollary 13)",
+      "level": 2,
+      "page": 17,
+      "block_index": 0
+    },
+    {
+      "heading": "E Discrete-time analysis (full version)",
+      "level": 2,
+      "page": 17,
+      "block_index": 11
+    },
+    {
+      "heading": "E.1 Discrete-time risk and radial bounds",
+      "level": 2,
+      "page": 19,
+      "block_index": 0
+    },
+    {
+      "heading": "E.2 Upper bound",
+      "level": 2,
+      "page": 21,
+      "block_index": 8
+    },
+    {
+      "heading": "E.3 Lower bound",
+      "level": 2,
+      "page": 22,
+      "block_index": 16
+    },
+    {
+      "heading": "F Simulation",
+      "level": 2,
+      "page": 24,
+      "block_index": 8
+    }
+  ]
+}

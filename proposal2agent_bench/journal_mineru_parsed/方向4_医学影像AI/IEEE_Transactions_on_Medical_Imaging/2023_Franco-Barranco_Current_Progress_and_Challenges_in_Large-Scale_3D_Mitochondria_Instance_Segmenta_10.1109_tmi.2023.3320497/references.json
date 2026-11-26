@@ -1,0 +1,353 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2023_Franco-Barranco_Current_Progress_and_Challenges_in_Large-Scale_3D_Mitochondria_Instance_Segmenta_10.1109_tmi.2023.3320497.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[1]. Schubert PJ, Dorkenwald S, Januszewski M, Jain V, and Kornfeld J, “Learning cellular morphology with neural networks,” Nature Commun, vol. 10, no. 1, Jun. 2019."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[2]. Kasahara T et al. , “Depression-like episodes in mice harboring mtDNA deletions in paraventricular thalamus,” Mol. Psychiatry, vol. 21, no. 1, pp. 39–48, Jan. 2016. [PubMed: 26481320]"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[3]. Zeviani M and Di Donato S, “Mitochondrial disorders,” Brain, vol. 127, no. 10, pp. 2153–2172, 2004. [PubMed: 15358637]"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[4]. Motta A et al. , “Dense connectomic reconstruction in layer 4 of the somatosensory cortex,” Science, vol. 366, no. 6469, Nov. 2019, Art. no. eaay3134. [PubMed: 31649140]"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[5]. Lucchi A, Smith K, Achanta R, Knott G, and Fua P, “Supervoxel-based segmentation of mitochondria in EM image stacks with learned shape features,” IEEE Trans. Med. Imag, vol. 31, no. 2, pp. 474–486, Feb. 2012."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[6]. Kasthuri N et al. , “Saturated reconstruction of a volume of neocortex,” Cell, vol. 162, no. 3, pp. 648–661, Jul. 2015, doi: 10.1016/j.cell.2015.06.054. [PubMed: 26232230]"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[7]. Casser V, Kang K, Pfister H, and Haehn D, “Fast mitochondria detection for connectomics,” in Proc. Med. Imag. Deep Learn, 2020, pp. 111–120."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "[8]. SNEMI3D EM Segmentation Challenge and Dataset. Accessed: Jul. 5, 2023. [Online]. Available: [https://snemi3d.grand-challenge.org/](https://snemi3d.grand-challenge.org/)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[9]. Schmidt U, Weigert M, Broaddus C, and Myers G, “Cell detection with star-convex polygons,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI). Cham, Switzerland: Springer, 2018, pp. 265–273."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[10]. Weigert M, Schmidt U, Haase R, Sugawara K, and Myers G, “Star-convex polyhedra for 3D object detection and segmentation in microscopy,” in Proc. IEEE Winter Conf. Appl. Comput. Vis. (WACV), Mar. 2020, pp. 3655–3662."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[11]. Stringer C, Wang T, Michaelos M, and Pachitariu M, “Cellpose: A generalist algorithm for cellular segmentation,” Nature Methods, vol. 18, no. 1, pp. 100–106, Jan. 2021. [PubMed: 33318659]"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[12]. Everingham M, Van Gool L, Williams CKI, Winn J, and Zisserman W, “The PASCAL Visual Object Classes (VOC) challenge,” Int. J. Comput. Vis, vol. 88, no. 2, pp. 303–338, Sep. 2010."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[13]. Lin T-Y et al., “Microsoft COCO: Common objects in context,” in Proc. Euro. Conf. Comput. Vis. (ECCV). Cham, Switzerland: Springer, 2014, pp. 740–755."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[14]. Wei D et al., “MitoEM dataset: Large-scale 3D mitochondria instance segmentation from EM images,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI). Cham, Switzerland: Springer, 2020, pp. 66–76."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[15]. Kar A, Petit M, Refahi Y, Cerutti G, Godin C, and Traas J, “Bench-marking of deep learning algorithms for 3D instance segmentation of confocal image datasets,” PLoS Comput. Biol, vol. 18, no. 4, Apr. 2022, Art. no. e1009879. [PubMed: 35421081]"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[16]. Januszewski M et al. , “High-precision automated reconstruction of neurons with flood-filling networks,” Nature Methods, vol. 15, no. 8, pp. 605–610, Aug. 2018. [PubMed: 30013046]"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[17]. Shapson-Coe A et al. , “A connectomic study of a petascale fragment of human cerebral cortex,” bioRxiv, May 2021."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[18]. (2018). Automated Segmentation Mitochondria ER in Cortical Cells. Accessed: Feb. 1, 2023. [Online]. Available: [https://ariadne.ai/case/segmentation/organelles/CorticalCells/](https://ariadne.ai/case/segmentation/organelles/CorticalCells/)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[19]. Dorkenwald S et al. , “Automated synaptic connectivity inference for volume electron microscopy,” Nature Methods, vol. 14, no. 4, pp. 435–442, Apr. 2017. [PubMed: 28250467]"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[20]. Smith K, Carleton A, and Lepetit V, “Fast ray features for learning irregular shapes,” in Proc. IEEE 12th Int. Conf. Comput. Vis., Oct. 2009, pp. 397–404."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[21]. Vázquez-Reina A, Gelbart M, Huang D, Lichtman J, Miller E, and Pfister H, “Segmentation fusion for connectomics,” in Proc. Int. Conf. Comput. Vis., Nov. 2011, pp. 177–184."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[22]. Lucchi A, Li Y, Smith K, and Fua P, “Structured image segmentation using kernelized features,” in Proc. Eur. Conf. Comput. Vis. (ECCV). Cham, Switzerland: Springer, 2012, pp. 400–413."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[23]. Lucchi A et al. , “Learning structured models for segmentation of 2-D and 3-D imagery,” IEEE Trans. Med. Imag, vol. 34, no. 5, pp. 1096–1110, May 2015."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[24]. Oztel I, Yolcu G, Ersoy I, White T, and Bunyak F, “Mitochondria segmentation in electron microscopy volumes using deep convolutional neural network,” in Proc. IEEE Int. Conf. Bioinf. Biomed. (BIBM), Nov. 2017, pp. 1195–1200."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[25]. Cheng H-C and Varshney A, “Volume segmentation using convolutional neural networks with limited training data,” in Proc. IEEE Int. Conf. Image Process. (ICIP), Sep. 2017, pp. 590–594."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[26]. Franco-Barranco D, Muáoz-Barrutia A, and Arganda-Carreras I, “Stable deep neural network architectures for mitochondria segmentation on electron microscopy volumes, Neuroinformatics, vol. 20, no. 2, pp. 437–450, Apr. 2022. [PubMed: 34855126]"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[27]. Liu J, Li W, Xiao C, Hong B, Xie Q, and Han H, “Automatic detection and segmentation of mitochondria from SEM images using deep neural network,” in Proc. 40th Annu. Int. Conf. IEEE Eng. Med. Biol. Soc. (EMBC), Jul. 2018, pp. 628–631."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[28]. He K, Gkioxari G, Dollár P, and Girshick R, “Mask R-CNN,” in Proc. IEEE Int. Conf. Comput. Vis. (ICCV), Oct. 2017, pp. 2961–2969."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[29]. Xiao C et al. , “Automatic mitochondria segmentation for EM data using a 3D supervised convolutional network,” Frontiers Neuroanatomy, vol. 12, p. 92, Nov. 2018."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "[30]. Zhang L et al. , “Altered brain energetics induces mitochondrial fission arrest in Alzheimer’s disease,” Sci. Rep, vol. 6, Jan. 2016, Art. no. 18725. [PubMed: 26729583]"
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[31]. Silversmith W, Bae JA, Li PH, and Wilson A, “Kimimaro: Skeletonize densely labeled 3D image segmentations,” Sep. 2021."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[32]. Li M, Chen C, Liu X, Huang W, Zhang Y, and Xiong Z, “Advanced deep networks for 3D mitochondria instance segmentation,” in Proc. IEEE 19th Int. Symp. Biomed. Imag. (ISBI), Mar. 2022, pp. 1–5."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[33]. Li Z, Chen X, Zhao J, and Xiong Z, “Contrastive learning for mitochondria segmentation,” in Proc. 43rd Annu. Int. Conf. IEEE Eng. Med. Biol. Soc. (EMBC), Nov. 2021, pp. 3496–3500."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[34]. Conrad R and Narayan K, “Instance segmentation of mitochondria in electron microscopy images with a generalist deep learning model trained on a diverse dataset,” Cell Syst., vol. 14, no. 1, pp. 58–71, Jan. 2023. [PubMed: 36657391]"
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[35]. Nightingale L et al. , “Automatic instance segmentation of mitochondria in electron microscopy data,” bioRxiv, May 2021."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[36]. Ronneberger O, Fischer P, and Brox T, “U-Net: Convolutional networks for biomedical image segmentation,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI). Cham, Switzerland: Springer, 2015, pp. 234–241."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[37]. Meyer F, “Topographic distance and watershed lines,” Signal Process., vol. 38, no. 1, pp. 113–125, Jul. 1994."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[38]. Clevert D, Unterthiner T, and Hochreiter S, “Fast and accurate deep network learning by exponential linear units (ELUs),” in Proc. 4th Int. Conf. Learn. Represent. (ICLR), 2016, pp. 1–14."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[39]. Franco-Barranco D, Andrés-San Román JA, Gómez-Gálvez P, Escudero LM, Muñoz-Barrutia A, and Arganda-Carreras I, “BiaPy: A ready-to-use library for bioimage analysis pipelines,” in Proc. IEEE 20th Int. Symp. Biomed. Imag. (ISBI), Apr. 2023, pp. 1–5."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[40]. Lee K, Zung J, Li P, Jain V, and Sebastian Seung H, “Superhuman accuracy on the SNEMI3D connectomics challenge,” 2017, arXiv:1706.00120."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[41]. He T, Zhang Z, Zhang H, Zhang Z, Xie J, and Li M, “Bag of tricks for image classification with convolutional neural networks,” in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), Jun. 2019, pp. 558–567."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[42]. Lin Z, Wei D, Lichtman J, and Pfister H, “PyTorch connectomics: A scalable and flexible segmentation framework for EM connectomics,” 2021, arXiv:2112.05754."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[43]. Yoo J, Ahn N, and Sohn K-A, “Rethinking data augmentation for image super-resolution: A comprehensive analysis and a new strategy,” in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), Jun. 2020, pp. 8372–8381."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[44]. Çiçek Ö, Abdulkadir A, Lienkamp SS, Brox T, and Ronneberger O, “3D U-Net: Learning dense volumetric segmentation from sparse annotation,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI). Cham, Switzerland: Springer, 2016, pp. 424–432."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[45]. Deng S, Huang W, Chen C, Fu X, and Xiong Z, “A unified deep learning framework for ssTEM image restoration,” IEEE Trans. Med. Imag, vol. 41, no. 12, pp. 3734–3746, Dec. 2022."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[46]. Funke J et al. , “Large scale image segmentation with structured loss based deep learning for connectome reconstruction,” IEEE Trans. Pattern Anal. Mach. Intell, vol. 41, no. 7, pp. 1669–1680, Jul. 2019. [PubMed: 29993708]"
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[47]. He K, Fan H, Wu Y, Xie S, and Girshick R, “Momentum contrast for unsupervised visual representation learning,” in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), Jun. 2020, pp. 9726–9735."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[48]. Chen T, Kornblith S, Norouzi M, and Hinton G, “A simple framework for contrastive learning of visual representations,” in Proc. Int. Conf. Mach. Learn. (ICML), 2020, pp. 1597–1607."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[49]. Wolf S et al. , “The Mutex Watershed and its objective: Efficient, parameter-free graph partitioning,” IEEE Trans. Pattern Anal. Mach. Intell, vol. 43, no. 10, pp. 3724–3738, Oct. 2021. [PubMed: 32175858]"
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "[50]. Pape C, Beier T, Li P, Jain V, Bock DD, and Kreshuk A, “Solving large multicut problems for connectomics via domain decomposition,” in Proc. IEEE Int. Conf. Comput. Vis. Workshops (ICCVW), Oct. 2017, pp. 1–10."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[51]. Cheng B et al., “Panoptic-DeepLab: A simple, strong, and fast baseline for bottom-up panoptic segmentation,” in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), Jun. 2020, pp. 12472–12482."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[52]. He K, Zhang X, Ren S, and Sun J, “Deep residual learning for image recognition,” in Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR), Jun. 2016, pp. 770–778."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[53]. Conrad R and Narayan K, “CEM500K, a large-scale heterogeneous unlabeled cellular electron microscopy image dataset for deep learning,” eLife, vol. 10, Apr. 2021, Art. no. e65894. [PubMed: 33830015]"
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[54]. Crouse DF, “On implementing 2D rectangular assignment algorithms,” IEEE Trans. Aerosp. Electron. Syst, vol. 52, no. 4, pp. 1679–1696, Aug. 2016."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[55]. Szegedy C et al., “Going deeper with convolutions,” in Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR), Jun. 2015, pp. 1–9."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[56]. Spiers H et al. , “Deep learning for automatic segmentation of the nuclear envelope in electron microscopy data, trained with volunteer segmentations,” Traffic, vol. 22, no. 7, pp. 240–253, Jul. 2021. [PubMed: 33914396]"
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[57]. Wang J et al. , “Deep high-resolution representation learning for visual recognition,” IEEE Trans. Pattern Anal. Mach. Intell, vol. 43, no. 10, pp. 3349–3364, Oct. 2021. [PubMed: 32248092]"
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[58]. Wang H, Xian M, and Vakanski A, “Bending loss regularized network for nuclei segmentation in histopathology images,” in Proc. IEEE 17th Int. Symp. Biomed. Imag. (ISBI), Apr. 2020, pp. 1–5."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[59]. Jena R et al., “Beyond mAP: Towards better evaluation of instance segmentation,” in Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR), Jun. 2023, pp. 11309–11318."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[60]. Liu X, Hu B, Huang W, Zhang Y, and Xiong Z, “Efficient biomedical instance segmentation via knowledge distillation,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI). Cham, Switzerland: Springer, 2022, pp. 14–24."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[61]. Chen Q, Li M, Li J, Hu B, and Xiong Z, “Mask rearranging data augmentation for 3D mitochondria segmentation,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI). Cham, Switzerland: Springer, 2022, pp. 36–46."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[62]. Huang W, Liu X, Cheng Z, Zhang Y, and Xiong Z, “Domain adaptive mitochondria segmentation via enforcing inter-section consistency,” in Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Intervent. (MICCAI). Cham, Switzerland: Springer, 2022, pp. 89–98."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "[63]. Dorkenwald S et al. , “FlyWire: Online community for whole-brain connectomics,” Nature Methods, vol. 19, no. 1, pp. 119–128, Jan. 2022. [PubMed: 34949809]"
+    },
+    {
+      "page": 35,
+      "type": "text",
+      "text": "ABLE"
+    },
+    {
+      "page": 37,
+      "type": "text",
+      "text": "TABLE III"
+    },
+    {
+      "page": 37,
+      "type": "text",
+      "text": "MATCHING-BASED METRICS OF ALL METHODS ON THE MitoEM CHALLENGE LEADERBOARD. THE RANKINGS PRESENTED IN THIS TABLE ARE ORDERED BY OVERALL ACCURACY, THUS DIFFERING FROM THE ORIGINAL CHALLENGE LEADERBOARD, AS DISCUSSED IN THE MANUSCRIPT. THE BASELINE METHODS FROM THE CHALLENGE ORGANIZERS (MARKED WITH \\*) ARE SHOWN BUT NOT INCLUDED IN THE RANKING. THE BEST SCORES ARE SHOWN IN BOLD"
+    },
+    {
+      "page": 38,
+      "type": "text",
+      "text": "ABLE I"
+    },
+    {
+      "page": 39,
+      "type": "text",
+      "text": "ABLE"
+    },
+    {
+      "page": 40,
+      "type": "text",
+      "text": "ABLE V"
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "source": "arXiv_2605.25267_Latent_Q_Barrier_Shielding_for_Safe_In_Context_Rei.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Joshua Achiam, David Held, Aviv Tamar, and Pieter Abbeel. Constrained policy optimization. In Proceedings of the International Conference on Machine Learning, 2017."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Sankalp Agrawal, Junwon Seo, Kensuke Nakamura, Ran Tian, and Andrea Bajcsy. Anysafe: Adapting latent safety filters at runtime via safety constraint parameterization in the latent space. IEEE International Conference on Robotics and Automation (ICRA), 2026."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Mohammed Alshiekh, Roderick Bloem, Rudiger Ehlers, Bettina K ¨ onighofer, Scott Niekum, ¨ and Ufuk Topcu. Safe reinforcement learning via shielding. In AAAI Conference on Artificial Intelligence, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Eitan Altman. Constrained Markov decision processes. Routledge, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Yarden As, Bhavya Sukhija, Lenart Treven, Carmelo Sferrazza, Stelian Coros, and Andreas Krause. Actsafe: Active exploration with safety constraints for reinforcement learning. In The Thirteenth International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Carolin Benjamins, Theresa Eimer, Frederik Schubert, Aditya Mohan, Sebastian Dohler, Andr ¨ é Biedenkapp, Bodo Rosenhahn, Frank Hutter, and Marius Lindauer. Contextualize me – the case for context in reinforcement learning. Transactions on Machine Learning Research, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Steven Carr, Nils Jansen, Sebastian Junges, and Ufuk Topcu. Safe reinforcement learning via shielding under partial observability. In The Thirty-Seventh AAAI Conference on Artificial Intelligence, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Baiming Chen, Zuxin Liu, Jiacheng Zhu, Mengdi Xu, Wenhao Ding, Liang Li, and Ding Zhao. Context-aware safe reinforcement learning for non-stationary environments. In 2021 IEEE International Conference on Robotics and Automation (ICRA), 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Xiaoyu Chen, Xiangming Zhu, Yufeng Zheng, Pushi Zhang, Li Zhao, Wenxue Cheng, Peng Cheng, Yongqiang Xiong, Tao Qin, Jianyu Chen, and Tie-Yan Liu. An adaptive deep RL method for non-stationary environments with piecewise stable context. In Advances in Neural Information Processing Systems, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Yikun Cheng, Pan Zhao, and Naira Hovakimyan. Safe and efficient reinforcement learning using disturbance-observer-based control barrier functions. In Proceedings of The 5th Annual Learning for Dynamics and Control Conference, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Jason Choi, Fernando Castaneda, Claire J. Tomlin, and Koushil Sreenath. Reinforcement ˜ learning for safety-critical control under model uncertainty, using control lyapunov functions and control barrier functions. In Robotics: Science and Systems, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Zhenwen Dai, Federico Tomasi, and Sina Ghiassian. In-context exploration-exploitation for reinforcement learning. ArXiv Preprint, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Juncheng Dong, Moyang Guo, Ethan X. Fang, Zhuoran Yang, and Vahid Tarokh. In-context reinforcement learning without optimal action labels. In ICML 2024 Workshop on In-Context Learning, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Yan Duan, John Schulman, Xi Chen, Peter L Bartlett, Ilya Sutskever, and Pieter Abbeel. RL<sup>2</sup>: Fast reinforcement learning via slow reinforcement learning. ArXiv Preprint, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Chelsea Finn, Pieter Abbeel, and Sergey Levine. Model-agnostic meta-learning for fast adaptation of deep networks. In Proceedings of the International Conference on Machine Learning, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Milan Ganai, Zheng Gong, Chenning Yu, Sylvia Lee Herbert, and Sicun Gao. Iterative reachability estimation for safe reinforcement learning. In Thirty-seventh Conference on Neural Information Processing Systems, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Jake Grigsby, Linxi Fan, and Yuke Zhu. Amago: Scalable in-context reinforcement learning for adaptive agents. In Proceedings of the International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Jake Grigsby, Justin Sasek, Samyak Parajuli, Ikechukwu D Adebi, Amy Zhang, and Yuke Zhu. Amago-2: Breaking the multi-task barrier in meta-reinforcement learning with transformers. In Advances in Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Jean-Bastien Grill, Florian Strub, Florent Altche, Corentin Tallec, Pierre H. Richemond, Elena ´ Buchatskaya, Carl Doersch, Bernardo Avila Pires, Zhaohan Daniel Guo, Mohammad Gheshlaghi Azar, Bilal Piot, Koray Kavukcuoglu, Remi Munos, and Michal Valko. Bootstrap your own ´ latent a new approach to self-supervised learning. In Proceedings of the 34th International Conference on Neural Information Processing Systems, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Shangding Gu, Laixi Shi, Yuhao Ding, Alois Knoll, Costas Spanos, Adam Wierman, and Ming Jin. Enhancing efficiency of safe reinforcement learning via sample manipulation. In The Thirty-eighth Annual Conference on Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Cong Guan, Ruiqi Xue, Ziqian Zhang, Lihe Li, Yi-Chen Li, Lei Yuan, and Yang Yu. Cost-aware offline safe meta reinforcement learning with robust in-distribution online task adaptation. In Proceedings of the International Conference on Autonomous Agents and Multiagent Systems, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Tyler Ingebrand, Adam Thorpe, and Ufuk Topcu. Zero-shot transfer of neural ODEs. In The Thirty-eighth Annual Conference on Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] Tyler Ingebrand, Amy Zhang, and Ufuk Topcu. Zero-shot reinforcement learning via function encoders. In Proceedings of the 41st International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Max Jaderberg, Volodymyr Mnih, Wojciech Marian Czarnecki, Tom Schaul, Joel Z Leibo, David Silver, and Koray Kavukcuoglu. Reinforcement learning with unsupervised auxiliary tasks. In International Conference on Learning Representations, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Jiaming Ji, Borong Zhang, Jiayi Zhou, Xuehai Pan, Weidong Huang, Ruiyang Sun, Yiran Geng, Yifan Zhong, Josef Dai, and Yaodong Yang. Safety gymnasium: A unified safe reinforcement learning benchmark. In Advances in Neural Information Processing Systems, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] Vanshaj Khattar, Yuhao Ding, Bilgehan Sel, Javad Lavaei, and Ming Jin. A CMDP-withinonline framework for meta-safe reinforcement learning. In Proceedings of the International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Robert Kirk, Amy Zhang, Edward Grefenstette, and Tim Rocktaschel. A survey of zero-shot ¨ generalisation in deep reinforcement learning. ArXiv Preprint, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Louis Kirsch, James Harrison, C. Freeman, Jascha Sohl-Dickstein, and Jurgen Schmidhuber. To- ¨ wards general-purpose in-context learning agents. In NeurIPS Foundation Models for Decision Making Workshop, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Cevahir Koprulu, Thiago D. Simao, Nils Jansen, and Ufuk Topcu. Safety-prioritizing curricula ˜ for constrained reinforcement learning. In The Thirteenth International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Akshay Krishnamurthy, Keegan Harris, Dylan J Foster, Cyril Zhang, and Aleksandrs Slivkins. Can large language models explore in-context? ArXiv Preprint, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Minjae Kwon, Tyler Ingebrand, Ufuk Topcu, and Lu Feng. Adaptive shielding for safe reinforcement learning under hidden-parameter dynamics shifts, 2026. URL [https://arxiv.org/abs/2506.11033](https://arxiv.org/abs/2506.11033)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Minjae Kwon, Josephine Lamp, and Lu Feng. Safety generalization under distribution shift in safe reinforcement learning: A diabetes testbed. In Proceedings of the 43rd International Conference on Machine Learning, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Michael Laskin, Aravind Srinivas, and Pieter Abbeel. Curl: Contrastive unsupervised representations for reinforcement learning. In Proceedings of the International Conference on Machine Learning, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Michael Laskin, Luyu Wang, Junhyuk Oh, Emilio Parisotto, Stephen Spencer, Richie Steigerwald, DJ Strouse, Steven Stenberg Hansen, Angelos Filos, Ethan Brooks, Maxime Gazeau, Himanshu Sahni, Satinder Singh, and Volodymyr Mnih. In-context reinforcement learning with algorithm distillation. In Proceedings of the International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Jonathan Lee, Annie Xie, Aldo Pacchiano, Yash Chandak, Chelsea Finn, Ofir Nachum, and Emma Brunskill. Supervised pretraining can learn in-context reinforcement learning. In Advances in Neural Information Processing Systems, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Lars Lindemann, Matthew Cleaveland, Gihyun Shim, and George J. Pappas. Safe planning in dynamic environments using conformal prediction. IEEE Robotics and Automation Letters, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Jinmei Liu, Fuhong Liu, Zhenhong Sun, Jianye HAO, Huaxiong Li, Bo Wang, Daoyi Dong, Chunlin Chen, and Zhi Wang. Scalable in-context q-learning. In The Fourteenth International Conference on Learning Representations, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Fan-Ming Luo, Shengyi Jiang, Yang Yu, ZongZhang Zhang, and Yi-Feng Zhang. Adapt to environment sudden changes by learning a context-sensitive policy. In Proceedings of the AAAI Conference on Artificial Intelligence, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] Michael Luo, Ashwin Balakrishna, Brijen Thananjeyan, Suraj Nair, Julian Ibarz, Jie Tan, Chelsea Finn, Ion Stoica, and Ken Goldberg. Mesa: Offline meta-rl for safe adaptation and fault tolerance. In Advances in Neural Information Processing Systems, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Amir Moeini, Jiuqi Wang, Jacob Beck, Ethan Blaser, Shimon Whiteson, Rohan Chandra, and Shangtong Zhang. A survey of in-context reinforcement learning. ArXiv Preprint, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] Amir Moeini, Minjae Kwon, Alper Kamil Bozkurt, Yuichi Motai, Rohan Chandra, Lu Feng, and Shangtong Zhang. Safe in-context reinforcement learning. In International Conference on Machine Learning (ICML), 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] Kensuke Nakamura, Lasse Peters, and Andrea Bajcsy. Generalizing safety beyond collisionavoidance via latent-space reachability analysis. In Robotics: Science and Systems XXI, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] Andrei Polubarov, Lyubaykin Nikita, Alexander Derevyagin, Ilya Zisman, Denis Tarasov, Alexander Nikulin, and Vladislav Kurenkov. Vintix: Action model via in-context reinforcement learning. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Sai Prasanna, Karim Farid, Raghu Rajan, and Andre Biedenkapp. Dreaming of many worlds: ´ Learning contextual world models aids zero-shot generalization. Reinforcement Learning Journal, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Martin L Puterman. Markov decision processes: discrete stochastic dynamic programming. John Wiley & Sons, 2014."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Sharath Chandra Raparthy, Eric Hambro, Robert Kirk, Mikael Henaff, and Roberta Raileanu. Generalization to new sequential decision making tasks with in-context learning. ArXiv Preprint, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Alex Ray, Joshua Achiam, and Dario Amodei. Benchmarking safe exploration in deep reinforcement learning. OpenAI. https://cdn.openai.com/safexp-short.pdf, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] A Run and Ziluo Ding. In-context reinforcement learning under non-stationarity: A survey, 2026. URL [https://arxiv.org/abs/2607.11906](https://arxiv.org/abs/2607.11906)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] William Scarbro, Calum Imrie, Sinem Getir Yaman, Kavan Fatehi, Corina Pas˘ areanu, Radu ˘ Calinescu, and Ravi Mangal. Conformal safety shielding for imperfect-perception agents. In International Conference on Runtime Verification, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal policy optimization algorithms. ArXiv Preprint, 2017."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] Max Schwarzer, Nitarshan Rajkumar, Michael Noukhovitch, Ankesh Anand, Laurent Charlin, R Devon Hjelm, Philip Bachman, and Aaron Courville. Pretraining representations for dataefficient reinforcement learning. In A. Beygelzimer, Y. Dauphin, P. Liang, and J. Wortman Vaughan, editors, Advances in Neural Information Processing Systems, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Junwon Seo, Kensuke Nakamura, and Andrea Bajcsy. Uncertainty-aware latent safety filters for avoiding out-of-distribution failures. Conference on Robot Learning (CoRL), 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] Shili Sheng, David Parker, and Lu Feng. Safe pomdp online planning via shielding. In 2024 IEEE International Conference on Robotics and Automation, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[54] Shili Sheng, Pian Yu, David Parker, Marta Kwiatkowska, and Lu Feng. Safe pomdp online planning among dynamic agents via adaptive conformal prediction. IEEE Robotics and Automation Letters, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[55] Viacheslav Sinii, Alexander Nikulin, Vladislav Kurenkov, Ilya Zisman, and Sergey Kolesnikov. In-context reinforcement learning for variable action spaces. In Forty-first International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[56] Jaehyeon Son, Soochan Lee, and Gunhee Kim. Distilling reinforcement learning algorithms for in-context model-based planning. In Proceedings of the International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[57] Richard S Sutton and Andrew G Barto. Reinforcement Learning: An Introduction (2nd Edition). MIT Press, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[58] Emanuel Todorov, Tom Erez, and Yuval Tassa. Mujoco: A physics engine for model-based control. In Proceedings of the International Conference on Intelligent Robots and Systems, 2012."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[59] Akifumi Wachi and Yanan Sui. Safe reinforcement learning in constrained markov decision processes. In Proceedings of the International Conference on Machine Learning, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[60] Jane X Wang, Zeb Kurth-Nelson, Dhruva Tirumala, Hubert Soyer, Joel Z Leibo, Remi Munos, Charles Blundell, Dharshan Kumaran, and Matt Botvinick. Learning to reinforcement learn. ArXiv Preprint, 2016."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[61] Jiuqi Wang, Ethan Blaser, Hadi Daneshmand, and Shangtong Zhang. Transformers can learn temporal difference methods for in-context reinforcement learning. In Proceedings of the International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[62] Jiuqi Wang, Rohan Chandra, and Shangtong Zhang. Towards provable emergence of in-context reinforcement learning. In Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[63] Yixuan Wang, Simon Sinong Zhan, Ruochen Jiao, Zhilu Wang, Wanxin Jin, Zhuoran Yang, Zhaoran Wang, Chao Huang, and Qi Zhu. Enforcing hard constraints with soft barriers: Safe reinforcement learning in unknown stochastic environments. In Proceedings of the 40th International Conference on Machine Learning, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[64] Wei Xiao, Tsun-Hsuan Wang, Ramin Hasani, Makram Chahine, Alexander Amini, Xiao Li, and Daniela Rus. Barriernet: Differentiable control barrier functions for learning of safe robot control. IEEE Transactions on Robotics, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[65] Zixuan Xie, Xinyu Liu, Rohan Chandra, and Shangtong Zhang. Convergence and emergence of in-context reinforcement learning with chain of thought, 2026. URL [https://arxiv.org/abs/2605.07123](https://arxiv.org/abs/2605.07123)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[66] Zixuan Xie, Xinyu Liu, Claire Chen, Shuze Daniel Liu, Rohan Chandra, and Shangtong Zhang. Beyond linear attention: Softmax transformers implement in-context reinforcement learning, 2026. URL [https://arxiv.org/abs/2605.07333](https://arxiv.org/abs/2605.07333)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[67] Mengdi Xu, Yikang Shen, Shun Zhang, Yuchen Lu, Ding Zhao, Joshua Tenenbaum, and Chuang Gan. Prompting decision transformer for few-shot policy generalization. In Proceedings of the International Conference on Machine Learning, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[68] Siyuan Xu and Minghui Zhu. Efficient safe meta-reinforcement learning: Provable nearoptimality and anytime safety. In Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[69] Jiachen Yang, Brenden Petersen, Hongyuan Zha, and Daniel Faissol. Single episode policy transfer in reinforcement learning. In International Conference on Learning Representations, 2020."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[70] Long Yang, Jiaming Ji, Juntao Dai, Linrui Zhang, Binbin Zhou, Pengfei Li, Yaodong Yang, and Gang Pan. Constrained update projection approach to safe policy optimization. In Advances in Neural Information Processing Systems, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[71] Tsung-Yen Yang, Justinian Rosca, Karthik Narasimhan, and Peter J. Ramadge. Projection-based constrained policy optimization. In International Conference on Learning Representations, 2020."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[72] Wen-Chi Yang, Giuseppe Marra, Gavin Rens, and Luc De Raedt. Safe reinforcement learning via probabilistic logic shields. In Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence, IJCAI-23, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[73] Yiming Zhang, Quan Vuong, and Keith W. Ross. First order constrained optimization in policy space. In Proceedings of the 34th International Conference on Neural Information Processing Systems, 2020."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[74] Yi Zhao, Wenshuai Zhao, Rinu Boney, Juho Kannala, and Joni Pajarinen. Simplified temporal consistency reinforcement learning. In Proceedings of the 40th International Conference on Machine Learning, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[75] Ilya Zisman, Vladislav Kurenkov, Alexander Nikulin, Viacheslav Sinii, and Sergey Kolesnikov. Emergence of in-context reinforcement learning from noise distillation. ArXiv Preprint, 2023."
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Journal_of_the_American_Medical_Informatics_Association/2026_Liu_Using_natural_language_processing_to_extract_information_from_clinical_text_in_e_10.1093_jamia_ocaf176.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "1. Gliklich RE, Dreyer NA, Leavy MB. Registries for evaluating patient outcomes: a user’s guide. 4th ed. 2020. [https://doi.org/10.23970/AHRQEPCREGISTRIES4](https://doi.org/10.23970/AHRQEPCREGISTRIES4)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "2. Hickey GL, Grant SW, Cosgriff R, et al. Clinical registries: governance, management, analysis and applications. Eur J Cardiothorac Surg. 2013;44:605-614. [https://doi.org/10.1093/ejcts/ezt018](https://doi.org/10.1093/ejcts/ezt018)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "3. D’Agnolo HM, Kievit W, Andrade RJ, Karlsen TH, Wedemeyer H, Drenth JP. Creating an effective clinical registry for rare diseases. United European Gastroenterol J. 2016;4:333-338. [https://doi.org/10.1177/2050640615618042](https://doi.org/10.1177/2050640615618042)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "4. Tan JCK, Ferdi AC, Gillies MC, Watson SL. Clinical registries in ophthalmology. Ophthalmology. 2019;126:655-662. [https://doi.org/10.1016/j.ophtha.2018.12.030](https://doi.org/10.1016/j.ophtha.2018.12.030)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "5. Larsson S, Lawyer P, Garellick G, Lindahl B, Lundstrom € M. Use of 13 disease registries in 5 countries demonstrates the potential to use outcome data to improve health care’s value. Health Aff (Millwood). 2012;31:220-227."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "6. Prang K-H, Karanatsios B, Verbunt E, et al. Clinical registries data quality attributes to support registry-based randomised controlled trials: a scoping review. Contemp Clin Trials. 2022;119:106843. [https://doi.org/10.1016/j.cct.2022.106843](https://doi.org/10.1016/j.cct.2022.106843)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "7. Khalili H, Neovius M, Ekbom A, et al. Oral contraceptive use and risk of ulcerative colitis progression: a nationwide study. Am J Gastroenterol. 2016;111:1614-1620."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "8. Luikku AJ, Hall A, Nerg O, et al. Multimodal analysis to predict shunt surgery outcome of 284 patients with suspected idiopathic normal pressure hydrocephalus. Acta Neurochir (Wien). 2016;158:2311-2319."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "9. Watson AJM, Hudson J, Wood J; eTHoS study group, et al. Comparison of stapled haemorrhoidopexy with traditional excisional surgery for haemorrhoidal disease (eTHoS): a pragmatic, multicentre, randomised controlled trial. The. Lancet. 2016;388:2375-2385."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "10. Kerezoudis P, Devin CJ, Goncalves S, Alvi MA, Asher AL, Bydon M. Chapter 5 - The role of clinical registries in health care. In: Guillaume DJ, Hunt MA, eds. Quality and Safety in Neurosurgery. Academic Press; 2018:53-67."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "11. Holmes JA, Bensen JT, Mohler JL, Song L, Mishel MH, Chen RC. Quality of care received and patient-reported regret in prostate cancer: analysis of a population-based prospective cohort. Cancer. 2017;123:138-143."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "12. Jensen K, Soguero-Ruiz C, Oyvind Mikalsen K, et al. Analysis of free text in electronic health records for identification of cancer patient trajectories. Sci Rep. 2017;7:46226. [https://doi.org/10.1038/srep46226](https://doi.org/10.1038/srep46226)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "13. Rosenbloom ST, Denny JC, Xu H, Lorenzi N, Stead WW, Johnson KB. Data from clinical notes: a perspective on the tension between structure and flexible documentation. J Am Med Inform Assoc. 2011;18:181-186. [https://doi.org/10.1136/jamia.2010.007237](https://doi.org/10.1136/jamia.2010.007237)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "14. Seinen TM, Kors JA, van Mulligen EM, Rijnbeek PR. Using structured codes and free-text notes to measure information complementarity in electronic health records: feasibility and validation study. J Med Internet Res. 2025;27:e66910. [https://doi.org/10.2196/66910](https://doi.org/10.2196/66910)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "15. Soguero-Ruiz C, Hindberg K, Mora-Jim�enez I, et al. Predicting colorectal surgical complications using heterogeneous clinical data and kernel methods. J Biomed Inform. 2016;61:87-96."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "16. Sheikhalishahi S, Miotto R, Dudley JT, Lavelli A, Rinaldi F, Osmani V. Natural language processing of clinical notes on chronic diseases: systematic review. JMIR Med Inform. 2019;7: e12239. [https://doi.org/10.2196/12239](https://doi.org/10.2196/12239)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "17. Tian Q, Liu M, Min L, An J, Lu X, Duan H. An automated data verification approach for improving data quality in a clinical registry. Comput Methods Programs Biomed. 2019;181:104840. [https://doi.org/10.1016/j.cmpb.2019.01.012](https://doi.org/10.1016/j.cmpb.2019.01.012)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "18. Percha B, Pisapati K, Gao C, Schmidt H. Natural language inference for curation of structured clinical registries from unstructured text. J Am Med Inform Assoc. 2021;29:97-108. [https://doi.org/10.1093/jamia/ocab243](https://doi.org/10.1093/jamia/ocab243)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "19. Davis MF, Sriram S, Bush WS, Denny JC, Haines JL. Automated extraction of clinical traits of multiple sclerosis in electronic medical records. J Am Med Inform Assoc. 2013;20:E334-e340. [https://doi.org/10.1136/amiajnl-2013-001999](https://doi.org/10.1136/amiajnl-2013-001999)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "20. Cheung ATM, Kurland DB, Neifert S, et al. Developing an Automated Registry (Autoregistry) of spine surgery using natural language processing and health system scale databases. Neurosurgery. 2023;93:1228-1234. [https://doi.org/10.1227/neu.0000000000002568](https://doi.org/10.1227/neu.0000000000002568)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "21. Miller BT, Fafaj A, Tastaldi L, et al. Capturing surgical data: comparing a quality improvement registry to natural language processing and manual chart review. J Gastrointest Surg. 2022;26:1490-1494."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "22. Lacson R, Harris K, Brawarsky P, et al. Evaluation of an Automated Information Extraction Tool for Imaging Data Elements to Populate a Breast Cancer Screening Registry. J Digit Imaging. 2015;28:567-575. [https://doi.org/10.1007/s10278-014-9762-4](https://doi.org/10.1007/s10278-014-9762-4)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "23. Murphy RM, Klopotowska JE, de Keizer NF, et al. Adverse drug event detection using natural language processing: a scoping review of supervised learning methods. PLoS One. 2023;18: e0279842."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "24. Kumar V, Iqbal MI, Rathore R. Natural Language Processing (NLP) in disease detection–a discussion of how NLP techniques can be used to analyze and classify medical text data for disease diagnosis. AI in Disease Detection. 2025;3:53-75. [https://doi.org/10.1002/9781394278695.ch3](https://doi.org/10.1002/9781394278695.ch3)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "25. Al-Haddad MA, Friedlin J, Kesterson J, Waters JA, Aguilar-Saavedra JR, Schmidt CM. Natural language processing for the development of a clinical registry: a validation study in intraductal papillary mucinous neoplasms. HPB (Oxford). 2010;12:688-695. [https://doi.org/10.1111/j.1477-2574.2010.00235.x](https://doi.org/10.1111/j.1477-2574.2010.00235.x)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "26. Alawad M, Yoon H-J, Gao S, et al. Privacy-preserving deep learning NLP models for cancer registries. IEEE Trans Emerg Top Comput. 2021;9:1219-1230."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "27. Ling AY, Kurian AW, Caswell-Jin JL, Sledge GW, Jr, Shah NH, Tamang SR. Using natural language processing to construct a metastatic breast cancer cohort from linked cancer registry and electronic medical records data. JAMIA Open. 2019;2:528-537."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "28. Mou Y, Lehmkuhl J, Sauerbrunn N, et al. Improving the quality of unstructured cancer data using large language models: a German oncological case study. Stud Health Technol Inform. 2024;316:685-689. [https://doi.org/10.3233/SHTI240507](https://doi.org/10.3233/SHTI240507)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "29. Ford E, Carroll JA, Smith HE, Scott D, Cassell JA. Extracting information from the text of electronic medical records to improve case detection: a systematic review. J Am Med Inform Assoc. 2016;23:1007-1015. [https://doi.org/10.1093/jamia/ocv180](https://doi.org/10.1093/jamia/ocv180)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "30. Ye Z, Zhang D, Zhao Y, et al. Deep learning algorithms for melanoma detection using dermoscopic images: a systematic review and meta-analysis. Artif Intell Med. 2024;155:102934. [https://doi.org/10.1016/j.artmed.2024.102934](https://doi.org/10.1016/j.artmed.2024.102934)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "31. Yan MY, Gustad LT, Nytrø Ø. Sepsis prediction, early detection, and identification using clinical text for machine learning: a systematic review. J Am Med Inform Assoc. 2022;29:559-575. [https://doi.org/10.1093/jamia/ocab236](https://doi.org/10.1093/jamia/ocab236)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "32. Liu FX, Rutherford P, Smoyer-Tomic K, Prichard S, Laplante S. A global overview of renal registries: a systematic review. BMC Nephrol. 2015;16:31. [https://doi.org/10.1186/s12882-015-0028-2](https://doi.org/10.1186/s12882-015-0028-2)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "33. Krysinska K, Sachdev PS, Breitner J, Kivipelto M, Kukull W, Brodaty H. Dementia registries around the globe and their applications: a systematic review. Alzheimers Dement. 2017;13:1031-1047. [https://doi.org/10.1016/j.jalz.2017.04.005](https://doi.org/10.1016/j.jalz.2017.04.005)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "34. Nabovati E, Farzandipour M, Sadeghi M, Sarrafzadegan N, Noohi F, Sadeqi Jabali M. A global overview of acute coronary syndrome registries: a systematic review. Curr Probl Cardiol. 2023;48:101049. [https://doi.org/10.1016/j.cpcardiol.2021.101049](https://doi.org/10.1016/j.cpcardiol.2021.101049)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "35. Hoque DME, Kumari V, Hoque M, Ruseckaite R, Romero L, Evans SM. Impact of clinical registries on quality of patient care and clinical outcomes: a systematic review. PLoS One. 2017;12: e0183667. [https://doi.org/10.1371/journal.pone.0183667](https://doi.org/10.1371/journal.pone.0183667)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "36. Stey AM, Russell MM, Ko CY, Sacks GD, Dawes AJ, Gibbons MM. Clinical registries and quality measurement in surgery: a systematic review. Surgery. 2015;157:381-395. [https://doi.org/10.1016/j.surg.2014.08.097](https://doi.org/10.1016/j.surg.2014.08.097)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "37. MacCallum C, Skandarajah A, Gibbs P, Hayes I. The value of clinical colorectal cancer registries in colorectal cancer research: a systematic review. JAMA Surg. 2018;153:841-849. [https://doi.org/10.1001/jamasurg.2018.1635](https://doi.org/10.1001/jamasurg.2018.1635)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "38. Dawson LP, Biswas S, Lefkovits J, et al. Characteristics and quality of national cardiac registries: a systematic review. Circ Cardiovasc Qual Outcomes. 2021;14:e007963. [https://doi.org/10.1161/CIR-COUTCOMES.121.007963](https://doi.org/10.1161/CIRCOUTCOMES.121.007963)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "39. Mandavia R, Knight A, Phillips J, Mossialos E, Littlejohns P, Schilder A. What are the essential features of a successful surgical registry? a systematic review. BMJ Open. 2017;7:e017373. [https://doi.org/10.1136/bmjopen-2017-017373](https://doi.org/10.1136/bmjopen-2017-017373)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "40. Foucher J, Azizi L, Oijerstedt € L, Kl€appe U, Ingre C. The usage of population and disease registries as pre-screening tools for clinical trials, a systematic review. Syst Rev. 2024;13:111. [https://doi.org/10.1186/s13643-024-02533-0](https://doi.org/10.1186/s13643-024-02533-0)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "41. Page, Matthew J, McKenzie, Joanne E, Bossuyt, Patrick M, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71. [https://doi.org/10.1136/bmj.n71](https://doi.org/10.1136/bmj.n71)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "42. Covidence. FAQ: How does Covidence detect duplicates? 2025. Accessed June 4, 2025. [https://support.covidence.org/help/how-does-covidence-detect-duplicates](https://support.covidence.org/help/how-does-covidence-detect-duplicates)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "43. Moons KGM, de Groot JAH, Bouwmeester W, et al. Critical appraisal and data extraction for systematic reviews of prediction modelling studies: the CHARMS checklist. PLoS Med. 2014;11: e1001744. [https://doi.org/10.1371/journal.pmed.1001744](https://doi.org/10.1371/journal.pmed.1001744)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "44. Wolff RF, Moons KGM, Riley RD; PROBAST Group, et al. PRO-BAST: a tool to assess the risk of bias and applicability of prediction model studies. Ann Intern Med. 2019;170:51-58."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "45. Macri C, Teoh I, Bacchi S, et al. Automated disease registry using low-code natural language processing. Clinical and Experimental Ophthalmology. 2022;50:945. [https://doi.org/10.1111/ceo.14156](https://doi.org/10.1111/ceo.14156)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "46. Currie AM, Fricke T, Gawne A, Johnston R, Liu J, Stein B. Automated extraction of free-text from pathology reports. AMIA Annual Symposium proceedings/AMIA Symposium AMIA Symposium. 2006:899."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "47. Engelkes M, Afzal Z, Janssens HM, et al. Automated identification of asthma patients within an electronical medical record database using machine learning. Pharmacoepidemiol Drug Saf. 2012;21:12. [https://doi.org/10.1002/pds.3324](https://doi.org/10.1002/pds.3324)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "48. Crowley PA, Brociner E, Kohane I. The Boston children’s hospital appendicitis database: development of a large, multimodal dataset optimized for deep learning. J Pediatr Gastroenterol Nutr. 2018;67: S300. [https://doi.org/10.1097/MPG.0000000000002164](https://doi.org/10.1097/MPG.0000000000002164)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "49. Bose B, Butt SA, Pournazari P, et al. Design and development of Automatic Extraction Transformation and Load (ETL) process and machine learning for echocardiography data extraction and validation: Houston methodist CVD learning health system registry. Circulation. 2022;146:A11868-A11868. [https://doi.org/10.1161/circ.146.suppl\\_1](https://doi.org/10.1161/circ.146.suppl_1.11868)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "50. Wang M, Cyhaniuk A, Cooper DL, Iyer NN. Identification of persons with congenital hemophilia in a large electronic health record database. Value in Health. 2016;19:A80."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "51. Leander DM, Gifford AH, Homa K, et al. Leveraging a novel documentation paradigm to populate the CF foundation patient registry. Pediatr Pulmonol. 2017;52:426. [https://doi.org/10.1002/ppul.23840](https://doi.org/10.1002/ppul.23840)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "52. Humbert-Droz M, Izadi Z, Schmajuk G, Gianfrancesco M, Yazdany J, Tamang S. Natural language processing tool for extraction of patient-reported outcomes from a national multi-electronic health records registry. Arthritis Rheumatol. 2021;73:3955-3957. [https://doi.org/10.1002/art.41966](https://doi.org/10.1002/art.41966)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "53. Cooperberg, Matthew R., Meeks, William, Qi, Ji, et al. Patientlevel validation of prostate cancer data collected via automated extraction from structured and unstructured electronic health record (EHR) records. J Urol. 2019;201:e121. [https://doi.org/10.1097/01.JU.0000555154.96959.37](https://doi.org/10.1097/01.JU.0000555154.96959.37)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "54. Wu J, Biswas D, Seale T, et al. Using natural language processing to generate a large-scale database of aortic stenosis with long-term follow-up: the CASPER (cogstack aortic stenosis patient electronic registry) database. European Heart Journal. 2023;44:ehad655-2952."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "55. Instituto de Investigacion Sanitaria La Fe. ONCOlogy-targeted NLP-powered Federated Hyper-archItecture and Data Sharing Framework for Health Data Reusability (ONCO-FIRE). clinicaltrialsgov. 2021. [https://clinicaltrials.gov/study/NCT05060835](https://clinicaltrials.gov/study/NCT05060835)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "56. Heller N, Bartholomew A, Goebel C, et al. Automating renal cancer chart review using large language models. Urologic Oncology: Seminars and Original Investigations. 2025;43:57-58. [https://doi.org/10.1016/j.urolonc.2024.12.144](https://doi.org/10.1016/j.urolonc.2024.12.144)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "57. Liu, J, Massaro, C, Cruz, E, et al. A novel inflammatory bowel disease registry powered by Artificial Intelligence and Natural Language Processing. J Crohn’s Colitis. 2025;19:i2230. [https://doi.org/10.1093/ecco-jcc/jjae190.1406](https://doi.org/10.1093/ecco-jcc/jjae190.1406)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "58. Mi L, Wu M, Feng F, et al. Application and design of lymphoma dataset based on real-world research. Chin J Med Sci Res Manag. 2023;36:18-23. [https://doi.org/10.3760/cma.j.cn113565-113565-20220512-00082](https://doi.org/10.3760/cma.j.cn113565-113565-20220512-00082)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "59. Xue Y, Qi J, Zhang Z, et al. Construction of Shanghai Diabetes Clinical Database and real-world study. J Shanghai Jiaotong Univ Med Sci. 2023;43:1145-1152. [https://doi.org/10.3969/j.issn.1674-8115.2023.09.008](https://doi.org/10.3969/j.issn.1674-8115.2023.09.008)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "60. Rong WW, Wang G, Zhu QL. Discussion on value of medical records-structured specialized disease database based on artificial intelligence in clinical research. J Shanghai Jiaotong Univ Med Sci. 2020;40:996-1000. [https://doi.org/10.3969/j.issn.1674-8115.2020.07.022](https://doi.org/10.3969/j.issn.1674-8115.2020.07.022)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "61. Jin Y, Junren W, Jingwen J, Yajing S, Xi C, Ke Q. Research on the construction and application of breast cancer-specific database system based on full data lifecycle. Front Public Health. 2021;9:712827. [https://doi.org/10.3389/fpubh.2021.712827](https://doi.org/10.3389/fpubh.2021.712827)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "62. Todorovic A, Craig P, Pillinger S, et al. Akrivia Health Databasedeep patient characterisation using a secondary mental healthcare dataset in England and Wales: cohort profile. BMJ Open. 2024;14: e088166. [https://doi.org/10.1136/bmjopen-2024-088166](https://doi.org/10.1136/bmjopen-2024-088166)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "63. Gautamjit RK, Gupta R, Singh A, et al. Feasibility of establishing an artificial intelligence based head and neck cancer registry: experience from a tertiary care hospital. Indian J Otolaryngol Head Neck Surg. 2022;74:588-593. [https://doi.org/10.1007/s12070-022-03173-3](https://doi.org/10.1007/s12070-022-03173-3)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "64. Lee KS, Shin DG, Hwang JH, Kim R, Han CH, Yoo J. Construction of a bone marrow report registry using a clinical data warehouse. Int J Lab Hematol. 2022;44:e140-e144. [https://doi.org/10.1111/ijlh.13781](https://doi.org/10.1111/ijlh.13781)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "65. Ieee SE, Daniele B, Magenes G, Signorini MG. A Novel Large Structured Cardiotocographic Database. 2022:1375-8. [https://doi.org/10.1109/EMBC48229.2022.9871340](https://doi.org/10.1109/EMBC48229.2022.9871340)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "66. Pierce CD, Booth D, Ogbuji C, Deaton C, Blackstone E, Lenat D. SemanticDB: a semantic Web infrastructure for clinical research and quality reporting. CBIO. 2012;7:267-277. [https://doi.org/10.2174/157489312802460730](https://doi.org/10.2174/157489312802460730)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "67. Almeida JR, Silva JF, Matos S, Oliveira JL. A two-stage workflow to extract and harmonize drug mentions from clinical notes into observational databases. J Biomed Inform. 2021;120:103849. [https://doi.org/10.1016/j.jbi.2021.103849](https://doi.org/10.1016/j.jbi.2021.103849)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "68. Lopprich € M, Krauss F, Ganzinger M, Senghas K, Riezler S, Knaup P. Automated classification of selected data elements from freetext diagnostic reports for clinical research. Methods Inf Med. 2016;55:373-380. [https://doi.org/10.3414/ME15-02-0019](https://doi.org/10.3414/ME15-02-0019)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "69. Karystianis G, Sheppard T, Dixon WG, Nenadic G. Modelling and extraction of variability in free-text medication prescriptions from an anonymised primary care electronic medical record research database. BMC Med Inform Decis Mak. 2016;16:18. [https://doi.org/10.1186/s12911-016-0255-x](https://doi.org/10.1186/s12911-016-0255-x)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "70. Mak CM, Woo PPS, Song FE, et al. Computer-assisted patient identification tool in inborn errors of metabolism—potential for rare disease patient registry and big data analysis. Clin Chim Acta. 2024;561:119811. [https://doi.org/10.1016/j.cca.2024.119811](https://doi.org/10.1016/j.cca.2024.119811)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "71. Maciejewski C, Ozieranski � K, Basza M, et al. Practical use case of natural language processing for observational clinical research data retrieval from electronic health records: AssistMED project. Poli Arch of Inter Medi. 2024;134:16704. [https://doi.org/10.20452/pamw.16704](https://doi.org/10.20452/pamw.16704)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "72. Kapoor R, Sleeman W, Ghosh P, Palta J. Infrastructure tools to support an effective Radiation Oncology Learning Health System. J Appl Clin Med Phys. 2023;24:e14127. [https://doi.org/10.1002/acm2.14127](https://doi.org/10.1002/acm2.14127)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "73. Taseh A, Sasanfar S, Chan JZM, et al. Natural Language Processing Algorithms Outperform ICD Codes in the Development of Fall Injuries Registry. medRxiv. 2024. ((Taseh, Sasanfar, Chan, Sirls, Ashkani-Esfahani) Foot & Ankle Research and Innovations Laboratory (FARIL), Department of Orthopaedic Surgery,"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "Massachusetts General Hospital, Boston, MA, United States(Nazarian) Musculoskeletal Translational Innovation Init). [https://doi.org/10.1101/2024.09.26.24314444](https://doi.org/10.1101/2024.09.26.24314444)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "74. Dencker EE, Millarch AS, Bonde A, Troelsen A, Jensen JW, Sillesen M. Towards an ai-driven registry for postoperative complications: a proof-of-concept study evaluating the opportunities and challenges of ai-models. medRxiv. 2025. ((Dencker, Millarch, Bonde, Sillesen) Dep. Of Organ Surgery and Transplantation, Copenhagen University Hospital, Rigshospitalet, Denmark (Dencker, Millarch, Bonde, Sillesen) Center for Surgical Translational and Artificial intelligence Research (CSTAR), Cop). [https://doi.org/10.1101/2025.04.07.25325369](https://doi.org/10.1101/2025.04.07.25325369)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "75. Rastegar-Mojarad M, Sohn S, Wang L, et al. Need of informatics in designing interoperable clinical registries. Int J Med Inform. 2017;108:78-84. [https://doi.org/10.1016/j.ijmedinf.2017.10.004](https://doi.org/10.1016/j.ijmedinf.2017.10.004)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "76. Macri CZ, Teoh SC, Bacchi S, et al. A case study in applying artificial intelligence-based named entity recognition to develop an automated ophthalmic disease registry. Graefes Arch Clin Exp Ophthalmol. 2023;261:3335-3344. [https://doi.org/10.1007/s00417-023-06190-2](https://doi.org/10.1007/s00417-023-06190-2)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "77. Barr B, Harasemiw O, Gibson IW, Tremblay-Savard O, Tangri N. The development of a comprehensive clinicopathologic registry for glomerular diseases using natural language processing. Can J Kidney Health Dis. 2023;10:20543581231178963. [https://doi.org/10.1177/20543581231178963](https://doi.org/10.1177/20543581231178963)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "78. Raza S, Schwartz B. Constructing a disease database and using natural language processing to capture and standardize free text clinical information. Sci Rep. 2023;13:8591. [https://doi.org/10.1038/s41598-023-35482-0](https://doi.org/10.1038/s41598-023-35482-0)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "79. Bosch D, Kuppen MCP, Tascilar M, et al. Reliability and efficiency of the CAPRI-3 metastatic prostate cancer registry driven by Artificial Intelligence. Cancers (Basel). 2023;15:3808. [https://doi.org/10.3390/cancers15153808](https://doi.org/10.3390/cancers15153808)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "80. Tavabi N, Pruneski J, Golchin S, et al. Building large-scale registries from unstructured clinical notes using a low-resource natural language processing pipeline. Artif Intell Med. 2024;151:102847. [https://doi.org/10.1016/j.artmed.2024.102847](https://doi.org/10.1016/j.artmed.2024.102847)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "81. Dai H-J, Chen C-C, Mir TH, et al. Integrating predictive coding and a user-centric interface for enhanced auditing and quality in cancer registry data. Comput Struct Biotechnol J. 2024;24:322-333. [https://doi.org/10.1016/j.csbj.2024.04.007](https://doi.org/10.1016/j.csbj.2024.04.007)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "82. Lee J, Sharma I, Arcaro N, et al. Automating surgical procedure extraction for society of surgeons adult cardiac surgery registry using pretrained language models. JAMIA Open. 2024;7: ooae054. [https://doi.org/10.1093/jamiaopen/ooae054](https://doi.org/10.1093/jamiaopen/ooae054)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "83. Mou Y, Lehmkuhl J, Sauerbrunn N, et al. Improving the quality of unstructured cancer data using large language models: a German oncological case study. Stud Health Technol Inform. 2024;316:685–689. [https://doi.org/10.3233/SHTI240507](https://doi.org/10.3233/SHTI240507)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "84. McGuinness LA, Higgins JPT. Risk-of-bias VISualization (robvis): an R package and Shiny web app for visualizing risk-of-bias assessments. Res Synth Methods. 2021;12:55-61. [https://doi.org/10.1002/jrsm.1411](https://doi.org/10.1002/jrsm.1411)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "85. van Laar SA, Gombert-Handoko KB, Guchelaar HJ, Zwaveling J. An electronic health record text mining tool to collect real-world drug treatment outcomes: a validation study in patients with metastatic renal cell carcinoma. Clin Pharmacol Ther. 2020;108:644-652. [https://doi.org/10.1002/cpt.1966](https://doi.org/10.1002/cpt.1966)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "86. Janssen A, Donnelly C, Elder E, Pathmanathan N, Shaw T. Electronic medical record implementation in tertiary care: factors influencing adoption of an electronic medical record in a cancer centre. BMC Health Serv Res. 2021;21:23. [https://doi.org/10.1186/s12913-020-06015-6](https://doi.org/10.1186/s12913-020-06015-6)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "87. Karpathakis K, Morley J, Floridi L. A justifiable investment in AI for healthcare: aligning ambition with reality. Minds & Machines. 2024;34:38. [https://doi.org/10.1007/s11023-024-09692-y](https://doi.org/10.1007/s11023-024-09692-y)"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "88. Devlin J, Chang MW, Lee K, Toutanova K. Bert: Pre-training of deep bidirectional transformers for language understanding. In:"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Vol 1 (Long and Short Papers). 2019:4171–4186."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "89. Wei X, Cui X, Cheng N, et al. 2024. Chatie: Zero-shot information extraction via chatting with chatgpt, arXiv preprint, arXiv:230210205, preprint: not peer reviewed."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "90. Bakaev M, Khvorostov V. Quality of labeled data in machine learning: common sense and the controversial effect for user behavior models. Eng Proc. 2023;33:3."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "91. Bowman SR, Angeli G, Potts C, Manning CDA. A large annotated corpus for learning natural language inference. In: Proceedings of the 2015 Conference on Empirical Methods in Natural Language Processing, Lisbon, Portugal. Association for Computational Linguistics; 2015:632-642. [https://doi.org/10.18653/v1/D15-1075](https://doi.org/10.18653/v1/D15-1075)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "92. Williams A, Nangia N, Bowman SR. A broad-coverage challenge corpus for sentence understanding through inference. In: Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Vol 1 (Long Papers), New Orleans, Louisiana. Association for Computational Linguistics; 2018:1112-1122. [https://doi.org/10.18653/v1/N18-1101](https://doi.org/10.18653/v1/N18-1101)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "93. Thorne J, Vlachos A, Christodoulopoulos C, Mittal A. FEVER: a large-scale dataset for fact extraction and VERification. In: Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Vol 1 (Long Papers), New Orleans, Louisiana. Association for Computational Linguistics; 2018:809-819. [https://doi.org/10.18653/v1/N18-1074](https://doi.org/10.18653/v1/N18-1074)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "94. Nie Y, Williams A, Dinan E, Bansal M, Weston J, Kiela D. Adversarial NLI: A new benchmark for natural language understanding. In: Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, Online. Association for Computational Linguistics; 2020:4885-4901. [https://doi.org/10.18653/v1/2020.acl-main.441](https://doi.org/10.18653/v1/2020.acl-main.441)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "95. Dong Q, Li L, Dai D, Zheng C, Ma J, Li R, et al. A survey on incontext learning. In: Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics; 2024:1107-1128. [https://doi.org/10.18653/v1/2024.emnlp-main.64](https://doi.org/10.18653/v1/2024.emnlp-main.64)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "96. Xu D, Chen W, Peng W, et al. Large language models for generative information extraction: a survey. Front Comput Sci. 2024;18:186357. [https://doi.org/10.1007/s11704-024-40555-y](https://doi.org/10.1007/s11704-024-40555-y)"
+    }
+  ]
+}

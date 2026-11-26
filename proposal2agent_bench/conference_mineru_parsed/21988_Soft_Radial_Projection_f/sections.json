@@ -1,0 +1,323 @@
+{
+  "source": "21988_Soft_Radial_Projection_f.pdf",
+  "sections": [
+    {
+      "heading": "Soft-Radial Projection for Constrained End-to-End Learning",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "2 Soft-Radial Projection Layer",
+      "level": 2,
+      "page": 3,
+      "block_index": 7
+    },
+    {
+      "heading": "3 Optimization Guarantees",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "4 Constrained Universal Approximation",
+      "level": 2,
+      "page": 7,
+      "block_index": 0
+    },
+    {
+      "heading": "5 Numerical Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 6
+    },
+    {
+      "heading": "5.1 Implementation Details",
+      "level": 2,
+      "page": 7,
+      "block_index": 8
+    },
+    {
+      "heading": "5.2 Portfolio Optimization",
+      "level": 2,
+      "page": 8,
+      "block_index": 13
+    },
+    {
+      "heading": "5.3 Ride-Sharing Dispatch",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "6 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 1
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "A Related Work",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Approximation and Optimization Approaches",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "A.2 Constructive Geometric Layers",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "B Proofs",
+      "level": 2,
+      "page": 15,
+      "block_index": 0
+    },
+    {
+      "heading": "B.1 Proofs of Section 2",
+      "level": 2,
+      "page": 15,
+      "block_index": 2
+    },
+    {
+      "heading": "B.2 Proofs of Section 3",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    },
+    {
+      "heading": "B.3 Proofs of Section 4",
+      "level": 2,
+      "page": 21,
+      "block_index": 8
+    },
+    {
+      "heading": "C Extended Numerical Results",
+      "level": 2,
+      "page": 22,
+      "block_index": 15
+    },
+    {
+      "heading": "C.1 Sensitivity Analysis: Radial Contraction and Scaling",
+      "level": 2,
+      "page": 23,
+      "block_index": 3
+    },
+    {
+      "heading": "C.2 Adaptation of Competitor Methods to Capped Simplex Constraints",
+      "level": 2,
+      "page": 25,
+      "block_index": 0
+    },
+    {
+      "heading": "C.3 Controlled Geometry Benchmarks",
+      "level": 2,
+      "page": 26,
+      "block_index": 4
+    },
+    {
+      "heading": "C.4 Portfolio and Ride-Sharing Hyperparameters",
+      "level": 2,
+      "page": 28,
+      "block_index": 1
+    },
+    {
+      "heading": "C.5 Extended Analysis: Portfolio Optimization",
+      "level": 2,
+      "page": 28,
+      "block_index": 5
+    },
+    {
+      "heading": "C.5.1 Discussion: Deep Portfolio Optimization vs. Classical Approaches",
+      "level": 2,
+      "page": 28,
+      "block_index": 6
+    },
+    {
+      "heading": "C.5.2 Descriptive Statistics",
+      "level": 2,
+      "page": 29,
+      "block_index": 6
+    },
+    {
+      "heading": "C.5.3 Implementation Details",
+      "level": 2,
+      "page": 30,
+      "block_index": 3
+    },
+    {
+      "heading": "C.5.4 Additional Empirical Results",
+      "level": 2,
+      "page": 31,
+      "block_index": 0
+    },
+    {
+      "heading": "C.6 Extended Analysis: Ride-Sharing Dispatch",
+      "level": 2,
+      "page": 31,
+      "block_index": 4
+    },
+    {
+      "heading": "C.7 Network-Constrained Quadratic Programs",
+      "level": 2,
+      "page": 32,
+      "block_index": 3
+    },
+    {
+      "heading": "C.7.1 Min-Cost Flow",
+      "level": 2,
+      "page": 33,
+      "block_index": 0
+    },
+    {
+      "heading": "C.7.2 DC Optimal Power Flow",
+      "level": 2,
+      "page": 33,
+      "block_index": 8
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 35,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 35,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 35,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 35,
+      "block_index": 23
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 36,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 36,
+      "block_index": 22
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 37,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 37,
+      "block_index": 2
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 37,
+      "block_index": 11
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 37,
+      "block_index": 19
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 38,
+      "block_index": 3
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 38,
+      "block_index": 12
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 38,
+      "block_index": 20
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 39,
+      "block_index": 3
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 39,
+      "block_index": 12
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 40,
+      "block_index": 1
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 40,
+      "block_index": 10
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 40,
+      "block_index": 18
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 41,
+      "block_index": 0
+    }
+  ]
+}

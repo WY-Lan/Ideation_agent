@@ -1,0 +1,173 @@
+{
+  "source": "arXiv_2605.08739_ReorgGS_Equivalent_Distribution_Reorganization_for.pdf",
+  "sections": [
+    {
+      "heading": "ReorgGS: Equivalent Distribution Reorganization for 3D Gaussian Splatting",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 3,
+      "block_index": 1
+    },
+    {
+      "heading": "3 Method",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "3.1 From 3DGS Parameters to a Reorganized Distribution",
+      "level": 2,
+      "page": 4,
+      "block_index": 1
+    },
+    {
+      "heading": "3.2 Algorithm",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "3.3 Optimization Properties of the Reorganized Distribution",
+      "level": 2,
+      "page": 5,
+      "block_index": 3
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 5,
+      "block_index": 9
+    },
+    {
+      "heading": "4.1 Experimental Setup",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "4.2 Main Results: Equal-budget Comparison across Backbones",
+      "level": 2,
+      "page": 7,
+      "block_index": 2
+    },
+    {
+      "heading": "4.3 Robustness under Different Gaussian Budgets",
+      "level": 2,
+      "page": 8,
+      "block_index": 2
+    },
+    {
+      "heading": "4.4 Cascaded Reorganization",
+      "level": 2,
+      "page": 8,
+      "block_index": 4
+    },
+    {
+      "heading": "4.5 Necessity of Reorganization (w/o Densification & Reset)",
+      "level": 2,
+      "page": 9,
+      "block_index": 0
+    },
+    {
+      "heading": "4.6 Ablation on Reorg Configurations",
+      "level": 2,
+      "page": 9,
+      "block_index": 3
+    },
+    {
+      "heading": "5 Limitations and Broader Impact",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "6 Conclusion",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 0
+    },
+    {
+      "heading": "A Theoretical proofs",
+      "level": 2,
+      "page": 12,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Distributional Equivalence and Constant-opacity Occupancy",
+      "level": 2,
+      "page": 12,
+      "block_index": 1
+    },
+    {
+      "heading": "A.2 Bounded Overlap under kNN Reorganization",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    },
+    {
+      "heading": "A.3 Gradient Accessibility under Alpha Compositing",
+      "level": 2,
+      "page": 14,
+      "block_index": 2
+    },
+    {
+      "heading": "A.4 Hessian / FIM Coupling and Local Manifold Alignment",
+      "level": 2,
+      "page": 15,
+      "block_index": 17
+    },
+    {
+      "heading": "B Additional Experimental Details and Discussions",
+      "level": 2,
+      "page": 17,
+      "block_index": 3
+    },
+    {
+      "heading": "B.1 Computational Cost: Training Overhead and Rendering Speedup",
+      "level": 2,
+      "page": 17,
+      "block_index": 5
+    },
+    {
+      "heading": "B.2 On the Insufficiency of Pure Opacity Reset",
+      "level": 2,
+      "page": 17,
+      "block_index": 9
+    },
+    {
+      "heading": "B.3 Robustness to Random Seeds (Statistical Stability)",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    },
+    {
+      "heading": "C Qualitative Comparisons",
+      "level": 2,
+      "page": 18,
+      "block_index": 3
+    }
+  ]
+}

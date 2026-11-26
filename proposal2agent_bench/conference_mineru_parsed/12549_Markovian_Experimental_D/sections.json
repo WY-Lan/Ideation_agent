@@ -1,0 +1,527 @@
+{
+  "source": "12549_Markovian_Experimental_D.pdf",
+  "sections": [
+    {
+      "heading": "Markovian Experimental Design under Concept Drift",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 2
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "3 Markovian Experimental Design under Concept Drift",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "3.1 Problem Setting",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "3.2 Model Estimation in the Linear Setting",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "3.3 Optimal Design Selection in the Linear Setting",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "3.3.1 Optimal Myopic Design Selection",
+      "level": 2,
+      "page": 5,
+      "block_index": 12
+    },
+    {
+      "heading": "3.3.2 Optimal Steady-State Selection",
+      "level": 2,
+      "page": 6,
+      "block_index": 1
+    },
+    {
+      "heading": "3.4 Non-linear Setting",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "4 Numerical Evaluation",
+      "level": 2,
+      "page": 7,
+      "block_index": 8
+    },
+    {
+      "heading": "4.1 Experimental Setup",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "4.2 Results",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "5 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "A Dynamical System Estimation using Kalman Filters",
+      "level": 2,
+      "page": 15,
+      "block_index": 1
+    },
+    {
+      "heading": "A.1 Dynamical System Model",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "A.2 Estimation",
+      "level": 2,
+      "page": 16,
+      "block_index": 0
+    },
+    {
+      "heading": "A.3 Steady-State Kalman Filter",
+      "level": 2,
+      "page": 16,
+      "block_index": 15
+    },
+    {
+      "heading": "B Bayesian Linear Regression and Experimental Design",
+      "level": 2,
+      "page": 17,
+      "block_index": 7
+    },
+    {
+      "heading": "B.1 Bayesian Linear Regression",
+      "level": 2,
+      "page": 17,
+      "block_index": 9
+    },
+    {
+      "heading": "B.2 Experimental Design",
+      "level": 2,
+      "page": 18,
+      "block_index": 8
+    },
+    {
+      "heading": "C Proof of Theorem 1",
+      "level": 2,
+      "page": 20,
+      "block_index": 0
+    },
+    {
+      "heading": "D Proof of Theorem 2",
+      "level": 2,
+      "page": 20,
+      "block_index": 20
+    },
+    {
+      "heading": "E Optimal Myopic/One-Step Lookahead Policies under General Linear Dynamics",
+      "level": 2,
+      "page": 21,
+      "block_index": 15
+    },
+    {
+      "heading": "E.1 System Model",
+      "level": 2,
+      "page": 22,
+      "block_index": 2
+    },
+    {
+      "heading": "E.1.1 Optimal Stage-wise Experimental Design",
+      "level": 2,
+      "page": 23,
+      "block_index": 1
+    },
+    {
+      "heading": "E.1.2 Proof of Theorem 3",
+      "level": 2,
+      "page": 23,
+      "block_index": 14
+    },
+    {
+      "heading": "E.1.3 Persistent Excitation",
+      "level": 2,
+      "page": 24,
+      "block_index": 0
+    },
+    {
+      "heading": "F Proof of Theorem 4",
+      "level": 2,
+      "page": 24,
+      "block_index": 5
+    },
+    {
+      "heading": "G Proof of Lemma 1",
+      "level": 2,
+      "page": 25,
+      "block_index": 0
+    },
+    {
+      "heading": "H Proof of Theorem 5",
+      "level": 2,
+      "page": 26,
+      "block_index": 5
+    },
+    {
+      "heading": "I Extension to A-Optimality",
+      "level": 2,
+      "page": 29,
+      "block_index": 1
+    },
+    {
+      "heading": "J Solving Prob. (13)",
+      "level": 2,
+      "page": 29,
+      "block_index": 9
+    },
+    {
+      "heading": "J.1 Estimating the Gradient of the Steady-State Objective (13a) via the Implicit Function Theorem",
+      "level": 2,
+      "page": 29,
+      "block_index": 12
+    },
+    {
+      "heading": "J.2 Solving Prob. (13) Using the Frank–Wolfe Algorithm",
+      "level": 2,
+      "page": 31,
+      "block_index": 0
+    },
+    {
+      "heading": "J.3 Computational Complexity",
+      "level": 2,
+      "page": 31,
+      "block_index": 11
+    },
+    {
+      "heading": "K Non-linear Setting",
+      "level": 2,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "K.1 Model Estimation in the Non-linear Setting",
+      "level": 2,
+      "page": 32,
+      "block_index": 5
+    },
+    {
+      "heading": "K.2 Optimal Design Selection in the Non-linear Setting",
+      "level": 2,
+      "page": 33,
+      "block_index": 3
+    },
+    {
+      "heading": "K.2.1 Optimal Myopic Design Selection",
+      "level": 2,
+      "page": 33,
+      "block_index": 5
+    },
+    {
+      "heading": "K.2.2 Optimal Steady-State Selection",
+      "level": 2,
+      "page": 33,
+      "block_index": 14
+    },
+    {
+      "heading": "L Experimental Setup",
+      "level": 2,
+      "page": 34,
+      "block_index": 14
+    },
+    {
+      "heading": "L.1 Datasets",
+      "level": 2,
+      "page": 34,
+      "block_index": 15
+    },
+    {
+      "heading": "L.1.1 Synthetic Dataset",
+      "level": 2,
+      "page": 35,
+      "block_index": 1
+    },
+    {
+      "heading": "L.1.2 Beijing PM2.5 [14].",
+      "level": 2,
+      "page": 35,
+      "block_index": 3
+    },
+    {
+      "heading": "L.1.3 S&P 500 [51].",
+      "level": 2,
+      "page": 35,
+      "block_index": 6
+    },
+    {
+      "heading": "L.1.4 Bike Sharing Demand [21].",
+      "level": 2,
+      "page": 36,
+      "block_index": 2
+    },
+    {
+      "heading": "L.1.5 California Housing [52].",
+      "level": 2,
+      "page": 36,
+      "block_index": 5
+    },
+    {
+      "heading": "L.1.6 AT&T Downlink and Uplink [13].",
+      "level": 2,
+      "page": 37,
+      "block_index": 2
+    },
+    {
+      "heading": "L.2 Architectures",
+      "level": 2,
+      "page": 37,
+      "block_index": 5
+    },
+    {
+      "heading": "L.3 Parameter Estimation",
+      "level": 2,
+      "page": 38,
+      "block_index": 2
+    },
+    {
+      "heading": "L.4 Methods",
+      "level": 2,
+      "page": 39,
+      "block_index": 6
+    },
+    {
+      "heading": "L.4.1 Design Selection Methods",
+      "level": 2,
+      "page": 39,
+      "block_index": 8
+    },
+    {
+      "heading": "L.4.2 Model Estimation",
+      "level": 2,
+      "page": 40,
+      "block_index": 7
+    },
+    {
+      "heading": "L.5 Performance Metrics",
+      "level": 2,
+      "page": 42,
+      "block_index": 21
+    },
+    {
+      "heading": "L.6 Computing Infrastructure",
+      "level": 2,
+      "page": 45,
+      "block_index": 7
+    },
+    {
+      "heading": "L.7 Additional Synthetic Sub-Scenarios (I&II)",
+      "level": 2,
+      "page": 45,
+      "block_index": 10
+    },
+    {
+      "heading": "M Additional Experimental Results",
+      "level": 2,
+      "page": 47,
+      "block_index": 7
+    },
+    {
+      "heading": "M.1 Model Error Across Architectures for the Synthetic Scenarios",
+      "level": 2,
+      "page": 47,
+      "block_index": 8
+    },
+    {
+      "heading": "M.2 Additional Synthetic Scenarios",
+      "level": 2,
+      "page": 48,
+      "block_index": 10
+    },
+    {
+      "heading": "M.2.1 Convergence of $\\hat { \\beta } _ { * }$ Across Architectures and Impact of Estimation",
+      "level": 2,
+      "page": 48,
+      "block_index": 11
+    },
+    {
+      "heading": "M.2.2 Impact of System Parameters",
+      "level": 2,
+      "page": 48,
+      "block_index": 14
+    },
+    {
+      "heading": "M.2.3 Results for Sub-Scenario I",
+      "level": 2,
+      "page": 49,
+      "block_index": 16
+    },
+    {
+      "heading": "M.2.4 Results for Sub-Scenario II",
+      "level": 2,
+      "page": 51,
+      "block_index": 3
+    },
+    {
+      "heading": "N Limitations",
+      "level": 2,
+      "page": 52,
+      "block_index": 4
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 53,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 53,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 53,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 53,
+      "block_index": 23
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 54,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 54,
+      "block_index": 21
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 55,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 55,
+      "block_index": 2
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 55,
+      "block_index": 11
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 55,
+      "block_index": 19
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 56,
+      "block_index": 4
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 56,
+      "block_index": 13
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 56,
+      "block_index": 21
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 57,
+      "block_index": 3
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 57,
+      "block_index": 12
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 58,
+      "block_index": 2
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 58,
+      "block_index": 11
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 58,
+      "block_index": 18
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 59,
+      "block_index": 1
+    }
+  ]
+}

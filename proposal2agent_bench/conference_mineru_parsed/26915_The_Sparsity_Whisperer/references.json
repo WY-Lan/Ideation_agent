@@ -1,0 +1,178 @@
+{
+  "source": "26915_The_Sparsity_Whisperer.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Aida Amini, Saadia Gabriel, Shanchuan Lin, Rik Koncel-Kedziorski, Yejin Choi, and Hannaneh Hajishirzi. Mathqa: Towards interpretable math word problem solving with operation-based formalisms. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pages 2357–2367, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L Croci, Bo Li, Martin Jaggi, Dan Alistarh, Torsten Hoefler, and James Hensman. Quarot: Outlier-free 4-bit inference in rotated llms. arXiv preprint arXiv:2404.00456, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord. Think you have solved question answering? try arc, the ai2 reasoning challenge. arXiv preprint arXiv:1803.05457, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Rocktim Jyoti Das, Mingjie Sun, Liqun Ma, and Zhiqiang Shen. Beyond size: How gradients shape pruning decisions in large language models. arXiv preprint arXiv:2311.04902, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Peijie Dong, Lujun Li, Zhenheng Tang, Xiang Liu, Xinglin Pan, Qiang Wang, and Xiaowen Chu. Pruner-zero: Evolving symbolic pruning metric from scratch for large language models. In Proceedings of the 41st International Conference on Machine Learning. PMLR, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Amy Yang, Angela Fan, et al. The llama 3 herd of models. arXiv preprint arXiv:2407.21783, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Elias Frantar and Dan Alistarh. Optimal brain compression: A framework for accurate post-training quantization and pruning. Advances in Neural Information Processing Systems, 35:4475–4488, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Elias Frantar and Dan Alistarh. Sparsegpt: Massive language models can be accurately pruned in one-shot. In International Conference on Machine Learning, pages 10323–10337. PMLR, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Elias Frantar, Saleh Ashkboos, Torsten Hoefler, and Dan Alistarh. Gptq: Accurate post-training quantization for generative pre-trained transformers. arXiv preprint arXiv:2210.17323, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Leo Gao, Jonathan Tow, Baber Abbasi, Stella Biderman, Sid Black, Anthony DiPofi, Charles Foster, Laurence Golding, Jeffrey Hsu, Alain Le Noac’h, Haonan Li, Kyle McDonell, Niklas Muennighoff, Chris Ociepa, Jason Phang, Laria Reynolds, Hailey Schoelkopf, Aviya Skowron, Lintang Sutawika, Eric Tang, Anish Thite, Ben Wang, Kevin Wang, and Andy Zou. The language model evaluation harness, 07 2024. URL [https://zenodo.org/records/12608602.](https://zenodo.org/records/12608602)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Masafumi Hagiwara. A simple and effective method for removal of hidden units and weights. Neurocomputing, 6(2):207–218, 1994."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Song Han, Jeff Pool, John Tran, and William Dally. Learning both weights and connections for efficient neural network. Advances in neural information processing systems, 28, 2015."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Babak Hassibi and David Stork. Second order derivatives for network pruning: Optimal brain surgeon. Advances in neural information processing systems, 5, 1992."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt. Measuring massive multitask language understanding. arXiv preprint arXiv:2009.03300, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "IBM Research. Granite 4.1 llms: How they’re built. [https://huggingface.co/blog/ibm-granite/granite-4-1](https://huggingface.co/blog/ibm-granite/granite-4-1), 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Albert Q Jiang, Alexandre Sablayrolles, Arthur Mensch, Chris Bamford, Devendra Singh Chaplot, Diego de las Casas, Florian Bressand, Gianna Lengyel, Guillaume Lample, Lucile Saulnier, et al. Mistral 7b. arXiv preprint arXiv:2310.06825, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Linghao Kong, Angelina Ning, Micah Adler, and Nir Shavit. Negative pre-activations differentiate syntax. In The Fourteenth International Conference on Learning Representations, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yann LeCun, John Denker, and Sara Solla. Optimal brain damage. Advances in neural information processing systems, 2, 1989."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Je-Yong Lee, Donghyun Lee, Genghan Zhang, Mo Tiwari, and Azalia Mirhoseini. Cats: Contextuallyaware thresholding for sparsity in large language models. arXiv preprint arXiv:2404.08763, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Ji Lin, Jiaming Tang, Haotian Tang, Shang Yang, Wei-Ming Chen, Wei-Chen Wang, Guangxuan Xiao, Xingyu Dang, Chuang Gan, and Song Han. Awq: Activation-aware weight quantization for on-device llm compression and acceleration. Proceedings of Machine Learning and Systems, 6: 87–100, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Stephanie Lin, Jacob Hilton, and Owain Evans. Truthfulqa: Measuring how models mimic human falsehoods. In Proceedings of the 60th annual meeting of the association for computational linguistics (volume 1: long papers), pages 3214–3252, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Zichang Liu, Jue Wang, Tri Dao, Tianyi Zhou, Binhang Yuan, Zhao Song, Anshumali Shrivastava, Ce Zhang, Yuandong Tian, Christopher Re, et al. Deja vu: Contextual sparsity for efficient llms at inference time. In International Conference on Machine Learning, pages 22137–22176. PMLR, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Vladimír Macko and Vladimír Boža. Macko: Sparse matrix-vector multiplication for low sparsity. arXiv preprint arXiv:2511.13061, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Xiang Meng, Kayhan Behdin, Haoyue Wang, and Rahul Mazumder. Alps: Improved optimization for highly sparse one-shot pruning for large language models. Advances in Neural Information Processing Systems, 37:37594–37625, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher. Pointer sentinel mixture models. arXiv preprint arXiv:1609.07843, 2016."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Asit Mishra, Jorge Albericio Latorre, Jeff Pool, Darko Stosic, Dusan Stosic, Ganesh Venkatesh, Chong Yu, and Paulius Micikevicius. Accelerating sparse deep neural networks. arXiv preprint arXiv:2104.08378, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Keisuke Sakaguchi, Ronan Le Bras, Chandra Bhagavatula, and Yejin Choi. Winogrande: An adversarial winograd schema challenge at scale. Communications of the ACM, 64(9):99–106, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Shashata Sawmya, Linghao Kong, Ilia Markov, Dan Alistarh, and Nir N Shavit. Wasserstein distances, neuronal entanglement, and sparsity. In The Thirteenth International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Mingjie Sun, Zhuang Liu, Anna Bair, and J. Zico Kolter. A simple and effective pruning approach for large language models. In The Twelfth International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, et al. Llama 2: Open foundation and fine-tuned chat models. arXiv preprint arXiv:2307.09288, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chang Gao, Chengen Huang, Chenxu Lv, et al. Qwen3 technical report. arXiv preprint arXiv:2505.09388, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Rowan Zellers, Ari Holtzman, Yonatan Bisk, Ali Farhadi, and Yejin Choi. Hellaswag: Can a machine really finish your sentence? arXiv preprint arXiv:1905.07830, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yingtao Zhang, Haoli Bai, Haokun Lin, Jialin Zhao, Lu Hou, and Carlo Vittorio Cannistraci. Plugand-play: An efficient post-training pruning method for large language models. In The Twelfth International Conference on Learning Representations, 2024a."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yuxin Zhang, Lirui Zhao, Mingbao Lin, Yunyun Sun, Yiwu Yao, Xingjia Han, Jared Tanner, Shiwei Liu, and Rongrong Ji. Dynamic sparse no training: Training-free fine-tuning for sparse LLMs. In The Twelfth International Conference on Learning Representations, 2024b."
+    }
+  ]
+}

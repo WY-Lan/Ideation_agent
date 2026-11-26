@@ -1,0 +1,431 @@
+{
+  "source": "5924_AsdaKV_Attention_Overlap_.pdf",
+  "sections": [
+    {
+      "heading": "AsdaKV: Attention-Overlap Driven Semantic KV Retrieval for Long-Context LLMs",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 2
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 3,
+      "block_index": 0
+    },
+    {
+      "heading": "3 Method",
+      "level": 2,
+      "page": 3,
+      "block_index": 5
+    },
+    {
+      "heading": "3.1 Theoretical Analysis of Attention-Overlap Retrieval",
+      "level": 2,
+      "page": 3,
+      "block_index": 6
+    },
+    {
+      "heading": "3.2 AsdaKV Algorithm–System Overview",
+      "level": 2,
+      "page": 5,
+      "block_index": 9
+    },
+    {
+      "heading": "3.3 Adaptive Stride for Efficient Drift Detection",
+      "level": 2,
+      "page": 7,
+      "block_index": 2
+    },
+    {
+      "heading": "3.4 Deferred KV Recall for Low-Latency Decoding",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "4.1 Settings",
+      "level": 2,
+      "page": 8,
+      "block_index": 4
+    },
+    {
+      "heading": "4.2 Accuracy Evaluation",
+      "level": 2,
+      "page": 8,
+      "block_index": 9
+    },
+    {
+      "heading": "4.3 Efficiency Evaluation",
+      "level": 2,
+      "page": 9,
+      "block_index": 2
+    },
+    {
+      "heading": "5 Discussion",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "6 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 3
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 5
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "A Proofs for the Theoretical Analysis",
+      "level": 2,
+      "page": 14,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Auxiliary Bound: Missed Attention Mass",
+      "level": 2,
+      "page": 14,
+      "block_index": 2
+    },
+    {
+      "heading": "A.2 Proof of Lemma 3.1",
+      "level": 2,
+      "page": 14,
+      "block_index": 15
+    },
+    {
+      "heading": "A.3 Attention-Overlap Support-Change Identity",
+      "level": 2,
+      "page": 15,
+      "block_index": 0
+    },
+    {
+      "heading": "A.4 Proxy Perturbation Bounds by Pairing",
+      "level": 2,
+      "page": 15,
+      "block_index": 9
+    },
+    {
+      "heading": "A.5 Proof and Interpretation of the Threshold Certificate",
+      "level": 2,
+      "page": 16,
+      "block_index": 9
+    },
+    {
+      "heading": "A.6 From Token-Level Theory to Window-Level Detection",
+      "level": 2,
+      "page": 16,
+      "block_index": 19
+    },
+    {
+      "heading": "B Additional Details for Observations",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    },
+    {
+      "heading": "C Expanded Accuracy Results",
+      "level": 2,
+      "page": 18,
+      "block_index": 8
+    },
+    {
+      "heading": "C.1 Additional Model Backbones",
+      "level": 2,
+      "page": 18,
+      "block_index": 9
+    },
+    {
+      "heading": "C.2 Needle-in-a-Haystack Results",
+      "level": 2,
+      "page": 18,
+      "block_index": 11
+    },
+    {
+      "heading": "C.3 RULER Length-Scaling Results",
+      "level": 2,
+      "page": 20,
+      "block_index": 3
+    },
+    {
+      "heading": "C.4 LongBench Results under Different Token Budgets",
+      "level": 2,
+      "page": 20,
+      "block_index": 6
+    },
+    {
+      "heading": "C.5 Large-Model Evaluation on Llama-3.1-70B-Instruct",
+      "level": 2,
+      "page": 21,
+      "block_index": 2
+    },
+    {
+      "heading": "D Detailed Efficiency Analysis",
+      "level": 2,
+      "page": 21,
+      "block_index": 5
+    },
+    {
+      "heading": "D.1 A100: Absolute End-to-End and Decoding Latency",
+      "level": 2,
+      "page": 21,
+      "block_index": 7
+    },
+    {
+      "heading": "D.2 A100: Per-Layer Runtime Breakdown",
+      "level": 2,
+      "page": 22,
+      "block_index": 1
+    },
+    {
+      "heading": "D.3 H200: Long-Input Decoding Throughput",
+      "level": 2,
+      "page": 22,
+      "block_index": 4
+    },
+    {
+      "heading": "D.4 H200: Long-Output Throughput and GPU Memory",
+      "level": 2,
+      "page": 23,
+      "block_index": 1
+    },
+    {
+      "heading": "E Ablation Studies",
+      "level": 2,
+      "page": 23,
+      "block_index": 6
+    },
+    {
+      "heading": "E.1 Semantic Boundary and Refresh Signal Ablation",
+      "level": 2,
+      "page": 23,
+      "block_index": 8
+    },
+    {
+      "heading": "E.2 Window Anchor Design Ablation",
+      "level": 2,
+      "page": 24,
+      "block_index": 2
+    },
+    {
+      "heading": "E.3 Adaptive Drift-Detection Stride Ablation",
+      "level": 2,
+      "page": 24,
+      "block_index": 5
+    },
+    {
+      "heading": "E.4 Task-Specific Calibration Ablation",
+      "level": 2,
+      "page": 25,
+      "block_index": 1
+    },
+    {
+      "heading": "E.5 Deferred KV Recall Ablation",
+      "level": 2,
+      "page": 26,
+      "block_index": 8
+    },
+    {
+      "heading": "E.6 Per-Head Retrieval Ablation",
+      "level": 2,
+      "page": 27,
+      "block_index": 0
+    },
+    {
+      "heading": "E.7 Physical KV Layout and Page Organization Ablation",
+      "level": 2,
+      "page": 27,
+      "block_index": 2
+    },
+    {
+      "heading": "F Hyperparameter Sensitivity Analysis",
+      "level": 2,
+      "page": 27,
+      "block_index": 4
+    },
+    {
+      "heading": "F.1 Sensitivity to Retrieved Window Number top-k",
+      "level": 2,
+      "page": 27,
+      "block_index": 5
+    },
+    {
+      "heading": "F.2 Sensitivity to Physical Page Size",
+      "level": 2,
+      "page": 27,
+      "block_index": 7
+    },
+    {
+      "heading": "F.3 Sensitivity to Observation Length $L _ { \\mathrm { o b s } }$",
+      "level": 2,
+      "page": 28,
+      "block_index": 1
+    },
+    {
+      "heading": "F.4 Sensitivity to Offline Calibration Quantile $\\alpha _ { c }$",
+      "level": 2,
+      "page": 28,
+      "block_index": 4
+    },
+    {
+      "heading": "F.5 Calibration Output Length Sensitivity",
+      "level": 2,
+      "page": 28,
+      "block_index": 7
+    },
+    {
+      "heading": "G Broader Impacts and Responsible Release",
+      "level": 2,
+      "page": 29,
+      "block_index": 1
+    },
+    {
+      "heading": "H AsdaKV Algorithm",
+      "level": 2,
+      "page": 29,
+      "block_index": 5
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 31,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 31,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 31,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 32,
+      "block_index": 11
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 33,
+      "block_index": 1
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 33,
+      "block_index": 14
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 33,
+      "block_index": 22
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 34,
+      "block_index": 1
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 34,
+      "block_index": 11
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 34,
+      "block_index": 20
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 35,
+      "block_index": 2
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 35,
+      "block_index": 13
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 36,
+      "block_index": 0
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 36,
+      "block_index": 13
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 36,
+      "block_index": 22
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 37,
+      "block_index": 2
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 37,
+      "block_index": 11
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 37,
+      "block_index": 15
+    }
+  ]
+}

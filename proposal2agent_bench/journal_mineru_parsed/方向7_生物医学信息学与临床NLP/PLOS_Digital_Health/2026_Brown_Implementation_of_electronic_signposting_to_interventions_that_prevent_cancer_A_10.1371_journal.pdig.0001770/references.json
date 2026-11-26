@@ -1,0 +1,443 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/PLOS_Digital_Health/2026_Brown_Implementation_of_electronic_signposting_to_interventions_that_prevent_cancer_A_10.1371_journal.pdig.0001770.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "1. Wild C, Weiderpass E, Stewart B. World cancer report. Lyon: International Agency for Research on Cancer. 2020."
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "2. World Health Organization. WHO report on cancer: setting priorities, investing wisely and providing care for all. Geneva: World Health Organization. 2020. [https://iris.who.int/handle/10665/330745](https://iris.who.int/handle/10665/330745)"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "3. Karasiewicz M, Chawłowska E, Lipiak A, Wiȩckowska B. How to improve cancer prevention knowledge? A way to identify gaps and tackle the limited availability of health education services in primary health care using the European code against cancer. Front Public Health. 2022;10:878703. [https://doi.org/10.3389/fpubh.2022.878703](https://doi.org/10.3389/fpubh.2022.878703) PMID: [35586014](http://www.ncbi.nlm.nih.gov/pubmed/35586014)"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "4. Hummel K, Nagelhout GE, Fong GT, Vardavas CI, Papadakis S, Herbeć A, et al. Quitting activity and use of cessation assistance reported by smokers in eight European countries: Findings from the EUREST-PLUS ITC Europe Surveys. Tob Induc Dis. 2018;16(Suppl 2):A6. [https://doi.org/10.18332/tid/98912](https://doi.org/10.18332/tid/98912) PMID: [31363422](http://www.ncbi.nlm.nih.gov/pubmed/31363422)"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "5. Bendtsen P, Anderson P, Wojnar M, Newbury-Birch D, Müssener U, Colom J, et al. Professional’s attitudes do not influence screening and brief interventions rates for hazardous and harmful drinkers: Results from ODHIN study. Alcohol Alcohol. 2015;50(4):430–7. [https://doi.org/10.1093/alcalc/agv020](https://doi.org/10.1093/alcalc/agv020) PMID: [25787012](http://www.ncbi.nlm.nih.gov/pubmed/25787012)"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "6. Paschall MJ, Ringwalt CL, Fisher DA, Grube JW, Achoki T, Miller TR. Screening and brief intervention for alcohol use disorder risk in three middleincome countries. BMC Public Health. 2022;22(1):1967. [https://doi.org/10.1186/s12889-022-14358-4](https://doi.org/10.1186/s12889-022-14358-4) PMID: [36289538](http://www.ncbi.nlm.nih.gov/pubmed/36289538)"
+    },
+    {
+      "page": 18,
+      "type": "ref_text",
+      "text": "7. Afshar N, English DR, Milne RL. Factors explaining socio-economic inequalities in cancer survival: A systematic review. Cancer Control. 2021;28. [https://doi.org/10.1177/10732748211011956](https://doi.org/10.1177/10732748211011956)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "8. Penedo FJ, Oswald LB, Kronenfeld JP, Garcia SF, Cella D, Yanez B. The increasing value of eHealth in the delivery of patient-centred cancer care. Lancet Oncol. 2020;21(5):e240–51. [https://doi.org/10.1016/S1470-2045(20)30021-8](https://doi.org/10.1016/S1470-2045%2820%2930021-8) PMID: [32359500](http://www.ncbi.nlm.nih.gov/pubmed/32359500)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "9. Schliemann D, Tan MM, Hoe WMK, Mohan D, Taib NA, Donnelly M. mHealth interventions to improve cancer screening and early detection: scoping review of reviews. JMIR. 2022;24(8):e36316. [https://doi.org/10.2196/36316](https://doi.org/10.2196/36316)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "10. Smith JD, Li DH, Merle JL, Keiser B, Mustanski B, Benbow ND. Adjunctive interventions: Change methods directed at recipients that support uptake and use of health innovations. Implement Sci. 2024;19(1):10. [https://doi.org/10.1186/s13012-024-01345-z](https://doi.org/10.1186/s13012-024-01345-z) PMID: [38331832](http://www.ncbi.nlm.nih.gov/pubmed/38331832)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "11. Bar-Shain DS, Stager MM, Runkle AP, Leon JB, Kaelber DC. Direct messaging to parents/guardians to improve adolescent immunizations. J Adolesc Health. 2015;56(5 Suppl):S21-6. [https://doi.org/10.1016/j.jadohealth.2014.11.023](https://doi.org/10.1016/j.jadohealth.2014.11.023) PMID: [25863550](http://www.ncbi.nlm.nih.gov/pubmed/25863550)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "12. Khadjesari Z, Brown TJ, Ramsey AT, Goodfellow H, El-Toukhy S, Abroms LC. Novel implementation strategy to electronically screen and signpost patients to health behavior apps: Mixed methods implementation study (OptiMine Study). JMIR Form Res. 2022;6(7):e34271. [https://doi.org/10.2196/34271](https://doi.org/10.2196/34271)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "13. Combest TM, Howell A, Kumar H, Koutoubi S, Cieslewicz K, Khan J. Effect of using an exercise and nutrition secure email message on the implementation of health promotion in a large health care system. Calif J Health Promot. 2019;17(2):62–6. [https://doi.org/10.32398/cjhp.v17i2.2290](https://doi.org/10.32398/cjhp.v17i2.2290)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "14. McIntosh JG, Jenkins M, Wood A, Chondros P, Campbell T, Wenkart E, et al. Increasing bowel cancer screening using SMS in general practice: the SMARTscreen cluster randomised trial. Br J Gen Pract. 2024;74(741):e275–82. [https://doi.org/10.3399/BJGP.2023.0230](https://doi.org/10.3399/BJGP.2023.0230) PMID: [38164588](http://www.ncbi.nlm.nih.gov/pubmed/38164588)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "15. Ross J, Stevenson F, Lau R, Murray E. Factors that influence the implementation of e-health: a systematic review of systematic reviews (an update). Implement Sci. 2016;11(1):146. [https://doi.org/10.1186/s13012-016-0510-7](https://doi.org/10.1186/s13012-016-0510-7) PMID: [27782832](http://www.ncbi.nlm.nih.gov/pubmed/27782832)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "16. Greenhalgh T, Wherton J, Papoutsi C, Lynch J, Hughes G, A’Court C, et al. Beyond adoption: A new framework for theorizing and evaluating nonadoption, abandonment, and challenges to the scale-up, spread, and sustainability of health and care technologies. JMIR. 2017;19(11):e8775. [https://doi.org/10.2196/jmir.8775](https://doi.org/10.2196/jmir.8775)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "17. Shahid N, Parker G, Bielecki JM, Rac V, Berta W. A realist review of factors critical for the implementation of eHealth in chronic disease management. BMC Health Serv Res. 2025;25(1):496. [https://doi.org/10.1186/s12913-025-12361-0](https://doi.org/10.1186/s12913-025-12361-0) PMID: [40176012](http://www.ncbi.nlm.nih.gov/pubmed/40176012)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "18. Aljumaiah O, Jiang W, Addula SR, Almaiah MA. Analyzing cybersecurity risks and threats in IT infrastructure based on NIST Framework. JCSRA. 2025;2025(2):12–26. [https://doi.org/10.63180/jcsra.thestap.2025.2.2](https://doi.org/10.63180/jcsra.thestap.2025.2.2)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "19. Lewis CC, Frank HE, Cruden G, Kim B, Stahmer AC, Lyon AR, et al. A research agenda to advance the study of implementation mechanisms. Implement Sci Commun. 2024;5(1):98. [https://doi.org/10.1186/s43058-024-00633-5](https://doi.org/10.1186/s43058-024-00633-5) PMID: [39285504](http://www.ncbi.nlm.nih.gov/pubmed/39285504)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "20. Pawson R, Greenhalgh T, Harvey G, Walshe K. Realist review--a new method of systematic review designed for complex policy interventions. J Health Serv Res Policy. 2005;10 Suppl 1:21–34. [https://doi.org/10.1258/1355819054308530](https://doi.org/10.1258/1355819054308530) PMID: [16053581](http://www.ncbi.nlm.nih.gov/pubmed/16053581)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "21. Keyworth C, Hart J, Armitage CJ, Tully MP. What maximizes the effectiveness and implementation of technology-based interventions to support healthcare professional practice? A systematic literature review. BMC Med Inform Decis Mak. 2018;18(1):93. [https://doi.org/10.1186/s12911-018-0661-3](https://doi.org/10.1186/s12911-018-0661-3) PMID: [30404638](http://www.ncbi.nlm.nih.gov/pubmed/30404638)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "22. Varsi C, Nes LS, Kristjansdottir OB, Kelders SM, Stenberg U, Zangi HA. Implementation strategies to enhance the implementation of eHealth programs for patients with chronic illnesses: Realist systematic review. JMIR. 2019;21(9):e14255. [https://doi.org/10.2196/14255](https://doi.org/10.2196/14255)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "23. Jagosh J. Realist synthesis for public health: Building an ontologically deep understanding of how programs work, for whom, and in which contexts. Annu Rev Public Health. 2019;40:361–72. [https://doi.org/10.1146/annurev-publhealth-031816-044451](https://doi.org/10.1146/annurev-publhealth-031816-044451)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "24. Welcome to ramesesproject.org [Internet]. [cited 2024 Jun 24]. Available from: [https://www.ramesesproject.org/Home\\_Page.php](https://www.ramesesproject.org/Home_Page.php)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "25. Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: realist syntheses. J Adv Nurs. 2013;69(5):1005–22. [https://doi.org/10.1111/jan.12095](https://doi.org/10.1111/jan.12095) PMID: [23356726](http://www.ncbi.nlm.nih.gov/pubmed/23356726)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "26. Wong G, Greenhalgh T, Westhorp G, Buckingham J, Pawson R. RAMESES publication standards: Realist syntheses. BMC Med. 2013;11:21. [https://doi.org/10.1186/1741-7015-11-21](https://doi.org/10.1186/1741-7015-11-21) PMID: [23360677](http://www.ncbi.nlm.nih.gov/pubmed/23360677)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "27. Power J, Dada S, Booth A, De Brún A, Gilmore B. Advisory groups in realist reviews: Systematically mapping current research and recommendations for practice. Cochrane Evid Synth Methods. 2024;2(6):e12073. [https://doi.org/10.1002/cesm.12073](https://doi.org/10.1002/cesm.12073) PMID: [40475884](http://www.ncbi.nlm.nih.gov/pubmed/40475884)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "28. Dada S, Dalkin S, Gilmore B, Hunter R, Mukumbang FC. Applying and reporting relevance, richness and rigour in realist evidence appraisals: Advancing key concepts in realist reviews. Res Synth Methods. 2023;14(3):504–14. [https://doi.org/10.1002/jrsm.1630](https://doi.org/10.1002/jrsm.1630) PMID: [36872619](http://www.ncbi.nlm.nih.gov/pubmed/36872619)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "29. Wong G. Data gathering in realist reviews: Looking for needles in haystacks. In: Emmel N, Greenhalgh J, Manzano A, Monaghan M, Dalkin S, editors. Doing Realist Research. SAGE Publications Ltd. 2018. p. 131–46. [https://doi.org/10.4135/9781526451729.n9](https://doi.org/10.4135/9781526451729.n9)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "30. Jagosh J. Retroductive theorizing in Pawson and Tilley’s applied scientific realism. J Crit Realism. 2020;19(2):121–30. [https://doi.org/10.1080/14767430.2020.1723301](https://doi.org/10.1080/14767430.2020.1723301)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "31. Dolan P, Hallsworth M, Halpern D, King D, Metcalfe R, Vlaev I. Influencing behaviour: The mindspace way. J Econ Psychol. 2012;33(1):264–77. [https://doi.org/10.1016/j.joep.2011.10.009](https://doi.org/10.1016/j.joep.2011.10.009)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "32. Michie S, van Stralen MM, West R. The behaviour change wheel: A new method for characterising and designing behaviour change interventions. Implement Sci. 2011;6:42. [https://doi.org/10.1186/1748-5908-6-42](https://doi.org/10.1186/1748-5908-6-42) PMID: [21513547](http://www.ncbi.nlm.nih.gov/pubmed/21513547)"
+    },
+    {
+      "page": 19,
+      "type": "ref_text",
+      "text": "33. Liang S-Y, Stults CD, Jones VG, Huang Q, Sutton J, Tennyson G, et al. Effects of behavioral economics-based messaging on appointment scheduling through patient portals and appointment completion: Observational Study. JMIR Hum Factors. 2022;9(1):e34090. [https://doi.org/10.2196/34090](https://doi.org/10.2196/34090) PMID: [35353051](http://www.ncbi.nlm.nih.gov/pubmed/35353051)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "34. Ackermann RT, Cameron KA, Liss DT, Dolan N, Aikman C, Carson A, et al. Primary care delivery of behavioral weight loss services for adults with cardiovascular risk factors: development of pragmatic practice components and results of a randomized feasibility trial. Res Sq. 2023. [https://doi.org/10.21203/rs.3.rs-3074046/v1](https://doi.org/10.21203/rs.3.rs-3074046/v1)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "35. Azevedo RFL, Garcia-Retamero R, Morrow DG, Hasegawa-Johnson M, Gu K. The influence of memory for and affective response to health messages on self-care behavioral intentions. Hum Factors Health. 2023;4:100058. [https://doi.org/10.1016/j.hfh.2023.100058](https://doi.org/10.1016/j.hfh.2023.100058)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "36. Bayard S, Fasano G, Tamimi RM, Oh PS. Leveraging electronic health records to address breast cancer disparities. Curr Breast Cancer Rep. 2022;14(4):199–204. [https://doi.org/10.1007/s12609-022-00457-z](https://doi.org/10.1007/s12609-022-00457-z) PMID: [36091940](http://www.ncbi.nlm.nih.gov/pubmed/36091940)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "37. Begnaud AL, Joseph AM, Lindgren BR. Randomized electronic promotion of lung cancer screening: A pilot. JCO Clin Cancer Inform. 2017;1:1–6. [https://doi.org/10.1200/CCI.17.00033](https://doi.org/10.1200/CCI.17.00033) PMID: [30657381](http://www.ncbi.nlm.nih.gov/pubmed/30657381)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "38. Coronado GD, Nyongesa DB, Escaron AL, Petrik AF, Thompson JH, Smith D, et al. Effectiveness and cost of an enhanced mailed fecal test outreach colorectal cancer screening program: Findings from the PROMPT stepped-wedge trial. Cancer Epidemiology, Biomarkers & Prevention. 2023;32(11):1608–16. [https://doi.org/10.1158/1055-9965.epi-23-0597](https://doi.org/10.1158/1055-9965.epi-23-0597)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "39. Dharod A, Bellinger C, Foley K, Case LD, Miller D. The reach and feasibility of an interactive lung cancer screening decision aid delivered by patient portal. Appl Clin Inform. 2019;10(1):19–27. [https://doi.org/10.1055/s-0038-1676807](https://doi.org/10.1055/s-0038-1676807) PMID: [30625501](http://www.ncbi.nlm.nih.gov/pubmed/30625501)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "40. Eden KB, Ivlev I, Bensching KL, Franta G, Hersh AR, Case J, et al. Use of an online breast cancer risk assessment and patient decision aid in primary care practices. J Womens Health (Larchmt). 2020;29(6):763–9. [https://doi.org/10.1089/jwh.2019.8143](https://doi.org/10.1089/jwh.2019.8143) PMID: [32159424](http://www.ncbi.nlm.nih.gov/pubmed/32159424)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "41. El-Osta A, Hennessey C, Pilot C, Aumran Tahir M, Bagkeris E, Akram M, et al. A digital solution to streamline access to smoking cessation interventions in England; Findings from a primary care pilot (STOPNOW study). Public Health Pract (Oxf). 2021;2:100176. [https://doi.org/10.1016/j.puhip.2021.100176](https://doi.org/10.1016/j.puhip.2021.100176) PMID: [36101579](http://www.ncbi.nlm.nih.gov/pubmed/36101579)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "42. Erdmann M, Edwards B, Adewumi MT. Effect of electronic portal messaging with embedded asynchronous care on physician-assisted smoking cessation attempts: A randomized clinical trial. JAMA Netw Open. 2022;5(2):e220348. [https://doi.org/10.1001/jamanetworkopen.2022.0348](https://doi.org/10.1001/jamanetworkopen.2022.0348) PMID: [35226082](http://www.ncbi.nlm.nih.gov/pubmed/35226082)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "43. Hess R, Fischer GS, Sullivan SM, Dong X, Weimer M, Zeith C, et al. Patterns of response to patient-centered decision support through a personal health record. Telemed J E Health. 2014;20(11):984–9. [https://doi.org/10.1089/tmj.2013.0332](https://doi.org/10.1089/tmj.2013.0332) PMID: [25243350](http://www.ncbi.nlm.nih.gov/pubmed/25243350)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "44. Houston TK, Sadasivam RS, Allison JJ, Ash AS, Ray MN, English TM, et al. Evaluating the QUIT-PRIMO clinical practice ePortal to increase smoker engagement with online cessation interventions: A national hybrid type 2 implementation study. Implement Sci. 2015;10:154. [https://doi.org/10.1186/s13012-015-0336-8](https://doi.org/10.1186/s13012-015-0336-8) PMID: [26525410](http://www.ncbi.nlm.nih.gov/pubmed/26525410)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "45. Hwang S, Lazard AJ, Reffner Collins MK, Brenner AT, Heiling HM, Deal AM, et al. Exploring the Acceptability of text messages to inform and support shared decision-making for colorectal cancer screening: Online panel survey. JMIR Cancer. 2023;9:e40917. [https://doi.org/10.2196/40917](https://doi.org/10.2196/40917)PMID: [37145859](http://www.ncbi.nlm.nih.gov/pubmed/37145859)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "46. Kearney LE, Jansen E, Kathuria H, Steiling K, Jones KC, Walkey A. Efficacy of digital outreach strategies for collecting smoking data: Pragmatic randomized trial. JMIR Form Res. 2024. [https://doi.org/10.2196/50465](https://doi.org/10.2196/50465)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "47. Krebs P, Sherman SE, Wilson H, El-Shahawy O, Abroms LL, Zhao X, et al. Text2Connect: A health system approach to engage tobacco users in quitline cessation services via text messaging. Transl Behav Med. 2020;10(1):292–301. [https://doi.org/10.1093/tbm/ibz033](https://doi.org/10.1093/tbm/ibz033) PMID: [32011721](http://www.ncbi.nlm.nih.gov/pubmed/32011721)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "48. Elston Lafata J, Shires DA, Shin Y, Flocke S, Resnicow K, Johnson M, et al. Opportunities and challenges when using the electronic health record for practice-integrated patient-facing interventions: The e-assist colon health randomized trial. Med Decis Making. 2022;42(8):985–98. [https://doi.org/10.1177/0272989X221104094](https://doi.org/10.1177/0272989X221104094) PMID: [35762832](http://www.ncbi.nlm.nih.gov/pubmed/35762832)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "49. Lockwood KG, Pitter V, Kulkarni PR, Graham SA, Auster-Gussman LA, Branch OH. Predictors of program interest in a digital health pilot study for heart health. PLOS Digital Health. 2023;2(7):e0000303. [https://doi.org/10.1371/journal.pdig.0000303](https://doi.org/10.1371/journal.pdig.0000303)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "50. Mahoney MC, Erwin DO, Twarozek AM, Saad-Harfouche FG, Rodriguez EM, Sun X, et al. Leveraging technology to promote smoking cessation in urban and rural primary care medical offices. Prev Med. 2018;114:102–6. [https://doi.org/10.1016/j.ypmed.2018.06.016](https://doi.org/10.1016/j.ypmed.2018.06.016) PMID: [29953897](http://www.ncbi.nlm.nih.gov/pubmed/29953897)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "51. McVay MA, Cooper KB, Donahue ML, Seoane MC, Shah NR, Webb F, et al. Engaging primary care patients with existing online tools for weight loss: A pilot trial. Obes Sci Pract. 2022;8(5):569–84. [https://doi.org/10.1002/osp4.592](https://doi.org/10.1002/osp4.592) PMID: [36238223](http://www.ncbi.nlm.nih.gov/pubmed/36238223)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "52. Mehta SJ, Khan T, Guerra C, Reitz C, McAuliffe T, Volpp KG, et al. A randomized controlled trial of opt-in versus opt-out colorectal cancer screening outreach. Am J Gastroenterol. 2018;113(12):1848–54. [https://doi.org/10.1038/s41395-018-0151-3](https://doi.org/10.1038/s41395-018-0151-3) PMID: [29925915](http://www.ncbi.nlm.nih.gov/pubmed/29925915)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "53. Miller ER, Alzahrani HA, Bregaglio DS, Christensen JK, Palmer SL, Alsharif FH, et al. Evaluation of a video-assisted patient education program to reduce blood pressure delivered through the electronic medical record: Results of a quality improvement project. Am J Hypertens. 2021;34(12):1328–35. [https://doi.org/10.1093/ajh/hpab135](https://doi.org/10.1093/ajh/hpab135)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "54. Muller CJ, Robinson RF, Smith JJ, Jernigan MA, Hiratsuka V, Dillard DA, et al. Text message reminders increased colorectal cancer screening in a randomized trial with Alaska Native and American Indian people. Cancer. 2017;123(8):1382–9. [https://doi.org/10.1002/cncr.30499](https://doi.org/10.1002/cncr.30499) PMID: [28001304](http://www.ncbi.nlm.nih.gov/pubmed/28001304)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "55. North F, Nelson EM, Buss RJ, Majerus RJ, Thompson MC, Crum BA. The effect of automated mammogram orders paired with electronic invitations to self-schedule on mammogram scheduling outcomes: Observational cohort comparison. JMIR Med Inform. 2021;9(12):e27072. [https://doi.org/10.2196/27072](https://doi.org/10.2196/27072)"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "56. Peitzmeier SM, Khullar K, Potter J. Effectiveness of four outreach modalities to patients overdue for cervical cancer screening in the primary care setting: a randomized trial. Cancer Causes Control. 2016;27(9):1081–91. [https://doi.org/10.1007/s10552-016-0786-6](https://doi.org/10.1007/s10552-016-0786-6) PMID: [27447961](http://www.ncbi.nlm.nih.gov/pubmed/27447961)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "57. Stephens AB, Wynn CS, Stockwell MS. Understanding the use of digital technology to promote human papillomavirus vaccination - A RE-AIM framework approach. Hum Vaccin Immunother. 2019;15(7–8):1549–61. [https://doi.org/10.1080/21645515.2019.1611158](https://doi.org/10.1080/21645515.2019.1611158) PMID: [31158064](http://www.ncbi.nlm.nih.gov/pubmed/31158064)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "58. Weaver KE, Ellis SD, Denizard-Thompson N, Kronner D, Miller DP. Crafting appealing text messages to encourage colorectal cancer screening test completion: A qualitative study. JMIR Mhealth Uhealth. 2015;3(4):e100. [https://doi.org/10.2196/mhealth.4651](https://doi.org/10.2196/mhealth.4651) PMID: [26537553](http://www.ncbi.nlm.nih.gov/pubmed/26537553)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "59. Yoon J, Fredua E, Davari SB, Ismail MH. The ATTAIN solution tested: Initial pilot results of an automated, web-based screening tool for unhealthy drinking behaviors. Perm J. 2021;25:20.143. [https://doi.org/10.7812/TPP/20.143](https://doi.org/10.7812/TPP/20.143)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "60. Coronado GD, Thompson JH, Petrik AF, Nyongesa DB, Leo MC, Castillo M, et al. Patient-refined messaging for a mailed colorectal cancer screening program: Findings from the PROMPT study. J Am Board Fam Med. 2019;32(3):318–28. [https://doi.org/10.3122/jabfm.2019.03.180275](https://doi.org/10.3122/jabfm.2019.03.180275)PMID: [31068396](http://www.ncbi.nlm.nih.gov/pubmed/31068396)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "61. Coronado GD, Nyongesa DB, Petrik AF, Thompson JH, Escaron AL, Younger B, et al. Randomized controlled trial of advance notification phone calls vs text messages prior to mailed fecal test outreach. Clin Gastroenterol Hepatol. 2021;19(11):2353-2360.e2. [https://doi.org/10.1016/j.cgh.2020.07.053](https://doi.org/10.1016/j.cgh.2020.07.053) PMID: [32739569](http://www.ncbi.nlm.nih.gov/pubmed/32739569)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "62. Coronado GD, Nyongesa DB, Petrik AF, Thompson JH, Escaron AL, Pham T, et al. The reach of calls and text messages for mailed FIT outreach in the PROMPT stepped-wedge colorectal cancer screening trial. Cancer Epidemiol Biomarkers & Prev. 2024;33(4):525–33. [https://doi.org/10.1158/1055-9965.epi-23-0940](https://doi.org/10.1158/1055-9965.epi-23-0940)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "63. Escaron AL, Garcia J, Petrik AF, Ruiz E, Nyongesa DB, Thompson JH, et al. Colonoscopy following an abnormal fecal test result from an annual colorectal cancer screening program in a federally qualified health center. J Prim Care Community Health. 2022;13. [https://doi.org/10.1177/21501319221138423](https://doi.org/10.1177/21501319221138423) PMID: [36448466](http://www.ncbi.nlm.nih.gov/pubmed/36448466)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "64. Schneider JL, Rivelli JS, Vaughn KA, Thompson JH, Petrik AF, Escaron AL, et al. Implementing an enhanced mailed FIT program to improve CRC screening at a federally qualified health center: Experiences of patients and staff. Transl Behav Med. 2023;13(10):757–67. [https://doi.org/10.1093/tbm/ibad025](https://doi.org/10.1093/tbm/ibad025) PMID: [37210075](http://www.ncbi.nlm.nih.gov/pubmed/37210075)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "65. Thompson JH, Davis MM, Michaels L, Rivelli JS, Castillo ML, Younger BM, et al. Developing patient-refined messaging for a mailed colorectal cancer screening program in a latino-based community health center. J Am Board Fam Med. 2019;32(3):307–17. [https://doi.org/10.3122/jabfm.2019.03.180026](https://doi.org/10.3122/jabfm.2019.03.180026) PMID: [31068395](http://www.ncbi.nlm.nih.gov/pubmed/31068395)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "66. Patel N, Miller DP Jr, Snavely AC, Bellinger C, Foley KL, Case D, et al. A comparison of smoking history in the electronic health record with self-report. Am J Prev Med. 2020;58(4):591–5. [https://doi.org/10.1016/j.amepre.2019.10.020](https://doi.org/10.1016/j.amepre.2019.10.020) PMID: [31982229](http://www.ncbi.nlm.nih.gov/pubmed/31982229)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "67. Eden KB, Scariati P, Klein K, Watson L, Remiker M, Hribar M, et al. Mammography decision aid reduces decisional conflict for women in their forties considering screening. J Womens Health (Larchmt). 2015;24(12):1013–20. [https://doi.org/10.1089/jwh.2015.5256](https://doi.org/10.1089/jwh.2015.5256) PMID: [26360918](http://www.ncbi.nlm.nih.gov/pubmed/26360918)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "68. Fischer GS, Hess R, Landeen BM, Weimer M, Zieth CR, Dong X, et al. Electronic reminders to patients within an interactive patient health record. Telemed J E Health. 2013;19(6):497–500. [https://doi.org/10.1089/tmj.2012.0116](https://doi.org/10.1089/tmj.2012.0116) PMID: [23611639](http://www.ncbi.nlm.nih.gov/pubmed/23611639)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "69. Rief JJ, Hamm ME, Zickmund SL, Nikolajski C, Lesky D, Hess R, et al. Using health information technology to foster engagement: Patients’ experiences with an active patient health record. Health Commun. 2017;32(3):310–9. [https://doi.org/10.1080/10410236.2016.1138378](https://doi.org/10.1080/10410236.2016.1138378) PMID: [27223684](http://www.ncbi.nlm.nih.gov/pubmed/27223684)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "70. Sadasivam RS, Delaughter K, Crenshaw K, Sobko HJ, Williams JH, Coley HL, et al. Development of an interactive, Web-delivered system to increase provider-patient engagement in smoking cessation. J Med Internet Res. 2011;13(4):e87. [https://doi.org/10.2196/jmir.1721](https://doi.org/10.2196/jmir.1721) PMID: [22011394](http://www.ncbi.nlm.nih.gov/pubmed/22011394)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "71. Sadasivam RS, Hogan TP, Volkman JE, Smith BM, Coley HL, Williams JH, et al. Implementing point of care “e-referrals” in 137 clinics to increase access to a quit smoking internet system: The Quit-Primo and National Dental PBRN HI-QUIT Studies. Transl Behav Med. 2013;3(4):370–8. [https://doi.org/10.1007/s13142-013-0230-3](https://doi.org/10.1007/s13142-013-0230-3) PMID: [24294325](http://www.ncbi.nlm.nih.gov/pubmed/24294325)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "72. West Suffolk NHS Foundation Trust. Blueprint- OptiMine using text messages to promote lifestyle change apps. 2025."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "73. Lafata JE, Shin Y, Flocke SA, Hawley ST, Jones RM, Resnicow K, et al. Randomised trial to evaluate the effectiveness and impact of offering postvisit decision support and assistance in obtaining physician-recommended colorectal cancer screening: the e-assist: Colon Health study-a protocol study. BMJ Open. 2019;9(1):e023986. [https://doi.org/10.1136/bmjopen-2018-023986](https://doi.org/10.1136/bmjopen-2018-023986) PMID: [30617102](http://www.ncbi.nlm.nih.gov/pubmed/30617102)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "74. Tabriz AA, Fleming PJ, Shin Y, Resnicow K, Jones RM, Flocke SA. Challenges and opportunities using online portals to recruit diverse patients to behavioral trials. J Am Med Inform Assoc. 2019;26(12):1637–44. [https://doi.org/10.1093/jamia/ocz157](https://doi.org/10.1093/jamia/ocz157)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "75. McIntosh JG, Wood A, Jenkins M, Onwuka S, Chondros P, Campbell T, et al. Using an SMS to improve bowel cancer screening: The acceptability and feasibility of a multifaceted intervention. Fam Pract. 2025;42(1):cmae073. [https://doi.org/10.1093/fampra/cmae073](https://doi.org/10.1093/fampra/cmae073)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "76. Wood A, Emery JD, Jenkins M, Chondros P, Campbell T, Wenkart E, et al. The SMARTscreen Trial: a randomised controlled trial investigating the efficacy of a GP-endorsed narrative SMS to increase participation in the Australian National Bowel Cancer Screening Program. Trials. 2022;23(1):31. [https://doi.org/10.1186/s13063-021-05877-3](https://doi.org/10.1186/s13063-021-05877-3) PMID: [35022080](http://www.ncbi.nlm.nih.gov/pubmed/35022080)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "77. Chevinsky J, Fredua E, Vazquez EM, Ismail MH. Unhealthy drinking behavior and the ATTAIN solution: Web-based automated alcohol misuse interventions. Perm J. 2021;25:20.141. [https://doi.org/10.7812/TPP/20.141](https://doi.org/10.7812/TPP/20.141)"
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "78. West RW, Davari SB, Hammoud NM, Ismail MH. Automated alcohol misuse interventions in a bariatric surgery population: The ATTAIN bariatric pilot. Perm J. 2023;27(1):36–44. [https://doi.org/10.7812/TPP/22.145](https://doi.org/10.7812/TPP/22.145)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "79. Danaher J. Techno-optimism: An analysis, an evaluation and a modest defence. Philos Technol. 2022;35(2):54. [https://doi.org/10.1007/s13347-022-00550-2](https://doi.org/10.1007/s13347-022-00550-2)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "80. Morrison C, Rimpiläinen S, Bosnic I, Thomas J, Savage J. Emerging Trends in Digital Health and Care: A Refresh Post-COVID. Glasgow: Digital Health & Care Institute. 2022. [https://doi.org/10.17868/strath.00082203](https://doi.org/10.17868/strath.00082203)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "81. Villarreal-Zegarra D, Alarcon-Ruiz CA, Melendez-Torres GJ, Torres-Puente R, Navarro-Flores A, Cavero V, et al. Development of a framework for the implementation of synchronous digital mental health: Realist synthesis of systematic reviews. JMIR Ment Health. 2022;9(3):e34760. [https://doi.org/10.2196/34760](https://doi.org/10.2196/34760) PMID: [35348469](http://www.ncbi.nlm.nih.gov/pubmed/35348469)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "82. Reddy H, Joshi S, Joshi A, Wagh V. A critical review of global digital divide and the role of technology in healthcare. Cureus. 2022. [https://doi.org/10.7759/cureus.29739](https://doi.org/10.7759/cureus.29739)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "83. Cantrell A, Booth A, Chambers D. Signposting services for people with health and care needs: A rapid realist review. Health Soc Care Deliv Res. 2024;12(26):1–86. [https://doi.org/10.3310/GART5103](https://doi.org/10.3310/GART5103) PMID: [39239879](http://www.ncbi.nlm.nih.gov/pubmed/39239879)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "84. Schlief M, Saunders KRK, Appleton R, Barnett P, Juan NVS, Foye U, et al. Synthesis of the evidence on what works for whom in telemental health: Rapid realist review. Interact J Med Res. 2022;11(2):e38239. [https://doi.org/10.2196/38239](https://doi.org/10.2196/38239)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "85. Huxley CJ, Atherton H, Watkins JA, Griffiths F. Digital communication between clinician and patient and the impact on marginalised groups: A realist review in general practice. Br J Gen Pract. 2015;65(641):e813–21. [https://doi.org/10.3399/bjgp15X687853](https://doi.org/10.3399/bjgp15X687853) PMID: [26622034](http://www.ncbi.nlm.nih.gov/pubmed/26622034)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "86. Nyssen OP, Taylor SJ, Wong G, Steed E, Bourke L, Lord J. Does therapeutic writing help people with long-term conditions? Systematic review, realist synthesis and economic considerations. Health Technology Assessment. 2016;20(27):1–368. [https://doi.org/10.3310/hta20270](https://doi.org/10.3310/hta20270)"
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "87. Lewis CC, Boyd MR, Walsh-Bailey C, Lyon AR, Beidas R, Mittman B, et al. A systematic review of empirical studies examining mechanisms of implementation in health. Implement Sci. 2020;15(1):21. [https://doi.org/10.1186/s13012-020-00983-3](https://doi.org/10.1186/s13012-020-00983-3) PMID: [32299461](http://www.ncbi.nlm.nih.gov/pubmed/32299461)"
+    }
+  ]
+}

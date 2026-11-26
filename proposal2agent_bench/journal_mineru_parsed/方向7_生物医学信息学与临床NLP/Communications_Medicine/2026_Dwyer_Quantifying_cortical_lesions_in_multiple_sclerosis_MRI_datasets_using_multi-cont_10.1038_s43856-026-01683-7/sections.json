@@ -1,0 +1,191 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Communications_Medicine/2026_Dwyer_Quantifying_cortical_lesions_in_multiple_sclerosis_MRI_datasets_using_multi-cont_10.1038_s43856-026-01683-7.pdf",
+  "sections": [
+    {
+      "heading": "Quantifying cortical lesions in multiple sclerosis MRI datasets using multi-contrast post-processing and deep learning",
+      "level": 1,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Plain language summary",
+      "level": 2,
+      "page": 1,
+      "block_index": 13
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 2,
+      "block_index": 8
+    },
+    {
+      "heading": "Study design and participants",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "Image acquisition and pre-processing",
+      "level": 2,
+      "page": 2,
+      "block_index": 11
+    },
+    {
+      "heading": "FLAIR<sup>2</sup> creation",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "T1/T2 ratio creation",
+      "level": 2,
+      "page": 3,
+      "block_index": 10
+    },
+    {
+      "heading": "AI-DIR creation",
+      "level": 2,
+      "page": 3,
+      "block_index": 12
+    },
+    {
+      "heading": "MMCLE creation",
+      "level": 2,
+      "page": 3,
+      "block_index": 15
+    },
+    {
+      "heading": "Follow-up warping and subtraction imaging",
+      "level": 2,
+      "page": 3,
+      "block_index": 17
+    },
+    {
+      "heading": "Primary lesion analysis",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "Blinded per-contrast analysis",
+      "level": 2,
+      "page": 5,
+      "block_index": 6
+    },
+    {
+      "heading": "Lesion contrast characteristics",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "Lesion subtype analysis",
+      "level": 2,
+      "page": 5,
+      "block_index": 11
+    },
+    {
+      "heading": "AI training and multi-contrast evaluation",
+      "level": 2,
+      "page": 5,
+      "block_index": 13
+    },
+    {
+      "heading": "Additional validation for 1.5 vs 3 T and 2D vs. 3D FLAIR",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "Statistics and reproducibility",
+      "level": 2,
+      "page": 6,
+      "block_index": 10
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 7,
+      "block_index": 5
+    },
+    {
+      "heading": "MMCLE builds on prior methods to provide high contrast to noise for lesion detection",
+      "level": 2,
+      "page": 7,
+      "block_index": 7
+    },
+    {
+      "heading": "All cortical-lesion-sensitive contrasts substantially outperform conventional imaging in blinded per-contrast analysis",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "AI training underscores the need for simultaneous review of multiple contrasts",
+      "level": 2,
+      "page": 7,
+      "block_index": 13
+    },
+    {
+      "heading": "Additional validation indicates relative stability across 1.5 and 3 T field strengths and between 2D and 3D FLAIR",
+      "level": 2,
+      "page": 7,
+      "block_index": 16
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 8,
+      "block_index": 5
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 11,
+      "block_index": 4
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 11,
+      "block_index": 6
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 10
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 12,
+      "block_index": 21
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 12,
+      "block_index": 23
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 12,
+      "block_index": 26
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 12,
+      "block_index": 28
+    }
+  ]
+}

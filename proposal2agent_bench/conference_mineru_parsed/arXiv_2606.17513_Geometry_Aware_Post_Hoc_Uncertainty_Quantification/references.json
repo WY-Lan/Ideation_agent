@@ -1,0 +1,323 @@
+{
+  "source": "arXiv_2606.17513_Geometry_Aware_Post_Hoc_Uncertainty_Quantification.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Jaideep Pathak, Shashank Subramanian, Peter Harrington, Sanjeev Raja, Ashesh Chattopadhyay, Morteza Mardani, Thorsten Kurth, David Hall, Zongyi Li, Kamyar Azizzadenesheli, Pedram Hassanzadeh, Karthik Kashinath, and Animashree Anandkumar. Fourcastnet: A global datadriven high-resolution weather model using adaptive fourier neural operators, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Boris Bonev, Thorsten Kurth, Christian Hundt, Jaideep Pathak, Maximilian Baust, Karthik Kashinath, and Anima Anandkumar. Spherical fourier neural operators: learning stable dynamics on the sphere. In Proceedings of the 40th International Conference on Machine Learning, ICML’23. JMLR.org, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Zongyi Li, Nikola Kovachki, Kamyar Azizzadenesheli, Burigede Liu, Kaushik Bhattacharya, Andrew Stuart, and Anima Anandkumar. Fourier neural operator for parametric partial differential equations, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Md Ashiqur Rahman, Robert Joseph George, Mogab Elleithy, Daniel Leibovici, Zongyi Li, Boris Bonev, Colin White, Julius Berner, Raymond A. Yeh, Jean Kossaifi, Kamyar Azizzadenesheli, and Anima Anandkumar. Pretraining codomain attention neural operators for solving multiphysics PDEs. In The Thirty-eighth Annual Conference on Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Vignesh Gopakumar, Stanislas Pamela, Lorenzo Zanisi, Zongyi Li, Anima Anandkumar, and MAST Team. Fourier neural operator for plasma modelling, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] N. Carey, L. Zanisi, S. Pamela, V. Gopakumar, J. Omotani, J. Buchanan, J. Brandstetter, F. Paischer, G. Galletti, and P. Setinek. Neural operator surrogate models of plasma edge simulations: feasibility and data efficiency, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Mohammad S. Khorrami, Pawan Goyal, Jaber R. Mianroodi, Bob Svendsen, Peter Benner, and Dierk Raabe. A physics-encoded fourier neural operator approach for surrogate modeling of divergence-free stress fields in solids, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Dhananjeyan Jeyaraj, Hamidreza Eivazi, Jendrik-Alexander Tröger, Stefan Wittek, Stefan Hartmann, and Andreas Rausch. A neural operator based hybrid microscale model for multiscale simulation of rate-dependent materials, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Zongyi Li, Daniel Zhengyu Huang, Burigede Liu, and Anima Anandkumar. Fourier neural operator with learned deformations for pdes on general geometries. J. Mach. Learn. Res., 24(1), January 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Haixu Wu, Huakun Luo, Haowen Wang, Jianmin Wang, and Mingsheng Long. Transolver: A fast transformer solver for pdes on general geometries, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[11] Huakun Luo, Haixu Wu, Hang Zhou, Lanxiang Xing, Yichen Di, Jianmin Wang, and Mingsheng Long. Transolver++: An accurate neural solver for pdes on million-scale geometries, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[12] Hang Zhou, Haixu Wu, Haonan Shangguan, Yuezhou Ma, Huikun Weng, Jianmin Wang, and Mingsheng Long. Transolver-3: Scaling up transformer solvers to industrial-scale geometries, 2026."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[13] S. Chandra Mouli, Danielle C. Maddix, Shima Alizadeh, Gaurav Gupta, Andrew Stuart, Michael W. Mahoney, and Yuyang Wang. Using uncertainty quantification to characterize and improve out-of-domain learning for pdes, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[14] Apostolos F. Psaros, Xuhui Meng, Zongren Zou, Ling Guo, and George Em Karniadakis. Uncertainty quantification in scientific machine learning: Methods, metrics, and comparisons. Journal of Computational Physics, 477:111902, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Daniel Musekamp, Marimuthu Kalimuthu, David Holzmüller, Makoto Takamoto, and Mathias Niepert. Active learning for neural PDE solvers. In The Thirteenth International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Balaji Lakshminarayanan, Alexander Pritzel, and Charles Blundell. Simple and scalable predictive uncertainty estimation using deep ensembles. In Proceedings of the 31st International Conference on Neural Information Processing Systems, NIPS’17, page 6405–6416, Red Hook, NY, USA, 2017. Curran Associates Inc."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Yarin Gal and Zoubin Ghahramani. Dropout as a bayesian approximation: representing model uncertainty in deep learning. In Proceedings of the 33rd International Conference on International Conference on Machine Learning - Volume 48, ICML’16, page 1050–1059. JMLR.org, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Albert Matveev, Sanmitra Ghosh, Aamal Hussain, James-Michael Leahy, and Michalis Michaelides. Light-weight diffusion multiplier and uncertainty quantification for fourier neural operators, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Erik Daxberger, Agustinus Kristiadi, Alexander Immer, Runa Eschenhagen, Matthias Bauer, and Philipp Hennig. Laplace redux - effortless bayesian deep learning. In M. Ranzato, A. Beygelzimer, Y. Dauphin, P.S. Liang, and J. Wortman Vaughan, editors, Advances in Neural Information Processing Systems, volume 34, pages 20089–20103. Curran Associates, Inc., 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Emilia Magnani, Marvin Pförtner, Tobias Weber, and Philipp Hennig. Linearization turns neural operators into function-valued gaussian processes. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Carl Edward Rasmussen and Christopher K. I. Williams. Gaussian Processes for Machine Learning. The MIT Press, 11 2005."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Carlos Mora, Amin Yousefpour, Shirin Hosseinmardi, Houman Owhadi, and Ramin Bostanabad. Operator learning with gaussian processes. Computer Methods in Applied Mechanics and Engineering, 434:117581, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] Pau Batlle, Matthieu Darcy, Bamdad Hosseini, and Houman Owhadi. Kernel methods are competitive for operator learning. Journal of Computational Physics, 496, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Matthew Lowery, John Turnage, Zachary Morrow, John D Jakeman, Akil Narayan, Shandian Zhe, and Varun Shankar. Kernel neural operators (knos) for scalable, memory-efficient, geometrically-flexible operator learning. arXiv preprint arXiv:2407.00809, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Pau Batlle, Yifan Chen, Bamdad Hosseini, Houman Owhadi, and Andrew M Stuart. Error analysis of kernel/gp methods for nonlinear and parametric pdes. Journal of Computational Physics, 520:113488, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] Houman Owhadi, Clint Scovel, and Tim Sullivan. On the brittleness of bayesian inference. SIAM Review, 57(4):566–582, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[27] Houman Owhadi and Gene Ryan Yoo. Kernel flows: From learning kernels from data into the abyss. Journal of Computational Physics, 389:22–47, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[28] Zongyi Li, Nikola Borislavov Kovachki, Chris Choy, Boyi Li, Jean Kossaifi, Shourya Prakash Otta, Mohammad Amin Nabian, Maximilian Stadler, Christian Hundt, Kamyar Azizzadenesheli, and Anima Anandkumar. Geometry-informed neural operator for large-scale 3d PDEs. In Thirty-seventh Conference on Neural Information Processing Systems, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[29] Andrew Gordon Wilson and Hannes Nickisch. Kernel interpolation for scalable structured gaussian processes (kiss-gp). In Proceedings of the 32nd International Conference on Machine Learning - Volume 37, ICML’15, page 1775–1784. JMLR.org, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[30] Shandian Zhe, Wei Xing, and Robert M. Kirby. Scalable high-order gaussian process regression. In Kamalika Chaudhuri and Masashi Sugiyama, editors, Proceedings of the Twenty-Second International Conference on Artificial Intelligence and Statistics, volume 89 of Proceedings of Machine Learning Research, pages 2611–2620. PMLR, 16–18 Apr 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Christopher Williams and Matthias Seeger. Using the nyström method to speed up kernel machines. In T. Leen, T. Dietterich, and V. Tresp, editors, Advances in Neural Information Processing Systems, volume 13. MIT Press, 2000."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Michalis Titsias. Variational learning of inducing variables in sparse gaussian processes. In David van Dyk and Max Welling, editors, Proceedings of the Twelfth International Conference on Artificial Intelligence and Statistics, volume 5 of Proceedings of Machine Learning Research, pages 567–574, Hilton Clearwater Beach Resort, Clearwater Beach, Florida USA, 16–18 Apr 2009. PMLR."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] James Hensman, Alexander Matthews, and Zoubin Ghahramani. Scalable Variational Gaussian Process Classification. In Guy Lebanon and S. V. N. Vishwanathan, editors, Proceedings of the Eighteenth International Conference on Artificial Intelligence and Statistics, volume 38 of Proceedings of Machine Learning Research, pages 351–360, San Diego, California, USA, 09–12 May 2015. PMLR."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Andrew Gordon Wilson, Zhiting Hu, Ruslan Salakhutdinov, and Eric P. Xing. Deep kernel learning. In Arthur Gretton and Christian C. Robert, editors, Proceedings of the 19th International Conference on Artificial Intelligence and Statistics, volume 51 of Proceedings of Machine Learning Research, pages 370–378, Cadiz, Spain, 09–11 May 2016. PMLR."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Wesley J. Maddox, Timur Garipov, Pavel Izmailov, Dmitry Vetrov, and Andrew Gordon Wilson. A simple baseline for Bayesian uncertainty in deep learning. Curran Associates Inc., Red Hook, NY, USA, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Christopher Bülte, Philipp Scholl, and Gitta Kutyniok. Probabilistic predictions with fourier neural operators. In NeurIPS 2024 Workshop on Bayesian Decision-making and Uncertainty, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Christopher Bülte, Philipp Scholl, and Gitta Kutyniok. Probabilistic neural operators for functional uncertainty quantification. Transactions on Machine Learning Research, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Jeremiah Zhe Liu, Shreyas Padhy, Jie Ren, Zi Lin, Yeming Wen, Ghassen Jerfel, Zachary Nado, Jasper Snoek, Dustin Tran, and Balaji Lakshminarayanan. A simple approach to improve single-model deep uncertainty via distance-awareness. Journal of Machine Learning Research, 24(42):1–63, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] David J. C. MacKay. Bayesian interpolation. Neural Computation, 4(3):415–447, 05 1992."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Hippolyt Ritter, Aleksandar Botev, and David Barber. A scalable laplace approximation for neural networks. In International Conference on Learning Representations, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] Emilia Magnani, Nicholas Krämer, Runa Eschenhagen, Lorenzo Rosasco, and Philipp Hennig. Approximate bayesian neural operators: Uncertainty quantification for parametric pdes. CoRR, abs/2208.01565, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] Tobias Weber, Emilia Magnani, Marvin Pförtner, and Philipp Hennig. Uncertainty quantification for fourier neural operators. In ICLR 2024 Workshop on AI4DifferentialEquations In Science, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] Felix Jimenez and Matthias Katzfuss. Vecchia gaussian process ensembles on internal representations of deep neural networks. In Yingzhen Li, Stephan Mandt, Shipra Agrawal, and Emtiyaz Khan, editors, Proceedings of The 28th International Conference on Artificial Intelligence and Statistics, volume 258 of Proceedings of Machine Learning Research, pages 3403–3411. PMLR, 03–05 May 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[44] Marc C. Kennedy and Anthony O’Hagan. Bayesian calibration of computer models. Journal of the Royal Statistical Society Series B: Statistical Methodology, 63(3):425–464, 01 2002."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[45] Dave Higdon, Marc Kennedy, James C. Cavendish, John A. Cafeo, and Robert D. Ryne. Combining field data and computer simulations for calibration and prediction. SIAM Journal on Scientific Computing, 26(2):448–466, 2004."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] J Loeppky, Derek Bingham, and W Welch. Computer model calibration or tuning in practice. Technometrics, submitted for publication, 2006."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Nasim Rahaman, Aristide Baratin, Devansh Arpit, Felix Draxler, Min Lin, Fred Hamprecht, Yoshua Bengio, and Aaron Courville. On the spectral bias of neural networks. In Kamalika Chaudhuri and Ruslan Salakhutdinov, editors, Proceedings of the 36th International Conference on Machine Learning, volume 97 of Proceedings of Machine Learning Research, pages 5301–5310. PMLR, 09–15 Jun 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Oscar Skean, Md Rifat Arefin, Dan Zhao, Niket Nikul Patel, Jalal Naghiyev, Yann LeCun, and Ravid Shwartz-Ziv. Layer by layer: Uncovering hidden representations in language models. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] Laurens van der Maaten and Geoffrey Hinton. Visualizing data using t-sne. Journal of Machine Learning Research, 9(86):2579–2605, 2008."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Michail Spitieris and Ingelin Steinsland. Bayesian calibration of imperfect computer models using physics-informed priors. Journal of Machine Learning Research, 24(108):1–39, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] Yanshuai Cao and David J. Fleet. Generalized product of experts for automatic and principled fusion of gaussian process predictions, 2015."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Simon Kornblith, Mohammad Norouzi, Honglak Lee, and Geoffrey E. Hinton. Similarity of neural network representations revisited. CoRR, abs/1905.00414, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] B. MacDonald, P. Ranjan, and H. Chipman. Gpfit: An r package for fitting a gaussian process model to deterministic simulator outputs. Journal of Statistical Software, 64(12):1–23, 2015."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[54] Amin Yousefpour, Zahra Zanjani Foumani, Mehdi Shishehbor, Carlos Mora, and Ramin Bostanabad. Gp+: A python library for kernel-based learning via gaussian processes. Advances in Engineering Software, 195:103686, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[55] Hao Chen, Lili Zheng, Raed Al Kontar, and Garvesh Raskutti. Gaussian process parameter estimation using mini-batch stochastic gradient descent: Convergence guarantees and empirical benefits. Journal of Machine Learning Research, 23(227):1–59, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[56] Xianjin Yang and Houman Owhadi. A mini-batch method for solving nonlinear pdes with gaussian processes, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[57] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. In Proceedings of the 31st International Conference on Neural Information Processing Systems, NIPS’17, page 6000–6010, Red Hook, NY, USA, 2017. Curran Associates Inc."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[58] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for image recognition, 2015."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[59] Dan Hendrycks and Kevin Gimpel. Gaussian error linear units (gelus), 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[60] Ilya Loshchilov and Frank Hutter. Decoupled weight decay regularization, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[61] Angel X. Chang, Thomas Funkhouser, Leonidas Guibas, Pat Hanrahan, Qixing Huang, Zimo Li, Silvio Savarese, Manolis Savva, Shuran Song, Hao Su, Jianxiong Xiao, Li Yi, and Fisher Yu. Shapenet: An information-rich 3d model repository, 2015."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[62] Nobuyuki Umetani and Bernd Bickel. Learning three-dimensional flow for interactive aerodynamic design. ACM Trans. Graph., 37(4), July 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[63] Murat Seckin Ayhan and Philipp Berens. Test-time data augmentation for estimation of heteroscedastic aleatoric uncertainty in deep neural networks. In Medical Imaging with Deep Learning, 2018."
+    }
+  ]
+}

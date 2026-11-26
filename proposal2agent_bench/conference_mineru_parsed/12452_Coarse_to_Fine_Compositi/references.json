@@ -1,0 +1,148 @@
+{
+  "source": "12452_Coarse_to_Fine_Compositi.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Michael Albergo, Nicholas M Boffi, and Eric Vanden-Eijnden. Stochastic interpolants: A unifying framework for flows and diffusions. Journal of Machine Learning Research, 26(209):1–80, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Omer Bar-Tal, Lior Yariv, Yaron Lipman, and Tali Dekel. Multidiffusion: Fusing diffusion paths for controlled image generation. arXiv preprint arXiv:2302.08113, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yilun Du and Leslie Pack Kaelbling. Position: Compositional generative modeling: A single model is not all you need. In Forty-first International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Leon A Gatys, Alexander S Ecker, and Matthias Bethge. Image style transfer using convolutional neural networks. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 2414–2423, 2016."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Dibya Ghosh, Abhishek Gupta, Ashwin Reddy, Justin Fu, Coline Manon Devin, Benjamin Eysenbach, and Sergey Levine. Learning to reach goals via iterated supervised learning. In International Conference on Learning Representations, 2021. [https://openreview.net/forum?id=rALA0Xo6yNJ](https://openreview.net/forum?id=rALA0Xo6yNJ)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Jonathan Ho, Ajay Jain, and Pieter Abbeel. Denoising diffusion probabilistic models. Advances in neural information processing systems, 33:6840–6851, 2020."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Ziqi Huang, Yinan He, Jiashuo Yu, Fan Zhang, Chenyang Si, Yuming Jiang, Yuanhan Zhang, Tianxing Wu, Qingyang Jin, Nattapol Chanpaisit, et al. Vbench: Comprehensive benchmark suite for video generative models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 21807–21818, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Subin Kim, Seoung Wug Oh, Jui-Hsien Wang, Joon-Young Lee, and Jinwoo Shin. Tuning-free multi-event long video generation via synchronized coupled sampling. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 6418–6429, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Ilya Kostrikov, Ashvin Nair, and Sergey Levine. Offline reinforcement learning with implicit q-learning. arXiv preprint arXiv:2110.06169, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yuseung Lee, Kunho Kim, Hyunjin Kim, and Minhyuk Sung. Syncdiffusion: Coherent montage via synchronized joint diffusions. Advances in Neural Information Processing Systems, 36:50648–50660, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, and Matthew Le. Flow matching for generative modeling. In The Eleventh International Conference on Learning Representations, 2023. [https://openreview.net/forum?id=PqvMRDCJT9t](https://openreview.net/forum?id=PqvMRDCJT9t)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yunhao Luo, Utkarsh Aashu Mishra, Yilun Du, and Danfei Xu. Generative trajectory stitching through diffusion composition. In The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2026. [https://openreview.net/forum?id=VCTt5DXiBe](https://openreview.net/forum?id=VCTt5DXiBe)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Corey Lynch, Mohi Khansari, Ted Xiao, Vikash Kumar, Jonathan Tompson, Sergey Levine, and Pierre Sermanet. Learning latent plans from play. In Conference on robot learning, pages 1113–1132. Pmlr, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Chenlin Meng, Yutong He, Yang Song, Jiaming Song, Jiajun Wu, Jun-Yan Zhu, and Stefano Ermon. SDEdit: Guided image synthesis and editing with stochastic differential equations. In International Conference on Learning Representations, 2022. [https://openreview.net/forum?id=aBsCjcPu\\_tE](https://openreview.net/forum?id=aBsCjcPu_tE)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Utkarsh Aashu Mishra, Shangjie Xue, Yongxin Chen, and Danfei Xu. Generative skill chaining: Long-horizon skill planning with diffusion models. In Conference on Robot Learning, pages 2905–2925. PMLR, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Utkarsh Aashu Mishra, David He, Yongxin Chen, and Danfei Xu. Compositional diffusion with guided search for long-horizon planning. In The Fourteenth International Conference on Learning Representations, 2026. [https://openreview.net/forum?id=b8avf4F2hn](https://openreview.net/forum?id=b8avf4F2hn)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Seohong Park, Dibya Ghosh, Benjamin Eysenbach, and Sergey Levine. Hiql: Offline goal-conditioned rl with latent states as actions. Advances in Neural Information Processing Systems, 36:34866–34891, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Seohong Park, Kevin Frans, Benjamin Eysenbach, and Sergey Levine. OGBench: Benchmarking offline goal-conditioned RL. In The Thirteenth International Conference on Learning Representations, 2025. [https://openreview.net/forum?id=M992mjgKzI](https://openreview.net/forum?id=M992mjgKzI)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, et al. Learning transferable visual models from natural language supervision. In International conference on machine learning, pages 8748–8763. PmLR, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Robin Rombach, Andreas Blattmann, Dominik Lorenz, Patrick Esser, and Bjorn Ommer. High- ¨ resolution image synthesis with latent diffusion models. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 10684–10695, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jiaming Song, Chenlin Meng, and Stefano Ermon. Denoising diffusion implicit models. In International Conference on Learning Representations, 2021. [https://openreview.net/forum?id=St1giarCHLP](https://openreview.net/forum?id=St1giarCHLP)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Fu-Yun Wang, Wenshuo Chen, Guanglu Song, Han-Jia Ye, Yu Liu, and Hongsheng Li. Gen-l-video: Multi-text to long video generation via temporal co-denoising. arXiv preprint arXiv:2305.18264, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zhuoyi Yang, Jiayan Teng, Wendi Zheng, Ming Ding, Shiyu Huang, Jiazheng Xu, Yuanming Yang, Wenyi Hong, Xiaohan Zhang, Guanyu Feng, Da Yin, Yuxuan.Zhang, Weihan Wang, Yean Cheng, Bin Xu, Xiaotao Gu, Yuxiao Dong, and Jie Tang. Cogvideox: Text-to-video diffusion models with an expert transformer. In The Thirteenth International Conference on Learning Representations, 2025. [https://openreview.net/forum?id=LQzN6TRFg9](https://openreview.net/forum?id=LQzN6TRFg9)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jonathan S Yedidia, William Freeman, and Yair Weiss. Generalized belief propagation. Advances in neural information processing systems, 13, 2000."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jonathan S Yedidia, William T Freeman, and Yair Weiss. Constructing free-energy approximations and generalized belief propagation algorithms. IEEE Transactions on information theory, 51(7): 2282–2312, 2005."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Qinsheng Zhang, Jiaming Song, Xun Huang, Yongxin Chen, and Ming-Yu Liu. Diffcollage: Parallel generation of large content with diffusion models. In 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 10188–10198. IEEE, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Richard Zhang, Phillip Isola, Alexei A Efros, Eli Shechtman, and Oliver Wang. The unreasonable effectiveness of deep features as a perceptual metric. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 586–595, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yixin Zhang, Yunhao Luo, Utkarsh Aashu Mishra, Woo Chul Shin, Yongxin Chen, and Danfei Xu. Compositional visual planning via inference-time diffusion scaling. In The Fourteenth International Conference on Learning Representations, 2026. [https://openreview.net/forum?id=EEONns7ae4](https://openreview.net/forum?id=EEONns7ae4)."
+    }
+  ]
+}

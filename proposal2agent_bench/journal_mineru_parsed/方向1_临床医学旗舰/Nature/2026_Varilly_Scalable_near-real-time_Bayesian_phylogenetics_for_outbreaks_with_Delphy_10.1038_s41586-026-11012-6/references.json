@@ -1,0 +1,323 @@
+{
+  "source": "方向1_临床医学旗舰/Nature/2026_Varilly_Scalable_near-real-time_Bayesian_phylogenetics_for_outbreaks_with_Delphy_10.1038_s41586-026-11012-6.pdf",
+  "references_heading_detected": false,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "1. Gire, S. K. et al. Genomic surveillance elucidates Ebola virus origin and transmission during the 2014 outbreak. Science 345, 1369–1372 (2014)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "2. Metsky, H. C. et al. Zika virus evolution and spread in the Americas. Nature 546, 411–415 (2017)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "3. O’Toole, Á. et al. APOBEC3 deaminase editing in mpox virus as evidence for sustained human transmission since at least 2016. Science 382, 595–600 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "4. Parker, E. et al. Genomics reveals zoonotic and sustained human mpox spread in West Africa. Nature 643, 1343–1351 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "5. Rambaut, A. et al. A dynamic nomenclature proposal for SARS-CoV-2 lineages to assist genomic epidemiology. Nat. Microbiol. 5, 1403–1407 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "6. Kraemer, M. U. G. et al. Spatiotemporal invasion dynamics of SARS-CoV-2 lineage B.1.1.7 emergence. Science 373, 889–895 (2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "7. McCrone, J. T. et al. Context-specific emergence and growth of the SARS-CoV-2 Delta variant. Nature 610, 154–160 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "8. Viana, R. et al. Rapid epidemic expansion of the SARS-CoV-2 Omicron variant in southern Africa. Nature 603, 679–686 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "9. Didelot, X., Fraser, C., Gardy, J. & Colijn, C. Genomic infectious disease epidemiology in partially sampled and ongoing outbreaks. Mol. Biol. Evol. 34, 997–1007 (2017)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "10. Lau, M. S. Y., Marion, G., Streftaris, G. & Gibson, G. A systematic Bayesian integration of epidemiological and genetic data. PLoS Comput. Biol. 11, e1004633 (2015)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "11. Klinkenberg, D., Backer, J. A., Didelot, X., Colijn, C. & Wallinga, J. Simultaneous inference of phylogenetic and transmission trees in infectious disease outbreaks. PLoS Comput. Biol. 13, e1005495 (2017)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "12. Specht, I. et al. JUNIPER: reconstructing transmission events from next-generation sequencing data at scale. Preprint at medRxiv [https://doi.org/10.1101/2025.03.02.25323192](https://doi.org/10.1101/2025.03.02.25323192)(2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "13. Proposed new B.1 sublineage circulating in India, issue #38, cov-lineages/pangodesignation. GitHub [https://github.com/cov-lineages/pango-designation/issues/38](https://github.com/cov-lineages/pango-designation/issues/38)(2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "14. Baele, G. et al. BEAST X for Bayesian phylogenetic, phylogeographic and phylodynamic inference. Nat. Methods 22, 1653–1656 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "15. Bouckaert, R. et al. BEAST 2.5: an advanced software platform for Bayesian evolutionary analysis. PLoS Comput. Biol. 15, e1006650 (2019)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "16. Höhna, S. et al. RevBayes: Bayesian phylogenetic inference using graphical models and an interactive model-specification language. Syst. Biol. 65, 726–736 (2016)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "17. Ronquist, F. et al. MrBayes 3.2: efficient Bayesian phylogenetic inference and model choice across a large model space. Syst. Biol. 61, 539–542 (2012)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "18. Ye, C. et al. matOptimize: a parallel tree optimization method enables online phylogenetics for SARS-CoV-2. Bioinformatics 38, 3734–3740 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "19. Kramer, A. M. et al. Online phylogenetics with matOptimize produces equivalent trees and is dramatically more efficient for large SARS-CoV-2 phylogenies than de novo and maximum-likelihood implementations. Syst. Biol. 72, 1039–1051 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "20. Wertheim, J. O., Steel, M. & Sanderson, M. J. Accuracy in near-perfect virus phylogenies. Syst. Biol. 71, 426–438 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "21. Dudas, G. et al. Virus genomes reveal factors that spread and sustained the Ebola epidemic. Nature 544, 309–315 (2017)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "22. Lemieux, J. E. et al. Phylogenetic analysis of SARS-CoV-2 in Boston highlights the impact of superspreading events. Science 371, eabe3261 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "23. andersen-lab/avian-influenza: consensus sequences for U.S. H5N1 clade 2.3.4.4b. GitHub [https://github.com/andersen-lab/avian-influenza](https://github.com/andersen-lab/avian-influenza) (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "24. Nguyen, T.-Q. et al. Emergence and interstate spread of highly pathogenic avian influenza A(H5N1) in dairy cattle in the United States. Science 388, eadq0900 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "25. Khare, S. et al. GISAID’s role in pandemic response. China CDC Wkly 3, 1049–1051 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "26. Rambaut, A. et al. The genomic and epidemiological dynamics of human influenza A virus. Nature 453, 615–619 (2008)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "27. Hadfield, J. et al. Nextstrain: real-time tracking of pathogen evolution. Bioinformatics 34, 4121–4123 (2018)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "28. McBroome, J. et al. A daily-updated database and tools for comprehensive SARS-CoV-2 mutation-annotated trees. Mol. Biol. Evol. 38, 5819–5824 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "29. Turakhia, Y. et al. Ultrafast Sample placement on Existing tRees (UShER) enables real-time phylogenetics for the SARS-CoV-2 pandemic. Nat. Genet. 53, 809–816 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "30. Minh, B. Q. et al. IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era. Mol. Biol. Evol. 37, 1530–1534 (2020)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "31. De Maio, N. et al. Maximum likelihood pandemic-scale phylogenetics. Nat. Genet. 55, 746–752 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "32. Sagulenko, P., Puller, V. & Neher, R. A. TreeTime: maximum-likelihood phylodynamic analysis. Virus Evol. 4, vex042 (2018)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "33. du Plessis, L. et al. Establishment and lineage dynamics of the SARS-CoV-2 epidemic in the UK. Science 371, 708–712 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "34. Nielsen, R. Mutations as missing data: inferences on the ages and distributions of nonsynonymous and synonymous mutations. Genetics 159, 401–411 (2001)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "35. Nielsen, R. Mapping mutations on phylogenies. Syst. Biol. 51, 729–739 (2002)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "36. Hwang, D. G. & Green, P. Bayesian Markov chain Monte Carlo sequence analysis reveals varying neutral substitution patterns in mammalian evolution. Proc. Natl Acad. Sci. USA 101, 13994–14001 (2004)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "37. Lartillot, N. Conjugate Gibbs sampling for Bayesian phylogenetic models. J. Comput. Biol. 13, 1701–1722 (2006)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "38. Mateiu, L. & Rannala, B. Inferring complex DNA substitution processes on phylogenies using uniformization and data augmentation. Syst. Biol. 55, 259–269 (2006)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "39. Rodrigue, N., Philippe, H. & Lartillot, N. Uniformization for sampling realizations of Markov processes: applications to Bayesian implementations of codon substitution models. Bioinformatics 24, 56–62 (2008)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "40. de Koning, A. P. J., Gu, W. & Pollock, D. D. Rapid likelihood analysis on large phylogenies using partial sampling of substitution histories. Mol. Biol. Evol. 27, 249–265 (2010)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "41. de Koning, A. P. J., Gu, W., Castoe, T. A. & Pollock, D. D. Phylogenetics, likelihood, evolution and complexity. Bioinformatics 28, 2989–2990 (2012)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "42. Irvahn, J. & Minin, V. N. Phylogenetic stochastic mapping without matrix exponentiation. J. Comput. Biol. 21, 676–690 (2014)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "43. Felsenstein, J. Evolutionary trees from DNA sequences: a maximum likelihood approach. J. Mol. Evol. 17, 368–376 (1981)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "44. Brooks, S., Gelman, A., Jones, G. & Meng, X.-L. Handbook of Markov Chain Monte Carlo (CRC Press, 2011)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "45. Metropolis, N., Rosenbluth, A. W., Rosenbluth, M. N., Teller, A. H. & Teller, E. Equation of state calculations by fast computing machines. J. Chem. Phys. 21, 1087–1092 (1953)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "46. Hastings, W. K. Monte Carlo sampling methods using Markov chains and their applications. Biometrika 57, 97–109 (1970)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "47. Mendes, F. K., Bouckaert, R., Carvalho, L. M. & Drummond, A. J. How to validate a Bayesian evolutionary model. Syst. Biol. 74, 158–175 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "48. Berling, L. et al. Accurate Bayesian phylogenetic point estimation using a tree distribution parameterized by clade probabilities. PLoS Comput. Biol. 21, e1012789 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "49. Baele, G. et al. HIPSTR: highest independent posterior subtree reconstruction in TreeAnnotator X. Bioinformatics 41, btaf488 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "50. Gao, J. et al. Biological causes and impacts of rugged tree landscapes in phylodynamic inference. Proc. Natl Acad. Sci. USA 123, e2510938123 (2026)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "51. Gill, M. S. et al. Improving Bayesian population dynamics inference: a coalescent-based model for multiple loci. Mol. Biol. Evol. 30, 713–724 (2013)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "52. Hasegawa, M., Kishino, H. & Yano, T. Dating of the human-ape splitting by a molecular clock of mitochondrial DNA. J. Mol. Evol. 22, 160–174 (1985)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "53. Worobey, M. et al. Preliminary report on genomic epidemiology of the 2024 H5N1influenza A virus outbreak in U.S. cattle (part 1 of 2). Virological [https://virological.org/t/preliminary-report-on-genomic-epidemiology-of-the-2024-h5n1-influenza-a-virus-outbreak-in-u-s-cattle-part-1-of-2/970](https://virological.org/t/preliminary-report-on-genomic-epidemiology-of-the-2024-h5n1-influenza-a-virus-outbreak-in-u-s-cattle-part-1-of-2/970) (2024)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "54. Tsui, J. L.-H. et al. Genomic assessment of invasion dynamics of SARS-CoV-2 Omicron BA.1. Science 381, 336–343 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "55. Howard-Snyder, W. et al. The structure of deviations from maximum parsimony for denselysampled data and applications for clade support estimation. IEEE Trans. Comput. Biol. Bioinform. 22, 2608–2618 (2025)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "56. Rambaut, A., Drummond, A. J., Xie, D., Baele, G. & Suchard, M. A. Posterior summarization in Bayesian phylogenetics using Tracer 1.7. Syst. Biol. 67, 901–904 (2018)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "57. Heled, J. & Bouckaert, R. R. Looking for trees in the forest: summary tree from posterior samples. BMC Evol. Biol. 13, 221 (2013)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "58. Magee, A., Karcher, M., Matsen, F. A. IV & Minin, V. M. How trustworthy is your tree? Bayesian phylogenetic effective sample size through the lens of Monte Carlo error. Bayesian Anal. 19, 565–593 (2024)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "59. Katoh, K. & Standley, D. M. MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Mol. Biol. Evol. 30, 772–780 (2013)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "60. Varilly, P. et al. Data for ‘Scalable near-real-time Bayesian phylogenetics for outbreaks with Delphy’. Zenodo [https://doi.org/10.5281/zenodo.17899935](https://doi.org/10.5281/zenodo.17899935) (2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "61. Varilly, P. et al. Code for ‘Scalable near-real-time Bayesian phylogenetics for outbreaks with Delphy’. Zenodo [https://doi.org/10.5281/zenodo.11922813](https://doi.org/10.5281/zenodo.11922813) (2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "62. Varilly, P. et al. Code for ‘Scalable near-real-time Bayesian phylogenetics for outbreaks with Delphy’. Zenodo [https://doi.org/10.5281/zenodo.11998924](https://doi.org/10.5281/zenodo.11998924) (2026)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "63. Varilly, P. et al. Code for ‘Scalable near-real-time Bayesian phylogenetics for outbreaks with Delphy’. Zenodo [https://doi.org/10.5281/zenodo.20717608](https://doi.org/10.5281/zenodo.20717608) (2026)."
+    }
+  ]
+}

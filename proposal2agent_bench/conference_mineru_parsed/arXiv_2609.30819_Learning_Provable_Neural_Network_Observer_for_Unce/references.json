@@ -1,0 +1,228 @@
+{
+  "source": "arXiv_2609.30819_Learning_Provable_Neural_Network_Observer_for_Unce.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "L. A. Mozelli and R. L. S. Adriano. On computational issues for stability analysis of LPV systems using parameter-dependent Lyapunov functions and LMIs. International Journal of Robust and Nonlinear Control, 29(10):3267–3277, 2019. doi: https://doi.org/10.1002/rnc.4528. URL [https://onlinelibrary.wiley.com/doi/abs/10.1002/rnc.4528.](https://onlinelibrary.wiley.com/doi/abs/10.1002/rnc.4528)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "A. Alan, T. G. Molnar, E. Daş, A. D. Ames, and G. Orosz. Disturbance observers for robust safety-critical control with control barrier functions. IEEE Control Systems Letters, 7:1123–1128, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Y. Alqudsi. Advanced control techniques for high maneuverability trajectory tracking in autonomous aerial robots. In 2024 1st International Conference on Emerging Technologies for Dependable Internet of Things (ICETI), pages 1–8. IEEE, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "A. Banaszuk, V. A. Fonoberov, T. A. Frewen, M. Kobilarov, G. Mathew, I. Mezic, A. Pinto, T. Sahai, H. Sane, A. Speranzon, and A. Surana. Scalable approach to uncertainty quantification and robust design of interconnected dynamical systems. Annual Reviews in Control, 35(1):77–98, 2011. ISSN 1367-5788. doi: https://doi.org/10.1016/j.arcontrol.2011.03.005. URL [https://www.sciencedirect.com/science/article/pii/S136757881100006X.](https://www.sciencedirect.com/science/article/pii/S136757881100006X)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "F. Berkenkamp, M. Turchetta, A. P. Schoellig, and A. Krause. Safe model-based reinforcement learning with stability guarantees. In Advances in Neural Information Processing Systems 30, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "J. T. Bosworth. Linearized aerodynamic and control law models of the X-29A airplane and comparison with flight data. NASA Technical Memorandum, NASA/STI Accession number: 19920009932, Feb. 1992."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Y.-C. Chang, N. Roohi, and S. Gao. Neural Lyapunov control. In Advances in Neural Information Processing Systems 32, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "B. Chen, H. Zhang, X. Liu, and C. Lin. Neural observer and adaptive neural control design for a class of nonlinear systems. IEEE Transactions on Neural Networks and Learning Systems, 29(9): 4261–4271, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "S. Chen, S. Cai, T. Chen, C. Xu, and J. Chu. Neural observer with Lyapunov stability guarantee for uncertain nonlinear systems. IEEE Transactions on Neural Networks and Learning Systems, 35(8): 11527–11541, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Y. Chow, O. Nachum, E. Duenez-Guzman, and M. Ghavamzadeh. A Lyapunov-based approach to safe reinforcement learning. In Advances in Neural Information Processing Systems 31, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "A. Das, R. D. Yadav, S. Sun, M. Sun, S. Kaski, and W. Pan. Dronediffusion: Robust quadrotor dynamics learning with diffusion models. In 2025 IEEE International Conference on Robotics and Automation (ICRA), pages 1604–1610. IEEE, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "C. Dawson, S. Gao, and C. Fan. Safe control with learned certificates: A survey of neural Lyapunov, barrier, and contraction methods for robotics and control. IEEE Transactions on Robotics, 39(3): 1749–1767, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "G. De Tommasi. Plasma magnetic control in tokamak devices. Journal of Fusion Energy, 38(3): 406–436, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "M. P. Deisenroth and C. E. Rasmussen. PILCO: A model-based and data-efficient approach to policy search. In Proceedings of the 28th International Conference on Machine Learning, 2011."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "M. Fazlyab, A. Robey, H. Hassani, M. Morari, and G. J. Pappas. Efficient and accurate estimation of Lipschitz constants for deep neural networks. In Advances in Neural Information Processing Systems 32, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "F. Gu, H. Yin, L. El Ghaoui, M. Arcak, P. Seiler, and M. Jin. Recurrent neural network controllers synthesis with stability guarantees for partially observed systems. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 36, pages 5385–5394, 2022. doi: 10.1609/aaai.v36i5. 20476."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "B.-Z. Guo and Z.-l. Zhao. On the convergence of an extended state observer for nonlinear systems with uncertainty. Systems & Control Letters, 60(6):420–430, 2011."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "J. Han. From PID to active disturbance rejection control. IEEE Transactions on Industrial Electronics, 56(3):900–906, 2009."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "L. Hewing, K. P. Wabersich, M. Menner, and M. N. Zeilinger. Learning-based model predictive control: Toward safe learning in control. Annual Review of Control, Robotics, and Autonomous Systems, 3(1):269–296, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "S. Hou, C. Wang, Y. Chu, and J. Fei. Neural-observer-based terminal sliding mode control: Design and application. IEEE Transactions on Fuzzy Systems, 30(11):4800–4814, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "M. Izadi and R. Faieghi. High-gain disturbance observer for robust trajectory tracking of quadrotors. Control Engineering Practice, 145:105854, 2024. ISSN 0967-0661. doi: https://doi.org/10.1016/j.conengprac.2024.105854. URL [https://www.sciencedirect.com/science/article/pii/S0967066124000145](https://www.sciencedirect.com/science/article/pii/S0967066124000145)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "H. R. Karimi. Robust H-infinity filter design for uncertain linear systems over network with networkinduced delays and output quantization. Modeling, Identification and Control, 30(1):27, 2009."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "H. Khalil. Nonlinear Systems. Pearson Education. Prentice Hall, 2002. ISBN 9780130673893. URL [https://books.google.com.tw/books?id=t\\_d1QgAACAAJ.](https://books.google.com.tw/books?id=t_d1QgAACAAJ)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "D. P. Kingma and J. Ba. Adam: A method for stochastic optimization. In 3rd International Conference on Learning Representations, 2015."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "J. Nie and L. Wang. Regularization methods for SDP relaxations in large-scale polynomial optimization. SIAM Journal on Optimization, 22(2):408–428, 2012. doi: 10.1137/110825844. URL [https://doi.org/10.1137/110825844.](https://doi.org/10.1137/110825844)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "P. Pauli, N. Funcke, D. Gramlich, M. A. Msalmi, and F. Allgöwer. Neural network training under semidefinite constraints. In 2022 IEEE 61st Conference on Decision and Control (CDC), pages 2731–2736, 2022. doi: 10.1109/CDC51059.2022.9992331."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Z. Pu, R. Yuan, J. Yi, and X. Tan. A class of adaptive extended state observers for nonlinear disturbed systems. IEEE Transactions on Industrial Electronics, 62(9):5858–5869, 2015."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "G. Shi, X. Shi, M. O’Connell, R. Yu, K. Azizzadenesheli, A. Anandkumar, Y. Yue, and S.-J. Chung. Neural lander: Stable drone landing control using learned dynamics. In 2019 International Conference on Robotics and Automation (ICRA), pages 9784–9790. IEEE, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Y. Shtessel, C. Edwards, L. Fridman, A. Levant, et al. Sliding mode control and observation, volume 10. Springer, 2014."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "S. E. Talole, J. P. Kolhe, and S. B. Phadke. Extended-state-observer-based control of flexiblejoint system with experimental validation. IEEE Transactions on Industrial Electronics, 57(4): 1411–1419, 2009."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "C. P. Tan and C. Edwards. An LMI approach for designing sliding mode observers. International Journal of Control, 74(16):1559–1568, 2001."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "G. Tartaglione, M. Ariola, W. Bie, L. E. Di Grazia, M. Mattei, and A. Mele. Plasma magnetic control for DEMO tokamak using MPC. In 2022 IEEE Conference on Control Technology and Applications (CCTA), pages 825–830. IEEE, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "G. Tian, B. Li, Q. Zhao, and G. Duan. High-precision trajectory tracking control for free-flying space manipulators with multiple constraints and system uncertainties. IEEE Transactions on Aerospace and Electronic Systems, 60(1):789–801, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "A. Wächter and L. T. Biegler. On the implementation of an interior-point filter line-search algorithm for large-scale nonlinear programming. Mathematical programming, 106(1):25–57, 2006."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Y. Wang and X. Xu. Disturbance observer-based robust control barrier functions. In 2023 American Control Conference (ACC), pages 3681–3687. IEEE, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "J. Wu, A. Clark, Y. Kantaros, and Y. Vorobeychik. Neural Lyapunov control for discrete-time systems. In Advances in Neural Information Processing Systems 36, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Y. Xiong and M. Saif. Sliding mode observer for nonlinear uncertain systems. IEEE Transactions on Automatic Control, 46(12):2012–2017, 2001."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "L. Yang, H. Dai, Z. Shi, C.-J. Hsieh, R. Tedrake, and H. Zhang. Lyapunov-stable neural control for state and output feedback: A novel formulation. In R. Salakhutdinov, Z. Kolter, K. Heller, A. Weller, N. Oliver, J. Scarlett, and F. Berkenkamp, editors, Proceedings of the 41st International Conference on Machine Learning, volume 235 of Proceedings of Machine Learning Research, pages 56033–56046. PMLR, 2024. URL [https://proceedings.mlr.press/v235/yang24f.html.](https://proceedings.mlr.press/v235/yang24f.html)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "T. Yang, K. Chai, J. Ji, Y. Wu, C. Xu, and F. Gao. Ground-effect-aware modeling and control for multicopters. IEEE/ASME Transactions on Mechatronics, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "H. Yin, P. Seiler, and M. Arcak. Stability analysis using quadratic constraints for systems with neural network controllers. IEEE Transactions on Automatic Control, 67(4):1980–1987, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "S. Zhang and C. Fan. Learning to stabilize high-dimensional unknown systems using Lyapunovguided exploration. In A. Abate, M. Cannon, K. Margellos, and A. Papachristodoulou, editors, Proceedings of the 6th Annual Learning for Dynamics & Control Conference, volume 242 of Proceedings of Machine Learning Research, pages 52–67. PMLR, 15–17 Jul 2024. URL [https://proceedings.mlr.press/v242/zhang24a.html.](https://proceedings.mlr.press/v242/zhang24a.html)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "J. Zhao and L. Mili. A decentralized H-infinity unscented Kalman filter for dynamic state estimation against uncertainties. IEEE Transactions on Smart Grid, 10(5):4870–4880, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "J. Zhao and L. Mili. A theoretical framework of robust H-infinity unscented Kalman filter and its application to power system dynamic state estimation. IEEE Transactions on Signal Processing, 67(10):2734–2746, 2019."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "R. Zhou, T. Quartz, H. De Sterck, and J. Liu. Neural Lyapunov control of unknown nonlinear systems with stability guarantees. In Advances in Neural Information Processing Systems 35, 2022."
+    }
+  ]
+}

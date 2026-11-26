@@ -1,0 +1,268 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Journal_of_the_American_Medical_Informatics_Association/2026_Hu_Information_extraction_from_clinical_notes_are_we_ready_to_switch_to_large_langu_10.1093_jamia_ocaf213.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "1. Gopal G, Suter-Crazzolara C, Toldo L, Eberhardt W. Digital transformation in healthcare—architectures of present and future information technologies. Clin Chem Lab Med. 2019;57:328-335. [https://doi.org/10.1515/cclm-2018-0658](https://doi.org/10.1515/cclm-2018-0658)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "2. Bhavnani SP, Parakh K, Atreja A, et al. 2017 roadmap for innovation—ACC health policy statement on healthcare transformation in the era of digital health, big data, and precision health. J Am Coll Cardiol. 2017;70:2696-2718. [https://doi.org/10.1016/j.jacc.2017.10.018](https://doi.org/10.1016/j.jacc.2017.10.018)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "3. Zhu R, Tu X, Huang J. Using deep learning based natural language processing techniques for clinical decision-making with EHRs. In: Dash S, Acharya BR, Mittal M, Abraham, A, Kelemen, A, eds. Deep Learning Techniques for Biomedical and Health Informatics. Vol. 68. Springer International Publishing; 2020: 257-295."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "4. Zhang Z, Wang B, Ahmed F, et al. The five Ws for information visualization with application to healthcare informatics. IEEE Trans Vis Comput Graph. 2013;1911:1895-1910. [https://doi.org/10.1109/TVCG.2013.89](https://doi.org/10.1109/TVCG.2013.89) 24029909"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "5. Sheikhalishahi S, Miotto R, Dudley JT, et al. Natural language processing of clinical notes on chronic diseases: systematic review. JMIR Med Inform. 2019;7:e12239. [https://doi.org/10.2196/12239](https://doi.org/10.2196/12239)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "6. Bose P, Srinivasan S, Sleeman WC IV, et al. A survey on recent named entity recognition and relationship extraction techniques on clinical texts. Appl Sci. 2021;11:8319."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "7. Nasar Z, Jaffry SW, Malik MK. Named entity recognition and relation extraction: state-of-the-art. ACM Comput Surv. 2022;54:1-39. [https://doi.org/10.1145/3445965](https://doi.org/10.1145/3445965)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "8. Kreimeyer K, Foster M, Pandey A, et al. Natural language processing systems for capturing and standardizing unstructured clinical information: a systematic review. J Biomed Inform. 2017;73:14-29. [https://doi.org/10.1016/j.jbi.2017.07.012](https://doi.org/10.1016/j.jbi.2017.07.012)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "9. Uzuner O, € South BR, Shen S, DuVall SL. 2010 i2b2/VA challenge on concepts, assertions, and relations in clinical text. J Am Med Inform Assoc. 2011;18:552-556. [https://doi.org/10.1136/amiajnl-2011-000203](https://doi.org/10.1136/amiajnl-2011-000203)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "10. Uzuner O, Bodnari A, Shen S, et al. Evaluating the state of the art in coreference resolution for electronic medical records. J Am Med Inform Assoc. 2012;19:786-791. [https://doi.org/10.1136/amiajnl-2011-000784](https://doi.org/10.1136/amiajnl-2011-000784)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "11. Uzuner O, € Solti I, Cadag E. Extracting medication information from clinical text. J Am Med Inform Assoc. 2010;17:514-518. [https://doi.org/10.1136/jamia.2010.003947](https://doi.org/10.1136/jamia.2010.003947)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "12. Uzuner O, € Goldstein I, Luo Y, Kohane I. Identifying patient smoking status from medical discharge records. J Am Med Inform Assoc. 2008;15:14-24. [https://doi.org/10.1197/jamia.M2408](https://doi.org/10.1197/jamia.M2408)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "13. Uzuner O. € Recognizing obesity and comorbidities in sparse data. J Am Med Inform Assoc. 2009;16:561-570. [https://doi.org/10.1197/jamia.M3115](https://doi.org/10.1197/jamia.M3115)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "14. Sun W, Rumshisky A, Uzuner O. Evaluating temporal relations in clinical text: 2012 i2b2 challenge. J Am Med Inform Assoc. 2013;20:806-813. [https://doi.org/10.1136/amiajnl-2013-001628](https://doi.org/10.1136/amiajnl-2013-001628)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "15. Henry S, Buchan K, Filannino M, Stubbs A, Uzuner O. 2018 n2c2 shared task on adverse drug events and medication extraction in electronic health records. J Am Med Inform Assoc. 2020;27:3-12. [https://doi.org/10.1093/jamia/ocz166](https://doi.org/10.1093/jamia/ocz166)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "16. Wang Y, Fu S, Shen F, et al. The 2019 n2c2/ohnlp track on clinical semantic textual similarity: overview. JMIR Med Inform. 2020;8: e23375. [https://doi.org/10.2196/23375](https://doi.org/10.2196/23375)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "17. Si Y, Wang J, Xu H, Roberts K. Enhancing clinical concept extraction with contextual embeddings. J Am Med Inform Assoc. 2019;26:1297-1304. [https://doi.org/10.1093/jamia/ocz096](https://doi.org/10.1093/jamia/ocz096)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "18. Alsentzer E, Murphy J, Boag W, et al. Publicly available clinical BERT embeddings. arXiv, arXiv:1904.03323, 2019, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "19. Wang Y, Wang L, Rastegar-Mojarad M, et al. Clinical information extraction applications: a literature review. J Biomed Inform. 2018;77:34-49. [https://doi.org/10.1016/j.jbi.2017.11.011](https://doi.org/10.1016/j.jbi.2017.11.011)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "20. Yang J, Jin H, Tang R, et al. Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond. ACM Trans Knowl Discov Data. 2024;186:1-32. [10.1145/3649506](https://doi.org/10.1145/3649506)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "21. Hadi MU, Al-Tashi Q, Qureshi R, et al. Large language models: a comprehensive survey of its applications, challenges, limitations, and future prospects. arXiv, arXiv:23589741, 2024, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "22. Myers D, Mohawesh R, Chellaboina VI, et al. Foundation and large language models: fundamentals, challenges, opportunities, and social impacts. Cluster Comput. 2024;27:1-26. [https://doi.org/10.1007/s10586-023-04203-7](https://doi.org/10.1007/s10586-023-04203-7)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "23. Zhang R, Guo J, Chen L, Fan Y, Cheng X. A review on question generation from natural language text. ACM Trans Inf Syst. 2022;40:1-43. [https://doi.org/10.1145/3468889](https://doi.org/10.1145/3468889)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "24. Chen Q, Hu Y, Peng X, et al. Benchmarking large language models for biomedical natural language processing applications and recommendations. Nat Commun. 2025 Apr 6;16(1):3280."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "25. Hu Y, Chen Q, Du J, et al. Improving large language models for clinical named entity recognition via prompt engineering. J Am Med Inform Assoc. 2024;31:1812-1820. [https://doi.org/10.1093/jamia/ocad259](https://doi.org/10.1093/jamia/ocad259)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "26. Liu Y, Han T, Ma S, et al. Summary of ChatGPT-related research and perspective towards the future of large language models. Meta Radiol. 2023;1:100017. [https://doi.org/10.1016/j.metrad.2023.100017](https://doi.org/10.1016/j.metrad.2023.100017)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "27. Liu F, Zheng L, Hongjian Z, et al. Large language models are poor clinical decision-makers: a comprehensive benchmark. arXiv, arXiv:24306315, 2024, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "28. Dagdelen J, Dunn A, Lee S, et al. Structured information extraction from scientific text with large language models. Nat Commun. 2024;15:1418. [https://doi.org/10.1038/s41467-024-45563-x](https://doi.org/10.1038/s41467-024-45563-x)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "29. Goel A, Gueta A, Gilon O, et al. LLMs accelerate annotation for medical information extraction. In: Machine Learning for Health (ML4H). PMLR; 2023:82–100."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "30. Richter-Pechanski P, Seiferling M, Kiriakou C, et al. Medication information extraction using local large language models. medRxiv, 2025, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "31. Hsu E, Ugbala M, Kookal KK, et al. Synthesized annotation guidelines are knowledge-lite boosters for clinical information extraction. arXiv, arXiv: 2504.02871, 2025, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "32. Keloth VK, Hu Y, Xie Q, et al. Advancing entity recognition in biomedicine via instruction tuning of large language models. Bioinformatics. 2024;40:btae163. [https://doi.org/10.1093/bioinfor-matics/btae163](https://doi.org/10.1093/bioinformatics/btae163)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "33. Andrew JJ, Vincent M, Burgun A, Garcelon N. Evaluating LLMs for temporal entity extraction from pediatric clinical text in rare diseases context. In: Proceedings of the First Workshop on Patient-Oriented Language Processing (CL4Health)@ LREC-COLING. ELRA and ICCL. 2024:145-152."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "34. Fornasiere R, Brunello N, Scotti V, Carman MJ. Medical information extraction with large language models. In: Proceedings of the 7th International Conference on Natural Language and Speech Processing (ICNLSP 2024). Association for Computational Linguistics; 2024:1-10."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "35. Sousa S, Jantscher M, Kroll € M, Kern R. Large language models for electronic health record de-identification in English and German. Information. 2025;16:112. [https://doi.org/10.3390/info16020112](https://doi.org/10.3390/info16020112)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "36. Wiest IC, Leßmann M-E, Wolf F, et al. Deidentifying medical documents with local, privacy-preserving large language models: the LLM-anonymizer. NEJM AI. 2025;2(4):477-488. [https://doi.org/10.1056/AIdbp2400537](https://doi.org/10.1056/AIdbp2400537)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "37. Hsu E, Roberts K. LLM-IE: a python package for biomedical generative information extraction with large language models. JAMIA Open. 2025;8:ooaf012. [https://doi.org/10.1093/jamiaopen/ooaf012](https://doi.org/10.1093/jamiaopen/ooaf012)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "38. Li J, Sun A, Han J, Li C. A survey on deep learning for named entity recognition. IEEE Trans Knowl Data Eng. 2020;34:50-70."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "39. Zhou G, Su J, Zhang J, Zhang M. Exploring various knowledge in relation extraction. In: Proceedings of the 43rd Annual Meeting of the Association for Computational Linguistics (ACL’05). Association for Computational Linguistics; 2005: 427-434."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "40. MTSamples—Medical transcription sample reports and examples. Accessed 25 Nov 2025. [https://www.mtsamples.com](https://www.mtsamples.com)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "41. Johnson AEW, Pollard TJ, Shen L, et al. MIMIC-III, a freely accessible critical care database. Sci Data. 2016;3:160035-160039. [https://doi.org/10.1038/sdata.2016.35](https://doi.org/10.1038/sdata.2016.35)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "42. Touvron H, Martin L, Stone K, et al. Llama 2: open foundation and fine-tuned chat models. arXiv, arXiv:2307.09288, 2023, pre-print: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "43. Dettmers T, Pagnoni A, Holtzman A, Zettlemoyer L. Qlora: efficient finetuning of quantized LLMs. Adv Neural Inf Process Syst. 2024;36:10088–10115."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "44. Wolf T, Debut L, Sanh V, et al. Huggingface’s transformers: stateof-the-art natural language processing. arXiv, arXiv:1910.03771, 2019, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "45. Kwon W, et al. Efficient memory management for large language model serving with paged attention. In: Proceedings of the 29th Symposium on Operating Systems Principles. ACM; 2023: 611-626."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "46. Gu Y, Tinn R, Cheng H, et al. Domain-specific language model pretraining for biomedical natural language processing. ACM Trans Comput Healthcare. 2022;3:1-23. [https://doi.org/10.1145/3458754](https://doi.org/10.1145/3458754)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "47. U.S. Energy Information Administration. How much carbon dioxide is produced per kilowatt hour of U.S. electricity generation? 2020. Accessed 25 Nov 2025. [https://www.eia.gov/tools/faqs/faq.php? id=74&t=11](https://www.eia.gov/tools/faqs/faq.php?%20id=74&t=11)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "48. Agrawal M, Hegselmann S, Lang H, et al. Large language models are few-shot clinical information extractors. arXiv, arXiv:2205.12689, 2022, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "49. Kannampallil TG, Schauer GF, Cohen T, Patel VL. Considering complexity in healthcare systems. J Biomed Inform. 2011; 44:943-947. [https://doi.org/10.1016/j.jbi.2011.06.006](https://doi.org/10.1016/j.jbi.2011.06.006)"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "50. Xie Q, Chen Q, Chen A, et al. Me LLaMA: foundation large language models for medical applications. arXiv, arXiv:2402.12749, 2024, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "51. Latif E, Fang L, Ma P, et al. Knowledge distillation of LLM for automatic scoring of science education assessments. arXiv, arXiv:2312.15842, 2024, preprint: not peer reviewed."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "52. Xu X, Li M, Tao C, et al. A survey on knowledge distillation of large language models. arXiv, arXiv:2402.13116, 2024, preprint: not peer reviewed."
+    }
+  ]
+}

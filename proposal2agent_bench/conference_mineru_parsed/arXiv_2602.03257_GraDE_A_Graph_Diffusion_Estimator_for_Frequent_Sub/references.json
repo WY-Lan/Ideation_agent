@@ -1,0 +1,233 @@
+{
+  "source": "arXiv_2602.03257_GraDE_A_Graph_Diffusion_Estimator_for_Frequent_Sub.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "[1] Rohan Asthana, Joschua Conrad, Youssef Dawoud, Maurits Ortmanns, and Vasileios Belagiannis. Multi-conditioned graph diffusion for neural architecture search. Transactions on Machine Learning Research, 2024. 25"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "[2] Aleksandar Bojchevski, Oleksandr Shchur, Daniel Zugner, ¨ and Stephan Gunnemann. NetGAN: Generating graphs via ¨ random walks. In International Conference on Machine Learning (ICML), 2018. 1, 2"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "[3] Andrew Campbell, Jason Yim, Regina Barzilay, Tom Rainforth, and Tommi Jaakkola. Generative flows on discrete state-spaces: Enabling multimodal flows with applications to protein co-design. In International Conference on Machine Learning (ICML), 2024. 17"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "[4] Nicola De Cao and Thomas Kipf. MolGAN: An implicit generative model for small molecular graphs. ArXiv, abs/1805.11973, 2018. 1, 2"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "[5] Tianqi Chen, Thierry Moreau, Ziheng Jiang, Lianmin Zheng, Eddie Yan, Meghan Cowan, Haichen Shen, Leyuan Wang, Yuwei Hu, Luis Ceze, Carlos Guestrin, and Arvind Krishnamurthy. TVM: An automated end-to-end optimizing compiler for deep learning. In USENIX Conference on Operating Systems Design and Implementation (OSDI), 2018. 32"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[6] L.P. Cordella, P. Foggia, C. Sansone, and M. Vento. A (sub)graph isomorphism algorithm for matching large graphs. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 26(10):1367–1372, 2004. 6"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[7] Xuanyi Dong and Yi Yang. NAS-Bench-201: Extending the scope of reproducible neural architecture search. In International Conference on Learning Representations (ICLR), 2020. 1, 6, 25"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[8] Wenqi Fan, Cheng-Yun Karen Liu, Yunqing Liu, Jiatong Li, Hang Li, Hui Liu, Jiliang Tang, and Qing Li. Generative diffusion models on graphs: Methods and applications. In International Joint Conference on Artificial Intelligence, 2023. 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[9] Tomaz Ho ˇ cevar and Janez Dem ˇ sar. A combinatorial approach ˇ to graphlet counting. Bioinformatics, 30(4):559–565, 2014. 1"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[10] Johan Ludwig William Valdemar Jensen. Sur les fonctions convexes et les inegalit ´ es entre les valeurs moyennes. ´ Acta mathematica, 30(1):175–193, 1906. 11"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[11] Jaehyeong Jo, Seul Lee, and Sung Ju Hwang. Score-based generative modeling of graphs via the system of stochastic differential equations. In International Conference on Machine Learning (ICML), 2022. 1"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[12] N. Kashtan, S. Itzkovitz, R. Milo, and U. Alon. Efficient sampling algorithm for estimating subgraph concentrations and detecting network motifs. Bioinformatics, 20(11):1746–1758, 2004. 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[13] Nikita Klyuchnikov, Ilya Trofimov, Ekaterina Artemova, Mikhail Salnikov, Maxim Fedorov, Alexander Filippov, and Evgeny Burnaev. NAS-Bench-NLP: Neural architecture search benchmark for natural language processing. IEEE Access, 10:45736–45747, 2022. 1, 6, 25"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[14] Jianxin Li, Qingyun Sun, Hao Peng, Beining Yang, Jia Wu, and Philip S. Yu. Adaptive subgraph neural network with reinforced critical structure mining. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 45(7): 8063–8080, 2023. 1"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[15] Yanxi Li, Minjing Dong, Yunhe Wang, and Chang Xu. Neural architecture search in a proxy validation loss landscape. In International Conference on Machine Learning (ICML), 2020. 1"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[16] Jenny Liu, Aviral Kumar, Jimmy Ba, Jamie Kiros, and Kevin Swersky. Graph normalizing flows. In Advances in Neural Information Processing Systems (NeurIPS), 2019. 1, 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[17] Xuesong Lu and Stephane Bressan. Sampling Connected ´ Induced Subgraphs Uniformly at Random. In International Conference on Scientific and Statistical Database Management (SSDBM), 2012. 1, 2, 4, 6, 21"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[18] R. Milo, S. Shen-Orr, S. Itzkovitz, N. Kashtan, D. Chklovskii, and U. Alon. Network motifs: Simple building blocks of complex networks. Science, 298(5594):824–827, 2002. 1, 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[19] Chenhao Niu, Yang Song, Jiaming Song, Shengjia Zhao, Aditya Grover, and Stefano Ermon. Permutation invariant graph generation via score-based generative modeling. In International Conference on Artificial Intelligence and Statistics (AISTATS), 2020. 1, 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[20] Carlos Oliver, Dexiong Chen, Vincent Mallet, Pericles Philippopoulos, and Karsten Borgwardt. Approximate network motif mining via graph learning, 2022. arXiv:2206.01008. 33"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[21] Pedro Paredes and Pedro Ribeiro. Towards a faster networkcentric subgraph census. In 2013 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM), 2013. 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[22] Pedro Paredes and Pedro Ribeiro. Rand-FaSE: Fast approximate subgraph census. Social Network Analysis and Mining, 5(1):17, 2015. 1, 2, 4, 6, 21"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[23] Yiming Qin, Manuel Madeira, Dorina Thanou, and Pascal Frossard. DeFoG: Discrete flow matching for graph generation. In International Conference on Machine Learning (ICML), 2025. 1, 2, 4, 6, 17, 26"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[24] Pedro Ribeiro and Fernando Silva. G-tries: An efficient data structure for discovering network motifs. In ACM Symposium on Applied Computing (SAC), 2010. 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[25] Pedro Ribeiro and Fernando Silva. Efficient Subgraph Frequency Estimation with G-Tries. In Algorithms in Bioinformatics, pages 238–249, 2010. 1, 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[26] Pedro Ribeiro, Pedro Paredes, Miguel E. P. Silva, David Aparicio, and Fernando Silva. A survey on subgraph counting: Concepts, algorithms, and applications to network motifs and graphlets. ACM Computing Surveys, 54(2):1–36, 2022. 1"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[27] Tanay Kumar Saha and Mohammad Al Hasan. Finding network motifs using MCMC sampling. In Complex Networks VI, pages 13–24, 2015. 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[28] Mohammad Salameh, Keith Mills, Negar Hassanpour, Fred Han, Shuting Zhang, Wei Lu, Shangling Jui, CHUNHUA ZHOU, Fengyu Sun, and Di Niu. AutoGO: Automated computation graph optimization for neural network evolution. In Advances in Neural Information Processing Systems (NeurIPS), 2023. 1"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[29] Chence Shi, Shitong Luo, Minkai Xu, and Jian Tang. Learning gradient fields for molecular conformation generation. In International Conference on Machine Learning (ICML), 2021. 1, 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[30] Martin Simonovsky and Nikos Komodakis. GraphVAE: Towards generation of small graphs using variational autoencoders. In International Conference on Artificial Neural Networks (ICANN), 2018. 1, 2, 6"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[31] Antoine Siraudin, Fragkiskos D. Malliaros, and Christopher Morris. Cometh: A continuous-time discrete-state graph diffusion model. Transactions on Machine Learning Research, 2025. 2"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[32] Pedro C. Vieira, Miguel E. P. Silva, and Pedro Manuel Pinto Ribeiro. Studying and improving graph neural network-based motif estimation, 2025. arXiv:2506.15709. 33"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[33] Clement Vignac, Igor Krawczuk, Antoine Siraudin, Bohan Wang, Volkan Cevher, and Pascal Frossard. DiGress: Discrete denoising diffusion for graph generation. In International Conference on Learning Representations (ICLR), 2023. 1, 2, 3, 4, 6, 16, 26"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[34] Xingchen Wan, Binxin Ru, Pedro M Esperança, and Zhenguo Li. On redundancy and diversity in cell-based neural architecture search. In International Conference on Learning Representations (ICLR), 2022. 1"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[35] Jianxin Wang, Yuannan Huang, Fang-Xiang Wu, and Yi Pan. Symmetry compression method for discovering network motifs. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 9(6):1776–1789, 2012. 2"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[36] Sebastian Wernicke. Efficient Detection of Network Motifs. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 3(4):347–359, 2006. 1, 2, 4, 6, 21"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[37] Ruofan Wu, Zhen Zheng, Feng Zhang, Chuanjie Liu, Zaifeng Pan, Jidong Zhai, and Xiaoyong Du. PluS: Highly efficient and expandable ml compiler with pluggable graph schedules. In USENIX Annual Technical Conference (USENIX ATC), 2025. 1"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[38] Zhe Xu, Ruizhong Qiu, Yuzhong Chen, Huiyuan Chen, Xiran Fan, Menghai Pan, Zhichen Zeng, Mahashweta Das, and Hanghang Tong. Discrete-state Continuous-time Diffusion for Graph Generation. In Advances in Neural Information Processing Systems (NeurIPS), 2024. 1, 2, 4, 26"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[39] Zhengxin Yang, Wanling Gao, Luzhou Peng, Yunyou Huang, Fei Tang, and Jianfeng Zhan. Younger: The first dataset for artificial intelligence-generated neural network architecture. ArXiv, abs/2406.15132, 2024. 1, 6, 25"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[40] Chris Ying, Aaron Klein, Esteban Real, Eric Christiansen, Kevin P. Murphy, and Frank Hutter. NAS-Bench-101: Towards reproducible neural architecture search. In International Conference on Machine Learning (ICML), 2019. 1, 6, 24"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[41] Rex Ying, Tianyu Fu, Andrew Wang, Jiaxuan You, Yu Wang, and Jure Leskovec. Representation learning for frequent subgraph mining, 2024. arXiv:2402.14367. 1, 33"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[42] Jiaxuan You, Rex Ying, Xiang Ren, William L. Hamilton, and Jure Leskovec. GraphRNN: Generating realistic graphs with deep auto-regressive models. In International Conference on Machine Learning (ICML), 2018. 2"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[43] Zhaoning Yu and Hongyang Gao. MAGE: Model-level graph neural networks explanations via motif-based graph generation. In International Conference on Learning Representations (ICLR), 2025. 1"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[44] Arber Zela, Julien Niklas Siems, Lucas Zimmer, Jovita Lukasik, Margret Keuper, and Frank Hutter. Surrogate NAS benchmarks: Going beyond the limited search spaces of tabular NAS benchmarks. In International Conference on Learning Representations (ICLR), 2022. 1, 25"
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[45] Shichang Zhang, Ziniu Hu, Arjun Subramonian, and Yizhou Sun. Motif-driven contrastive learning of graph representations. IEEE Transactions on Knowledge and Data Engineering, 36(8):4063–4075, 2024. 33"
+    }
+  ]
+}

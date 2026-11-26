@@ -1,0 +1,298 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Bunten_Scalable_data_harmonization_for_single-cell_image-based_profiling_with_CytoTable_10.1016_j.patter.2026.101514.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "• CytoTable is an open-source project, and its source code can be viewed and downloaded from [https://github.com/cytomining/cytotable](https://github.com/cytomining/cytotable) ([https://doi.org/10.5281/ZENODO.14888111](https://doi.org/10.5281/ZENODO.14888111))."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "• CytoTable’s installation and usage documentation is available at [https://cytomining.github.io/CytoTable/](https://cytomining.github.io/CytoTable/)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "• A brief tutorial on how to use CytoTable is available at [https://cytomining.github.io/CytoTable/tutorial.html](https://cytomining.github.io/CytoTable/tutorial.html)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "• A notebook-based example notebook showing CytoTable in use is available at [https://cytomining.github.io/CytoTable/examples/cytotable\\_mise\\_en\\_place.html](https://cytomining.github.io/CytoTable/examples/cytotable_mise_en_place.html)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "• A notebook-based example notebook showing CytoTable in use with cloud data is available at [https://cytomining.github.io/CytoTable/examples/cytotable\\_from\\_the\\_cloud.html](https://cytomining.github.io/CytoTable/examples/cytotable_from_the_cloud.html)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "• The repository containing the code used to conduct benchmarking and generate results is available at [https://github.com/cytomining/CytoTable-benchmarks](https://github.com/cytomining/CytoTable-benchmarks) ([https://doi.org/10.5281/ZENODO.15425830](https://doi.org/10.5281/ZENODO.15425830))."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "1. [Caicedo, J.C., Cooper, S., Heigwer, F., Warchal, S., Qiu, P., Molnar, C., Vasilevich, A.S., Barry, J.D., Bansal, H.S., Kraus, O., et al. (2017). Dataanalysis strategies for image-based cell profiling. Nat. Methods 14, 849–863](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref3)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "2. [Seal, S., Trapotsi, M.-A., Spjuth, O., Singh, S., Carreras-Puigvert, J., Greene, N., Bender, A., and Carpenter, A.E. (2025). Cell Painting: a decade of discovery and innovation in cellular imaging. Nat. Methods 22, 254–268](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref4)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "3. [Way, G.P., Sailem, H., Shave, S., Kasprowicz, R., and Carragher, N.O. (2023). Evolution and impact of high content imaging. SLAS Discov. 28, 292–305](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref5)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "4. [Cimini, B.A., Bankhead, P., D’Antuono, R., Fazeli, E., Fernandez-](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref6)Rodriguez, J., Fuster-Barceló , C., Haase, R., Jambor, H.K., Jones, M.L., [Jug, F., et al. (2024). The crucial role of bioimage analysts in scientific research and publication. J. Cell Sci. 137, jcs262322](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref6)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "5. [Cohen, J., Katz, D.S., Barker, M., Chue Hong, N., Haines, R., and Jay, C. (2021). The four pillars of research software engineering. IEEE Softw. 38, 97–105](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref7)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "6. [Carpenter, A.E., Jones, T.R., Lamprecht, M.R., Clarke, C., Kang, I.H., Friman, O., Guertin, D.A., Chang, J.H., Lindquist, R.A., Moffat, J., et al. (2006). CellProfiler: image analysis software for identifying and quantifying cell phenotypes. Genome Biol. 7, R100](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref8)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "7. [Stirling, D.R., Swain-Bowden, M.J., Lucas, A.M., Carpenter, A.E., Cimini, B.A., and Goodman, A. (2021). CellProfiler 4: improvements in speed, utility and usability. BMC Bioinf. 22, 433](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref9)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "8. [Moshkov, N., Bornholdt, M., Benoit, S., Smith, M., McQuin, C., Goodman, A., Senft, R.A., Han, Y., Babadi, M., Horvath, P., et al. (2024). Learning representations for image-based profiling of perturbations. Nat. Commun. 15, 1594](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref10)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "9. Molecular Devices. IN Carta: Image Analysis Software for High-Content Screening. [https://www.moleculardevices.com/products/cellular-imaging-systems/high-content-analysis/in-carta-image-analysis-software](https://www.moleculardevices.com/products/cellular-imaging-systems/high-content-analysis/in-carta-image-analysis-software)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "10. [Serrano, E., Chandrasekaran, S.N., Bunten, D., Brewer, K.I., Tomkinson, J., Kern, R., Bornholdt, M., Fleming, S.J., Pei, R., Arevalo, J., et al. (2025). Reproducible image-based profiling with Pycytominer. Nat. Methods 22, 677–680](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref2)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "11. [Lapatas, V., Stefanidakis, M., Jimenez, R.C., Via, A., and Schneider, M.V. (2015). Data integration in biological research: an overview. J. Biol. Res. (Thessalon.) 22, 9](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref12)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "12. [Cheng, C., Messerschmidt, L., Bravo, I., Waldbauer, M., Bhavikatti, R.,](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref13) Schenk, C., Grujic, V., Model, T., Kubinec, R., and Barceló , J. (2024). [A general primer for data harmonization. Sci. Data 11, 152](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref13)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "13. Apache Software Foundation. Apache Arrow: A Cross-Language Development Platform for In-Memory Analytics. [https://arrow.apache.org/](https://arrow.apache.org/)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "14. Apache Software Foundation. Apache Parquet: Columnar Storage Format. [https://parquet.apache.org/](https://parquet.apache.org/)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "15. [Virshup, I., Rybakov, S., Theis, F.J., Angerer, P., and Wolf, F.A. (2024). anndata: Access and store annotated data matrices. J. Open Source Softw. 9, 4371](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref16)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "16. Bunten, D., Tomkinson, J., Serrano, E., Lippincott, M., Brewer, K., Rubinetti, V., Alquaddoomi, F., and Way, G. (2025). CytoTable (Zenodo). [https://doi.org/10.5281/zenodo.14888111](https://doi.org/10.5281/zenodo.14888111)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "17. [Shearer, C., and The, C.-D. (2000). The CRISP-DM Model: The New Blueprint for Data Mining. J. Data Warehous 5, 13–22](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref17)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "18. [Pedreira, P., Erling, O., Karanasos, K., Schneider, S., McKinney, W., Valluri, S.R., Zait, M., and Nadeau, J. (2023). The Composable Data Management System Manifesto. Proc. VLDB Endow 16, 2679–2685](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref18)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "19. [Wilson, G., Aruliah, D.A., Brown, C.T., Chue Hong, N.P., Davis, M., Guy, R.T., Haddock, S.H.D., Huff, K.D., Mitchell, I.M., Plumbley, M.D., et al. (2014). Best practices for scientific computing. PLoS Biol. 12, e1001745](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref19)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "20. [Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., and Teal, T.K. (2017). Good enough practices in scientific computing. PLoS Comput. Biol. 13, e1005510](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref20)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "21. [Hinsen, K. (2019). Dealing with software collapse. Comput. Sci. Eng. 21, 104–108](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref21)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "22. Bunten, D., Davidson, W., and Way, G.P. Growing resilient scientific software ecosystems: Introducing the Software Gardening Almanack. Better Scientific Software (BSSw) blog. [https://bssw.io/blog\\_posts/growing-resilient-scientific-software-ecosystems-introducing-the-software-gardening-almanack](https://bssw.io/blog_posts/growing-resilient-scientific-software-ecosystems-introducing-the-software-gardening-almanack)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "23. Bunten, D., Davidson, W., Alquaddoomi, F., Rubinetti, V., and Way, G. (2025). The Software Gardening Almanack (Zenodo). [https://doi.org/10.5281/zenodo.14765834](https://doi.org/10.5281/zenodo.14765834)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "24. [Melnik, S., Gubarev, A., Long, J.J., Romer, G., Shivakumar, S., Tolton, M., and Vassilakis, T. (2010). Dremel: interactive analysis of web-scale datasets. Proceedings VLDB Endowment 3, 330–339](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref24)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "25. Amazon Web Services. Amazon Athena. [https://aws.amazon.com/athena/](https://aws.amazon.com/athena/)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "26. Dageville, B., Cruanes, T., Zukowski, M., Antonov, V., Avanes, A., Bock, J., Claybaugh, J., Engovatov, D., Hentschel, M., Huang, J., et al. (2016). The snowflake elastic data warehouse. In Proceedings of the 2016"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "International Conference on Management of Data (ACM). [https://doi.org/10.1145/2882903.2903741](https://doi.org/10.1145/2882903.2903741)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "27. [Zaharia, M. (2012). Resilient distributed datasets: a fault-tolerant abstraction for in-memory cluster computing. In Proceedings of the 9th USENIX Conference on Networked Systems Design and Implementation Association](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref27)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "28. Raasveldt, M., and Mü hleisen, H. (2019). DuckDB. In Proceedings of the [2019 International Conference on Management of Data (ACM), pp. 1981–1984](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref28)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "29. [Chamberlin, D.D. (2012). Early History of SQL. IEEE Ann. Hist. Comput. 34, 78–82](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref29)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "30. [Babuji, Y., Woodard, A., Li, Z., Katz, D.S., Clifford, B., Kumar, R., Lacinski, L., Chard, R., Wozniak, J.M., Foster, I., et al. (2019). Parsl. In Proceedings of the 28th International Symposium on High-Performance Parallel and Distributed Computing (ACM)](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref30)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "31. [Dean, J., and Ghemawat, S. (2008). MapReduce: simplified data processing on large clusters. Commun. ACM 51, 107–113](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref31)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "32. [Dennis, J.B., and Van Horn, E.C. (1983). Programming semantics for multi-programmed computations. Commun. ACM 26, 29–35](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref32)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "33. PEP 703 – making the global interpreter lock optional in CPython Python Enhancement Proposals (PEPs). [https://peps.python.org/pep-0703/](https://peps.python.org/pep-0703/)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "34. [Way, G.P., Natoli, T., Adeboye, A., Litichevskiy, L., Yang, A., Lu, X., Caicedo, J.C., Cimini, B.A., Karhohs, K., Logan, D.J., et al. (2022). Morphology and gene expression profiling provide complementary information for mapping cell state. Cell Syst. 13, 911–923.e9](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref34)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "35. [Chandrasekaran, S.N., Cimini, B.A., Goodale, A., Miller, L., Kost-Alimova, M., Jamali, N., Doench, J.G., Fritchman, B., Skepner, A., Melanson, M., et al. (2024). Three million images and morphological profiles of cells treated with matched chemical and genetic perturbations. Nat. Methods 21, 1114–1121](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref35)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "36. Bunten, D., Lippincott, M., Alquaddoomi, F., and Way, G. (2025). CytoTablebenchmarks (Zenodo). [https://doi.org/10.5281/zenodo.15425830](https://doi.org/10.5281/zenodo.15425830)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "37. [McKinney, W. (2010). Data Structures for Statistical Computing in Python. In Proceedings of the Python in Science Conference (SciPy), pp. 56–61](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref37)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "38. Monitoring — Parsl 1.3.0-dev documentation. [https://parsl.readthedocs.io/en/stable/userguide/advanced/monitoring.html](https://parsl.readthedocs.io/en/stable/userguide/advanced/monitoring.html)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "39. Rodola, G. psutil: Cross-platform lib for process and system monitoring in Python (GitHub).https://psutil.readthedocs.io/en/latest/"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "40. Raasveldt, M., Holanda, P., Gubner, T., and Mü hleisen, H. (2018). Fair [benchmarking considered difficult. In Proceedings of the Workshop on Testing Database Systems (ACM), pp. 1–6](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref40)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "41. Polars - DataFrames for the new era. [https://pola.rs/](https://pola.rs/)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "42. Lippincott, M.J., Tomkinson, J., Bunten, D., Mohammadi, M., Kastl, J., Knop, J., Schwandner, R., Huang, J., Ongo, G., Robichaud, N., et al. (2025). A morphology and secretome map of pyroptosis. Mol. Biol. Cell. 36, [https://doi.org/10.1091/mbc.E25-03-0119](https://doi.org/10.1091/mbc.E25-03-0119)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "43. Tomkinson, J., Serrano, E., Curd, J., Li, W., and Way, G. (2025). pediatric\\_ cancer\\_atlas\\_profiling (Zenodo). [https://doi.org/10.5281/zenodo.15548848](https://doi.org/10.5281/zenodo.15548848)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "44. Tomkinson, J., Bunten, D., and Way, G.P. (2025). Stellar quality control for single-cell image-based profiling with coSMicQC. Preprint at bioRxiv. [https://doi.org/10.1101/2025.10.14.682427](https://doi.org/10.1101/2025.10.14.682427)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "45. [Tomkinson, J., Mattson, C., Mattson-Hoss, M., Guzman, G., Sarnoff, H., Bouley, S.J., Walker, J.A., and Way, G.P. (2025). High-content microscopy and machine learning characterize a cell morphology signature of NF1 genotype in Schwann cells. Glial Health Research 2, 100009](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref45)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "46. [Virshup, I., Bredikhin, D., Heumos, L., Palla, G., Sturm, G., Gayoso, A., Kats, I., Koutrouli, M., Scverse Community, Berger, B., et al. (2023). The scverse project provides a computational ecosystem for single-cell omics data analysis. Nat. Biotechnol. 41, 604–606](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref46)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "47. Serrano, E., Peters, J., Wagner, J., Graham, R.E., Chen, Z., Feng, B., Miranda, G., Kalinin, A.A., Vulliard, L., Tomkinson, J., et al. (2025). Progress and new challenges in image-based profiling. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2508.05800](https://doi.org/10.48550/arXiv.2508.05800)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "48. Pace, W., She, C., Xu, L., Jones, W., Lockett, A., Wang, J., and Shah, R. (2025). Lance: Efficient random access in columnar storage through adaptive structural encodings. Preprint at arXiv. [https://doi.org/10.48550/ARXIV.2504.15247](https://doi.org/10.48550/ARXIV.2504.15247)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "49. [Chattopadhyay, B. (2023). Shared Foundations: Modernizing Meta’s Data Lakehouse. In 13th Conference on Innovative Data Systems Research, CIDR 2023](http://refhub.elsevier.com/S2666-3899%2826%2900023-1/sref49)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "50. Vortex – LFAI & data. [https://lfaidata.foundation/projects/vortex/](https://lfaidata.foundation/projects/vortex/)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "51. Bunten, D., Tomkinson, J., Rubinetti, V., and Way, G. (2025). CytoDataFrame (Zenodo). [https://doi.org/10.5281/ZENODO.14797074](https://doi.org/10.5281/ZENODO.14797074)."
+    }
+  ]
+}

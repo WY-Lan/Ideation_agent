@@ -1,0 +1,238 @@
+{
+  "source": "30846_Preferential_dynamic_mod.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "H. Abbaspourazad, M. Choudhury, Y. T. Wong, B. Pesaran, and M. M. Shanechi. Multiscale low-dimensional motor cortical state dynamics predict naturalistic reach-and-grasp behavior. Nature communications, 12(1): 607, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "H. Abbaspourazad, E. Erturk, B. Pesaran, and M. M. Shanechi. Dynamical flexible inference of nonlinear latent factors and structures in neural population activity. Nature Biomedical Engineering, 8(1):85–108, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "P. Ahmadipour, O. G. Sani, B. Pesaran, and M. M. Shanechi. Multimodal subspace identification for modeling discrete-continuous spiking and field potential population activity. Journal of Neural Engineering, 21(2): 026001, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "B. D. Anderson and J. B. Moore. Optimal Filtering. Courier Corporation, 2012."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "M. Asadi, S. Javadzadeh, R. Soroushmojdehi, S. A. S. Mousavi, and T. Sanger. BACE: Behavior-adaptive connectivity estimation for interpretable graphs of neural dynamics. bioRxiv, 2025. doi: 10.1101/2025.10.21. 683776. URL [https://www.biorxiv.org/content/10.1101/2025.10.21.683776.](https://www.biorxiv.org/content/10.1101/2025.10.21.683776) Preprint."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "K. J. Åström and B. Wittenmark. Computer-Controlled Systems: Theory and Design, Third Edition. Courier Corporation, June 2013. ISBN 978-0-486-28404-0."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "P. Azizeddin, O. Sharafi, and M. M. Shanechi. Multimodal LLMs can learn to read brain signals: A vision– language model for unified multi-task EEG decoding, 2026. URL [https://arxiv.org/abs/2610.09355](https://arxiv.org/abs/2610.09355)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "R. H. Byrd, P. Lu, J. Nocedal, and C. Zhu. A limited memory algorithm for bound constrained optimization. SIAM Journal on scientific computing, 16(5):1190–1208, 1995."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "E. Erturk and M. Shanechi. Dynamical modeling of nonlinear latent factors in multiscale neural activity with realtime inference. In D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, and N. Chen, editors, Advances in Neural Information Processing Systems, volume 38, Main Conference, pages 27538–27577. Curran Associates, Inc., 2025. doi: 10.52202/085713-0927. URL [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/27e41a1f72811ce319f33e945cb45e6c-Paper-Conference.pdf.](https://proceedings.neurips.cc/paper_files/paper/2025/file/27e41a1f72811ce319f33e945cb45e6c-Paper-Conference.pdf)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "E. Erturk, S. Hashemi, and M. Shanechi. Cross-modal representational knowledge distillation for enhanced spike-informed lfp modeling. In D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, and N. Chen, editors, Advances in Neural Information Processing Systems, volume 38, Main Conference, pages 53711–53756. Curran Associates, Inc., 2025. doi: 10. 52202/085713-1792. URL [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/4d69c1c057a8bd570ba4a7b71aae8331-Paper-Conference.pdf.](https://proceedings.neurips.cc/paper_files/paper/2025/file/4d69c1c057a8bd570ba4a7b71aae8331-Paper-Conference.pdf)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "D. Fraser and J. Potter. The optimum linear smoother as a combination of two optimum linear filters. IEEE Transactions on Automatic Control, 14(4):387–390, Aug. 1969. ISSN 1558-2523. doi: 10.1109/TAC.1969. 1099196. URL [https://ieeexplore.ieee.org/document/1099196.](https://ieeexplore.ieee.org/document/1099196)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "M. Hosseini, E. Erturk, S. Hashemi, and M. M. Shanechi. Cross-subject modeling for widefield calcium imaging via atlas-aligned spatiotemporal tokenization. In Forty-third International Conference on Machine Learning, 2026. URL [https://openreview.net/forum?id=pZq2RMptsQ.](https://openreview.net/forum?id=pZq2RMptsQ)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "S. M. Hosseini and M. Shanechi. Dynamical modeling of behaviorally relevant spatiotemporal patterns in neural imaging data. In Proceedings of the 42nd International Conference on Machine Learning, volume 267 of Proceedings of Machine Learning Research, pages 23846–23872. PMLR, 2025. URL [https://proceedings.mlr.press/v267/hosseini25a.html.](https://proceedings.mlr.press/v267/hosseini25a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "C. Hurwitz, A. Srivastava, K. Xu, J. Jude, M. Perich, L. Miller, and M. Hennig. Targeted neural dynamical modeling. In Advances in Neural Information Processing Systems, volume 34, pages 29379–29392, 2021. URL [https://proceedings.neurips.cc/paper/2021/hash/f5cfbc876972bd0d031c8abc37344c28-Abstract.html.](https://proceedings.neurips.cc/paper/2021/hash/f5cfbc876972bd0d031c8abc37344c28-Abstract.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "A. J. Izenman. Reduced-rank regression for the multivariate linear model. Journal of Multivariate Analysis, 5(2):248–264, June 1975. ISSN 0047-259X. doi: 10.1016/0047-259X(75)90042-1. URL [http://www.sciencedirect.com/science/article/pii/0047259X75900421.](http://www.sciencedirect.com/science/article/pii/0047259X75900421)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "M. Jaderberg, V. Dalibard, S. Osindero, W. M. Czarnecki, J. Donahue, A. Razavi, O. Vinyals, T. Green, I. Dunning, K. Simonyan, C. Fernando, and K. Kavukcuoglu. Population Based Training of Neural Networks, Nov. 2017. URL [http://arxiv.org/abs/1711.09846.](http://arxiv.org/abs/1711.09846)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "T. Jha, O. G. Sani, B. Pesaran, and M. M. Shanechi. Prioritized learning of cross-population neural dynamics. Journal of Neural Engineering, 2025. ISSN 1741-2552. doi: 10.1088/1741-2552/ade569. URL [http://iopscience.iop.org/article/10.1088/1741-2552/ade569.](http://iopscience.iop.org/article/10.1088/1741-2552/ade569)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "T. Jha, D. Song, and M. M. Shanechi. Prioritized nonlinear modeling of shared dynamics across neural populations. Journal of Neural Engineering, 23(5):056054, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "T. Katayama. Subspace Methods for System Identification. Springer Science & Business Media, Mar. 2006. ISBN 978-1-84628-158-7. URL [https://link.springer.com/book/10.1007%2F1-84628-158-X.](https://link.springer.com/book/10.1007%2F1-84628-158-X)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "M. R. Keshtkaran, A. R. Sedler, R. H. Chowdhury, R. Tandon, D. Basrai, S. L. Nguyen, H. Sohn, M. Jazayeri, L. E. Miller, and C. Pandarinath. A large-scale neural network training framework for generalized estimation of single-trial population dynamics. Nature Methods, 19:1572–1577, Nov. 2022. ISSN 1548-7105. doi: 10.1038/s41592-022-01675-0. URL [https://www.nature.com/articles/s41592-022-01675-0.](https://www.nature.com/articles/s41592-022-01675-0)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "G. Kitagawa. A Note on the Relation Between Balenzela’s Algorithm for Two-Filter Formula for Smoothing and Information Filter, June 2023. URL [https://arxiv.org/abs/2306.12184v1.](https://arxiv.org/abs/2306.12184v1)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "D. Kramer, P. L. Bommer, C. Tombolini, G. Koppe, and D. Durstewitz. Reconstructing nonlinear dynamical systems from multi-modal time series. In Proceedings of the 39th International Conference on Machine Learning, volume 162 of Proceedings of Machine Learning Research, pages 11613–11633. PMLR, 2022. URL [https://proceedings.mlr.press/v162/kramer22a.html.](https://proceedings.mlr.press/v162/kramer22a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "N. Kudryashova, C. Hurwitz, M. G. Perich, and M. H. Hennig. BAND: Behavior-Aligned Neural Dynamics is all you need to capture motor corrections, Mar. 2025. URL [https://www.biorxiv.org/content/10.1101/2025.03.21.644350v1.](https://www.biorxiv.org/content/10.1101/2025.03.21.644350v1)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "S. Linderman, M. Johnson, A. Miller, R. Adams, D. Blei, and L. Paninski. Bayesian Learning and Inference in Recurrent Switching Linear Dynamical Systems. In Artificial Intelligence and Statistics, pages 914–922, Apr. 2017. URL [http://proceedings.mlr.press/v54/linderman17a.html.](http://proceedings.mlr.press/v54/linderman17a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "J. E. O’Doherty, M. M. B. Cardoso, J. G. Makin, and P. N. Sabes. Nonhuman Primate Reaching with Multichannel Sensorimotor Cortex Electrophysiology, May 2020. URL [https://zenodo.org/record/3854034#.Xz\\_iqpNKhuU](https://zenodo.org/record/3854034#.Xz_iqpNKhuU)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "L. L. Oganesian, O. G. Sani, and M. Shanechi. Spectral learning of shared dynamics between generalized-linear processes. In A. Globerson, L. Mackey, D. Belgrave, A. Fan, U. Paquet, J. Tomczak, and C. Zhang, editors, Advances in Neural Information Processing Systems, volume 37, pages 89150–89183. Curran Associates, Inc., 2024. doi: 10.52202/079017-2829. URL [https://proceedings.neurips.cc/paper\\_files/paper/2024/file/a267f6a1ea2bc9e0ec15ed4af7d5ae3f-Paper-Conference.pdf.](https://proceedings.neurips.cc/paper_files/paper/2024/file/a267f6a1ea2bc9e0ec15ed4af7d5ae3f-Paper-Conference.pdf)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "L. L. Oganesian, S. Hashemi, and M. Shanechi. BaRISTA: Brain scale informed spatiotemporal representation of human intracranial neural activity. In D. Belgrave, C. Zhang, H. Lin, R. Pascanu, P. Koniusz, M. Ghassemi, and N. Chen, editors, Advances in Neural Information Processing Systems, volume 38, Main Conference, pages 167161–167194. Curran Associates, Inc., 2025. doi: 10. 52202/085713-5573. URL [https://proceedings.neurips.cc/paper\\_files/paper/2025/file/f42926b257ef16923f08bbf3b59fe214-Paper-Conference.pdf.](https://proceedings.neurips.cc/paper_files/paper/2025/file/f42926b257ef16923f08bbf3b59fe214-Paper-Conference.pdf)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "C. Pandarinath, D. J. O’Shea, J. Collins, R. Jozefowicz, S. D. Stavisky, J. C. Kao, E. M. Trautmann, M. T. Kaufman, S. I. Ryu, L. R. Hochberg, J. M. Henderson, K. V. Shenoy, L. F. Abbott, and D. Sussillo. Inferring single-trial neural population dynamics using sequential auto-encoders. Nature Methods, 15(10):805–815, Oct. 2018. ISSN 1548-7105. doi: 10.1038/s41592-018-0109-9. URL [https://www.nature.com/articles/s41592-018-0109-9.](https://www.nature.com/articles/s41592-018-0109-9)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "F. Pei, J. Ye, D. Zoltowski, A. Wu, R. H. Chowdhury, H. Sohn, J. E. O’Doherty, K. V. Shenoy, M. T. Kaufman, M. Churchland, M. Jazayeri, L. E. Miller, J. Pillow, I. M. Park, E. L. Dyer, and C. Pandarinath. Neural Latents Benchmark ’21: Evaluating latent variable models of neural population activity. In Advances in Neural Information Processing Systems (NeurIPS), Track on Datasets and Benchmarks, Sept. 2021. URL [http://arxiv.org/abs/2109.04463.](http://arxiv.org/abs/2109.04463)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "S. M. Perkins, E. A. Amematsro, J. P. Cunningham, Q. Wang, and M. M. Churchland. An emerging view of neural geometry in motor cortex supports high-performance decoding, July 2024. URL [https://www.biorxiv.org/content/10.1101/2023.04.05.535396v3.](https://www.biorxiv.org/content/10.1101/2023.04.05.535396v3)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "H. E. Rauch, F. Tung, and C. T. Striebel. Maximum likelihood estimates of linear dynamic systems. AIAA Journal, 3(8):1445–1450, 1965. ISSN 0001-1452. doi: 10.2514/3.3166. URL [https://doi.org/10.2514/3.3166](https://doi.org/10.2514/3.3166)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "O. G. Sani, H. Abbaspourazad, Y. T. Wong, B. Pesaran, and M. M. Shanechi. Modeling behaviorally relevant neural dynamics enabled by preferential subspace identification. Nature Neuroscience, 24(1):140–149, Jan. 2021. ISSN 1546-1726. doi: 10.1038/s41593-020-00733-0. URL [https://www.nature.com/articles/s41593-020-00733-0.](https://www.nature.com/articles/s41593-020-00733-0)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "O. G. Sani, B. Pesaran, and M. M. Shanechi. Dissociative and prioritized modeling of behaviorally relevant neural dynamics using recurrent neural networks. Nature Neuroscience, pages 1–13, Sept. 2024. ISSN 1546-1726. doi: 10.1038/s41593-024-01731-2. URL [https://www.nature.com/articles/s41593-024-01731-2](https://www.nature.com/articles/s41593-024-01731-2)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "A. M. Schäfer and H. G. Zimmermann. Recurrent Neural Networks Are Universal Approximators. In S. D. Kollias, A. Stafylopatis, W. Duch, and E. Oja, editors, Artificial Neural Networks – ICANN 2006, Lecture Notes in Computer Science, pages 632–640, Berlin, Heidelberg, 2006. Springer. ISBN 978-3-540-38627-8. doi: 10.1007/11840817\\_66."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "O. Sharafi, T. Silliman, H. Mokhtari Dowlatabad, G. Niu, S. T. Walston, J.-M. C. Bouteiller, K. K. Gokoffski, and G. Lazzi. Population-scale analysis of frequency-dependent calcium dynamics in retinal ganglion cells under electric field stimulation. Scientific Reports, 16(1):18948, 2026. doi: 10.1038/s41598-026-49531-x. URL [https://doi.org/10.1038/s41598-026-49531-x.](https://doi.org/10.1038/s41598-026-49531-x)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "C. Y. Song and M. M. Shanechi. Unsupervised learning of stationary and switching dynamical system models from poisson observations. Journal of Neural Engineering, 20(6):066029, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "C. Y. Song, H.-L. Hsieh, B. Pesaran, and M. M. Shanechi. Modeling and inference methods for switching regime-dependent dynamical systems with multiscale neural observations. Journal of Neural Engineering, 19 (6):066019, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Y. Song, T. A. Keller, Y. Yue, P. Perona, and M. Welling. Langevin Flows for Modeling Neural Latent Dynamics, July 2025. URL [http://arxiv.org/abs/2507.11531.](http://arxiv.org/abs/2507.11531)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "R. Soroushmojdehi, S. Javadzadeh, M. Asadi, and T. D. Sanger. SPIRE: Shared-private representation learning for continuous multi-region LFP under perturbation, 2026. URL [https://arxiv.org/abs/2510.25023.](https://arxiv.org/abs/2510.25023)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "P. Vahidi, O. G. Sani, and M. M. Shanechi. Modeling and dissociation of intrinsic and input-driven neural population dynamics underlying behavior. Proceedings of the National Academy of Sciences, 121(7):e2212887121, 2024. doi: 10.1073/pnas.2212887121. URL [https://doi.org/10.1073/pnas.2212887121.](https://doi.org/10.1073/pnas.2212887121)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "P. Vahidi, O. G. Sani, and M. Shanechi. BRAID: Input-driven nonlinear dynamical modeling of neuralbehavioral data. In The Thirteenth International Conference on Learning Representations, 2025. URL [https://openreview.net/forum?id=3usdM1AuI3.](https://openreview.net/forum?id=3usdM1AuI3)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "P. Van Overschee and B. De Moor. Subspace Identification for Linear Systems. Springer US, Boston, MA, 1996. ISBN 978-1-4613-8061-0 978-1-4613-0465-4. URL [http://link.springer.com/10.1007/978-1-4613-0465-4.](http://link.springer.com/10.1007/978-1-4613-0465-4)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "J. Ye and C. Pandarinath. Representation learning for neural population activity with Neural Data Transformers. bioRxiv, page 2021.01.16.426955, Jan. 2021. doi: 10.1101/2021.01.16.426955. URL [https://www.biorxiv.org/content/10.1101/2021.01.16.426955v1.](https://www.biorxiv.org/content/10.1101/2021.01.16.426955v1)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "J. Ye, J. Collinger, L. Wehbe, and R. Gaunt. Neural data transformer 2: Multi-context pretraining for neural spiking activity. In Advances in Neural Information Processing Systems, volume 36, pages 80352–80374. Curran Associates, Inc., 2023. doi: 10.52202/075280-3523. URL [https://proceedings.neurips.cc/paper\\_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract-Conference.html.](https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract-Conference.html)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "J. Ye, F. Rizzoglio, X. Ma, A. Smoulder, H. Mao, G. H. Blumenthal, W. Hockeimer, N. G. Kunigk, D. D. Moore, P. J. Marino, R. H. Chowdhury, J. P. Mayo, A. Batista, S. Chase, A. G. Rouse, M. L. Boninger, C. M. Greenspon, A. B. Schwartz, N. G. Hatsopoulos, L. E. Miller, K. Bouchard, J. L. Collinger, L. Wehbe, and R. Gaunt. A Generalist Intracortical Motor Decoder, Oct. 2024. URL [https://openreview.net/forum?id=ONOe6cAE9I](https://openreview.net/forum?id=ONOe6cAE9I)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "B. M. Yu, J. P. Cunningham, G. Santhanam, S. I. Ryu, K. V. Shenoy, and M. Sahani. Gaussian-Process Factor Analysis for Low-Dimensional Single-Trial Analysis of Neural Population Activity. Journal of Neurophysiology, 102(1):614–635, July 2009. ISSN 0022-3077. doi: 10.1152/jn.90941.2008. URL [https://www.physiology.org/doi/10.1152/jn.90941.2008.](https://www.physiology.org/doi/10.1152/jn.90941.2008)"
+    }
+  ]
+}

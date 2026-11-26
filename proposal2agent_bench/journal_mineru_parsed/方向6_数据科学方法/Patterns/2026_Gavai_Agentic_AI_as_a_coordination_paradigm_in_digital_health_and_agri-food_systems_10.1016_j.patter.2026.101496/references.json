@@ -1,0 +1,213 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Gavai_Agentic_AI_as_a_coordination_paradigm_in_digital_health_and_agri-food_systems_10.1016_j.patter.2026.101496.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "1. Yeow, A., Lim, W.-K., and Faraj, S. (2025). Digital Infrastructure Development Through Digital Infrastructuring Work: An Institutional Work Perspective. J. Assoc. Inform. Syst. 26, 66–94. [https://doi.org/10.17705/1jais.00900](https://doi.org/10.17705/1jais.00900)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "2. Janssen, M., and Kuk, G. (2016). The challenges and limits of big data algorithms in technocratic governance. Gov. Inf. Q. 33, 371–377. [https://doi.org/10.1016/j.giq.2016.08.011](https://doi.org/10.1016/j.giq.2016.08.011)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "3. Micheli, M., Ponti, M., Craglia, M., and Berti Suman, A. (2020). Emerging models of data governance in the age of datafication. Big Data Soc. 7, 2053951720948087. [https://doi.org/10.1177/2053951720948087](https://doi.org/10.1177/2053951720948087)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "4. Van Panhuis, W.G., Paul, P., Emerson, C., Grefenstette, J., Wilder, R., Herbst, A.J., Heymann, D., and Burke, D.S. (2014). A systematic review of barriers to data sharing in public health. BMC Public Health 14, 1144. [https://doi.org/10.1186/1471-2458-14-1144](https://doi.org/10.1186/1471-2458-14-1144)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "5. Ye, L. (2025). Digital economy and high-quality agricultural development. Int. Rev. Econ. Finance 99, 104028. [https://doi.org/10.1016/j.iref.2025.104028](https://doi.org/10.1016/j.iref.2025.104028)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "6. Lokers, R., Knapen, R., Janssen, S., Van Randen, Y., and Jansen, J. (2016). Analysis of Big Data technologies for use in agro-environmental science. Environ. Model. Software 84, 494–504. [https://doi.org/10.1016/j.envsoft.2016.07.017](https://doi.org/10.1016/j.envsoft.2016.07.017)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "7. Zhang, R., George, A., Kim, J., Johnson, V., and Ramesh, B. (2019). Benefits of Blockchain Initiatives for Value-Based Care: Proposed Framework. J. Med. Internet Res. 21, e13595. [https://doi.org/10.2196/13595](https://doi.org/10.2196/13595)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "8. Chen, A.T.-Y., and Thio, K.W. (2021). Exploring the drivers and barriers to uptake for digital contact tracing. Soc. Sci. Humanit. Open 4, 100212. [https://doi.org/10.1016/j.ssaho.2021.100212](https://doi.org/10.1016/j.ssaho.2021.100212)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "9. Eastwood, C.R., Edwards, J.P., and Turner, J.A. (2021). Review: Anticipating alternative trajectories for responsible Agriculture 4.0 innovation in livestock systems. Animal 15, 100296. [https://doi.org/10.1016/j.ani-mal.2021.100296](https://doi.org/10.1016/j.animal.2021.100296)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "10. Gavai, A., Bouzembrak, Y., Mu, W., Martin, F., Kaliyaperumal, R., Soest, J.v., Choudhury, A., Heringa, J., Dekker, A., and Marvin, H. (2022). A federated learning approach to data sharing in a food supply chain (In Review) [https://doi.org/10.21203/rs.3.rs-2350301/v1](https://doi.org/10.21203/rs.3.rs-2350301/v1)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "11. Ahmad, R.W., Salah, K., Jayaraman, R., Yaqoob, I., Omar, M., and Ellahham, S. (2021). Blockchain-Based Forward Supply Chain and Waste Management for COVID-19 Medical Equipment and Supplies. IEEE Access 9, 44905–44927. [https://doi.org/10.1109/ACCESS.2021.3066503](https://doi.org/10.1109/ACCESS.2021.3066503)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "12. Giuffrida, R., De Majo, C., Giuffrida, M., and Broadbent, I.D. (2025). FAIR data management practices to introduce circular economy in aquaculture: benefits, barriers and a preliminary roadmap. Int. J. Data Sci. Anal. 20, 4995–5015. [https://doi.org/10.1007/s41060-025-00765-4](https://doi.org/10.1007/s41060-025-00765-4)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "13. Heringa, J., Dumon, O., van der Lei, J., Sansone, S.-A., Brookes, A.J., Dillo, I., da Silva Santos, L.B., Grethe, J.S., Goble, C., Waagmeester, A., et al. (2016). The FAIR Guiding Principles for Scientific Data Management and Stewardship (Scientific Data). [https://doi.org/10.1038/sdata.2016.18](https://doi.org/10.1038/sdata.2016.18)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "14. Rahman, M.A., Bristy, I.J., Islam, M.I., and Tabassum, M. (2025). Federated Learning for Secure Inter-Agency Data Collaboration in Critical Infrastructure. Saudi J. Eng. Technol. 10, 421–430. [https://doi.org/10.36348/sjet.2025.v10i09.005](https://doi.org/10.36348/sjet.2025.v10i09.005)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "15. Melis, L., Song, C., De Cristofaro, E., and Shmatikov, V. (2019). Exploiting Unintended Feature Leakage in Collaborative Learning. In 2019 IEEE Symposium on Security and Privacy (SP) (IEEE), pp. 691–706. [https://doi.org/10.1109/SP.2019.00029](https://doi.org/10.1109/SP.2019.00029)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "16. Mateus, P., Savino, M., Capocchiano, N.D., Berbee, M., Gambacorta, M.A., Chiloiro, G., Willems, Y.C.P., Damiani, A., Osong, B., Dekker, A., and Bermejo, I. (2025). Predicting near-complete pathological response to (chemo)radiotherapy in patients with rectal cancer: A federated learning study. Med. Phys. 52, e18034. [https://doi.org/10.1002/mp.18034](https://doi.org/10.1002/mp.18034)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "17. Udechukwu, L.M., Olaniyi, O.M., Oluyinka, E.A., Olateju, O.O., and Olasege, R.O. (2025). Blockchain-Enabled Secure Credentialing and Access Management for Remote Healthcare Providers and Patients Across Fragmented Digital Health Platforms. Asian J. Res. Com. Sci. 18, 18–31. [https://doi.org/10.9734/ajrcos/2025/v18i11776](https://doi.org/10.9734/ajrcos/2025/v18i11776)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "18. Payandeh, R., Delbari, A., Fardad, F., Helmzadeh, J., Shafiee, S., and Ghatari, A.R. (2025). Unraveling the potential of blockchain technology in enhancing supply chain traceability: A systematic literature review and modeling with ISM. Blockchain: Research and Applications 6, 100240. [https://doi.org/10.1016/j.bcra.2024.100240](https://doi.org/10.1016/j.bcra.2024.100240)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "19. Lukacs, M., Toth, F., Horvath, R., Solymos, G., Alpár, B., Varga, P., Kertesz, I., Gillay, Z., Baranyai, L., Felfoldi, J., et al. (2025). Advanced Digital Solutions for Food Traceability: Enhancing Origin, Quality, and Safety Through NIRS, RFID, Blockchain, and IoT. JSAN 14, 21. [https://doi.org/10.3390/jsan14010021](https://doi.org/10.3390/jsan14010021)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "20. Wilkinson, M.D., Verborgh, R., Bonino da Silva Santos, L.O., Clark, T., Swertz, M.A., Kelpin, F.D.L., Gray, A.J.G., Schultes, E.A., van Mulligen, E.M., Ciccarese, P., et al. (2017). Interoperability and FAIRness through a novel combination of Web technologies. PeerJ Comput. Sci. 3, e110. [https://doi.org/10.7287/peerj.preprints.2522v2](https://doi.org/10.7287/peerj.preprints.2522v2)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "21. Radha, S.K., Kuehlkamp, A., and Nabrzyski, J. (2025). Advancing Transparency and Responsibility in Machine Learning: The Critical Role of FAIR Principles - A Comprehensive Review. ACM J. Responsib. Comput. 2, 1–38. [https://doi.org/10.1145/3768151](https://doi.org/10.1145/3768151)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "22. Wolf, M., Logan, J., Mehta, K., Jacobson, D., Cashman, M., Walker, A.M., Eisenhauer, G., Widener, P., and Cliff, A. (2021). Reusability First: Toward FAIR Workflows. In 2021 IEEE International Conference on Cluster Computing (CLUSTER) (IEEE), pp. 444–455. [https://doi.org/10.1109/Clus-ter48925.2021.00053](https://doi.org/10.1109/Cluster48925.2021.00053)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "23. Bartlett, B. (2024). Towards Accountable, Legitimate and Trustworthy AI in Healthcare: Enhancing AI Ethics with Effective Data Stewardship. New Bioeth. 30, 285–309. [https://doi.org/10.1080/20502877.2025.2482282](https://doi.org/10.1080/20502877.2025.2482282)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "24. Bé lisle-Pipon, J.-C., Powell, M., English, R., Malo, M.-F., Ravitsky, V.; Bridge2AI–Voice Consortium, and Bensoussan, Y. (2024). Stakeholder perspectives on ethical and trustworthy voice AI in health care. Digit. Health 10. 20552076241260407. [https://doi.org/10.1177/20552076241260407](https://doi.org/10.1177/20552076241260407)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "25. [Zhu, L., Liu, Z., and Han, S. (2019). Deep Leakage from Gradients. In Advances in Neural Information Processing Systems, H. Wallach, H. Laro](http://refhub.elsevier.com/S2666-3899%2826%2900005-X/sref25)chelle, A. Beygelzimer, F. d’Alché-Buc, E. Fox, and R. Garnett, eds. [(Curran Associates, Inc.)](http://refhub.elsevier.com/S2666-3899%2826%2900005-X/sref25)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "26. Nasr, M., Shokri, R., and Houmansadr, A. (2019). Comprehensive Privacy Analysis of Deep Learning: Passive and Active White-box Inference Attacks against Centralized and Federated Learning. In 2019 IEEE Symposium on Security and Privacy (SP) (IEEE), pp. 739–753. [https://doi.org/10.1109/SP.2019.00065](https://doi.org/10.1109/SP.2019.00065)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "27. Dembani, R., Karvelas, I., Akbar, N.A., Rizou, S., Tegolo, D., and Fountas, S. (2025). Agricultural data privacy and federated learning: A review of challenges and opportunities. Comput. Electron. Agric. 232, 110048. [https://doi.org/10.1016/j.compag.2025.110048](https://doi.org/10.1016/j.compag.2025.110048)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "28. Corbie, G., D’Agostino, E.M., Knox, S., Richmond, A., Woods, C.W., Dave, G., Perreira, K.M., Marsolo, K., Wruck, L.M., Kibbe, W.A., and Cohen-Wolkowiez, M. (2022). RADx-UP Coordination and Data Collection: An Infrastructure for COVID-19 Testing Disparities Research. Am. J. Public Health 112, S858–S863. [https://doi.org/10.2105/AJPH.2022.306953](https://doi.org/10.2105/AJPH.2022.306953)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "29. Gavai, A.K., Bouzembrak, Y., Xhani, D., Sedrakyan, G., Meuwissen, M.P.M., Souza, R.G.-S., Marvin, H.J.P., and Van Hillegersberg, J. (2025). Agricultural Data Privacy: Emerging Platforms & Strategies. Food Human. 4, 100542. [https://doi.org/10.1016/j.foohum.2025.100542](https://doi.org/10.1016/j.foohum.2025.100542)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "30. Voigt, P., and Von Dem Bussche, A. (2017). The EU General Data Protection Regulation (GDPR) (Springer International Publishing). [https://doi.org/10.1007/978-3-319-57959-7](https://doi.org/10.1007/978-3-319-57959-7)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "31. Smuha, N.A. (2025). Regulation 2024/1689 of the Eur. Parl. & Council of June 13, 2024 (EU Artificial Intelligence Act). Int. Leg. Mater. 64, 1234–1381. [https://doi.org/10.1017/ilm.2024.46](https://doi.org/10.1017/ilm.2024.46)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "32. Hartmann, D., De Pereira, J.R.L., Streitbö rger, C., and Berendt, B. (2025). Addressing the regulatory gap: moving towards an EU AI audit ecosystem beyond the AI Act by including civil society. AI Ethics 5, 3617–3638. [https://doi.org/10.1007/s43681-024-00595-3](https://doi.org/10.1007/s43681-024-00595-3)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "33. Hummel, P., Braun, M., Tretter, M., and Dabrock, P. (2021). Data sovereignty: A review. Big Data Soc. 8, 2053951720982012. [https://doi.org/10.1177/2053951720982012](https://doi.org/10.1177/2053951720982012)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "34. Model Context Protocol. ([https://modelcontextprotocol.io/docs/getting-started/intro](https://modelcontextprotocol.io/docs/getting-started/intro))."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "35. Hou, X., Zhao, Y., Wang, S., and Wang, H. (2025). Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions. Preprint at arXiv. [https://doi.org/10.48550/ARXIV.2503.23278](https://doi.org/10.48550/ARXIV.2503.23278)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "36. Ambalavanan, R., Snead, R.S., Marczika, J., Towett, G., Malioukis, A., and Mbogori-Kairichi, M. (2025). Ontologies as the semantic bridge between artificial intelligence and healthcare. Front. Digit. Health 7, 1668385. [https://doi.org/10.3389/fdgth.2025.1668385](https://doi.org/10.3389/fdgth.2025.1668385)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "37. Ayams J.N., Okunlola F.O., Chimbekujwo K.I., Taiwo D.I., Oyewole O.A., Adetunji C.O., Adetuyi B.O., Chinazaekpele C.C., Adetuyi T.G., Okunlola A.R., et al. Domain specific semantic categories in biomedical applications. Mining Biomedical Text, Images and Visual Features for Information Retrieval. Elsevier; S. Dash, S.K. Pani, W.P. Dos Santos, J.Y. Chen, eds. 2025. p. 607–634. doi:10.1016/B978-0-443-15452-2.00029-7."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "38. McLaughlin, J., Lagrimas, J., Iqbal, H., Parkinson, H., and Harmse, H. (2025). OLS4: a new Ontology Lookup Service for a growing interdisci-"
+    },
+    {
+      "page": 7,
+      "type": "text",
+      "text": "plinary knowledge ecosystem. Bioinformatics 41, btaf279. [https://doi.org/10.1093/bioinformatics/btaf279](https://doi.org/10.1093/bioinformatics/btaf279)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "39. Iniesta, R. (2025). The human role to guarantee an ethical AI in healthcare: a five-facts approach. AI Ethics 5, 385–397. [https://doi.org/10.1007/s43681-023-00353-x](https://doi.org/10.1007/s43681-023-00353-x)."
+    },
+    {
+      "page": 7,
+      "type": "text",
+      "text": "40. Kass, N.E., Faden, R.R., Angus, D.C., and Morain, S.R. (2025). Making the Ethical Oversight of All Clinical Trials Fit for Purpose. JAMA 333, 75–80. [https://doi.org/10.1001/jama.2024.0269](https://doi.org/10.1001/jama.2024.0269)."
+    }
+  ]
+}

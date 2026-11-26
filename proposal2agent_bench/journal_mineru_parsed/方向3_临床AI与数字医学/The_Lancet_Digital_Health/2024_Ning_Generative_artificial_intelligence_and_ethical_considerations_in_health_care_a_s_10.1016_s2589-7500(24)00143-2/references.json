@@ -1,0 +1,343 @@
+{
+  "source": "方向3_临床AI与数字医学/The_Lancet_Digital_Health/2024_Ning_Generative_artificial_intelligence_and_ethical_considerations_in_health_care_a_s_10.1016_s2589-7500(24)00143-2.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "1. OpenAI. DALL·E 2. 2022. [https://openai.com/dall-e-2](https://openai.com/dall-e-2) (accessed Oct 2, 2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "2. OpenAI. Sora 2024. [https://openai.com/sora](https://openai.com/sora) (accessed April 20, 2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "3. Blease C, Worthen A, Torous J. Psychiatrists’ experiences and opinions of generative artificial intelligence in mental healthcare: an online mixed methods survey. Psychiatry Res 2024; 333: 115724. [PubMed: 38244285]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "4. Sorin V, Klang E, Sklair-Levy M, et al. Large language model (ChatGPT) as a support tool for breast tumor board. NPJ Breast Cancer 2023; 9: 44. [PubMed: 37253791]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "5. Niszczota P, Rybicka I. The credibility of dietary advice formulated by ChatGPT: robo-diets for people with food allergies. Nutrition 2023; 112: 112076. [PubMed: 37269717]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "6. Rahimzadeh V, Kostick-Quenet K, Blumenthal Barby J, McGuire AL. Ethics education for healthcare professionals in the era of ChatGPT and other large language models: do we still need it? Am J Bioeth 2023; 23: 17–27"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "7. McCallam S. ChatGPT banned in Italy over privacy concerns. BBC News. April 1, 2023. [https:// www.bbc.com/news/technology-65139406](https://www.bbc.com/news/technology-65139406) (accessed Oct 24, 2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "8. McCallam S ChatGPT accessible again in Italy. BBC News. April 28, 2023. [https://www.bbc.com/news/technology-65431914](https://www.bbc.com/news/technology-65431914) (accessed Oct 24, 2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "9. Li J, Cairns BJ, Li J, Zhu T. Generating synthetic mixed-type longitudinal electronic health records for artificial intelligent applications. NPJ Digit Med 2023; 6: 1–18. [PubMed: 36596833]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "10. Singhal K, Azizi S, Tu T, et al. Large language models encode clinical knowledge. Nature 2023; 620: 172–80. [PubMed: 37438534]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "11. Liu M, Ning Y, Teixayavong S, et al. A translational perspective towards clinical AI fairness. NPJ Digit Med 2023; 6: 1–6. [PubMed: 36596833]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "12. Hacker P, Engel A, Mauer M. Regulating ChatGPT and other large generative AI models. In: Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency. New York, NY: Association for Computing Machinery, 2023: 1112–23."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "13. European Parliament. EU AI Act: first regulation on artificial intelligence. June 8, 2023. [https://www.europarl.europa.eu/news/en/headlines/society/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence](https://www.europarl.europa.eu/news/en/headlines/society/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence) (accessed Oct 2, 2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "14. Jobin A, Ienca M, Vayena E. The global landscape of AI ethics guidelines. Nat Mach Intell 2019; 1: 389–99."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "15. Meskó B, Topol EJ. The imperative for regulatory oversight of large language models (or generative AI) in healthcare. NPJ Digit Med 2023; 6: 1–6. [PubMed: 36596833]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "16. Abd-Alrazaq A, AlSaad R, Alhuwail D, et al. Large language models in medical education: opportunities, challenges, and future directions. JMIR Med Educ 2023; 9: e48291. [PubMed: 37261894]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "17. Minssen T, Vayena E, Cohen IG. The challenges for regulating medical use of ChatGPT and other large language models. JAMA 2023; 330: 315–16. [PubMed: 37410482]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "18. Goodfellow I, Pouget-Abadie J, Mirza M, et al. Generative adversarial nets. 2014. [https://papers.nips.cc/paper\\_files/paper/2014/hash/5ca3e9b122f61f8f06494c97b1afccf3-Abstract.html](https://papers.nips.cc/paper_files/paper/2014/hash/5ca3e9b122f61f8f06494c97b1afccf3-Abstract.html)(accessed Oct 23, 2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "19. Nikolentzos G, Vazirgiannis M, Xypolopoulos C, Lingman M, Brandt EG. Synthetic electronic health records generated with variational graph autoencoders. NPJ Digit Med 2023; 6: 1–12. [PubMed: 36596833]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "20. Cai Z, Xiong Z, Xu H, Wang P, Li W, Pan Y. Generative adversarial networks: a survey toward private and secure applications. ACM Comput Surv 2021; 54: 1–38."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "21. Park C, Jeong HK, Henao R, Kheterpal M. Current landscape of generative adversarial networks for facial deidentification in dermatology: systematic review and evaluation. JMIR Dermatol 2022; 5: e35497. [PubMed: 39475766]"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "22. Thambawita V, Hicks SA, Isaksen J, et al. DeepSynthBody: the beginning of the end for data deficiency in medicine. In: 2021 International Conference on Applied Artificial Intelligence (ICAPAI). New York, NY: IEEE, 2021: 1–8."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "23. Hernandez M, Epelde G, Alberdi A, Cilla R, Rankin D. Synthetic data generation for tabular health records: a systematic review. Neurocomputing (Amst) 2022; 493: 28–45."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "24. Tricco AC, Lillie E, Zarin W, et al. PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation. Ann Intern Med 2018; 169: 467–73. [PubMed: 30178033]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "25. Fournier-Tombs E, McHardy J. A medical ethics framework for conversational artificial intelligence. J Med Internet Res 2023; 25: e43068. [PubMed: 37224277]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "26. Solanki P, Grundy J, Hussain W. Operationalising ethics in artificial intelligence for healthcare: a framework for AI developers. AI Ethics 2023; 3: 223–40."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "27. Marks M, Haupt CE. AI Chatbots, health privacy, and challenges to HIPAA compliance. JAMA 2023; 330: 309–10. [PubMed: 37410450]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "28. Nov O, Singh N, Mann D. Putting ChatGPT’s medical advice to the (Turing) test: survey study. JMIR Med Educ 2023; 9: e46939. [PubMed: 37428540]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "29. Yang Q, Hao Y, Quan K, et al. Harnessing biomedical literature to calibrate clinicians’ trust in AI decision support systems. In: Schmidt A, Väänänen K, Goyal T, et al., eds. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. New York, NY: Association for Computing Machinery, 2023: 1–14."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "30. Paladugu PS, Ong J, Nelson N, et al. Generative adversarial networks in medicine: important considerations for this emerging innovation in artificial intelligence. Ann Biomed Eng 2023; 51: 2130–42. [PubMed: 37488468]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "31. Mertes S, Huber T, Weitz K, Heimerl A, André E. GANterfactual—counterfactual explanations for medical non-experts using generative adversarial learning. Front Artif Intell 2022; 5: 825565. [PubMed: 35464995]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "32. Xue S, Guo R, Bohn KP, et al. A cross-scanner and cross-tracer deep learning method for the recovery of standard-dose imaging quality from low-dose PET. Eur J Nucl Med Mol Imaging 2022; 49: 1843–56. [PubMed: 34950968]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "33. Kuo NI-H, Garcia F, Sönnerborg A, et al. Generating synthetic clinical data that capture class imbalanced distributions with generative adversarial networks: example using antiretroviral therapy for HIV. J Biomed Inform 2023; 144: 104436. [PubMed: 37451495]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "34. Yan C, Yan Y, Wan Z, et al. A multifaceted benchmarking of synthetic electronic health record generation models. Nat Commun 2022; 13: 7609. [PubMed: 36494374]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "35. Kunze KN, Jang SJ, Fullerton MA, Vigdorchik JM, Haddad FS. What’s all the chatter about? Bone Joint J 2023; 105-B: 587–89. [PubMed: 37257860]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "36. Hussain F, Ksantini R, Hammad M. A review of malicious altering healthcare imagery using artificial intelligence. In: 2021 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT). Red Hook, NY: Curran Associates, 2021: 646–51."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "37. Sun H, Zhu T, Zhang Z, Jin D, Xiong P, Zhou W. Adversarial attacks against deep generative models on data: a survey. IEEE Trans Knowl Data Eng 2023; 35: 3367–88."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "38. Dado T, Güçlütürk Y, Ambrogioni L, et al. Hyperrealistic neural decoding for reconstructing faces from fMRI activations via the GAN latent space. Sci Rep 2022; 12: 141. [PubMed: 34997012]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "39. Morley J, Machado CCV, Burr C, et al. The ethics of AI in health care: a mapping review. Soc Sci Med 2020; 260: 113172. [PubMed: 32702587]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "40. Ghallab M. Responsible AI: requirements and challenges. AI Perspect 2019; 1: 3."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "41. Acosta JN, Falcone GJ, Rajpurkar P, Topol EJ. Multimodal biomedical AI. Nat Med 2022; 28: 1773–84. [PubMed: 36109635]"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "42. Wu S, Fei H, Qu L, Ji W, Chua T-S. NExT-GPT: any-to-any multimodal LLM. arXiv 2023; published online Sept 13. 10.48550/arxiv.2309.05519 (preprint)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "43. Sato K, Cheung I. Multimodal generative AI search. Google Cloud. Aug 23, 2023. [https://cloud.google.com/blog/products/ai-machine-learning/multimodal-generative-ai-search](https://cloud.google.com/blog/products/ai-machine-learning/multimodal-generative-ai-search) (accessed Oct 17, 2023)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "44. Open AI. ChatGPT can now see, hear, and speak. [https://openai.com/index/chatgpt-can-now-see-hear-and-speak/](https://openai.com/index/chatgpt-can-now-see-hear-and-speak/) (accessed Aug 12, 2024)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "45. Bakhshandeh S Benchmarking medical large language models. Nat Rev Bioeng 2023; 1: 543."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "46. Tang L, Sun Z, Idnay B, et al. Evaluating large language models on medical evidence summarization. NPJ Digit Med 2023; 6: 1–8. [PubMed: 36596833]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "47. Wornow M, Xu Y, Thapa R, et al. The shaky foundations of large language models and foundation models for electronic health records. NPJ Digit Med 2023; 6: 1–10. [PubMed: 36596833]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "48. Takagi Y, Nishimoto S. High-resolution image reconstruction with latent diffusion models from human brain activity. In: 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Los Alamitos, CA: IEEE Computer Society, 2023: 14453–63."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "49. Chen Z, Qing J, Xiang T, Yue W, Zhou J. Seeing beyond the brain: conditional diffusion model with sparse masked modeling for vision decoding. In: 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). Los Alamitos, CA: IEEE Computer Society, 2023: 22710–20."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "50. Tang J, LeBel A, Jain S, Huth AG. Semantic reconstruction of continuous language from non-invasive brain recordings. Nat Neurosci 2023; 26: 858–66. [PubMed: 37127759]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "51. Rainey S, Martin S, Christen A, Mégevand P, Fourneret E. Brain recording, mind-reading, and neurotechnology: ethical issues from consumer devices to brain-based speech decoding. Sci Eng Ethics 2020; 26: 2295–311. [PubMed: 32356091]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "52. Vidal C. Neurotechnologies under the eye of bioethics. eNeuro 2022; 9: ENEURO.0072-22.2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "53. Porsdam Mann S, Earp BD, Nyholm S, et al. Generative AI entails a credit–blame asymmetry. Nat Mach Intell 2023; 5: 472–75."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "54. Catchpole K, Russ S. The problem with checklists. BMJ Qual Saf 2015; 24: 545–9."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "55. Ning Y, Liu N. Transparent Reporting of Ethics for Generative AI: the TREGAI checklist. Nov 7, 2023. [https://github.com/nliulab/GenAI-Ethics-Checklist](https://github.com/nliulab/GenAI-Ethics-Checklist) (accessed Aug 12, 2024)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "56. Collins GS, Reitsma JB, Altman DG, Moons KGM. Transparent Reporting of a multivariable prediction model for Individual Prognosis or Diagnosis (TRIPOD): the TRIPOD statement. BMJ 2015; 350: g7594. [PubMed: 25569120]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "57. Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ 2024; 385: e078378. [PubMed: 38626948]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "58. Mongan J, Moy L, Charles E, Kahn J. Checklist for Artificial Intelligence in Medical Imaging (CLAIM): a guide for authors and reviewers. Radiol AI 2020; published online March 25. 10.1148/ryai.2020200029."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "59. Tejani AS, Klontzas ME, Gatti AA, et al. Updating the Checklist for Artificial Intelligence in Medical Imaging (CLAIM) for reporting AI research. Nat Mach Intell 2023; 5: 950–51."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "60. Institute for the Future, Omidyar Network’s Tech and Society Solutions Lab. Ethical OS Toolkit— a guide to anticipating the future impact of today’s technology. Aug 29, 2018. [https://rri-tools.eu/-/ethical-os-toolkit](https://rri-tools.eu/-/ethical-os-toolkit) (accessed Nov 2, 2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "61. Organisation for Economic Co-operation and Development. Anti-corruption and integrity. [https:// www.oecd.org/en/topics/anti-corruption-and-integrity.html](https://www.oecd.org/en/topics/anti-corruption-and-integrity.html) (accessed April 19, 2024)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "62. Cacciamani GE, Eppler MB, Ganjavi C, et al. Development of the ChatGPT, Generative Artificial Intelligence and Natural Large Language Models for Accountable Reporting and Use (CANGARU) guidelines. arXiv 2023; published online July 18. 10.48550/arXiv.2307.8974 (preprint)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "63. Murphy K, Di Ruggiero E, Upshur R, et al. Artificial intelligence for good health: a scoping review of the ethics literature. BMC Med Ethics 2021; 22: 14. [PubMed: 33588803]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "64. WHO. Ethics andgovernance of artificial intelligence for health. June 28, 2021. [https:// www.who.int/publications-detail-redirect/9789240029200](https://www.who.int/publications-detail-redirect/9789240029200) (accessed Dec 20, 2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "65. Oniani D, Hilsman J, Peng Y, et al. Adopting and expanding ethical principles for generative artificial intelligence from military to healthcare. NPJ Digit Med 2023; 6: 1–10. [PubMed: 36596833]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "66. Riggare S. Patient researchers—the missing link? Nat Med 2020; 26: 1507. [PubMed: 33029015]"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "67. Ng FYC, Thirunavukarasu AJ, Cheng H, et al. Artificial intelligence education: an evidence-based medicine approach for consumers, translators, and developers. Cell Rep Med 2023; 4: 101230. [PubMed: 37852174]"
+    }
+  ]
+}

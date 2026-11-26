@@ -1,0 +1,286 @@
+import asyncio
+import hashlib
+from collections import Counter
+from itertools import combinations
+
+from .agents import EVOLUTION, GENERATION, Agents
+from .models import Hypothesis, Job, Match, State
+from .storage import RunStore
+
+REVIEW_SEQUENCE = ("deep_verification", "observation", "simulation")
+DUPLICATE_SIMILARITY = 0.97
+
+
+def candidate_pair(ids) -> str:
+    return "|".join(sorted(ids))
+
+
+def ranked(state: State) -> list[Hypothesis]:
+    return sorted(
+        (idea for idea in state.hypotheses.values() if idea.elo is not None),
+        key=lambda idea: (-idea.elo, -idea.matches, idea.id),
+    )
+
+
+def update_elo(first: float, second: float, first_wins: bool, k: float) -> tuple[float, float]:
+    expected = 1 / (1 + 10 ** ((second - first) / 400))
+    delta = k * (float(first_wins) - expected)
+    return first + delta, second - delta
+
+
+class Supervisor:
+    def __init__(self, agents: Agents, store: RunStore, progress=lambda _: None):
+        self.agents = agents
+        self.store = store
+        self.progress = progress
+
+    async def run(self, state: State) -> None:
+        while state.stage != "complete":
+            if not state.pending:
+                self.advance(state)
+                self.store.save(state)
+                continue
+
+            jobs = state.pending[:state.budget.workers]
+            results = await asyncio.gather(
+                *(self.execute(state, job) for job in jobs), return_exceptions=True
+            )
+            failures = []
+            for job, result in zip(jobs, results, strict=True):
+                if isinstance(result, BaseException):
+                    failures.append(result)
+                    continue
+                state.pending.remove(job)
+                self.commit(state, job, result)
+                self.store.save(state)
+                self.progress(f"round {state.round} · {job.agent}/{job.action} completed")
+            if failures:
+                raise failures[0]
+
+    async def execute(self, state: State, job: Job):
+        ideas = [state.hypotheses[ref] for ref in job.ids]
+        if job.agent == "Generation":
+            return await self.agents.generate(state, job.action, job.payload)
+        if job.agent == "Reflection":
+            return await self.agents.review(state, ideas[0], job.action)
+        if job.agent == "Ranking":
+            return await self.agents.compare(state, *ideas, debate=job.action == "debate")
+        if job.agent == "Evolution":
+            return await self.agents.evolve(state, ideas, job.action)
+        if job.agent == "Proximity":
+            return await self.agents.proximity(state, *ideas)
+        if job.action == "feedback":
+            return await self.agents.feedback(state)
+        return await self.agents.overview(state, ideas)
+
+    def commit(self, state: State, job: Job, result) -> None:
+        if job.agent in {"Generation", "Evolution"}:
+            proposal, sources, transcript = result
+            identity = f"H{len(state.hypotheses) + 1:03d}"
+            state.hypotheses[identity] = Hypothesis(
+                id=identity,
+                proposal=proposal,
+                strategy=f"{job.agent}/{job.action}",
+                created_round=state.round,
+                parent_ids=job.ids,
+                source_ids=proposal.source_ids.copy(),
+                generation_debate=transcript,
+            )
+            for source in sources:
+                state.sources[source.id] = source
+            state.pending.append(Job(agent="Reflection", action="initial", ids=[identity]))
+        elif job.agent == "Reflection":
+            review, sources = result
+            idea = state.hypotheses[job.ids[0]]
+            idea.reviews[job.action] = review
+            for source in sources:
+                state.sources[source.id] = source
+            idea.source_ids = list(dict.fromkeys(idea.source_ids + review.source_ids))
+            if job.action == "initial" and review.verdict != "reject":
+                state.pending.append(Job(agent="Reflection", action="full", ids=job.ids))
+            if job.action == "full" and review.verdict != "reject":
+                state.pending.extend(Job(agent="Reflection", action=mode, ids=job.ids) for mode in REVIEW_SEQUENCE)
+        elif job.agent == "Proximity":
+            state.proximity[candidate_pair(job.ids)] = result
+        elif job.agent == "Ranking":
+            winner, transcript = result
+            first, second = (state.hypotheses[ref] for ref in job.ids)
+            before = (first.elo, second.elo)
+            after = update_elo(*before, winner == 1, state.budget.elo_k)
+            first.elo, second.elo = after
+            first.matches += 1
+            second.matches += 1
+            state.matches.append(Match(
+                hypothesis_ids=tuple(job.ids),
+                winner_id=job.ids[winner - 1],
+                round=state.round,
+                mode=job.action,
+                scores_before=before,
+                scores_after=after,
+                transcript=transcript,
+            ))
+        elif job.action == "feedback":
+            state.feedback = result
+            state.pending.extend(
+                Job(agent="Reflection", action="recurrent", ids=[idea.id])
+                for idea in ranked(state)[:2]
+            )
+        else:
+            identifiers = set(job.ids)
+            for direction in result.main_research_directions:
+                for area in direction.areas_of_research:
+                    area.hypothesis_ids = [ref for ref in area.hypothesis_ids if ref in identifiers]
+            state.overview = result
+
+    def advance(self, state: State) -> None:
+        if state.stage == "candidates":
+            state.stage = "proximity"
+            eligible = self.eligible(state)
+            state.pending.extend(
+                Job(agent="Proximity", action="score", ids=[first.id, second.id])
+                for first, second in combinations(eligible, 2)
+                if candidate_pair((first.id, second.id)) not in state.proximity
+            )
+        elif state.stage == "proximity":
+            self.admit(state)
+            state.stage = "ranking"
+        elif state.stage == "ranking":
+            remaining = state.budget.matches_per_round - sum(match.round == state.round for match in state.matches)
+            jobs = self.match_jobs(state, remaining)
+            if jobs:
+                state.pending.extend(jobs)
+            else:
+                state.stage = "feedback"
+                if state.round % state.budget.meta_review_every == 0 or self.finished(state):
+                    state.pending.append(Job(agent="Meta-review", action="feedback"))
+        elif state.stage == "feedback":
+            self.admit(state)
+            top = ranked(state)
+            state.round_summaries.append({
+                "round": state.round,
+                "ideas": len(state.hypotheses),
+                "admitted": len(top),
+                "matches": len(state.matches),
+                "best_elo": top[0].elo if top else None,
+                "top_ten_average_elo": sum(idea.elo for idea in top[:10]) / len(top[:10]) if top else None,
+            })
+            if self.finished(state):
+                state.stage = "overview"
+                if top:
+                    state.pending.append(Job(
+                        agent="Meta-review", action="overview",
+                        ids=[idea.id for idea in top[:state.budget.overview_top]],
+                    ))
+            else:
+                self.schedule_round(state)
+        else:
+            state.stage = "complete"
+
+    @staticmethod
+    def eligible(state: State) -> list[Hypothesis]:
+        required = {"initial", "full", *REVIEW_SEQUENCE}
+        return [
+            idea for idea in state.hypotheses.values()
+            if required <= idea.reviews.keys()
+            and all(idea.reviews[kind].verdict != "reject" for kind in required)
+            and (not idea.reviews.get("recurrent") or idea.reviews["recurrent"].verdict != "reject")
+        ]
+
+    def admit(self, state: State) -> None:
+        eligible = self.eligible(state)
+        allowed = {idea.id for idea in eligible}
+        admitted = [idea for idea in ranked(state) if idea.id in allowed]
+        for idea in state.hypotheses.values():
+            if idea.id not in allowed:
+                idea.elo = None
+        for idea in eligible:
+            if idea.elo is not None:
+                continue
+            similar = (
+                state.proximity.get(candidate_pair((idea.id, incumbent.id)), 0)
+                for incumbent in admitted
+            )
+            if max(similar, default=0.0) < DUPLICATE_SIMILARITY:
+                idea.elo = 1200.0
+                admitted.append(idea)
+
+    @staticmethod
+    def match_jobs(state: State, remaining: int) -> list[Job]:
+        if remaining <= 0:
+            return []
+        top = ranked(state)
+        leading = {idea.id for idea in top[:max(2, min(5, len(top) // 2))]}
+        available = [idea for idea in top if idea.matches < state.budget.max_matches_per_idea]
+        prior = Counter(candidate_pair(match.hypothesis_ids) for match in state.matches)
+        current = {candidate_pair(match.hypothesis_ids) for match in state.matches if match.round == state.round}
+
+        def priority(pair):
+            first, second = pair
+            pair_id = candidate_pair((first.id, second.id))
+            return (
+                prior[pair_id], min(first.matches, second.matches),
+                -sum(idea.id in leading for idea in pair),
+                -state.proximity.get(pair_id, 0.0), abs(first.elo - second.elo), pair_id,
+            )
+
+        jobs = []
+        used = set()
+        for first, second in sorted(combinations(available, 2), key=priority):
+            pair_id = candidate_pair((first.id, second.id))
+            if pair_id in current or first.id in used or second.id in used:
+                continue
+            used.update((first.id, second.id))
+            order = [first.id, second.id]
+            coin = hashlib.sha256(pair_id.encode()).digest()[0] + prior[pair_id]
+            if coin % 2:
+                order.reverse()
+            mode = "debate" if first.id in leading and second.id in leading else "comparison"
+            jobs.append(Job(agent="Ranking", action=mode, ids=order))
+            if len(jobs) >= min(remaining, state.budget.workers):
+                break
+        return jobs
+
+    @staticmethod
+    def finished(state: State) -> bool:
+        competing = ranked(state)
+        below_limit = sum(idea.matches < state.budget.max_matches_per_idea for idea in competing)
+        return (
+            len(state.hypotheses) >= state.budget.max_ideas
+            or state.round >= state.budget.max_rounds
+            or (len(competing) >= 2 and below_limit < 2)
+        )
+
+    @staticmethod
+    def begin(state: State) -> None:
+        jobs = [
+            Job(agent="Generation", action="scientist", payload=idea)
+            for idea in state.input.scientist_hypotheses
+        ]
+        jobs.extend(Job(agent="Generation", action=strategy) for strategy in GENERATION)
+        state.pending = jobs[:state.budget.max_ideas]
+
+    @staticmethod
+    def schedule_round(state: State) -> None:
+        top = ranked(state)[:state.budget.evolution_top]
+        current = state.round_summaries[-1]["best_elo"]
+        earlier = state.round_summaries[-2]["best_elo"] if len(state.round_summaries) > 1 else None
+        stagnated = current is not None and earlier is not None and current <= earlier + 1
+        state.stage = "candidates"
+        state.round += 1
+        jobs: list[Job] = []
+        if top:
+            for index, strategy in enumerate(EVOLUTION):
+                if strategy == "combination" and len(top) < 2:
+                    continue
+                if strategy == "combination":
+                    parents = top[:2]
+                elif strategy == "analogy":
+                    parents = top[:3]
+                else:
+                    parents = [top[index % len(top)]]
+                jobs.append(Job(agent="Evolution", action=strategy, ids=[idea.id for idea in parents]))
+        jobs.insert(1, Job(agent="Generation", action="research_expansion"))
+        if not top or not stagnated:
+            jobs.insert(2, Job(agent="Generation", action="assumptions"))
+        slots = state.budget.max_ideas - len(state.hypotheses)
+        state.pending.extend(jobs[:slots])

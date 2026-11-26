@@ -1,0 +1,1810 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "The strategic importance of mRNA vaccine technologies in Africa for achieving public health independence",
+      "authors": [
+        "Patrick B. Arbuthnot"
+      ],
+      "subject": "Communications Medicine, doi:10.1038/s43856-026-01768-3",
+      "description": "Communications Medicine, doi:10.1038/s43856-026-01768-3",
+      "languages": [
+        "EN"
+      ],
+      "identifiers": [
+        "doi:10.1038/s43856-026-01768-3"
+      ],
+      "publisher": "Springer US",
+      "created_at": "2026-07-07T08:03:22+05:30",
+      "modified_at": "2026-07-07T07:00:05+02:00",
+      "creator_application": "Springer",
+      "producer_application": "iText® 5.5.13.4 ©2000-2024 iText Group NV (SPRINGER SBM; licensed version)",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595,
+          "height_pt": 791
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595,
+          "height_pt": 791
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595,
+          "height_pt": 791
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.932,
+            0.964,
+            0.946,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.062,
+            0.021,
+            0.417,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "communications medicine"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.825,
+            0.024,
+            0.946,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comment"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.062,
+            0.054,
+            0.212,
+            0.069
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A Nature Portfolio journal"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.911,
+            0.055,
+            0.944,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.668,
+            0.119,
+            0.947,
+            0.134
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1038/s43856-026-01768-3",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1038/s43856-026-01768-3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 6,
+          "bbox": [
+            0.061,
+            0.141,
+            0.932,
+            0.247
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The strategic importance of mRNA vaccine technologies in Africa for achieving public health independence"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.06,
+            0.279,
+            0.645,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Patrick B. Arbuthnot, Kristie M. Bloom, Dylan M. Kairuz, Connor Stockley, Robin Klintworth, Charles B. de Koning & Abdullah Ely"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.805,
+            0.295,
+            0.946,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "http://crossmark.crossref.org/dialog/?doi=10.1038/s43856-026-01768-3&domain=pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Check for updates"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.06,
+            0.326,
+            0.498,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To build mRNA vaccine manufacturing capacity in Africa, significant progress has been made with human, technical and regulatory capacity development. Here we highlight these developments and summarise hurdles that need to be overcome before a self-sustaining mRNA vaccine production ecosystem is established in the continent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.06,
+            0.492,
+            0.499,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vaccines remain a cornerstone of global health security and have enabled milestones such as eradication of smallpox and near-elimination of poliovirus. However, existing vaccines may have limited efficacy against threats posed by emerging and current pathogens. Importantly, global vaccine distribution has remained inequitable, particularly in Africa, where there are substantial public health needs and limited local manufacturing capacity. Climate change, ease of travel and urbanisation exacerbate the challenges posed by infectious diseases"
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Vaccine self-reliance, which involves securing reliable local access to vaccines and reducing dependence on external supply chains, is important for Africa to respond to public health threats. Africa presently only produces approximately 1% of the vaccines it consumes, and the goal of the Africa Centres for Disease Control and Prevention (Africa CDC) is to increase this figure to 60% by 2040"
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Access to new vaccine technologies is therefore essential for achieving the Africa CDC goals."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.06,
+            0.709,
+            0.438,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The COVID-19 pandemic exposed Africa’s vaccine vulnerability"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.06,
+            0.736,
+            0.499,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Within months of the start of the COVID-19 pandemic, SARS-CoV-2 spread worldwide"
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". As a result, healthcare infrastructures were overwhelmed, economies disrupted, and inadequacies of health security were starkly revealed. The crisis spurred scientific collaboration, which resulted in the fastest development and rollout of vaccines in history"
+            },
+            {
+              "type": "text",
+              "content": "4",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". This feat was largely enabled by harnessing adaptable mRNA and viral-vector technologies. Countries with strong vaccination programmes experienced rapid declines in severe disease and mortality"
+            },
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", which highlighted the importance of vaccines for mitigating the health and socioeconomic impacts of COVID-19. However, low- and middle-income countries (LMICs), which had limited resources, remained vulnerably dependent on external supplies"
+            },
+            {
+              "type": "text",
+              "content": "5",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Another complication was the emergence of variants of concern (VOCs), which could evade immunity induced by first generation vaccines. These VOCs often arose in LMICs, raising concerns that gains from implementing efficient vaccination programmes could be undermined by the new"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.508,
+            0.33,
+            0.946,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "variants"
+            },
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". This further emphasised the global importance of robust local vaccine manufacturing programmes in LMICs."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.509,
+            0.37,
+            0.902,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Building mRNA vaccine capacity through technology transfer"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.508,
+            0.398,
+            0.947,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The success of mRNA vaccines during COVID-19 indicated the feasibility of this technology for rapidly strengthening manufacturing capacity in LMICs. Unlike traditional platforms, which often require complicated methods or specialised facilities, mRNA vaccine production uses modular, rapidly adaptable and scalable cell-free enzymatic synthesis. The World Health Organization (WHO) and Medicines Patent Pool (MPP) recognised the strategic opportunity offered by mRNA-based approaches"
+            },
+            {
+              "type": "text",
+              "content": "7,8",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Based on this insight the WHO/MPP mRNA Technology Transfer (TT) Programme was set up. By enabling mastery of the full spectrum of mRNA vaccine development, the initiative aimed to build self-reliance and resilience in LMICs. The programme was supported by multiple national governments, the European Union, the African Union and the ELMA Foundation. The investment was intended to support pandemic preparedness and nurture human capacity development."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.508,
+            0.588,
+            0.947,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Establishing a complete mRNA vaccine pipeline requires coordinated advances in several different fields. Initially, the WHO/MPP mRNA TT Programme drew on the technical experience of the Antiviral Gene Therapy Research Unit (AGTRU) of the University of the Witwatersrand (Wits) and the South African Medical Research Council (SAMRC). AGTRU’s experience with therapeutic mRNA was rapidly adapted for vaccine production and transferred to Afrigen Biologics and Vaccines in Cape Town, the WHO/ MPP-designated hub, before dissemination to partner countries through a “hub-and-spoke” model. This mechanism rapidly enabled partners to produce high-quality research-grade mRNA and was a precursor to establishing current Good Manufacturing Practice- (cGMP-) compliant manufacturing procedures that are needed for use of mRNA in humans. Expertise in mRNA lipid nanoparticle (LNP) formulation, scale-up through process expansion followed, albeit at an uneven pace, throughout Africa"
+            },
+            {
+              "type": "text",
+              "content": "8",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.507,
+            0.777,
+            0.948,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The complex intellectual property (IP) landscape of mRNA vaccines, which includes patents covering mRNA design, LNP delivery systems and manufacturing processes, may impede vaccine rollout in LMICs. These difficulties potentially create barriers to freedom to operate (FTO), increase costs and delay development of vaccine manufacturing capacity. Therefore, the mRNA TT Programme also aimed to assist LMICs to overcome intellectual property (IP) barriers. Ideally, to avoid costly license agreements and infringing others’ patents, local vaccine manufacturing industries should be based on use of proprietary IP in LMICs. This FTO is, however, not easily achieved. An interesting alternative approach that resulted in new Africanled IP entailed the synthesis of novel ionisable lipids derived from rare phenolic compounds extracted from cashew nutshell liquid (CNSL)"
+            },
+            {
+              "type": "text",
+              "content": "9,10",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 18,
+          "bbox": [
+            0.063,
+            0.962,
+            0.311,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Communications Medicine | (2026) 6:380"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.063,
+            0.021,
+            0.416,
+            0.045
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "communications medicine"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.824,
+            0.024,
+            0.946,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comment"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.06,
+            0.141,
+            0.499,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ionisable lipids are essential for mRNA LNP formulation, but supply is dominated by a small number of patent holders, which may restrict FTO and increase licensing complexity. Cashew nuts are abundantly produced in Africa, and the nutshells are an agricultural waste product. Use of CNSL-derived phenolic compounds also avoids dependence on precursors derived from the petroleum industry. The ionisable lipids, generated by teams from the Wits Synthetic Organic Chemistry group and AGTRU, function very efficiently in preclinical vaccine formulations"
+            },
+            {
+              "type": "text",
+              "content": "10",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". In addition to providing FTO, these lipids are considerably cheaper to synthesise than currently licensed compounds, which is advantageous for manufacture of affordable mRNA vaccines in Africa."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.061,
+            0.302,
+            0.444,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Remaining scientific, regulatory and manufacturing challenges"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.06,
+            0.33,
+            0.499,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Rapid clinical translation of candidate mRNA vaccines in Africa requires coordinated input from multiple stakeholders (Fig. 1). Although substantial progress has been made, important gaps remain before a fully accredited end-to-end mRNA vaccine manufacturing capability is achieved. A key requirement for clinical translation is the availability of small-scale cGMP manufacturing to support affordable entry into early Phase 1 and Phase 2 clinical trials, which typically require approximately 1000 doses per study. Ideally, an integrated manufacturing ecosystem should include both small-scale cGMP capability for early clinical evaluation, and larger-scale cGMP needed for advanced clinical trials and population rollout. Small-scale cGMP manufacture reduces development costs and enables early evaluation and optimisation of vaccine candidates before commitment to large-scale production. Construction of African facilities for cGMP manufacture of mRNA vaccines is progressing well, and a significant milestone has been accreditation of the facilities of Afrigen Biologics and Vaccines in Cape Town"
+            },
+            {
+              "type": "text",
+              "content": "11",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". This authorisation was obtained from the South African Health Products Regulatory Authority"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.076,
+            0.598,
+            0.484,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.076,
+                0.598,
+                0.484,
+                0.9
+              ],
+              "image_path": "images/page_1_image_5.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 6,
+              "bbox": [
+                0.062,
+                0.91,
+                0.476,
+                0.937
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Fig. 1 | Essential interrelated components required to advance mRNA vaccine production to becoming autonomous and sustainable."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.509,
+            0.14,
+            0.946,
+            0.168
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(SAHPRA) and similar approval by National Regulatory Authorities (NRAs) of other countries seems imminent"
+            },
+            {
+              "type": "text",
+              "content": "8,12,13",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.508,
+            0.168,
+            0.947,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Advancing readiness of NRAs in Africa has also been a priority. WHO Global Benchmarking Tool-defined maturity level 3 (ML3), which signifies a stable, well-functioning and integrated regulatory authority, has now been achieved by the NRAs of eight African countries"
+            },
+            {
+              "type": "text",
+              "content": "14",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Four of these are from countries that are partners of the WHO/MPP mRNA TT platform: South Africa, Egypt, Nigeria and Senegal. None of the African NRAs has yet achieved ML4, the most advanced level maintained by the US FDA, European Medicines Agency and Japanese Pharmaceuticals and Medical Devices Agency, but agencies from Ghana and South Africa are approaching ML4. By harmonising processes, the African Medicines Agency is further strengthening the regulatory framework which augurs well for African mRNA vaccine production facilities achieving internationally accepted standards."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.507,
+            0.344,
+            0.948,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Automated mRNA production platforms, such as the Quantoom and BioNTainer systems, offer important advantages for Africa"
+            },
+            {
+              "type": "text",
+              "content": "15–17",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". These include the lowering of infrastructure requirements and simplification of technology transfer. Moreover, the integrated nature of the platforms is suited to building scalable frameworks that enable a streamlined path to cGMP compliance. These systems have already been deployed or are being installed in several African countries, including South Africa, Rwanda, Senegal and Egypt. Although these automated systems accelerate access to manufacturing infrastructure, they may leave African manufacturers removed from the fundamentals of the underlying scientific and technical processes. This capability is important for Africa to achieve true technological sovereignty."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.509,
+            0.52,
+            0.874,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Building a sustainable mRNA vaccine ecosystem"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.508,
+            0.533,
+            0.948,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Successfully realising the aims of the WHO/MPP-sponsored mRNA TT programme offers the prospect of transformative benefits for countries across Africa. By building regional mRNA vaccine production capacity, the initiative has the potential to reduce Africa’s dependence on external supplies. By extension, such an achievement should also promote global health security. These goals align well with the Africa CDC’s aim that the continent should produce 60% of the vaccines it uses by the year 2040. However, achieving these ambitions is dependent on overcoming substantial challenges. Foremost is ensuring long-term sustainability beyond initial donor support. To prevent dissipation of hard-won gains, clearly defined pathways for commercialisation should be put in place. This will be vital for financial viability and embedding the enterprises within functioning markets. Although several African partners of the mRNA vaccine programme are commercial entities, the broader biotechnology ecosystem in Africa is at an early stage of its development. Establishing strategic partnerships with global companies and continued financial investment will be vital. Generating valuable intellectual property to secure FTO, negotiating favourable licensing arrangements and securing government procurement contracts should remain priorities. Currently, there is a commitment to achieve these goals, and the supportive goodwill is nurturing a resilient, self-sustaining mRNA vaccine production ecosystem in Africa."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.51,
+            0.831,
+            0.634,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Data availability"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.508,
+            0.844,
+            0.946,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "No new data were generated or analysed for this Commentary. All data referenced are derived from publicly available sources and previously published studies cited in the manuscript."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.508,
+            0.898,
+            0.944,
+            0.941
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Patrick B. Arbuthnot "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://orcid.org/0000-0003-4149-8995",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ",2 , Kristie M. Bloom "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://orcid.org/0000-0001-5796-7720",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ",2, Dylan M. Kairuz "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\textcircled{m} 1 , 2 ,"
+            },
+            {
+              "type": "text",
+              "content": " Connor Stockley "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\textcircled{w} { {  } } , { {  } }"
+            },
+            {
+              "type": "text",
+              "content": " Robin Klintworth "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\textcircled{w} { {  } } ^ { 3 } ,"
+            },
+            {
+              "type": "text",
+              "content": " Charles B. de Koning "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\textcircled{m} 2 3"
+            },
+            {
+              "type": "text",
+              "content": " & Abdullah Ely "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\textcircled{w} ^ { 1 , 2 } \\boxtimes"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 15,
+          "bbox": [
+            0.063,
+            0.962,
+            0.311,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Communications Medicine | (2026) 6:380"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.932,
+            0.964,
+            0.946,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.063,
+            0.022,
+            0.415,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "communications medicine"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.825,
+            0.024,
+            0.945,
+            0.043
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Comment"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.062,
+            0.141,
+            0.497,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "Wits/SAMRC Antiviral Gene Therapy Research Unit, School of Pathology, Infectious Diseases and Oncology Research Institute (IDORI), Faculty of Health Sciences, University of the Witwatersrand, Johannesburg, South Africa. "
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "Green Lipids (Pty) Ltd, Johannesburg, South Africa. "
+            },
+            {
+              "type": "text",
+              "content": "3",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "School of Chemistry, University of the Witwatersrand, Johannesburg, South Africa. e-mail: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:Patrick.Arbuthnot@wits.ac.za",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Patrick.Arbuthnot@wits.ac.za"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "; "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:Abdullah.Ely@wits.ac.za",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Abdullah.Ely@wits.ac.za"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.063,
+            0.236,
+            0.388,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Received: 15 January 2026; Accepted: 24 June 2026;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.063,
+            0.25,
+            0.248,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Published online: 07 July 2026"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.064,
+            0.278,
+            0.141,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "References"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.065,
+            0.29,
+            0.497,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Liao, H., Lyon, C. J., Ying, B. & Hu, T. Climate change, its impact on emerging infectious diseases and new technologies to combat the challenge. Emerg. Microbes Infect. 13, 2356143 (2024)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.063,
+            0.32,
+            0.492,
+            0.349
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Africa Centres for Disease Control & Prevention. Moving forward the vaccine supply chain in Africa, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://africacdc.org/news-item/moving-forward-the-vaccine-supply-chain-in-africa/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://africacdc.org/news-item/moving-forward-the-vaccine-supply-chain-in-africa/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "(2025)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.063,
+            0.35,
+            0.489,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. World Health Organization. COVID-19 Situation, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.who.int/europe/emergencies/situations/covid-19",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.who.int/europe/emergencies/situations/covid-19"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2025)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.064,
+            0.371,
+            0.489,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Organisation for Economic Co-operation & Development. Access to COVID-19 Vaccines: Global Approaches in a Global Crisis. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/03/access-to-covid-19-vaccines-global-approaches-in-a-global-crisis_c34ca5e0/c6a18370-en.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/03/access-to-covid-19-vaccines-global-approaches-in-a-global-crisis_c34ca5e0/c6a18370-en.pdf"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2021)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.064,
+            0.41,
+            0.489,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Watson, O. J. et al. Global impact of the first year of COVID-19 vaccination: a mathematical modelling study. Lancet Infect. Dis. 22, 1293–1302 (2022)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.064,
+            0.431,
+            0.489,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Tegally, H. et al. Detection of a SARS-CoV-2 variant of concern in South Africa. Nature 592, 438–443 (2021)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.064,
+            0.451,
+            0.491,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Maxmen, A. Unseating big pharma: the radical plan for vaccine equity. Nature 607, 226–233 (2022). The article highlights the need for sustainable vaccine manufacturing capacity in lowand middle-income countries, including Africa, to reduce dependence on external suppliers and improve preparedness for future pandemics."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.064,
+            0.492,
+            0.466,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Medicines Patent Pool. What We Do: mRNA Technology Transfer Programme, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://medicinespatentpool.org/what-we-do/mrna-technology-transfer-programme",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://medicinespatentpool.org/what-we-do/mrna-technology-transfer-programme"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2025)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.064,
+            0.512,
+            0.496,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Duvenage, E. Cheaper mRNA vaccines in a nutshell. Nat. Afr. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1038/d44148-025-00179-1",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1038/d44148-025-00179-1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2025)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.065,
+            0.532,
+            0.496,
+            0.551
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. de Koning, C. et al. Methods of valorising cashew nut shell liquid (CNSL) and/or a component thereof. WO2025062315 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://patentscope.wipo.int/search/en/WO2025062315",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://patentscope.wipo.int/search/en/WO2025062315"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2025)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.065,
+            0.552,
+            0.491,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. Afrigen Biologics & Vaccines. Afrigen celebrates GMP certification by SAHPRA – a landmark achievement demonstrating that Africa can build and sustain world-class regulated health manufacturing capacity "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://za.linkedin.com/company/afrigen-biologics-pty-ltd",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://za.linkedin.com/company/afrigen-biologics-pty-ltd"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2026)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.065,
+            0.582,
+            0.486,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12. Afrigen Biologics & Vaccines. Elevating mRNA manufacturing toward GMP-readiness for vaccine candidate AfriVac 2121 (Wuhan) under the WHO/MPP mRNA Technology Transfer Programme "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.afrigen.co.za/2025/08/29/elevating-mrna-manufacturing-toward-gmp-readiness-for-vaccine-candidate-afrivac-2121-wuhan-under-the-who-mpp-mrna-technology-transfer-programme/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.afrigen.co.za/2025/08/29/elevating-mrna-manufacturing-toward-gmp-readiness-for-vaccine-candidate-afrivac-2121-wuhan-under-the-who-mpp-mrna-technology-transfer-programme/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2025)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.065,
+            0.632,
+            0.484,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13. World Health Organization. mRNA Technology Transfer Programme. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.who.int/initiatives/mrna-technology-transfer-%28mrna-tt%29-programme",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.who.int/initiatives/mrna-technology-transfer-%28mrna-tt%29-programme"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". (World Health Organization, 2026)."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 19,
+          "bbox": [
+            0.065,
+            0.663,
+            0.498,
+            0.712
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14. Duga, A. et al. Strengthening National Regulatory Authorities in Africa: A Critical Step Towards Enhancing Local Manufacturing of Vaccines and Health Products. Vaccines (Basel) 13, 646 (2025). The article highlights that development of sustainable vaccine manufacturing capacity in Africa depends not only on production infrastructure and technical expertise, but also on strong regulatory oversight provided byt National Regulatory Authorities."
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 20,
+          "bbox": [
+            0.065,
+            0.713,
+            0.489,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15. Gates Foundation. Gates Foundation to Accelerate mRNA Vaccine Innovation and Manufacturing in Africa and Globally "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.gatesfoundation.org/ideas/media-center/press-releases/2023/10/mrna-vaccine-manufacturing-africa",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.gatesfoundation.org/ideas/media-center/press-releases/2023/10/mrna-vaccine-manufacturing-africa"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2023)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.513,
+            0.143,
+            0.942,
+            0.194
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16. QuantoomBiosciences. Africa and Europe Join Forces to Revolutionize RNA-based Vaccines and Therapeutics Production: MoU Signed Between EVA Pharma, DNA Script, Quantoom Biosciences "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://quantoom.com/africa-and-europe-join-forces-to-revolutionize-rna-based-vaccines-and-therapeutics-production-mou-signed-between-eva-pharma-dna-script-quantoom-biosciences",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://quantoom.com/africa-and-europe-join-forces-to-revolutionize-rna-based-vaccines-and-therapeutics-production-mou-signed-between-eva-pharma-dna-script-quantoom-biosciences"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2025)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.511,
+            0.194,
+            0.932,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17. BioNTech. Update on First BioNTainer for African-based mRNA Manufacturing. "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://investors.biontech.de/news-releases/news-release-details/update-first-biontainer-african-based-mrna-manufacturing",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://investors.biontech.de/news-releases/news-release-details/update-first-biontainer-african-based-mrna-manufacturing"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (2022)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.511,
+            0.24,
+            0.634,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Acknowledgement"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.509,
+            0.251,
+            0.946,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The authors gratefully acknowledge support from the South African Medical Research Council (SAMRC), World Health Organization (WHO), Medicines Patent Pool (MPP), Coefficient Giving, Gates Foundation, ELMA Foundation, European Union and the Government of the Federal Republic of Germany, through the Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 25,
+          "bbox": [
+            0.511,
+            0.307,
+            0.643,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Author contributions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.51,
+            0.319,
+            0.944,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "P.B.A. compiled the first draft of the article, which was then finalised after input from K.M.B., D.M.K., C.S., R.K., C.B.dK and A.E."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 27,
+          "bbox": [
+            0.511,
+            0.354,
+            0.642,
+            0.366
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Competing interests"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.511,
+            0.366,
+            0.859,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The authors are founders of Green Lipids (Pty) Ltd, Johannesburg, South Africa."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 29,
+          "bbox": [
+            0.511,
+            0.401,
+            0.653,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Additional information"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.51,
+            0.412,
+            0.918,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Supplementary information The online version contains supplementary material available at "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://doi.org/10.1038/s43856-026-01768-3",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://doi.org/10.1038/s43856-026-01768-3"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.51,
+            0.446,
+            0.916,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Correspondence and requests for materials should be addressed to Patrick B. Arbuthnot or Abdullah Ely."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.51,
+            0.476,
+            0.944,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Peer review information The manuscript was considered suitable for publication without review at Communications Medicine"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.511,
+            0.506,
+            0.751,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Reprints and permissions information is available at"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.511,
+            0.517,
+            0.653,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "http://www.nature.com/reprints",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://www.nature.com/reprints"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.51,
+            0.537,
+            0.935,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.509,
+            0.572,
+            0.946,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit "
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.511,
+            0.693,
+            0.608,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© The Author(s) 2026"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 38,
+          "bbox": [
+            0.064,
+            0.963,
+            0.31,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Communications Medicine | (2026) 6:380"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 39,
+          "bbox": [
+            0.933,
+            0.964,
+            0.946,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

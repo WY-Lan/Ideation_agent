@@ -1,0 +1,161 @@
+{
+  "source": "arXiv_2607.03397_Efficient_bias_mitigation_in_T2I_diffusion_models_.pdf",
+  "sections": [
+    {
+      "heading": "Efficient bias mitigation in T2I diffusion models using Concept Graphs",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 7
+    },
+    {
+      "heading": "2 Inherent Biases in T2I Diffusion Models",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "3 Understanding bias",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "4 Extraction of a Concept Graph",
+      "level": 2,
+      "page": 5,
+      "block_index": 1
+    },
+    {
+      "heading": "5 Concept Graphs for Bias Mitigation",
+      "level": 2,
+      "page": 6,
+      "block_index": 3
+    },
+    {
+      "heading": "6 Experiments and Results",
+      "level": 2,
+      "page": 7,
+      "block_index": 1
+    },
+    {
+      "heading": "Experimental Setup",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "Evaluation Results",
+      "level": 2,
+      "page": 7,
+      "block_index": 6
+    },
+    {
+      "heading": "7 Beyond Bias Mitigation: a Case Study on Unlearning",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "Neighbourhood Pulling Effect",
+      "level": 2,
+      "page": 8,
+      "block_index": 5
+    },
+    {
+      "heading": "CO-ALIGN for Robust Unlearning",
+      "level": 2,
+      "page": 9,
+      "block_index": 2
+    },
+    {
+      "heading": "8 Conclusion",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 0
+    },
+    {
+      "heading": "A Inherent Biases in T2I Diffusion Models",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    },
+    {
+      "heading": "Bias mitigation techniques. Existing debiasing tech-",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "B Algorithms",
+      "level": 2,
+      "page": 15,
+      "block_index": 2
+    },
+    {
+      "heading": "C Background on T2I Diffusion Models",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "D Evaluation Metrics",
+      "level": 2,
+      "page": 15,
+      "block_index": 12
+    },
+    {
+      "heading": "E Reproducibility Statement: Hyperparameters, Implementation Details and Compute",
+      "level": 2,
+      "page": 16,
+      "block_index": 4
+    },
+    {
+      "heading": "F VLM-based evaluation for adversarial robustness",
+      "level": 2,
+      "page": 17,
+      "block_index": 1
+    },
+    {
+      "heading": "G Qualitative Results",
+      "level": 2,
+      "page": 17,
+      "block_index": 9
+    },
+    {
+      "heading": "9. Licenses for Existing Assets",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    },
+    {
+      "heading": "10. Safeguards",
+      "level": 2,
+      "page": 18,
+      "block_index": 13
+    },
+    {
+      "heading": "11. Broader Impacts",
+      "level": 2,
+      "page": 18,
+      "block_index": 19
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Silva_de_Castro_Preferential_engagement_of_the_anti-inflammatory_ATP_adenosine_axis_by_HIV_vacci_10.1016_j.xcrm.2026.103022.pdf",
+  "sections": [
+    {
+      "heading": "Cell Reports Medicine",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Preferential engagement of the anti-inflammatory ATP/adenosine axis by HIV vaccine candidate with V1-deleted envelope in male rhesus macaques",
+      "level": 1,
+      "page": 1,
+      "block_index": 2
+    },
+    {
+      "heading": "Graphical abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "Highlights",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "Authors",
+      "level": 2,
+      "page": 1,
+      "block_index": 11
+    },
+    {
+      "heading": "Correspondence [franchig@mail.nih.gov](mailto:franchig@mail.nih.gov)",
+      "level": 2,
+      "page": 1,
+      "block_index": 13
+    },
+    {
+      "heading": "In brief",
+      "level": 2,
+      "page": 1,
+      "block_index": 14
+    },
+    {
+      "heading": "Preferential engagement of the anti-inflammatory ATP/adenosine axis by HIV vaccine candidate with V1-deleted envelope in male rhesus macaques",
+      "level": 1,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "SUMMARY",
+      "level": 2,
+      "page": 2,
+      "block_index": 20
+    },
+    {
+      "heading": "INTRODUCTION",
+      "level": 2,
+      "page": 2,
+      "block_index": 22
+    },
+    {
+      "heading": "Cell Reports Medicine Article",
+      "level": 2,
+      "page": 3,
+      "block_index": 2
+    },
+    {
+      "heading": "RESULTS",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "HIV-based ΔV1 vaccine decreases risk of SHIV-C acquisition",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "ΔV1 vaccine enhances cross-clade systemic and mucosal Env-specific antibody responses",
+      "level": 2,
+      "page": 5,
+      "block_index": 3
+    },
+    {
+      "heading": "Functional antibodies to helical V2 mediating ADCC are associated with delayed acquisition following ΔV1 immunization",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "CD73+mDCs and CCR2+pDCs have opposite associations with SHIV acquisition",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "ΔV1 vaccine promotes pro-resolving anti-inflammatory myeloid responses",
+      "level": 2,
+      "page": 9,
+      "block_index": 2
+    },
+    {
+      "heading": "Mucosal CD14+ cells and CD73+DC10 are associated with reduced risk of infection",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "Contrasting effect of NKG2A+, NKp44+, and",
+      "level": 2,
+      "page": 9,
+      "block_index": 8
+    },
+    {
+      "heading": "NKG2A− NKp44− on the risk of virus acquisition",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "Ex vivo systemic PD-1+ gut-homing helper T cell responses are associated with delayed acquisition",
+      "level": 2,
+      "page": 11,
+      "block_index": 4
+    },
+    {
+      "heading": "ΔV1-gp120 reduces mucosal CCR5 and increases α4β7 expression on CD4+ T cells",
+      "level": 2,
+      "page": 11,
+      "block_index": 7
+    },
+    {
+      "heading": "High levels of IL-15 associated with decreased vaccine efficacy",
+      "level": 2,
+      "page": 11,
+      "block_index": 10
+    },
+    {
+      "heading": "Cell Reports Medicine Article",
+      "level": 2,
+      "page": 12,
+      "block_index": 1
+    },
+    {
+      "heading": "Ex vivo stimulation of mucosal cells with ΔV1-SIV and HIV envelopes promotes anti-inflammatory responses via engagement of the ATP/adenosine pathway",
+      "level": 2,
+      "page": 13,
+      "block_index": 3
+    },
+    {
+      "heading": "Baseline inflammatory signatures predict SHIV susceptibility, whereas ICOS+ and α4β7+ helper T cell profiles predict protection",
+      "level": 2,
+      "page": 13,
+      "block_index": 8
+    },
+    {
+      "heading": "LASSO modeling confirms the identified immune correlates of acquisition outcome and highlights the myeloid-induced adenosine axis",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "DISCUSSION",
+      "level": 2,
+      "page": 15,
+      "block_index": 5
+    },
+    {
+      "heading": "Limitations of the study",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "RESOURCE AVAILABILITY",
+      "level": 2,
+      "page": 16,
+      "block_index": 10
+    },
+    {
+      "heading": "Lead contact",
+      "level": 2,
+      "page": 16,
+      "block_index": 11
+    },
+    {
+      "heading": "ACKNOWLEDGMENTS",
+      "level": 2,
+      "page": 16,
+      "block_index": 19
+    },
+    {
+      "heading": "AUTHOR CONTRIBUTIONS",
+      "level": 2,
+      "page": 17,
+      "block_index": 3
+    },
+    {
+      "heading": "DECLARATION OF INTERESTS",
+      "level": 2,
+      "page": 17,
+      "block_index": 5
+    },
+    {
+      "heading": "STAR★METHODS",
+      "level": 2,
+      "page": 17,
+      "block_index": 7
+    },
+    {
+      "heading": "SUPPLEMENTAL INFORMATION",
+      "level": 2,
+      "page": 17,
+      "block_index": 26
+    },
+    {
+      "heading": "REFERENCES",
+      "level": 2,
+      "page": 17,
+      "block_index": 29
+    },
+    {
+      "heading": "STAR★METHODS",
+      "level": 2,
+      "page": 21,
+      "block_index": 2
+    },
+    {
+      "heading": "KEY RESOURCES TABLE",
+      "level": 2,
+      "page": 21,
+      "block_index": 3
+    },
+    {
+      "heading": "Cell Reports Medicine Article",
+      "level": 2,
+      "page": 22,
+      "block_index": 0
+    },
+    {
+      "heading": "Cell Reports Medicine Article",
+      "level": 2,
+      "page": 24,
+      "block_index": 0
+    },
+    {
+      "heading": "EXPERIMENTAL MODEL DETAILS",
+      "level": 2,
+      "page": 26,
+      "block_index": 3
+    },
+    {
+      "heading": "DNA immunogens and gp120 protein production",
+      "level": 2,
+      "page": 26,
+      "block_index": 4
+    },
+    {
+      "heading": "gp160 plasmid DNAs",
+      "level": 2,
+      "page": 26,
+      "block_index": 7
+    },
+    {
+      "heading": "p55 gag plasmid DNA",
+      "level": 2,
+      "page": 26,
+      "block_index": 9
+    },
+    {
+      "heading": "Animals and study design",
+      "level": 2,
+      "page": 27,
+      "block_index": 2
+    },
+    {
+      "heading": "Ethical statement",
+      "level": 2,
+      "page": 27,
+      "block_index": 3
+    },
+    {
+      "heading": "Vaccine study",
+      "level": 2,
+      "page": 27,
+      "block_index": 5
+    },
+    {
+      "heading": "Study for SIV gp120 in vitro stimulation in rectal mucosal cells",
+      "level": 2,
+      "page": 27,
+      "block_index": 9
+    },
+    {
+      "heading": "Sample collection",
+      "level": 2,
+      "page": 27,
+      "block_index": 11
+    },
+    {
+      "heading": "METHOD DETAILS",
+      "level": 2,
+      "page": 27,
+      "block_index": 13
+    },
+    {
+      "heading": "Plasma SHIV viral RNA quantification by droplet PCR",
+      "level": 2,
+      "page": 27,
+      "block_index": 14
+    },
+    {
+      "heading": "Binding Antibody Multiplex assay (BAMA) for HIV ΔV1-A244 gp120 or WT-A244 gp120 specific mucosal IgG or IgA binding antibody",
+      "level": 2,
+      "page": 28,
+      "block_index": 6
+    },
+    {
+      "heading": "HIV-1 pseudo virus neutralization assay of plasma samples",
+      "level": 2,
+      "page": 28,
+      "block_index": 8
+    },
+    {
+      "heading": "Antibody-dependent cellular cytotoxicity assay",
+      "level": 2,
+      "page": 29,
+      "block_index": 3
+    },
+    {
+      "heading": "V2-specific ADCC assay",
+      "level": 2,
+      "page": 29,
+      "block_index": 5
+    },
+    {
+      "heading": "Mucosal NK/ILC and myeloid cells phenotyping",
+      "level": 2,
+      "page": 29,
+      "block_index": 7
+    },
+    {
+      "heading": "Cell Reports Medicine Article",
+      "level": 2,
+      "page": 30,
+      "block_index": 0
+    },
+    {
+      "heading": "Cytokine expression in mucosal NK/ILC upon PMA-Ionomycin stimulation",
+      "level": 2,
+      "page": 30,
+      "block_index": 3
+    },
+    {
+      "heading": "Rectal mucosal macrophage, DC10 and dendritic cells in vaccinated animals",
+      "level": 2,
+      "page": 30,
+      "block_index": 5
+    },
+    {
+      "heading": "Rectal mucosal memory B cells",
+      "level": 2,
+      "page": 30,
+      "block_index": 7
+    },
+    {
+      "heading": "Immunohistochemistry stain of CD4+ T cells in rectal mucosa",
+      "level": 2,
+      "page": 31,
+      "block_index": 3
+    },
+    {
+      "heading": "Blood plasmablast cells",
+      "level": 2,
+      "page": 31,
+      "block_index": 5
+    },
+    {
+      "heading": "Monocytes, DC10, and dendritic cells in blood",
+      "level": 2,
+      "page": 31,
+      "block_index": 7
+    },
+    {
+      "heading": "Cell Reports Medicine Article",
+      "level": 2,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "Blood CD4+ T cells in vaccinated animals",
+      "level": 2,
+      "page": 32,
+      "block_index": 2
+    },
+    {
+      "heading": "Proximity extension assay (PEA) on plasma samples",
+      "level": 2,
+      "page": 32,
+      "block_index": 4
+    },
+    {
+      "heading": "Efferocytosis assay on macaque CD14+ cells",
+      "level": 2,
+      "page": 32,
+      "block_index": 6
+    },
+    {
+      "heading": "HIV A244 gp120 in vitro stimulation in rectal mucosal cells",
+      "level": 2,
+      "page": 33,
+      "block_index": 3
+    },
+    {
+      "heading": "SIV gp120 in vitro stimulation in rectal mucosal cells",
+      "level": 2,
+      "page": 33,
+      "block_index": 5
+    },
+    {
+      "heading": "Cell Reports Medicine Article",
+      "level": 2,
+      "page": 34,
+      "block_index": 0
+    },
+    {
+      "heading": "HIV A244 gp120 in vitro stimulation in CD4+ T cell rectal mucosal cells",
+      "level": 2,
+      "page": 34,
+      "block_index": 3
+    },
+    {
+      "heading": "ELISA for WT- or ΔV1-A244 gp120 proteins with V2 mAb",
+      "level": 2,
+      "page": 34,
+      "block_index": 5
+    },
+    {
+      "heading": "Assessment of viral like particles (VLPs) formation by Western blot/immune-precipitation and electron microscopy Transfections of 293 FT cells for VLPs production (HIV A244\\_D11/gagp55BIII)",
+      "level": 2,
+      "page": 34,
+      "block_index": 7
+    },
+    {
+      "heading": "Western blot of viral like particles",
+      "level": 2,
+      "page": 34,
+      "block_index": 9
+    },
+    {
+      "heading": "Immunoprecipitation of viral like particles",
+      "level": 2,
+      "page": 34,
+      "block_index": 11
+    },
+    {
+      "heading": "Electron microscopy of viral like particles",
+      "level": 2,
+      "page": 35,
+      "block_index": 3
+    },
+    {
+      "heading": "QUANTIFICATION AND STATISTICAL ANALYSIS",
+      "level": 2,
+      "page": 35,
+      "block_index": 5
+    },
+    {
+      "heading": "Statistical analysis",
+      "level": 2,
+      "page": 35,
+      "block_index": 6
+    }
+  ]
+}

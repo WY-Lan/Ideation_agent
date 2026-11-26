@@ -1,0 +1,253 @@
+{
+  "source": "22427_Sparse_Attention_as_Comp.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Ekin Akyürek, Bailin Wang, Yoon Kim, and Jacob Andreas. In-context language learning: Architectures and algorithms, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Federico Barbero, Andrea Banino, Steven Kapturowski, Dharshan Kumaran, João Madeira Araújo, Oleksandr Vitvitskyi, Razvan Pascanu, and Petar Velickovi ˇ c. Transformers ´ need glasses! information over-squashing in language tasks. Advances in Neural Information Processing Systems, 37:98111–98142, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Ali Behrouz, Meisam Razaviyayn, Peilin Zhong, and Vahab Mirrokni. It’s all connected: A journey through test-time memorization, attentional bias, retention, and online optimization. arXiv preprint arXiv:2504.13173, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Ali Behrouz, Peilin Zhong, and Vahab Mirrokni. Titans: Learning to memorize at test time. arXiv preprint arXiv:2501.00663, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Iz Beltagy, Matthew E. Peters, and Arman Cohan. Longformer: The Long-Document Transformer. arXiv:2004.05150 [cs], April 2020. arXiv: 2004.05150."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Tri Dao. FlashAttention-2: Faster attention with better parallelism and work partitioning. In International Conference on Learning Representations (ICLR), 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] V. A. Epanechnikov. Non-parametric estimation of a multivariate probability density. Theory of Probability & Its Applications, 14(1):153–158, 1969."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Daniel Y. Fu, Tri Dao, Khaled K. Saab, Armin W. Thomas, Atri Rudra, and Christopher Ré. Hungry Hungry Hippos: Towards language modeling with state space models. In International Conference on Learning Representations, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Samuel J. Gershman, Ila Fiete, and Kazuki Irie. Key-value memory in the brain. arXiv:2501.02950 [q-bio.NC], 2025. Preprint, Jan 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Nuno Gonçalves, Marcos V Treviso, and Andre Martins. Adasplash: Adaptive sparse flash attention. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[11] Travis D. Goode, Kazumasa Z. Tanaka, Amar Sahay, and Thomas J. McHugh. An integrated index: Engrams, place cells, and hippocampal memory. Neuron, 107(5):805–820, 2020. Epub 2020 Aug 6."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[12] Albert Gu and Tri Dao. Mamba: Linear-time sequence modeling with selective state spaces. arXiv preprint arXiv:2312.00752, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[13] Albert Gu, Karan Goel, and Christopher Ré. Efficiently modeling long sequences with structured state spaces. In The International Conference on Learning Representations (ICLR), 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[14] Ankit Gupta, Guy Dar, Shaya Goodman, David Ciprut, and Jonathan Berant. Memory-efficient transformers via top-k attention. In Nafise Sadat Moosavi, Iryna Gurevych, Angela Fan, Thomas Wolf, Yufang Hou, Ana Marasovic, and Sujith Ravi, editors, ´ Proceedings of the Second Workshop on Simple and Efficient Natural Language Processing, pages 39–52, Virtual, November 2021. Association for Computational Linguistics."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[15] Wolfgang Härdle. Applied nonparametric regression. Number 19. Cambridge university press, 1990."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Benjamin Hoover, Krishna Balasubramanian, Dmitry Krotov, and Parikshit Ram. Dense associative memory with epanechnikov energy. In New Frontiers in Associative Memories, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Jerry Yao-Chieh Hu, Donglin Yang, Dennis Wu, Chenwei Xu, Bo-Yu Chen, and Han Liu. On sparse modern hopfield model. Advances in Neural Information Processing Systems, 36:27594–27608, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Yuanzhi Li and Ronen Eldan. Tinystories: How small can language models be and still speak coherent english, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Andre Martins and Ramon Astudillo. From softmax to sparsemax: A sparse model of attention and multi-label classification. In Maria Florina Balcan and Kilian Q. Weinberger, editors, International Conference on Machine Learning (ICML), volume 48 of Proceedings of Machine Learning Research, pages 1614–1623, New York, New York, USA, 20–22 Jun 2016. PMLR."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] E. A. Nadaraya. On estimating regression. Theory of Probability & Its Applications, 9(1):141–142, 1964."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Ken M Nakanishi. Scalable-softmax is superior for attention. arXiv preprint arXiv:2501.19399, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Ben Peters, Vlad Niculae, and André FT Martins. Sparse sequence-to-sequence models. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 1504–1519, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] Ofir Press, Noah Smith, and Mike Lewis. Train short, test long: Attention with linear biases enables input length extrapolation. In International Conference on Learning Representations, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Alec Radford, Jeff Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever. Language models are unsupervised multitask learners. 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Hubert Ramsauer, Bernhard Schäfl, Johannes Lehner, Philipp Seidl, Michael Widrich, Lukas Gruber, Markus Holzleitner, Thomas Adler, David Kreil, Michael K Kopp, et al. Hopfield networks is all you need. In International Conference on Learning Representations, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] Saul Santos, Vlad Niculae, Daniel McNamee, and Andre F.T. Martins. Hopfield-fenchel-young networks: A unified framework for associative memory retrieval. Journal of Machine Learning Research, 26(265):1–51, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[27] Saul José Rodrigues Santos, Vlad Niculae, Daniel C McNamee, and Andre Martins. Sparse and structured hopfield networks. In Forty-first International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[28] Imanol Schlag, Kazuki Irie, and Jürgen Schmidhuber. Linear transformers are secretly fast weight programmers. In International conference on machine learning, pages 9355–9366. PMLR, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[29] David W Scott. Multivariate density estimation: theory, practice, and visualization. John Wiley & Sons, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[30] Sainbayar Sukhbaatar, arthur szlam, Jason Weston, and Rob Fergus. End-to-end memory networks. In C. Cortes, N. Lawrence, D. Lee, M. Sugiyama, and R. Garnett, editors, Advances in Neural Information Processing Systems, volume 28. Curran Associates, Inc., 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[31] Yu Sun, Xinhao Li, Karan Dalal, Jiarui Xu, Arjun Vikram, Genghan Zhang, Yann Dubois, Xinlei Chen, Xiaolong Wang, Sanmi Koyejo, et al. Learning to (learn at test time): Rnns with expressive hidden states. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[32] Yutao Sun, Li Dong, Shaohan Huang, Shuming Ma, Yuqing Xia, Jilong Xue, Jianyong Wang, and Furu Wei. Retentive network: A successor to transformer for large language models, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[33] T. J. Teyler and P. DiScenna. The hippocampal memory indexing theory. Behavioral Neuroscience, 100(2):147–154, 1986."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Yao-Hung Hubert Tsai, Shaojie Bai, Makoto Yamada, Louis-Philippe Morency, and Ruslan Salakhutdinov. Transformer dissection: An unified understanding for transformer’s attention via the lens of kernel. In EMNLP, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Constantino Tsallis. Possible generalization of boltzmann-gibbs statistics. Journal of statistical physics, 52:479–487, 1988."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Alexandre B Tsybakov. Nonparametric estimators. In Introduction to Nonparametric Estimation, pages 1–76. Springer, 2008."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Endel Tulving. Episodic memory: From mind to brain. Annual Review of Psychology, 53:1–25, 2002."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. Advances in neural information processing systems, 30, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] Pavlo Vasylenko, Hugo Pitorro, André F. T. Martins, and Marcos Treviso. Long-context generalization with sparse attention, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Petar Velickovi ˇ c, Christos Perivolaropoulos, Federico Barbero, and Razvan Pascanu. Softmax ´ is not enough (for sharp size generalisation). In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] Johannes Von Oswald, Eyvind Niklasson, Ettore Randazzo, João Sacramento, Alexander Mordvintsev, Andrey Zhmoginov, and Max Vladymyrov. Transformers learn in-context by gradient descent. In International Conference on Machine Learning, pages 35151–35174. PMLR, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] Ke Alexander Wang, Jiaxin Shi, and Emily B. Fox. Test-time regression: a unifying framework for designing sequence models with associative memory, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] Geoffrey S. Watson. Smooth regression analysis. Sankhya: The Indian Journal of Statistics, ¯ Series A (1961-2002), 26(4):359–372, 1964."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[44] Dennis Wu, Jerry Yao-Chieh Hu, Weijian Li, Bo-Yu Chen, and Han Liu. Stanhop: Sparse tandem hopfield model for memory-enhanced time series prediction. In The Twelfth International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[45] Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, and Yoon Kim. Gated linear attention transformers with hardware-efficient training. arXiv preprint arXiv:2312.06635, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[46] Michael A. Yassa and Craig E. L. Stark. Pattern separation in the hippocampus. Trends in Neurosciences, 34(10):515–525, 2011."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[47] Manzil Zaheer, Guru Guruganesh, Kumar Avinava Dubey, Joshua Ainslie, Chris Alberti, Santiago Ontanon, Philip Pham, Anirudh Ravula, Qifan Wang, Li Yang, et al. Big bird: Transformers for longer sequences. Advances in Neural Information Processing Systems, 33, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[48] Jianyu Zhang and Léon Bottou. Memory mosaics at scale. In Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[49] Jianyu Zhang, Niklas Nolte, Ranajoy Sadhukhan, Beidi Chen, and Leon Bottou. Memory mosaics. In Y. Yue, A. Garg, N. Peng, F. Sha, and R. Yu, editors, International Conference on Representation Learning, volume 2025, pages 36412–36433, 2025."
+    }
+  ]
+}

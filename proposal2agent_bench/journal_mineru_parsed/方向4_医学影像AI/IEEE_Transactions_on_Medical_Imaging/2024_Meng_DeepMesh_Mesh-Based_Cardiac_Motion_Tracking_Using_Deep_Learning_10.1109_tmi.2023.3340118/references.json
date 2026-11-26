@@ -1,0 +1,293 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Meng_DeepMesh_Mesh-Based_Cardiac_Motion_Tracking_Using_Deep_Learning_10.1109_tmi.2023.3340118.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[1]. Claus P, Omar AMS, Pedrizzetti G, Sengupta PP, Nagel E. Tissue tracking technology for assessing cardiac mechanics: Principles, normal values, and clinical applications. JACC Cardiovasc Imaging. 2015; 8 (12) 1444–1460. [PubMed: 26699113]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[2]. Puyol-Antón E, et al. Regional multi-view learning for cardiac motion analysis: Application to identification of dilated cardiomyopathy patients. IEEE Trans Biomed Eng. 2019; 66 (4) 956–966. [PubMed: 30113891]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[3]. Mansi T, et al. A statistical model for quantification and prediction of cardiac remodelling: Application to Tetralogy of Fallot. IEEE Trans Med Imaging. 2011; 30 (9) 1605–1616. [PubMed: 21880565]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[4]. de Marvao A, et al. Precursors of the hypertensive heart phenotype develop in normotensive adults: a high resolution 3D MRI study. JACC Cardiovasc Imaging. 2015."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[5]. Qin, C; , et al. Joint learning of motion estimation and segmentation for cardiac MR image sequences; MICCAI; 2018."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[6]. Bello G, et al. Deep learning cardiac motion analysis for human survival prediction. Nat Mach Intell. 2019; 1: 95–104. [PubMed: 30801055]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[7]. Qin, C; Wang, S; Chen, C; Qiu, H; Bai, W; Rueckert, D. Biomechanics-informed neural networks for myocardial motion tracking in MRI; MICCAI; 2020."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[8]. Bai W, et al. A population-based phenome-wide association study of cardiac and aortic structure and function. Nat Med. 2020; 26: 1654–1662. [PubMed: 32839619]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[9]. Yu, H; , et al. FOAL: Fast online adaptive learning for cardiac motion estimation; CVPR; 2020."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[10]. Ye, M; , et al. Deeptag: An unsupervised deep learning method for motion tracking on cardiac tagging magnetic resonance images; CVPR; 2021."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[11]. Loecher M, Perotti LE, Ennis DB. Using synthetic data generation to train a cardiac motion tag tracking neural network. Med Imag Anal. 2021; 74"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[12]. Meng Q, et al. MulViMotion: Shape-aware 3D myocardial motion tracking from multi-view cardiac MRI. IEEE Trans Med Imaging. 2022."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[13]. Meng, Q; Bai, W; Liu, T; O’Regan, DP; Rueckert, D. Mesh-based 3d motion tracking in cardiac mri using deep learning; MICCAI; 2022."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[14]. Rueckert D, Sonoda L, Hayes C, Hill D, Leach M, Hawkes D. Nonrigid registration using free-form deformations: application to breast MR images. IEEE Trans Med Imaging. 1999; 18 (8) 712–721. [PubMed: 10534053]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[15]. Chandrashekara R, Mohiaddin R, Rueckert D. Analysis of 3D myocardial motion in tagged MR images using nonrigid image registration. IEEE Trans Med Imaging. 2004; 23 (10) 1245–1250. [PubMed: 15493692]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[16]. Shen, D; Sundar, H; Xue, Z; Fan, Y; Litt, H. Consistent estimation of cardiac motions by 4D image registration; MICCAI; 2005."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[17]. Shi W, et al. A comprehensive cardiac motion estimation framework using both untagged and 3-D tagged MR images based on nonrigid registration. IEEE Trans Med Imaging. 2012; 31: 1263–1275. [PubMed: 22345530]"
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[18]. Tobon-Gomez C, et al. Benchmarking framework for myocardial tracking and deformation algorithms: An open access database. Med Imag Anal. 2013; 17 (6) 632–648."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[19]. Puyol-Antón, E; , et al. Fully automated myocardial strain estimation from cine MRI using convolutional neural networks; ISBI; 2018."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[20]. Craene MD, et al. Temporal diffeomorphic free-form deformation: Application to motion and strain estimation from 3D echocardiography. Med Imag Anal. 2012; 16 (2) 427–450."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[21]. Thirion J-P. Image matching as a diffusion process: an analogy with Maxwell’s demons. Med Imag Anal. 1998; 2 (3) 243–260."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[22]. Vercauteren, T; Pennec, X; Perchant, A; Ayache, N. Non-parametric diffeomorphic image registration with the demons algorithm; MICCAI; 2007."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[23]. Duchateau N, King A, De Craene M. Machine learning approaches for myocardial motion and deformation analysis. Frontiers in Cardiovascular Medicine. 2020; 6"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[24]. Ronneberger, O; Fischer, P; Brox, T. U-Net: Convolutional networks for biomedical image segmentation; MICCAI; 2015. 234–241."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[25]. Balakrishnan G, Zhao A, Sabuncu MR, Guttag JV, Dalca AV. Voxelmorph: A learning framework for deformable medical image registration. IEEE Trans Med Imaging. 2019; 38 (8) 1788–1800."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[26]. Xu, Z; , et al. Adversarial uni-and multi-modal stream networks for multimodal image registration; MICCAI; 2020. 222–232."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[27]. Zheng Q, Delingette H, Ayache N. Explainable cardiac pathology classification on cine MRI with motion characterization by semi-supervised learning of apparent flow. Med Imag Anal. 2019; 56: 80–95."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[28]. Ta, K; Ahn, SS; Stendahl, JC; Sinusas, AJ; Duncan, JS. A semi-supervised joint network for simultaneous left ventricular motion tracking and segmentation in 4D echocardiography; MICCAI; 2020."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[29]. Wang H, Amini AA. Cardiac motion and deformation recovery from mri: A review. IEEE Transactions on Medical Imaging. 2012; 31 (2) 487–503. [PubMed: 21997253]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[30]. Papademetris X, Sinusas AJ, Dione DP, Duncan JS. Estimation of 3D left ventricular deformation from echocardiography. Med Imag Anal. 2001; 5 (1) 17–28."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[31]. Pan L, Prince J, Lima J, Osman N. Fast tracking of cardiac motion using 3d-harp. IEEE Transactions on Biomedical Engineering. 2005; 52 (8) 1425–1435. [PubMed: 16119238]"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[32]. Osman N, McVeigh E, Prince J. Imaging heart motion using harmonic phase MRI. IEEE Trans Biomed Eng. 2000; 19 (3) 186–202."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[33]. Abdelkhalek M, Aguib H, Moustafa M, Elkhodary K. Enhanced 3D myocardial strain estimation from multi-view 2D CMR imaging. arXiv preprint. 2020. arXiv:200912466"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[34]. Hartley R, Zisserman A. Multiple View Geometry in Computer Vision. 2003."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[35]. Kanazawa, A; Tulsiani, S; Efros, AA; Malik, J. Learning category-specific mesh reconstruction from image collections; ECCV; 2018."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[36]. Wang, N; Zhang, Y; Li, Z; Fu, Y; Liu, W; Jiang, Y-G. Pixel2mesh: Generating 3d mesh models from single rgb images; ECCV; 2018."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[37]. Pan, J; Han, X; Chen, W; Tang, J; Jia, K. Deep mesh reconstruction from single rgb images via topology modification networks; ICCV; 2019."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[38]. Gupta, K; Chandraker, M. Neural mesh flow: 3d manifold mesh generation via diffeomorphic flows; NeurIPS; 2020."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[39]. Shi, Y; Ni, B; Liu, J; Rong, D; Qian, Y; Zhang, W. Geometric granularity aware pixel-to-mesh; ICCV; 2021."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[40]. Amiranashvili, T; Lüdke, D; Li, H; menze, bjoern; Zachow, S. Learning shape reconstruction from sparse measurements with neural implicit functions; MIDL; 2022."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[41]. Sun, S; Han, K; Kong, D; Tang, H; Yan, X; Xie, X. Topology-preserving shape reconstruction and registration via neural diffeomorphic flow; Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR); 2022. 20845–20855."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[42]. Villard B, Grau V, Zacur E. Surface mesh reconstruction from cardiac mri contours. Journal of Imaging. 2018; 4 (1)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[43]. Romaszko L, et al. Neural network-based left ventricle geometry prediction from cmr images with application in biomechanics. Artificial Intelligence in Medicine. 2021; 119 102140 [PubMed: 34531009]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[44]. Joyce T, Buoso S, Stoeck CT, Kozerke S. Rapid inference of personalised left-ventricular meshes by deformation-based differentiable mesh voxelization. Medical Image Analysis. 2022; 79 102445 [PubMed: 35468554]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[45]. Xia Y, et al. Automatic 3d+t four-chamber cmr quantification of the uk biobank: integrating imaging and non-imaging data priors at scale. Medical Image Analysis. 2022; 80 102498 [PubMed: 35665663]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[46]. Jaderberg, M; Simonyan, K; Zisserman, A; Kavukcuoglu, K. Spatial transformer networks; NeurIPS; 2015."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[47]. Ribera, J; Guera, D; Chen, Y; Delp, EJ. Locating objects without bounding boxes; CVPR; 2019. 6472–6482."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[48]. Petersen S, et al. UK Biobank’s cardiovascular magnetic resonance protocol. J Cardiovasc Magn Reson. 2015; 18"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[49]. Bai W, et al. A bi-ventricular cardiac atlas built from 1000+ high resolution MR images of healthy subjects and an analysis of shape and motion. Medical Image Anal. 2015; 26 (1) 133–145."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[50]. Duan J, et al. Automatic 3D bi-ventricular segmentation of cardiac images by a shape-refined multi-task deep learning approach. IEEE Trans Med Imaging. 2019; 38 (9) 2151–2164. [PubMed: 30676949]"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[51]. Perazzi, F; Pont-Tuset, J; McWilliams, B; Van Gool, L; Gross, M; Sorkine-Hornung, A. A benchmark dataset and evaluation methodology for video object segmentation; CVPR; 2016."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[52]. Cheng, D; Liao, R; Fidler, S; Urtasun, R. Darnet: Deep active ray network for building segmentation; CVPR; 2019. 7423–7431."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[53]. Gur, S; Shaharabany, T; Wolf, L. End to end trainable active contours via differentiable rendering; ICLR; 2020."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[54]. Cicek, Ö; Abdulkadir, A; Lienkamp, S; Brox, T; Ronneberger, O. 3D U-net: Learning dense volumetric segmentation from sparse annotation; MICCAI; 2016. 424–432."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "[55]. Yu, H; Chen, X; Shi, H; Chen, T; Huang, TS; Sun, S. Motion pyramid networks for accurate and efficient cardiac motion estimation; MICCAI; 2020."
+    },
+    {
+      "page": 18,
+      "type": "text",
+      "text": "Panel (a) describes the mesh reconstruction module which reconstructs the ED frame mesh from a template mesh and the ED frame multi-view images. Panel (b) is the mesh motion estimation module, which takes multi-view images as input and learns 3D mesh motion field $\\Delta V _ { 0 \\rightarrow t }$ By updating the reconstructed ED frame mesh with $\\Delta V _ { 0 \\rightarrow \\ell }$ the mesh of the t-th frame is predicted. During training, a differential mesh-to-image rasterizer is introduced to extract different 2D anatomical view planes from the predicted 3D meshes, which generates 2D soft segmentations. By comparing the predicted soft segmentations with ground truth segmentations, the rasterizer enables leveraging 2D shape information for 3D mesh reconstruction and motion estimation. Losses of each module are shown in Fig. 2 and Fig. 4, accordingly."
+    },
+    {
+      "page": 24,
+      "type": "text",
+      "text": "Mesh"
+    }
+  ]
+}

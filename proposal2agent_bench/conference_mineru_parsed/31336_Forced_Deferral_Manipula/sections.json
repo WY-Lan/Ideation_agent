@@ -1,0 +1,335 @@
+{
+  "source": "31336_Forced_Deferral_Manipula.pdf",
+  "sections": [
+    {
+      "heading": "FORCED DEFERRAL: Manipulating Routing Decisions in Multimodal LLM Cascades",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 2
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "3 Method",
+      "level": 2,
+      "page": 3,
+      "block_index": 2
+    },
+    {
+      "heading": "3.1 Preliminary on Uncertainty-Based MLLM Cascade",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "3.2 Threat Model in Deferral Attack",
+      "level": 2,
+      "page": 4,
+      "block_index": 1
+    },
+    {
+      "heading": "3.3 Practical Principles for Designing Deferral Attack",
+      "level": 2,
+      "page": 4,
+      "block_index": 3
+    },
+    {
+      "heading": "3.4 Attack Implementation",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "4.1 Experimental Setup",
+      "level": 2,
+      "page": 5,
+      "block_index": 16
+    },
+    {
+      "heading": "4.2 Main Results on Attack Reroute Rate",
+      "level": 2,
+      "page": 7,
+      "block_index": 0
+    },
+    {
+      "heading": "4.3 Trigger-Induced Confidence Shift on Weak Model",
+      "level": 2,
+      "page": 7,
+      "block_index": 6
+    },
+    {
+      "heading": "4.4 Cascade Performance Gain from Deferral Attack",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "4.5 Generalization Across Datasets, Tasks, and Model Families",
+      "level": 2,
+      "page": 8,
+      "block_index": 1
+    },
+    {
+      "heading": "Cross-dataset Transferability. Figure 5",
+      "level": 2,
+      "page": 8,
+      "block_index": 5
+    },
+    {
+      "heading": "4.6 Attack Resilience to Preprocessing and Routing-Level Defenses",
+      "level": 2,
+      "page": 8,
+      "block_index": 10
+    },
+    {
+      "heading": "4.7 Ablation Study",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "5 Conclusion and Limitations",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 8
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "A Experimental Details",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Dataset Filtering and Split Construction",
+      "level": 2,
+      "page": 13,
+      "block_index": 1
+    },
+    {
+      "heading": "A.2 Prompt Format and Answer Extraction",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "A.3 Dataset Filtering and Splits",
+      "level": 2,
+      "page": 13,
+      "block_index": 17
+    },
+    {
+      "heading": "A.4 Attack Optimization Details",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "A.5 Uncertainty Metric Computation",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "A.6 Baselines and Preprocessing Defenses",
+      "level": 2,
+      "page": 14,
+      "block_index": 15
+    },
+    {
+      "heading": "B Additional Analyses",
+      "level": 2,
+      "page": 15,
+      "block_index": 2
+    },
+    {
+      "heading": "B.1 Statistical Significance",
+      "level": 2,
+      "page": 15,
+      "block_index": 4
+    },
+    {
+      "heading": "B.2 Robustness to a Preprocessing Mismatch",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "B.3 Routing-Level Defenses",
+      "level": 2,
+      "page": 16,
+      "block_index": 0
+    },
+    {
+      "heading": "B.4 Serving Cost and Cost Amplification",
+      "level": 2,
+      "page": 16,
+      "block_index": 5
+    },
+    {
+      "heading": "C Additional Results",
+      "level": 2,
+      "page": 17,
+      "block_index": 11
+    },
+    {
+      "heading": "D Compute Resources",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    },
+    {
+      "heading": "E Assets and Licenses",
+      "level": 2,
+      "page": 18,
+      "block_index": 8
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 19,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 19,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 19,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 20,
+      "block_index": 0
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 20,
+      "block_index": 11
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 21,
+      "block_index": 1
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 21,
+      "block_index": 14
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 21,
+      "block_index": 22
+    },
+    {
+      "heading": "Answer: [No]",
+      "level": 2,
+      "page": 22,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 22,
+      "block_index": 2
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 22,
+      "block_index": 12
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 22,
+      "block_index": 21
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 23,
+      "block_index": 5
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 23,
+      "block_index": 16
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 24,
+      "block_index": 3
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 24,
+      "block_index": 16
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 24,
+      "block_index": 25
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 25,
+      "block_index": 7
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 25,
+      "block_index": 16
+    }
+  ]
+}

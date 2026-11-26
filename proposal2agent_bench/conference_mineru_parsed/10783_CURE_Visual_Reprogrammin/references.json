@@ -1,0 +1,353 @@
+{
+  "source": "10783_CURE_Visual_Reprogrammin.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Hyojin Bahng, Ali Jahanian, Swami Sankaranarayanan, and Phillip Isola. Exploring visual prompts for adapting large-scale models. arXiv preprint arXiv:2203.17274, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Florian Bordes, Richard Yuanzhe Pang, Anurag Ajay, Alexander C Li, Adrien Bardes, Suzanne Petryk, Oscar Mañas, Zhiqiu Lin, Anas Mahmoud, Bargav Jayaraman, et al. An introduction to vision-language modeling. arXiv preprint arXiv:2405.17247, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Lukas Bossard, Matthieu Guillaumin, and Luc Van Gool. Food-101–mining discriminative components with random forests. In European conference on computer vision, pages 446–461. Springer, 2014."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners. Advances in neural information processing systems, 33:1877–1901, 2020."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Chengyi Cai, Zesheng Ye, Lei Feng, Jianzhong Qi, and Feng Liu. Bayesian-guided label mapping for visual reprogramming. In Advances in Neural Information Processing Systems, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Chengyi Cai, Zesheng Ye, Lei Feng, Jianzhong Qi, and Feng Liu. Sample-specific masks for visual reprogramming-based prompting. In Proceedings of the 41st International Conference on Machine Learning, ICML’24. JMLR.org, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Chengyi Cai, Zesheng Ye, Lei Feng, Jianzhong Qi, and Feng Liu. Attribute-based visual reprogramming for image classification with clip. In International Conference on Learning Representations, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Chengyi Cai, Zesheng Ye, Lei Feng, Jianzhong Qi, and Feng Liu. Understanding model reprogramming for clip via decoupling visual prompts. In International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Aochuan Chen, Yuguang Yao, Pin-Yu Chen, Yihua Zhang, and Sijia Liu. Understanding and improving visual prompting: A label-mapping perspective. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 19133–19143, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Hao Chen, Ran Tao, Yue Fan, Yidong Wang, Jindong Wang, Bernt Schiele, Xing Xie, Bhiksha Raj, and Marios Savvides. Softmatch: Addressing the quantity-quality trade-off in semi-supervised learning. arXiv preprint arXiv:2301.10921, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Pin-Yu Chen. Model reprogramming: Resource-efficient cross-domain machine learning. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 38, pages 22584–22591, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Xinyang Chen, Sinan Wang, Bo Fu, Mingsheng Long, and Jianmin Wang. Catastrophic forgetting meets negative transfer: Batch spectral shrinkage for safe transfer learning. In H. Wallach, H. Larochelle, A. Beygelzimer, F. d'Alché-Buc, E. Fox, and R. Garnett, editors, Advances in Neural Information Processing Systems, volume 32. Curran Associates, Inc., 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Xinyang Chen, Sinan Wang, Mingsheng Long, and Jianmin Wang. Transferability vs. discriminability: Batch spectral penalization for adversarial domain adaptation. In International Conference on Machine Learning, pages 1081–1090, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Bo Cheng, Jueqing Lu, Yuan Tian, Haifeng Zhao, Yi Chang, and Lan Du. Cgmatch: A different perspective of semi-supervised learning. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 15381–15391, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Gong Cheng, Junwei Han, and Xiaoqiang Lu. Remote sensing image scene classification: Benchmark and state of the art. Proceedings of the IEEE, 105(10):1865–1883, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Mircea Cimpoi, Subhransu Maji, Iasonas Kokkinos, Sammy Mohamed, and Andrea Vedaldi. Describing textures in the wild. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 3606–3613, 2014."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li, and Li Fei-Fei. Imagenet: A largescale hierarchical image database. In 2009 IEEE conference on computer vision and pattern recognition, pages 248–255. Ieee, 2009."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua Zhai, Thomas Unterthiner, Mostafa Dehghani, Matthias Minderer, Georg Heigold, Sylvain Gelly, et al. An image is worth 16x16 words: Transformers for image recognition at scale. arXiv preprint arXiv:2010.11929, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Pan Du, Wangbo Zhao, Xinai Lu, Nian Liu, Zhikai Li, Chaoyu Gong, Suyun Zhao, Hong Chen, Cuiping Li, Kai Wang, et al. Unsupervised learning for class distribution mismatch. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Shiv Ram Dubey. A decade survey of content based image retrieval using deep learning. IEEE Transactions on Circuits and Systems for Video Technology, 32(5):2687–2704, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Matthias Englert and Ranko Lazic. Adversarial Reprogramming Revisited. In S. Koyejo, S. Mohamed, A. Agarwal, D. Belgrave, K. Cho, and A. Oh, editors, Advances in Neural Information Processing Systems, volume 35, pages 28588–28600. Curran Associates, Inc., 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Li Fei-Fei, Rob Fergus, and Pietro Perona. Learning generative visual models from few training examples: An incremental bayesian approach tested on 101 object categories. In 2004 conference on computer vision and pattern recognition workshop, pages 178–178. IEEE, 2004."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Ronald A Fisher. The use of multiple measurements in taxonomic problems. Annals of eugenics, 7(2):179–188, 1936."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Alex Vaughan, et al. The llama 3 herd of models. arXiv preprint arXiv:2407.21783, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Karen Hambardzumyan, Hrant Khachatrian, and Jonathan May. WARP: Word-level Adversarial ReProgramming. In Chengqing Zong, Fei Xia, Wenjie Li, and Roberto Navigli, editors, Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), pages 4921–4933, Online, August 2021. Association for Computational Linguistics."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Cheng Han, Qifan Wang, Yiming Cui, Zhiwen Cao, Wenguan Wang, Siyuan Qi, and Dongfang Liu. Eˆ 2vpt: An effective and efficient approach for visual prompt tuning. arXiv preprint arXiv:2307.13770, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Patrick Helber, Benjamin Bischke, Andreas Dengel, and Damian Borth. Eurosat: A novel dataset and deep learning benchmark for land use and land cover classification. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 12(7):2217–2226, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Aaron Hurst, Adam Lerer, Adam P Goucher, Adam Perelman, Aditya Ramesh, Aidan Clark, AJ Ostrow, Akila Welihinda, Alan Hayes, Alec Radford, et al. Gpt-4o system card. arXiv preprint arXiv:2410.21276, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Lin-Han Jia, Lan-Zhe Guo, Zhi Zhou, and Yu-Feng Li. Realistic evaluation of semi-supervised learning algorithms in open environments. In The Twelfth International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Menglin Jia, Luming Tang, Bor-Chun Chen, Claire Cardie, Serge Belongie, Bharath Hariharan, and Ser-Nam Lim. Visual prompt tuning. In European conference on computer vision, pages 709–727. Springer, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Yongcheng Jing, Chongbin Yuan, Li Ju, Yiding Yang, Xinchao Wang, and Dacheng Tao. Deep graph reprogramming. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 24345–24354, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Muhammad Uzair Khattak, Hanoona Rasheed, Muhammad Maaz, Salman Khan, and Fahad Shahbaz Khan. Maple: Multi-modal prompt learning. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 19113–19122, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Jonathan Krause, Michael Stark, Jia Deng, and Li Fei-Fei. 3d object representations for finegrained categorization. In Proceedings of the IEEE international conference on computer vision workshops, pages 554–561, 2013."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Jinhao Li, Haopeng Li, Sarah Erfani, Lei Feng, James Bailey, and Feng Liu. Visual-text cross alignment: Refining the similarity score in vision-language models. arXiv preprint arXiv:2406.02915, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Yihao Li, Mostafa El Habib Daho, Pierre-Henri Conze, Rachid Zeghlache, Hugo Le Boité, Ramin Tadayoni, Béatrice Cochener, Mathieu Lamard, and Gwenolé Quellec. A review of deep learning-based information fusion techniques for multimodal medical image classification. Computers in Biology and Medicine, 177:108635, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Zheng Li, Xiang Li, Xinyi Fu, Xin Zhang, Weiqiang Wang, Shuo Chen, and Jian Yang. Promptkd: Unsupervised prompt distillation for vision-language models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 26617–26626, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Laurens van der Maaten and Geoffrey Hinton. Visualizing data using t-sne. Journal of machine learning research, 9(Nov):2579–2605, 2008."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Subhransu Maji, Esa Rahtu, Juho Kannala, Matthew Blaschko, and Andrea Vedaldi. Finegrained visual classification of aircraft. arXiv preprint arXiv:1306.5151, 2013."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Cristina Menghini, Andrew Delworth, and Stephen Bach. Enhancing clip with clip: Exploring pseudolabeling for limited-label prompt tuning. Advances in Neural Information Processing Systems, 36:60984–61007, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Amir Najafi, Alireza Heidari, Mohammad Hosein Movasaghinia, Abolfazl Motahari, Babak Khalaj, et al. Out-of-domain unlabeled data improves generalization. In The Twelfth International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Maria-Elena Nilsback and Andrew Zisserman. Automated flower classification over a large number of classes. In 2008 Sixth Indian conference on computer vision, graphics & image processing, pages 722–729. IEEE, 2008."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Feiyang Ning and Xinyang Chen. Mitigating endogenous confirmation bias in noisy label learning for vision-language models. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 40, pages 24576–24584, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] Changdae Oh, Hyeji Hwang, Hee-young Lee, YongTaek Lim, Geunyoung Jung, Jiyoung Jung, Hosik Choi, and Kyungwoo Song. Blackvip: Black-box visual prompting for robust transfer learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 24224–24235, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Omkar M Parkhi, Andrea Vedaldi, Andrew Zisserman, and CV Jawahar. Cats and dogs. In 2012 IEEE conference on computer vision and pattern recognition, pages 3498–3505. IEEE, 2012."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, et al. Learning transferable visual models from natural language supervision. In International conference on machine learning, pages 8748–8763. PmLR, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Peter J Rousseeuw. Silhouettes: a graphical aid to the interpretation and validation of cluster analysis. Journal of computational and applied mathematics, 20:53–65, 1987."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Kihyuk Sohn, David Berthelot, Nicholas Carlini, Zizhao Zhang, Han Zhang, Colin A Raffel, Ekin Dogus Cubuk, Alexey Kurakin, and Chun-Liang Li. Fixmatch: Simplifying semi-supervised learning with consistency and confidence. Advances in neural information processing systems, 33:596–608, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Khurram Soomro, Amir Roshan Zamir, and Mubarak Shah. A dataset of 101 human action classes from videos in the wild. Center for Research in Computer Vision, 2(11):1–7, 2012."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] Antti Tarvainen and Harri Valpola. Mean teachers are better role models: Weight-averaged consistency targets improve semi-supervised deep learning results. Advances in neural information processing systems, 30, 2017."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Xinyu Tian, Shu Zou, Zhaoyuan Yang, and Jing Zhang. Argue: Attribute-guided prompt tuning for vision-language models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 28578–28587, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] Yun-Yun Tsai, Pin-Yu Chen, and Tsung-Yi Ho. Transfer learning without knowing: Reprogramming black-box machine learning models with scarce data and limited resources. In International Conference on Machine Learning, pages 9614–9624. PMLR, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Michael Tschannen, Alexey Gritsenko, Xiao Wang, Muhammad Ferjad Naeem, Ibrahim Alabdulmohsin, Nikhil Parthasarathy, Talfan Evans, Lucas Beyer, Ye Xia, Basil Mustafa, et al. Siglip 2: Multilingual vision-language encoders with improved semantic understanding, localization, and dense features. arXiv preprint arXiv:2502.14786, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] Ria Vinod, Pin-Yu Chen, and Payel Das. Reprogramming language models for molecular representation learning. arXiv preprint arXiv:2012.03460, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[54] Wenhao Wang, Yifan Sun, Wei Li, and Yi Yang. Transhp: Image classification with hierarchical prompting. Advances in Neural Information Processing Systems, 36:28187–28200, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[55] Yidong Wang, Hao Chen, Qiang Heng, Wenxin Hou, Yue Fan, Zhen Wu, Jindong Wang, Marios Savvides, Takahiro Shinozaki, Bhiksha Raj, et al. Freematch: Self-adaptive thresholding for semi-supervised learning. arXiv preprint arXiv:2205.07246, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[56] Yuchen Wang, Xuefeng Bai, Xiucheng Li, Weili Guan, Liqiang Nie, and Xinyang Chen. Handling imbalanced pseudolabels for vision-language models with concept alignment and confusion-aware calibrated margin. In Forty-second International Conference on Machine Learning, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[57] Jiayang Wu, Xinyang Chen, Ke Lv, and Weili Guan. Boosting visual reprogramming for clip with dual granularity alignment. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 29347–29356, 2026."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[58] Jianxiong Xiao, James Hays, Krista A Ehinger, Aude Oliva, and Antonio Torralba. Sun database: Large-scale scene recognition from abbey to zoo. In 2010 IEEE computer society conference on computer vision and pattern recognition, pages 3485–3492. IEEE, 2010."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[59] Wanni Xu, You-Lei Fu, and Dongmei Zhu. Resnet and its application to medical image processing: Research progress and challenges. Computer Methods and Programs in Biomedicine, 240:107660, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[60] An Yan, Yu Wang, Yiwu Zhong, Chengyu Dong, Zexue He, Yujie Lu, William Yang Wang, Jingbo Shang, and Julian McAuley. Learning concise and descriptive attributes for visual recognition. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 3090–3100, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[61] Xiangli Yang, Zixing Song, Irwin King, and Zenglin Xu. A survey on deep semi-supervised learning. IEEE transactions on knowledge and data engineering, 35(9):8934–8954, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[62] Yue Yang, Artemis Panagopoulou, Shenghao Zhou, Daniel Jin, Chris Callison-Burch, and Mark Yatskar. Language in a bottle: Language model guided concept bottlenecks for interpretable image classification. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 19187–19197, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[63] Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, and Lucas Beyer. Sigmoid loss for language image pre-training. In Proceedings of the IEEE/CVF international conference on computer vision, pages 11975–11986, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[64] Bowen Zhang, Yidong Wang, Wenxin Hou, Hao Wu, Jindong Wang, Manabu Okumura, and Takahiro Shinozaki. Flexmatch: Boosting semi-supervised learning with curriculum pseudo labeling. Advances in neural information processing systems, 34:18408–18419, 2021."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[65] Jiahan Zhang, Qi Wei, Feng Liu, and Lei Feng. Candidate pseudolabel learning: enhancing vision-language models by prompt tuning with unlabeled data. In Proceedings of the 41st International Conference on Machine Learning, pages 60004–60020, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[66] Yichi Zhang, Zhenrong Shen, and Rushi Jiao. Segment anything model for medical image segmentation: Current applications and future directions. Computers in Biology and Medicine, 171:108238, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[67] Yuhui Zhang, Alyssa Unell, Xiaohan Wang, Dhruba Ghosh, Yuchang Su, Ludwig Schmidt, and Serena Yeung-Levy. Why are visually-grounded language models bad at image classification? Advances in Neural Information Processing Systems, 37:51727–51753, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[68] Kaiyang Zhou, Jingkang Yang, Chen Change Loy, and Ziwei Liu. Conditional prompt learning for vision-language models. In IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[69] Kaiyang Zhou, Jingkang Yang, Chen Change Loy, and Ziwei Liu. Learning to prompt for vision-language models. International Journal of Computer Vision, 130(9):2337–2348, 2022."
+    }
+  ]
+}

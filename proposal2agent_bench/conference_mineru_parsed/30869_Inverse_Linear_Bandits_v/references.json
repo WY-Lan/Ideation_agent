@@ -1,0 +1,163 @@
+{
+  "source": "30869_Inverse_Linear_Bandits_v.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yasin Abbasi-Yadkori, Dávid Pál, and Csaba Szepesvári. Improved algorithms for linear stochastic bandits. Advances in neural information processing systems, 24, 2011."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Pieter Abbeel and Andrew Y Ng. Apprenticeship learning via inverse reinforcement learning. In Proceedings of the twenty-first international conference on Machine learning, page 1, 2004."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Pieter Abbeel, Adam Coates, and Andrew Y Ng. Autonomous helicopter aerobatics through apprenticeship learning. The International Journal of Robotics Research, 29(13):1608–1639, 2010."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Naoki Abe and Philip M Long. Associative reinforcement learning using linear probabilistic concepts. In ICML, pages 3–11, 1999."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Shipra Agrawal and Navin Goyal. Thompson sampling for contextual bandits with linear payoffs. In International conference on machine learning, pages 127–135. PMLR, 2013."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Dario Amodei, Chris Olah, Jacob Steinhardt, Paul Christiano, John Schulman, and Dan Mané. Concrete problems in ai safety. arXiv preprint arXiv:1606.06565, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Christopher Madden Anderson. Behavioral models of strategies in multi-armed bandit problems. California Institute of Technology, 2001."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Peter Auer. Using confidence bounds for exploitation-exploration trade-offs. Journal of machine learning research, 3(Nov):397–422, 2002."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Joshua Batson, Daniel A. Spielman, and Nikhil Srivastava. Twice-ramanujan sparsifiers. SIAM Journal on Computing, 41(6):1704–1721, 2012. doi: 10.1137/090771806."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Daniel Brown, Wonjoon Goo, Prabhat Nagarajan, and Scott Niekum. Extrapolating beyond suboptimal demonstrations via inverse reinforcement learning from observations. In International conference on machine learning, pages 783–792. PMLR, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Haoyang Cao, Samuel Cohen, and Lukasz Szpruch. Identifiability in inverse reinforcement learning. Advances in Neural Information Processing Systems, 34:12362–12373, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Wei Chu, Lihong Li, Lev Reyzin, and Robert Schapire. Contextual bandits with linear payoff functions. In Proceedings of the fourteenth international conference on artificial intelligence and statistics, pages 208–214. JMLR Workshop and Conference Proceedings, 2011."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Varsha Dani, Thomas P Hayes, and Sham M Kakade. Stochastic linear optimization under bandit feedback. In 21st Annual Conference on Learning Theory, pages 355–366, 2008."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Eyal Even-Dar, Shie Mannor, Yishay Mansour, and Sridhar Mahadevan. Action elimination and stopping conditions for the multi-armed bandit and reinforcement learning problems. Journal of machine learning research, 7(6), 2006."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yang Gao, Huazhe Xu, Ji Lin, Fisher Yu, Sergey Levine, and Trevor Darrell. Reinforcement learning from imperfect demonstrations. arXiv preprint arXiv:1802.05313, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Etash Kumar Guha, Jim Thannikary James, Krishna Acharya, Vidya Muthukumar, and Ashwin Pananjady. One shot inverse reinforcement learning for stochastic linear bandits. In The 40th Conference on Uncertainty in Artificial Intelligence, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Wenshuo Guo, Kumar Krishna Agrawal, Aditya Grover, Vidya Muthukumar, and Ashwin Pananjady. Learning from an exploring demonstrator: Optimal reward estimation for bandits. arXiv preprint arXiv:2106.14866, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "F. Maxwell Harper and Joseph A. Konstan. The movielens datasets: History and context. ACM Transactions on Interactive Intelligent Systems, 5(4), dec 2015. ISSN 2160-6455. doi: 10.1145/ 2827872. URL [https://doi.org/10.1145/2827872](https://doi.org/10.1145/2827872)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Yupeng Hou, Jiacheng Li, Zhankui He, An Yan, Xiusi Chen, and Julian McAuley. Bridging language and items for retrieval and recommendation. arXiv preprint, 2024. URL [https://arxiv.org/abs/2403.03952](https://arxiv.org/abs/2403.03952). arXiv:2403.03952."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Alexis Jacq, Matthieu Geist, Ana Paiva, and Olivier Pietquin. Learning from a learner. In International Conference on Machine Learning, pages 2990–2999. PMLR, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Emilie Kaufmann, Olivier Cappé, and Aurélien Garivier. On the complexity of best arm identification in multi-armed bandit models, 2016. URL [https://arxiv.org/abs/1407.4443](https://arxiv.org/abs/1407.4443)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Shyong Lam and Jon Herlocker. Movielens data sets. Technical report, Department of Computer Science and Engineering at the University of Minnesota, 2006."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Tor Lattimore and Csaba Szepesvári. Bandit algorithms. Cambridge University Press, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Lihong Li, Wei Chu, John Langford, and Robert E Schapire. A contextual-bandit approach to personalized news article recommendation. In Proceedings of the 19th International Conference on World Wide Web, pages 661–670, 2010."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "David Lindner, Andreas Krause, and Giorgia Ramponi. Active exploration for inverse reinforcement learning. Advances in Neural Information Processing Systems, 35:5843–5853, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Alberto Maria Metelli, Filippo Lazzati, and Marcello Restelli. Towards theoretical understanding of inverse reinforcement learning. In International Conference on Machine Learning, pages 24555–24591. PMLR, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Andrew Y Ng and Stuart J Russell. Algorithms for inverse reinforcement learning. In Proceedings of the Seventeenth International Conference on Machine Learning, pages 663–670, 2000."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Riccardo Poiani, Gabriele Curti, Alberto Maria Metelli, and Marcello Restelli. Inverse reinforcement learning with sub-optimal experts. arXiv preprint arXiv:2401.03857, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Stuart Russell. Learning agents for uncertain environments. In Proceedings of the eleventh annual conference on Computational learning theory, pages 101–103, 1998."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Michal Valko, Rémi Munos, Branislav Kveton, and Tomáš Kocák. Spectral bandits for smooth graph functions. In International conference on machine learning, pages 46–54. PMLR, 2014."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Brian D Ziebart, Andrew Maas, J Andrew Bagnell, and Anind K Dey. Maximum entropy inverse reinforcement learning. In Proceedings of the 23rd national conference on Artificial intelligence-Volume 3, pages 1433–1438, 2008."
+    }
+  ]
+}

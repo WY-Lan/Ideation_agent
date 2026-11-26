@@ -1,0 +1,257 @@
+{
+  "source": "arXiv_2611.10720_Locating_and_Repairing_Domain_Shift_in_VLM_Traject.pdf",
+  "sections": [
+    {
+      "heading": "Locating and Repairing Domain Shift in VLM Trajectory Planning",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 3,
+      "block_index": 7
+    },
+    {
+      "heading": "3 Preliminaries",
+      "level": 2,
+      "page": 4,
+      "block_index": 1
+    },
+    {
+      "heading": "3.1 Definitions",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "3.2 Problem Statement",
+      "level": 2,
+      "page": 5,
+      "block_index": 1
+    },
+    {
+      "heading": "4 Method",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "4.1 Causal Importance Score (CIS)",
+      "level": 2,
+      "page": 5,
+      "block_index": 9
+    },
+    {
+      "heading": "4.2 CISR",
+      "level": 2,
+      "page": 6,
+      "block_index": 18
+    },
+    {
+      "heading": "5 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "5.1 Experimental Setting",
+      "level": 2,
+      "page": 7,
+      "block_index": 11
+    },
+    {
+      "heading": "5.2 Main Performance Evaluation",
+      "level": 2,
+      "page": 8,
+      "block_index": 1
+    },
+    {
+      "heading": "5.3 The Modality-Layer Decomposition is Robust",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "5.4 Ablation Study",
+      "level": 2,
+      "page": 10,
+      "block_index": 1
+    },
+    {
+      "heading": "6 Conclusion and Limitations",
+      "level": 2,
+      "page": 10,
+      "block_index": 5
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 8
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "A Implementation Details",
+      "level": 2,
+      "page": 13,
+      "block_index": 7
+    },
+    {
+      "heading": "A.1 VLM Selection",
+      "level": 2,
+      "page": 13,
+      "block_index": 8
+    },
+    {
+      "heading": "A.2 Experimental Setting",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    },
+    {
+      "heading": "A.3 Evaluation Metrics",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "A.4 Baseline Description",
+      "level": 2,
+      "page": 16,
+      "block_index": 10
+    },
+    {
+      "heading": "B Visual-Grounding Fine-Tuning",
+      "level": 2,
+      "page": 17,
+      "block_index": 5
+    },
+    {
+      "heading": "C Additional Experiments",
+      "level": 2,
+      "page": 18,
+      "block_index": 6
+    },
+    {
+      "heading": "C.1 Qualitative Case Study",
+      "level": 2,
+      "page": 18,
+      "block_index": 7
+    },
+    {
+      "heading": "C.1.1 Trajectory Comparison Against Baselines",
+      "level": 2,
+      "page": 18,
+      "block_index": 9
+    },
+    {
+      "heading": "C.1.2 Cross-City Visual-Similarity Invariance",
+      "level": 2,
+      "page": 19,
+      "block_index": 3
+    },
+    {
+      "heading": "C.2 Sensitivity Study",
+      "level": 2,
+      "page": 20,
+      "block_index": 3
+    },
+    {
+      "heading": "C.2.1 CIS Threshold Sensitivity $( \\tau _ { \\mathbf { i m g } }$ and $\\tau _ { \\mathbf { t x t } } )$",
+      "level": 2,
+      "page": 20,
+      "block_index": 4
+    },
+    {
+      "heading": "C.2.2 MMD Loss Weight Sensitivity (λ<sub>MMD</sub>)",
+      "level": 2,
+      "page": 21,
+      "block_index": 7
+    },
+    {
+      "heading": "C.2.3 Temporal Frames Sensitivity $( N _ { \\mathrm { f r a m e } } )$",
+      "level": 2,
+      "page": 22,
+      "block_index": 3
+    },
+    {
+      "heading": "C.2.4 CIS Pair Budget Sensitivity (N)",
+      "level": 2,
+      "page": 22,
+      "block_index": 6
+    },
+    {
+      "heading": "C.3 Computational Efficiency",
+      "level": 2,
+      "page": 23,
+      "block_index": 5
+    },
+    {
+      "heading": "C.4 Inductive-Protocol Control",
+      "level": 2,
+      "page": 24,
+      "block_index": 1
+    },
+    {
+      "heading": "C.5 Long-Tail Stress Test on KITScenes-LongTail",
+      "level": 2,
+      "page": 24,
+      "block_index": 6
+    },
+    {
+      "heading": "C.6 Reverse-Direction Transfer",
+      "level": 2,
+      "page": 26,
+      "block_index": 1
+    },
+    {
+      "heading": "D Method Details",
+      "level": 2,
+      "page": 27,
+      "block_index": 2
+    },
+    {
+      "heading": "D.1 MMD on $\\mathbf { \\Phi _ { a l i g n } }$",
+      "level": 2,
+      "page": 27,
+      "block_index": 4
+    },
+    {
+      "heading": "D.2 LoRA on $\\mathbf { \\Phi _ { t u n e } }$",
+      "level": 2,
+      "page": 28,
+      "block_index": 5
+    },
+    {
+      "heading": "D.3 Adaptive operator composition",
+      "level": 2,
+      "page": 29,
+      "block_index": 1
+    },
+    {
+      "heading": "D.4 Full procedure and zone-matched rationale",
+      "level": 2,
+      "page": 29,
+      "block_index": 11
+    }
+  ]
+}

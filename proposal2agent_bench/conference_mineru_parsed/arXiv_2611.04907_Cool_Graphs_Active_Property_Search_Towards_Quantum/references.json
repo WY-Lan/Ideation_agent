@@ -1,0 +1,218 @@
+{
+  "source": "arXiv_2611.04907_Cool_Graphs_Active_Property_Search_Towards_Quantum.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[1] Eric Pop. Energy dissipation and transport in nanoscale devices. Nano Research, 3(3):147–169, 2010."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[2] David G Cahill, Wayne K Ford, Kenneth E Goodson, Gerald D Mahan, Arun Majumdar, Humphrey J Maris, Roberto Merlin, and Simon R Phillpot. Nanoscale thermal transport. Journal of applied physics, 93(2):793–818, 2003."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[3] James Myers. Future chips will be hotter than ever. IEEE Spectrum, 2025."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[4] Yonatan Dubi and Massimiliano Di Ventra. Colloquium: Heat flow and thermoelectricity in atomic and molecular junctions. Reviews of Modern Physics, 83(1):131–155, 2011."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[5] Michael Thoss and Ferdinand Evers. Perspective: Theory of quantum transport in molecular junctions. The Journal of chemical physics, 148(3), 2018."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[6] Bart Cleuren, Bob Rutten, and Christian Van den Broeck. Cooling by heating: Refrigeration powered by photons. Physical review letters, 108(12):120603, 2012."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[7] Amikam Levy and Ronnie Kosloff. Quantum absorption refrigerator. Physical review letters, 108(7):070604, 2012."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[8] Gleb Maslennikov, Shiqian Ding, Roland Hablützel, Jaren Gan, Alexandre Roulet, Stefan Nimmrichter, Jibo Dai, Valerio Scarani, and Dzmitry Matsukevich. Quantum absorption refrigerator with trapped ions. Nature communications, 10(1):202, 2019."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[9] Michael Iv, Saar Rahav, and Uri Peskin. Emergence of boltzmann subspaces in open quantum systems far from equilibrium. Physical Review Letters, 132(11):110401, 2024."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[10] Burr Settles. Active learning literature survey. Technical report, University of Wisconsin-Madison Department of Computer Sciences, 2009."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[11] Turab Lookman, Prasanna V Balachandran, Dezhen Xue, and Ruihao Yuan. Active learning in materials science with emphasis on adaptive sampling using uncertainties for targeted design. npj Computational Materials, 5(1):21, 2019."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[12] A Gilad Kusne, Heshan Yu, Changming Wu, Huairuo Zhang, Jason Hattrick-Simpers, Brian DeCost, Suchismita Sarker, Corey Oses, Cormac Toher, Stefano Curtarolo, et al. On-the-fly closed-loop materials discovery via bayesian active learning. Nature communications, 11(1): 5966, 2020."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[13] Justin Gilmer, Samuel S Schoenholz, Patrick F Riley, Oriol Vinyals, and George E Dahl. Neural message passing for quantum chemistry. In International Conference on Machine Learning (ICML), 2017."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[14] Michael M Bronstein, Joan Bruna, Taco Cohen, and Petar Velickovi ˇ c. Geometric deep learning: ´ Grids, groups, graphs, geodesics, and gauges. arXiv preprint arXiv:2104.13478, 2021."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[15] Thomas N Kipf and Max Welling. Variational graph auto-encoders. arXiv preprint arXiv:1611.07308, 2016."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "[16] Martin Simonovsky and Nikos Komodakis. Graphvae: Towards generation of small graphs using variational autoencoders. In International Conference on Artificial Neural Networks, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[17] Kristof Schütt, Pieter-Jan Kindermans, Huziel E. Sauceda, Stefan Chmiela, Alexandre Tkatchenko, and Klaus-Robert Müller. SchNet: A continuous-filter convolutional neural network for modeling quantum interactions. In Advances in Neural Information Processing Systems (NeurIPS), 2017."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[18] Johannes Gasteiger, Janek Groß, and Stephan Günnemann. Directional message passing for molecular graphs. In International Conference on Learning Representations (ICLR), 2020."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[19] Kristof T. Schütt, Oliver T. Unke, and Michael Gastegger. Equivariant message passing for the prediction of tensorial properties and molecular spectra. In International Conference on Machine Learning (ICML), 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[20] Simon Batzner, Albert Musaelian, Lixin Sun, Mario Geiger, Jonathan P. Mailoa, Mordechai Kornbluth, Nicola Molinari, Tess E. Smidt, and Boris Kozinsky. E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials. Nature Communications, 13(1): 2453, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[21] Rafael Gómez-Bombarelli, Jennifer N Wei, David Duvenaud, José Miguel Hernández-Lobato, Benjamín Sánchez-Lengeling, Dennis Sheberla, Jorge Aguilera-Iparraguirre, Timothy D Hirzel, Ryan P Adams, and Alán Aspuru-Guzik. Automatic chemical design using a data-driven continuous representation of molecules. ACS Central Science, 4(2):268–276, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[22] Amil Merchant, Simon Batzner, Samuel S Schoenholz, Muratahan Aykol, Gowoon Cheon, and Ekin Dogus Cubuk. Scaling deep learning for materials discovery. Nature, 624:80–85, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[23] Paolo A. Erdman and Frank Noé. Model-free optimization of power/efficiency tradeoffs in quantum thermal machines using reinforcement learning. PNAS Nexus, 2(8):pgad248, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[24] Emmanuel Bengio, Moksh Jain, Maksym Korablyov, Doina Precup, and Yoshua Bengio. Flow network based generative models for non-iterative diverse candidate generation. In Advances in Neural Information Processing Systems (NeurIPS), 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[25] Moksh Jain, Tristan Deleu, Jason Hartford, Cheng-Hao Liu, Alex Hernandez-Garcia, and Yoshua Bengio. GFlowNets for AI-driven scientific discovery. Digital Discovery, 2(3):557–577, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[26] Heinz-Peter Breuer and Francesco Petruccione. The theory of open quantum systems. OUP Oxford, 2002."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[27] Uri Peskin. Quantum Mechanics in Nanoscience and Engineering. Cambridge University Press, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[28] Peter W Battaglia, Jessica B Hamrick, Victor Bapst, Alvaro Sanchez-Gonzalez, Vinicius Zambaldi, Mateusz Malinowski, Andrea Tacchetti, David Raposo, Adam Santoro, Ryan Faulkner, et al. Relational inductive biases, deep learning, and graph networks. In arXiv preprint arXiv:1806.01261, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[29] Qi Liu, Miltiadis Allamanis, Marc Brockschmidt, and Alexander Gaunt. Constrained graph variational autoencoders for molecule design. In Advances in Neural Information Processing Systems (NeurIPS), 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[30] Benjamín Sánchez-Lengeling and Alán Aspuru-Guzik. Inverse molecular design using machine learning: Generative models for matter engineering. Science, 361(6400):360–365, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[31] Petar Velickovi ˇ c, Guillem Cucurull, Arantxa Casanova, Adriana Romero, Pietro Lio, and Yoshua ´ Bengio. Graph attention networks. In International Conference on Learning Representations (ICLR), 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[32] Yujia Li, Daniel Tarlow, Marc Brockschmidt, and Richard Zemel. Gated graph sequence neural networks. In International Conference on Learning Representations (ICLR), 2016."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[33] Juho Lee, Yoonho Lee, Jungtaek Kim, Adam Kosiorek, Seungjin Choi, and Yee Whye Teh. Set transformer: A framework for attention-based permutation-invariant neural networks. In International Conference on Machine Learning (ICML), 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[34] Diederik P Kingma and Max Welling. An introduction to variational autoencoders. Foundations and Trends in Machine Learning, 12(4):307–392, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[35] Irina Higgins, Loic Matthey, Arka Pal, Christopher Burgess, Xavier Glorot, Matthew Botvinick, Shakir Mohamed, and Alexander Lerchner. beta-vae: Learning basic visual concepts with a constrained variational framework. In ICLR, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[36] Takuya Akiba, Shotaro Sano, Toshihiko Yanase, Takeru Ohta, and Masanori Koyama. Optuna: A next-generation hyperparameter optimization framework. In KDD, pages 2623–2631, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[37] Yarin Gal and Zoubin Ghahramani. Dropout as a bayesian approximation: Representing model uncertainty in deep learning. In International Conference on Machine Learning (ICML), 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[38] Aslak Djupskås, Signe Riemer-Sørensen, and Alexander Johannes Stasik. Unreliable Monte Carlo dropout uncertainty estimation. In Proceedings of the 7th Northern Lights Deep Learning Conference (NLDL), volume 307 of Proceedings of Machine Learning Research, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[39] Balaji Lakshminarayanan, Alexander Pritzel, and Charles Blundell. Simple and scalable predictive uncertainty estimation using deep ensembles. In Advances in Neural Information Processing Systems (NeurIPS), 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[40] Jake L. Amey, Jake Keeley, Tajwar Choudhury, and Ilya Kuprov. Neural network interpretation using descrambler groups. Proceedings of the National Academy of Sciences, 118(5): e2016917118, 2021. doi: 10.1073/pnas.2016917118."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[41] Sofia Blyufer, Amir Kleiner, and Uri Peskin. Cool graphs: Active property search towards quantum nano-refrigerators (code), 2026. URL [https://doi.org/10.5281/zenodo.23892491](https://doi.org/10.5281/zenodo.23892491)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[42] Ilya Loshchilov and Frank Hutter. Decoupled weight decay regularization. In International Conference on Learning Representations (ICLR), 2019."
+    }
+  ]
+}

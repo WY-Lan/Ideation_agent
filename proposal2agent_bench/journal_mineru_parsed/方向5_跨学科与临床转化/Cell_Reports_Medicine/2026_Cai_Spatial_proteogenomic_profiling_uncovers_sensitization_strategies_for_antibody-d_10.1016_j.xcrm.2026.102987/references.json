@@ -1,0 +1,233 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Cai_Spatial_proteogenomic_profiling_uncovers_sensitization_strategies_for_antibody-d_10.1016_j.xcrm.2026.102987.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "1. Loibl, S., and Gianni, L. (2017). HER2-positive breast cancer. Lancet 389, 2415–2429. [https://doi.org/10.1016/s0140-6736(16)32417-5](https://doi.org/10.1016/s0140-6736%2816%2932417-5)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "2. Oh, D.Y., and Bang, Y.J. (2020). HER2-targeted therapies - a role beyond breast cancer. Nat. Rev. Clin. Oncol. 17, 33–48. [https://doi.org/10.1038/s41571-019-0268-3](https://doi.org/10.1038/s41571-019-0268-3)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "3. Swain, S.M., Shastry, M., and Hamilton, E. (2023). Targeting HER2-positive breast cancer: advances and future directions. Nat. Rev. Drug Discov. 22, 101–126. [https://doi.org/10.1038/s41573-022-00579-0](https://doi.org/10.1038/s41573-022-00579-0)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "4. von Minckwitz, G., Huang, C.S., Mano, M.S., Loibl, S., Mamounas, E.P., Untch, M., Wolmark, N., Rastogi, P., Schneeweiss, A., Redondo, A., et al. (2019). Trastuzumab Emtansine for Residual Invasive HER2- Positive Breast Cancer. N. Engl. J. Med. 380, 617–628. [https://doi.org/10.1056/NEJMoa1814017](https://doi.org/10.1056/NEJMoa1814017)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "5. Modi, S., Saura, C., Yamashita, T., Park, Y.H., Kim, S.B., Tamura, K., Andre, F., Iwata, H., Ito, Y., Tsurutani, J., et al. (2020). Trastuzumab Deruxtecan in Previously Treated HER2-Positive Breast Cancer. N. Engl. J. Med. 382, 610–621. [https://doi.org/10.1056/NEJMoa1914510](https://doi.org/10.1056/NEJMoa1914510)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "6. Bartsch, R., Berghoff, A.S., Furtner, J., Marhold, M., Bergen, E.S., Roider-Schur, S., Starzer, A.M., Forstner, H., Rottenmanner, B., Dieckmann, K., et al. (2022). Trastuzumab deruxtecan in HER2-positive breast cancer with brain metastases: a single-arm, phase 2 trial. Nat. Med. 28, 1840–1847. [https://doi.org/10.1038/s41591-022-01935-8](https://doi.org/10.1038/s41591-022-01935-8)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "7. Curigliano, G., Dunton, K., Rosenlund, M., Janek, M., Cathcart, J., Liu, Y., Fasching, P.A., and Iwata, H. (2023). Patient-reported outcomes and hospitalization data in patients with HER2-positive metastatic breast cancer receiving trastuzumab deruxtecan or trastuzumab emtansine in the phase III DESTINY-Breast03 study. Ann. Oncol. 34, 569–577. [https://doi.org/10.1016/j.annonc.2023.04.516](https://doi.org/10.1016/j.annonc.2023.04.516)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "8. Hurvitz, S.A., Hegg, R., Chung, W.P., Im, S.A., Jacot, W., Ganju, V., Chiu, J.W.Y., Xu, B., Hamilton, E., Madhusudan, S., et al. (2023). Trastuzumab deruxtecan versus trastuzumab emtansine in patients with HER2-positive metastatic breast cancer: updated results from DESTINY-Breast03, a randomised, open-label, phase 3 trial. Lancet 401, 105–117. [https://doi.org/10.1016/s0140-6736(22)02420-5](https://doi.org/10.1016/s0140-6736%2822%2902420-5)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "9. Harbeck, N., Modi, S., Pusztai, L., Ohno, S., Wu, J., Kim, S.B., Yoshida, A., Fabi, A., Cao, X., Joseph, R., et al. (2026). Neoadjuvant trastuzumab deruxtecan alone or followed by paclitaxel, trastuzumab, and pertuzumab for high-risk HER2-positive early breast cancer (DESTINY-Breast11): a randomised, open-label, multicentre, phase III trial. Ann. Oncol. 37, 166–179. [https://doi.org/10.1016/j.annonc.2025.10.019](https://doi.org/10.1016/j.annonc.2025.10.019)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "10. Li, J.J., Wang, Z.H., Chen, L., Zhang, W.J., Ma, L.X.X., Wu, J., Liu, G.Y., Hou, Y.F., Yu, K.D., Di, G.H., et al. (2025). Efficacy and safety of neoadjuvant SHR-A1811 with or without pyrotinib in women with locally advanced or early HER2-positive breast cancer: a randomized, open-label, phase II trial. Ann. Oncol. 36, 651–659. [https://doi.org/10.1016/j.annonc.2025.02.011](https://doi.org/10.1016/j.annonc.2025.02.011)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "11. Yao, H., Yan, M., Tong, Z., Wu, X., Ryu, M.H., Park, J.J., Kim, J.H., Zhong, Y., Zhao, Y., Voskoboynik, M., et al. (2024). Safety, Efficacy, and Pharmacokinetics of SHR-A1811, a Human Epidermal Growth Factor Receptor 2-Directed Antibody-Drug Conjugate, in Human Epidermal Growth Factor Receptor 2-Expressing or Mutated Advanced Solid Tumors: A Global Phase I Trial. J. Clin. Oncol. 42, 3453–3465. [https://doi.org/10.1200/jco.23.02044](https://doi.org/10.1200/jco.23.02044)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "12. Ma, D., Dai, L.J., Wu, X.R., Liu, C.L., Zhao, S., Zhang, H., Chen, L., Xiao, Y., Li, M., Zhao, Y.Z., et al. (2025). Spatial determinants of antibody-drug conjugate SHR-A1811 efficacy in neoadjuvant treatment for HER2-positive breast cancer. Cancer Cell 43, 1061–1075.e7. [https://doi.org/10.1016/j.ccell.2025.03.017](https://doi.org/10.1016/j.ccell.2025.03.017)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "13. Marco Salas, S., Kuemmerle, L.B., Mattsson-Langseth, C., Tismeyer, S., Avenel, C., Hu, T., Rehman, H., Grillo, M., Czarnewski, P., Helgadottir, S., et al. (2025). Optimizing Xenium In Situ data utility by quality assessment and best-practice analysis workflows. Nat. Methods 22, 813–823. [https://doi.org/10.1038/s41592-025-02617-2](https://doi.org/10.1038/s41592-025-02617-2)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "14. Giesen, C., Wang, H.A.O., Schapiro, D., Zivanovic, N., Jacobs, A., Hattendorf, B., Schü ffler, P.J., Grolimund, D., Buhmann, J.M., Brandt, S., et al. (2014). Highly multiplexed imaging of tumor tissues with subcellular resolution by mass cytometry. Nat. Methods 11, 417–422. [https://doi.org/10.1038/nmeth.2869](https://doi.org/10.1038/nmeth.2869)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "15. Wang, M., Chu, X., Fan, Z., Chen, L., Wang, H., Wang, P., Wang, Z., Zhang, Y., Du, Y., Bhushan, S., and Zhang, Z. (2025). Macrophage transition to a myofibroblast state drives fibrotic disease in uropathogenic E. coliinduced epididymo-orchitis. J. Clin. Investig. 135, e193793. [https://doi.org/10.1172/jci193793](https://doi.org/10.1172/jci193793)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "16. Zhang, J., Li, J., Hou, Y., Lin, Y., Zhao, H., Shi, Y., Chen, K., Nian, C., Tang, J., Pan, L., et al. (2024). Osr2 functions as a biomechanical checkpoint to aggravate CD8(+) T cell exhaustion in tumor. Cell 187, 3409–3426.e24. [https://doi.org/10.1016/j.cell.2024.04.023](https://doi.org/10.1016/j.cell.2024.04.023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "17. Horn, L.A., Chariou, P.L., Gameiro, S.R., Qin, H., Iida, M., Fousek, K., Meyer, T.J., Cam, M., Flies, D., Langermann, S., et al. (2022). Remodeling the tumor microenvironment via blockade of LAIR-1 and TGF-β signaling enables PD-L1-mediated tumor eradication. J. Clin. Investig. 132, e155148. [https://doi.org/10.1172/jci155148](https://doi.org/10.1172/jci155148)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "18. Diop-Frimpong, B., Chauhan, V.P., Krane, S., Boucher, Y., and Jain, R.K. (2011). Losartan inhibits collagen I synthesis and improves the distribution and efficacy of nanotherapeutics in tumors. Proc. Natl. Acad. Sci. USA 108, 2909–2914. [https://doi.org/10.1073/pnas.1018892108](https://doi.org/10.1073/pnas.1018892108)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "19. Tang, Y., Liu, Y., Wang, S., Tian, Y., Li, Y., Teng, Z., and Lu, G. (2019). Depletion of collagen by losartan to improve tumor accumulation and therapeutic efficacy of photodynamic nanoplatforms. Drug Deliv. Transl. Res. 9, 615–624. [https://doi.org/10.1007/s13346-018-00610-1](https://doi.org/10.1007/s13346-018-00610-1)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "20. Sankar, A., Mohammad, F., Sundaramurthy, A.K., Wang, H., Lerdrup, M., Tatar, T., and Helin, K. (2022). Histone editing elucidates the functional roles of H3K27 methylation and acetylation in mammals. Nat. Genet. 54, 754–760. [https://doi.org/10.1038/s41588-022-01091-2](https://doi.org/10.1038/s41588-022-01091-2)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "21. Huang, X., Zhang, J., Cun, Y., Ye, M., Ren, Z., Guo, W., Ma, X., Liu, J., Luo, W., Sun, X., et al. (2025). Spatial control of m(6)A deposition on enhancer and promoter RNAs through co-acetylation of METTL3 and H3K27 on chromatin. Mol. Cell 85, 1349–1365.e10. [https://doi.org/10.1016/j.mol-cel.2025.02.016](https://doi.org/10.1016/j.molcel.2025.02.016)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "22. Emmons, M.F., Bennett, R.L., Riva, A., Gupta, K., Carvalho, L.A.D.C., Zhang, C., Macaulay, R., Dupéré-Richér, D., Fang, B., Seto, E., et al. (2023). HDAC8-mediated inhibition of EP300 drives a transcriptional state that increases melanoma brain metastasis. Nat. Commun. 14, 7759. [https://doi.org/10.1038/s41467-023-43519-1](https://doi.org/10.1038/s41467-023-43519-1)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "23. Wang, Z., Zhao, Y., Xu, N., Zhang, S., Wang, S., Mao, Y., Zhu, Y., Li, B., Jiang, Y., Tan, Y., et al. (2019). NEAT1 regulates neuroglial cell mediating Aβ clearance via the epigenetic regulation of endocytosis-related genes expression. Cell. Mol. Life Sci. 76, 3005–3018. [https://doi.org/10.1007/s00018-019-03074-9](https://doi.org/10.1007/s00018-019-03074-9)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "24. Jiang, Z., Li, W., Hu, X., Zhang, Q., Sun, T., Cui, S., Wang, S., Ouyang, Q., Yin, Y., Geng, C., et al. (2019). Tucidinostat plus exemestane for postmenopausal patients with advanced, hormone receptor-positive breast cancer (ACE): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet Oncol. 20, 806–815. [https://doi.org/10.1016/s1470-2045(19)30164-0](https://doi.org/10.1016/s1470-2045%2819%2930164-0)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "25. Xue, J., Shan, H., Qiu, F., Niu, N., Chen, G., Xu, Q., Gu, X., Xing, F., Xu, Y., Zheng, X., et al. (2025). Neoadjuvant chidamide combined with chemotherapy in patients with hormone receptor-positive, human epidermal growth factor receptor 2-negative breast cancer (MUKDEN 05): a multi-centre, single-arm, phase 2 trial. Lancet Reg. Health West. Pac. 63, 101700. [https://doi.org/10.1016/j.lanwpc.2025.101700](https://doi.org/10.1016/j.lanwpc.2025.101700)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "26. Creyghton, M.P., Cheng, A.W., Welstead, G.G., Kooistra, T., Carey, B.W., Steine, E.J., Hanna, J., Lodato, M.A., Frampton, G.M., Sharp, P.A., et al. (2010). Histone H3K27ac separates active from poised enhancers and predicts developmental state. Proc. Natl. Acad. Sci. USA 107, 21931–21936. [https://doi.org/10.1073/pnas.1016071107](https://doi.org/10.1073/pnas.1016071107)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "27. Wu, H.L., Xia, W., Xu, Z., Zhou, H., Chen, L., Lu, Y., Liu, X., Pang, D., Liu, Y., Lu, Q., et al. (2026). HDAC inhibitor tucidinostat and metronomic capecitabine plus endocrine therapy for patients with HR-positive HER2-negative advanced breast cancer after CDK4/6 inhibitors treatment: clinical findings and exploratory circulating tumor cell and ctDNA biomarker analyses of a multicenter, phase 2 study (SYSUCC-020 trial). Signal Transduct. Targeted Ther. 11, 135. [https://doi.org/10.1038/s41392-026-02632-5](https://doi.org/10.1038/s41392-026-02632-5)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "28. Zhou, J., Wu, X., Zhang, H., Wang, X., Yuan, Y., Zhang, S., Jiang, Z., and Wang, T. (2022). Clinical outcomes of tucidinostat-based therapy after prior CDK4/6 inhibitor progression in hormone receptor-positive heavily pretreated metastatic breast cancer. Breast 66, 255–261. [https://doi.org/10.1016/j.breast.2022.10.018](https://doi.org/10.1016/j.breast.2022.10.018)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "29. Tripathi, S., Najem, H., Dussold, C., Pacheco, S., Miska, J., McCortney, K., Steffens, A., Walshon, J., Winkowski, D., Cloney, M., et al. (2024). Cancerassociated fibroblast-secreted collagen is associated with immune inhibitor receptor LAIR1 in gliomas. J. Clin. Investig. 134, e176613. [https://doi.org/10.1172/jci176613](https://doi.org/10.1172/jci176613)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "30. Sapudom, J., Alatoom, A., Tipay, P.S., and Teo, J.C. (2025). Matrix stiffening from collagen fibril density and alignment modulates YAP-mediated T-cell immune suppression. Biomaterials 315, 122900. [https://doi.org/10.1016/j.biomaterials.2024.122900](https://doi.org/10.1016/j.biomaterials.2024.122900)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "31. Grout, J.A., Sirven, P., Leader, A.M., Maskey, S., Hector, E., Puisieux, I., Steffan, F., Cheng, E., Tung, N., Maurin, M., et al. (2022). Spatial Positioning and Matrix Programs of Cancer-Associated Fibroblasts Promote"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "T-cell Exclusion in Human Lung Tumors. Cancer Discov. 12, 2606–2625. [https://doi.org/10.1158/2159-8290.Cd-21-1714](https://doi.org/10.1158/2159-8290.Cd-21-1714)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "32. Gu, L., Zhu, Y., Lee, M., Nguyen, A., Ryujin, N.T., Huang, J.Y., Pandit, S.K., Chamseddine, S., Xiao, L., Mohamed, Y.I., et al. (2023). Angiotensin II receptor inhibition ameliorates liver fibrosis and enhances hepatocellular carcinoma infiltration by effector T cells. Proc. Natl. Acad. Sci. USA 120, e2300706120. [https://doi.org/10.1073/pnas.2300706120](https://doi.org/10.1073/pnas.2300706120)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "33. Hou, X., Shen, Y., Huang, B., Li, Q., Li, S., Jiang, T., Shan, X., Xu, W., Liu, S., Wu, S., et al. (2024). Losartan-based nanocomposite hydrogel overcomes chemo-immunotherapy resistance by remodeling tumor mechanical microenvironment. J. Nanobiotechnol. 22, 667. [https://doi.org/10.1186/s12951-024-02871-0](https://doi.org/10.1186/s12951-024-02871-0)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "34. Hu, C., Liu, X., Ran, W., Meng, J., Zhai, Y., Zhang, P., Yin, Q., Yu, H., Zhang, Z., and Li, Y. (2017). Regulating cancer associated fibroblasts with losartan-loaded injectable peptide hydrogel to potentiate chemotherapy in inhibiting growth and lung metastasis of triple negative breast cancer. Biomaterials 144, 60–72. [https://doi.org/10.1016/j.biomaterials.2017.08.009](https://doi.org/10.1016/j.biomaterials.2017.08.009)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "35. Zuo, W.J., Chen, L., Shen, Y., Wang, Z.H., Liu, G.Y., Yu, K.D., Di, G.H., Wu, J., Li, J.J., and Shao, Z.M. (2024). Rational and trial design of FASCINATE-N: a prospective, randomized, precision-based umbrella trial. Ther. Adv. Med. Oncol. 16, 17588359231225032. [https://doi.org/10.1177/175883592312-25032](https://doi.org/10.1177/17588359231225032)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "36. Windhager, J., Zanotelli, V.R.T., Schulz, D., Meyer, L., Daniel, M., Bodenmiller, B., and Eling, N. (2023). An end-to-end workflow for multiplexed image processing and analysis. Nat. Protoc. 18, 3565–3613. [https://doi.org/10.1038/s41596-023-00881-0](https://doi.org/10.1038/s41596-023-00881-0)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "37. Berg, S., Kutra, D., Kroeger, T., Straehle, C.N., Kausler, B.X., Haubold, C., Schiegg, M., Ales, J., Beier, T., Rudy, M., et al. (2019). ilastik: interactive machine learning for (bio)image analysis. Nat. Methods 16, 1226–1232. [https://doi.org/10.1038/s41592-019-0582-9](https://doi.org/10.1038/s41592-019-0582-9)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "38. Stirling, D.R., Swain-Bowden, M.J., Lucas, A.M., Carpenter, A.E., Cimini, B.A., and Goodman, A. (2021). CellProfiler 4: improvements in speed, utility and usability. BMC Bioinf. 22, 433. [https://doi.org/10.1186/s12859-021-04344-9](https://doi.org/10.1186/s12859-021-04344-9)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "39. Eling, N., Damond, N., Hoch, T., and Bodenmiller, B. (2021). cytomapper: an R/Bioconductor package for visualization of highly multiplexed imaging data. Bioinformatics 36, 5706–5708. [https://doi.org/10.1093/bioinformat-ics/btaa1061](https://doi.org/10.1093/bioinformatics/btaa1061)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "40. Korsunsky, I., Millard, N., Fan, J., Slowikowski, K., Zhang, F., Wei, K., Baglaenko, Y., Brenner, M., Loh, P.R., and Raychaudhuri, S. (2019). Fast, sensitive and accurate integration of single-cell data with Harmony. Nat. Methods 16, 1289–1296. [https://doi.org/10.1038/s41592-019-0619-0](https://doi.org/10.1038/s41592-019-0619-0)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "41. Gu, Z., Eils, R., and Schlesner, M. (2016). Complex heatmaps reveal patterns and correlations in multidimensional genomic data. Bioinformatics 32, 2847–2849. [https://doi.org/10.1093/bioinformatics/btw313](https://doi.org/10.1093/bioinformatics/btw313)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "42. Goltsev, Y., Samusik, N., Kennedy-Darling, J., Bhate, S., Hale, M., Vazquez, G., Black, S., and Nolan, G.P. (2018). Deep Profiling of Mouse Splenic Architecture with CODEX Multiplexed Imaging. Cell 174, 968–981.e15. [https://doi.org/10.1016/j.cell.2018.07.010](https://doi.org/10.1016/j.cell.2018.07.010)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "43. Schü rch, C.M., Bhate, S.S., Barlow, G.L., Phillips, D.J., Noti, L., Zlobec, I., Chu, P., Black, S., Demeter, J., McIlwain, D.R., et al. (2020). Coordinated Cellular Neighborhoods Orchestrate Antitumoral Immunity at the Colorectal Cancer Invasive Front. Cell 182, 1341–1359.e19. [https://doi.org/10.1016/j.cell.2020.07.005](https://doi.org/10.1016/j.cell.2020.07.005)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "44. Schapiro, D., Jackson, H.W., Raghuraman, S., Fischer, J.R., Zanotelli, V.R.T., Schulz, D., Giesen, C., Catena, R., Varga, Z., and Bodenmiller, B. (2017). histoCAT: analysis of cell phenotypes and interactions in multiplex image cytometry data. Nat. Methods 14, 873–876. [https://doi.org/10.1038/nmeth.4391](https://doi.org/10.1038/nmeth.4391)."
+    }
+  ]
+}

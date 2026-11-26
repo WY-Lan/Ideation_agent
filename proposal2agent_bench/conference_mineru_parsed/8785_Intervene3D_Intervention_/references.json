@@ -1,0 +1,248 @@
+{
+  "source": "8785_Intervene3D_Intervention_.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[1] Xuyang Bai, Zeyu Hu, Xinge Zhu, Qingqiu Huang, Yilun Chen, Hongbo Fu, and Chiew-Lan Tai. Transfusion: Robust lidar-camera fusion for 3d object detection with transformers. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 1090–1099, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[2] Hongxiang Cai, Zeyuan Zhang, Zhenyu Zhou, Ziyin Li, Wenbo Ding, and Jiuhua Zhao. Bevfusion4d: Learning lidar-camera fusion under bird’s-eye-view via cross-modality guidance and temporal aggregation. arXiv preprint arXiv:2303.17099, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] Yukang Chen, Yanwei Li, Xiangyu Zhang, Jian Sun, and Jiaya Jia. Focal sparse convolutional networks for 3d object detection. In 2022 IEEE/CVF conference on computer vision and pattern recognition (CVPR), pages 5418–5427. IEEE, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] Bei Cheng, Bo Wang, Qingwang Wang, and Tao Shen. The spatio-temporal and frequency domain learning framework for moving object detection in satellite video. IEEE Geoscience and Remote Sensing Letters, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] Cheng-Yao Hong, Li-Heng Wang, and Tyng-Luh Liu. Promptable 3-d object localization with latent diffusion models. In The Thirty-ninth Annual Conference on Neural Information Processing Systems."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Chunyong Hu, Hang Zheng, Kun Li, Jianyun Xu, Weibo Mao, Maochun Luo, Lingxuan Wang, Mingxia Chen, Qihao Peng, Kaixuan Liu, et al. Fusionformer: A multi-sensory fusion in bird’s-eye-view and temporal consistent transformer for 3d object detection. arXiv preprint arXiv:2309.05257, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Haotian Hu, Fanyi Wang, Jingwen Su, Yaonong Wang, Laifeng Hu, Weiye Fang, Jingwei Xu, and Zhiwang Zhang. Ea-lss: Edge-aware lift-splat-shot framework for 3d bev object detection. arXiv preprint arXiv:2303.17895, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Yufeng Jin, Chongben Tao, Chen Wang, Feng Cao, Xizhao Luo, Zhen Gao, Zufeng Zhang, Sifa Zheng, and Yuan Zhu. Ffaformer: A feature fusion attention former of point-image for 3d object detection. IEEE Transactions on Vehicular Technology, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Zhenpeng Li, Xiao Zhao, Jingwei Bian, Biao Liu, Wei Li, and Lihua Zhang. V-fusion: 2d detection-enhanced multimodal 3d bev object detection. In ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pages 1–5. IEEE, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Tingting Liang, Hongwei Xie, Kaicheng Yu, Zhongyu Xia, Zhiwei Lin, Yongtao Wang, Tao Tang, Bing Wang, and Zhi Tang. Bevfusion: A simple and robust lidar-camera fusion framework. Advances in neural information processing systems, 35:10421–10434, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Hongyi Lin, Shouqun Ming, Yang Liu, and Xiaobo Qu. Aefusion: An attention-based ensemble learning approach for bev fusion perception in autonomous modular buses. IEEE Transactions on Intelligent Vehicles, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Yonglei Liu, Li Qin, Kun Hao, Zhisheng Li, Lu Zhao, and Xiaofang Zhao. Sfd-iafnet: 3d detection method for vehicle small objects based on multi-scale feature enhancement and cross-modal interlaced attention. Measurement Science and Technology, 36(9):095406, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[13] Yuhao Liu, Bing Tu, Bo Liu, Yan He, Jun Li, and Antonio Plaza. Spatial frequency domain transformation for infrared small target detection. IEEE Transactions on Geoscience and Remote Sensing, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[14] Zhijian Liu, Haotian Tang, Alexander Amini, Xinyu Yang, Huizi Mao, Daniela Rus, and Song Han. Bevfusion: Multi-task multi-sensor fusion with unified bird’s-eye view representation. arXiv preprint arXiv:2205.13542, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[15] Zhijian Liu, Haotian Tang, Alexander Amini, Xinyu Yang, Huizi Mao, Daniela L Rus, and Song Han. Bevfusion: Multi-task multi-sensor fusion with unified bird’s-eye view representation. In 2023 IEEE international conference on robotics and automation (ICRA), pages 2774–2781. IEEE, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[16] Heitor R Medeiros, Atif Belal, Srikanth Muralidharan, Eric Granger, and Marco Pedersoli. Visual modality prompt for adapting vision-language object detectors. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 2172–2182, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[17] Husnain Mushtaq, Xiaoheng Deng, Ping Jiang, Shaohua Wan, Mubashir Ali, and Irshad Ullah. Gfa-smt: Geometric feature aggregation and self-attention in a multi-head transformer for 3d object detection in autonomous vehicles. IEEE Transactions on Intelligent Transportation Systems, 26(3):3557–3573, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[18] Husnain Mushtaq, Xiaoheng Deng, Roohallah Alizadehsani, Muhammad Shahid Iqbal, Tamoor Khan, and Adeel Ahmed Abbasi. Sc3d: Semantic-guided and class-adaptive cross-domain fusion for 3d object detection in autonomous vehicles. Expert Systems with Applications, 268: 126359, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[19] Husnain Mushtaq, Sohaib Latif, Muhammad Saad Bin Ilyas, Syed Muhammad Mohsin, and Mohammed Ali. Cls-3d: Content-wise lidar-camera fusion and slot reweighting transformer for 3d object detection in autonomous vehicles. IEEE Access, 13:69840–69856, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] Shazib Qayyum, Xiaoheng Deng, Husnain Mushtaq, Ping Jiang, Shaohua Wan, and Irsha Ullah. Bevformer++: Enhancing bev fusion with normalized embedding and range attention for 3d object detection. Expert Systems with Applications, page 131131, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] Charles R Qi, Hao Su, Kaichun Mo, and Leonidas J Guibas. Pointnet: Deep learning on point sets for 3d classification and segmentation. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 652–660, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] Charles R Qi, Wei Liu, Chenxia Wu, Hao Su, and Leonidas J Guibas. Frustum pointnets for 3d object detection from rgb-d data. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 918–927, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Charles Ruizhongtai Qi, Li Yi, Hao Su, and Leonidas J Guibas. Pointnet++: Deep hierarchical feature learning on point sets in a metric space. Advances in neural information processing systems, 30, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Shaoshuai Shi, Chaoxu Guo, Li Jiang, Zhe Wang, Jianping Shi, Xiaogang Wang, and Hongsheng Li. Pv-rcnn: Point-voxel feature set abstraction for 3d object detection. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 10529–10538, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Yongchao Song, Jiping Bi, Lijun Sun, Zhaowei Liu, Yahong Jiang, and Xuan Wang. Freq-3dlane: 3d lane detection from monocular images via frequency-aware feature fusion. IEEE Transactions on Intelligent Transportation Systems, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Zhonghan Tao, Qianqian Xin, Yunpu Liu, Yanan Li, and Xichang Liang. F3dnet: Frequencydomain fusion for 3d object detection. In 2025 7th International Conference on Frontier Technologies of Information and Computer (ICFTIC), pages 749–754. IEEE, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Muhammad Uzair, Jian Dong, Ronghua Shi, Husnain Mushtaq, and Irshad Ullah. Channelwise and spatially guided multimodal feature fusion network for 3-d object detection in autonomous vehicles. IEEE Transactions on Geoscience and Remote Sensing, 62:1–15, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[28] Muhammad Uzair, Jian Dong, Ronghua Shi, Husnain Mushtaq, and Irshad Ullah. Trans-lgs: Transformer-based local graph structure for 3d object detection in autonomous vehicles. IEEE Transactions on Vehicular Technology, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[29] Lingyun Wang, Bingjie Wang, Jay Chhablani, Jose Alain Sahel, and Shaohua Pi. Freqformer: Frequency-domain transformer for 3-d reconstruction and quantification of human retinal vasculature. IEEE Transactions on Biomedical Engineering, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[30] Xiaoyi Wang, Jun Du, Qingxuan Lv, Peng Wang, Xianchao Zhang, Jian Cheng, and Henry Leung. Hyperspectral anomaly detection using dual-branch network based on frequency domain learning. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[31] Zhitao Wen, Jinhai Liu, Huaguang Zhang, and Fengyuan Zuo. Exploring fine-grained visual-text feature alignment with prompt tuning for domain-adaptive object detection. IEEE Transactions on Cybernetics, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[32] Hai Wu, Chenglu Wen, Wei Li, Xin Li, Ruigang Yang, and Cheng Wang. Transformationequivariant 3d object detection for autonomous driving. In Proceedings of the AAAI Conference on Artificial Intelligence, volume 37, pages 2795–2802, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[33] Hai Wu, Chenglu Wen, Shaoshuai Shi, Xin Li, and Cheng Wang. Virtual sparse convolution for multimodal 3d object detection. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 21653–21662, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[34] Xiaopei Wu, Liang Peng, Honghui Yang, Liang Xie, Chenxi Huang, Chengqi Deng, Haifeng Liu, and Deng Cai. Sparse fuse dense: Towards high quality 3d detection with depth completion. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 5418–5427, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[35] Xinhao Xiang, Simon Dräger, and Jiawei Zhang. 3diffusiondet: Diffusion model for 3d object detection with robust lidar-camera fusion. In ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), pages 10157–10161. IEEE, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[36] Yichen Xie, Chenfeng Xu, Marie-Julie Rakotosaona, Patrick Rim, Federico Tombari, Kurt Keutzer, Masayoshi Tomizuka, and Wei Zhan. Sparsefusion: Fusing multi-modal sparse representations for multi-sensor 3d object detection. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 17591–17602, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] Mingwei Xing, Yao Wu, Yachao Zhang, and Yanyun Qu. Prompt-driven multi-modal unsupervised domain adaptation for 3d semantic segmentation. In 2025 IEEE International Conference on Multimedia and Expo (ICME), pages 1–6. IEEE, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] Shaoqing Xu, Dingfu Zhou, Jin Fang, Junbo Yin, Zhou Bin, and Liangjun Zhang. Fusionpainting: Multimodal fusion with adaptive attention for 3d object detection. In 2021 IEEE international intelligent transportation systems conference (ITSC), pages 3047–3054. IEEE, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Junjie Yan, Yingfei Liu, Jianjian Sun, Fan Jia, Shuailin Li, Tiancai Wang, and Xiangyu Zhang. Cross modal transformer: Towards fast and robust 3d object detection. In Proceedings of the IEEE/CVF international conference on computer vision, pages 18268–18278, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Yan Yan, Yuxing Mao, and Bo Li. Second: Sparsely embedded convolutional detection. Sensors, 18(10):3337, 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Zeyu Yang, Jiaqi Chen, Zhenwei Miao, Wei Li, Xiatian Zhu, and Li Zhang. Deepinteraction: 3d object detection via modality interaction. Advances in Neural Information Processing Systems, 35:1992–2005, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Tianwei Yin, Xingyi Zhou, and Philipp Krahenbuhl. Center-based 3d object detection and tracking. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 11784–11793, 2021."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[43] Tianwei Yin, Xingyi Zhou, and Philipp Krähenbühl. Multimodal virtual point 3d detection. Advances in Neural Information Processing Systems, 34:16494–16507, 2021."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[44] Jin Hyeok Yoo, Yecheol Kim, Jisong Kim, and Jun Won Choi. 3d-cvf: Generating joint camera and lidar features using cross-view spatial feature fusion for 3d object detection. In Computer vision–ECCV 2020: 16th European conference, Glasgow, UK, August 23–28, 2020, proceedings, part XXVII 16, pages 720–736. Springer, 2020."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[45] Can Zhang, Feipeng Da, and Shaoyan Gai. Point clouds feature frequency domain analysis based on multilayer perceptron. The Visual Computer, 41(2):1007–1020, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[46] Hanxue Zhang, Zetong Yang, Yanan Sun, Li Chen, Fei Xia, Fatma Güney, and Hongyang Li. Test-time correction: An online 3d detection system via visual prompting. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[47] Yin Zhou and Oncel Tuzel. Voxelnet: End-to-end learning for point cloud based 3d object detection. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 4490–4499, 2018."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[48] Yin Zhou, Pei Sun, Yu Zhang, Dragomir Anguelov, Jiyang Gao, Tom Ouyang, James Guo, Jiquan Ngiam, and Vijay Vasudevan. End-to-end multi-view fusion for 3d object detection in lidar point clouds. In Conference on Robot Learning, pages 923–932. PMLR, 2020."
+    }
+  ]
+}

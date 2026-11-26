@@ -1,0 +1,323 @@
+{
+  "source": "方向1_临床医学旗舰/Nature_Medicine/2026_Shen_Generalizable_AI_predicts_immunotherapy_outcomes_across_cancers_and_treatments_10.1038_s41591-026-04502-7.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Gong, J., Chehrazi-Raffle, A., Reddi, S. & Salgia, R. Development of PD-1 and PD-L1 inhibitors as a form of cancer immunotherapy: a comprehensive review of registration trials and future considerations. J. Immunother. Cancer 6, 8 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "2. Havel, J. J., Chowell, D. & Chan, T. A. The evolving landscape of biomarkers for checkpoint inhibitor immunotherapy. Nat. Rev. Cancer 19, 133–150 (2019)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "3. Wang, M. M., Coupland, S. E., Aittokallio, T. & Figueiredo, C. R. Resistance to immune checkpoint therapies by tumour-induced T-cell desertification and exclusion: key mechanisms, prognostication and new therapeutic opportunities. Br. J. Cancer 129, 1212–1224 (2023)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "4. Binnewies, M. et al. Understanding the tumor immune microenvironment (TIME) for effective therapy. Nat. Med. 24, 541–550 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "5. Topalian, S. L., Taube, J. M., Anders, R. A. & Pardoll, D. M. Mechanism-driven biomarkers to guide immune checkpoint blockade in cancer therapy. Nat. Rev. Cancer 16, 275–287 (2016)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "6. Riaz, N. et al. Tumor and microenvironment evolution during immunotherapy with nivolumab. Cell 171, 934–949 (2017)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "7. Jiang, P. et al. Signatures of T cell dysfunction and exclusion predict cancer immunotherapy response. Nat. Med. 24, 1550–1558 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "8. Auslander, N. et al. Robust prediction of response to immune checkpoint blockade therapy in metastatic melanoma. Nat. Med. 24, 1545–1549 (2018)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "9. Ayers, M. et al. IFN-γ–related mRNA profile predicts clinical response to PD-1 blockade. J. Clin. Invest. 127, 2930–2940 (2017)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "10. Wu, C.-C., Wang, Y. A., Livingston, J. A., Zhang, J. & Futreal, P. A. Prediction of biomarkers and therapeutic combinations for anti-PD-1 immunotherapy using the global gene network association. Nat. Commun. 13, 42 (2022)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "11. Cristescu, R. et al. Pan-tumor genomic biomarkers for PD-1 checkpoint blockade–based immunotherapy. Science 362, eaar3593 (2018)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "12. Hsiehchen, D. et al. Mutation burden and anti-PD-1 outcomes are not universally associated with immune cell infiltration or lymphoid activation. Cancer Cell 42, 1985–1987 (2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "13. Dinstag, G. et al. Clinically oriented prediction of patient response to targeted and immunotherapies from the tumor transcriptome. Med 4, 15–30 (2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "14. Hoang, D.-T. et al. A deep-learning framework to predict cancer treatment response from histopathology images through imputed transcriptomics. Nat. Cancer 5, 1305–1317 (2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "15. Arnon, J. et al. Predictive value of ENLIGHT-DP in patients with metastatic lung adenocarcinoma treated with immune checkpoint inhibitors and platinum chemotherapy directly from histopathology slides using inferred transcriptomics. J. Immunother. Cancer 13, e010132 (2025)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "16. Lapuente-Santana, Ó, van Genderen, M., Hilbers, P. A., Finotello, F. & Eduati, F. Interpretable systems biomarkers predict response to immune-checkpoint inhibitors. Patterns 2, 100293 (2021)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "17. Jiang, Y. et al. IRnet: immunotherapy response prediction using pathway knowledge-informed graph neural network. J. Adv. Res. 72, 319–331 (2025)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "18. Koh, P. W. et al. Concept bottleneck models. In Proc. of the 37th International Conference on Machine Learning 5338–5348 (PMLR, 2020); [https://proceedings.mlr.press/v119/koh20a.html](https://proceedings.mlr.press/v119/koh20a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "19. Bergstrom, E. N. & Alexandrov, L. B. Enhanced precision in immunotherapy. Nat. Cancer 5, 1136–1138 (2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "20. Chowell, D. et al. Improved prediction of immune checkpoint blockade efficacy across multiple cancer types. Nat. Biotechnol. 40, 499–506 (2022)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "21. Rosenberg, J. E. et al. Atezolizumab in patients with locally advanced and metastatic urothelial carcinoma who have progressed following treatment with platinum-based chemotherapy: a single-arm, multicentre, phase 2 trial. Lancet 387, 1909–1920 (2016)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "22. Balar, A. V. et al. Atezolizumab as first-line treatment in cisplatin-ineligible patients with locally advanced and metastatic urothelial carcinoma: a single-arm, multicentre, phase 2 trial. Lancet 389, 67–76 (2017)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "23. Mariathasan, S. et al. TGFβ attenuates tumour response to PD-L1 blockade by contributing to exclusion of T cells. Nature 554, 544–548 (2018)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "24. Roller, A. et al. Tumor-agnostic transcriptome-based classifier identifies spatial infiltration patterns of CD8+ T cells in the tumor microenvironment and predicts clinical outcome in early-phase and late-phase clinical trials. J. Immunother. Cancer 12, e008185 (2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "25. Montauti, E., Oh, D. Y. & Fong, L. CD4+ T cells in antitumor immunity. Trends Cancer 10, 969−985 (2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "26. Vanhersecke, L. et al. Mature tertiary lymphoid structures predict immune checkpoint inhibitor efficacy in solid tumors independently of PD-L1 expression. Nat. Cancer 2, 794–802 (2021)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "27. Becker, T. et al. An enhanced prognostic score for overall survival of patients with cancer derived from a large real-world cohort. Ann. Oncol. 31, 1561–1568 (2020)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "28. Chang, T.-G. et al. LORIS robustly predicts patient outcomes with immune checkpoint blockade therapy using common clinical, pathologic and genomic features. Nat. Cancer 5, 1158–1175 (2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "29. Vanguri, R. S. et al. Multimodal integration of radiology, pathology and genomics for prediction of response to PD-(L) 1 blockade in patients with non-small cell lung cancer. Nat. Cancer 3, 1151–1164 (2022)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "30. Yoo, S.-K. et al. Prediction of checkpoint inhibitor immunotherapy efficacy for cancer using routine blood tests and clinical data. Nat. Med. 31, 869–880 (2025)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "31. Arango-Argoty, G. et al. Pretrained transformers applied to clinical studies improve predictions of treatment efficacy and associated biomarkers. Nat. Commun. 16, 2101 (2025)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "32. Theodoris, C. V. et al. Transfer learning enables predictions in network biology. Nature 618, 616–624 (2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "33. Li, M. M. et al. Contextual AI models for single-cell protein biology. Nat. Methods 21, 1546–1557 (2024)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "34. McDermott, D. F. et al. Clinical activity and molecular correlates of response to atezolizumab alone or in combination with bevacizumab versus sunitinib in renal cell carcinoma. Nat. Med. 24, 749–757 (2018)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "35. Ravi, A. et al. Genomic and transcriptomic analysis of checkpoint blockade response in advanced non-small cell lung cancer. Nat. Genet. 55, 807–819 (2023)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "36. Liu, D. et al. Integrative molecular and clinical modeling of clinical outcomes to PD1 blockade in patients with metastatic melanoma. Nat. Med. 25, 1916–1927 (2019)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "37. Freeman, S. S. et al. Combined tumor and immune signals from genomes or transcriptomes predict outcomes of checkpoint inhibition in melanoma. Cell Rep. Med. 3, 100500 (2022)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "38. Van Allen, E. M. et al. Genomic correlates of response to CTLA-4 blockade in metastatic melanoma. Science 350, 207–211 (2015)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "39. Kim, S. T. et al. Comprehensive molecular characterization of clinical responses to PD-1 inhibition in metastatic gastric cancer. Nat. Med. 24, 1449–1458 (2018)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "40. Gide, T. N. et al. Distinct immune cell populations define response to anti-PD-1 monotherapy and anti-PD-1/anti-CTLA-4 combined therapy. Cancer Cell 35, 238–255 (2019)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "41. Rose, T. L. et al. Fibroblast growth factor receptor 3 alterations and response to immune checkpoint inhibition in metastatic urothelial cancer: a real world experience. Br. J. Cancer 125, 1251–1260 (2021)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "42. Choueiri, T. K. et al. Immunomodulatory activity of nivolumab in metastatic renal cell carcinoma. Clin. Cancer Res. 22, 5461–5471 (2016)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "43. Miao, D. et al. Genomic correlates of response to immune checkpoint therapies in clear cell renal cell carcinoma. Science 359, 801–806 (2018)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "44. Snyder, A. et al. Contribution of systemic and somatic factors to clinical response and resistance to PD-L1 blockade in urothelial cancer: an exploratory multi-omic analysis. PLoS Med. 14, e1002309 (2017)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "45. Zhao, J. et al. Immune and genomic correlates of response to anti-PD-1 immunotherapy in glioblastoma. Nat. Med. 25, 462–469 (2019)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "46. Hugo, W. et al. Genomic and transcriptomic features of response to anti-PD-1 therapy in metastatic melanoma. Cell 165, 35–44 (2016)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "47. Kong, J. et al. Network-based machine learning approach to predict immunotherapy response in cancer patients. Nat. Commun. 13, 3703 (2022)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "48. Davoli, T., Uno, H., Wooten, E. C. & Elledge, S. J. Tumor aneuploidy correlates with markers of immune evasion and with reduced response to immunotherapy. Science 355, eaaf8399 (2017)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "49. Fehrenbacher, L. et al. Atezolizumab versus docetaxel for patients with previously treated non-small-cell lung cancer (POPLAR): a multicentre, open-label, phase 2 randomised controlled trial. Lancet 387, 1837–1846 (2016)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "50. Huang, A. C. et al. A single dose of neoadjuvant PD-1 blockade predicts clinical outcomes in resectable melanoma. Nat. Med. 25, 454–461 (2019)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "51. Joyce, J. A. & Fearon, D. T. T cell exclusion, immune privilege, and the tumor microenvironment. Science 348, 74–80 (2015)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "52. Messina, J. L. et al. 12-chemokine gene signature identifies lymph node-like structures in melanoma: potential for patient selection for immunotherapy? Sci. Rep. 2, 765 (2012)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "53. Nurmik, M., Ullmann, P., Rodriguez, F., Haan, S. & Letellier, E. In search of definitions: cancer-associated fibroblasts and their markers. Int. J. Cancer 146, 895–905 (2020)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "54. Roh, W. et al. Integrated molecular analysis of tumor biopsies on sequential CTLA-4 and PD-1 blockade reveals markers of response and resistance. Sci. Transl. Med. 9, eaah3560 (2017)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "55. Rooney, M. S., Shukla, S. A., Wu, C. J., Getz, G. & Hacohen, N. Molecular and genetic properties of tumors associated with local immune cytolytic activity. Cell 160, 48–61 (2015)."
+    },
+    {
+      "page": 13,
+      "type": "text",
+      "text": "**Publisher’s note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+    },
+    {
+      "page": 13,
+      "type": "text",
+      "text": "**Open Access** This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit [http://creativecommons.org/licenses/by-nc-nd/4.0/](http://creativecommons.org/licenses/by-nc-nd/4.0/)."
+    },
+    {
+      "page": 13,
+      "type": "text",
+      "text": "© The Author(s) 2026"
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "56. Gorishniy, Y., Rubachev, I., Khrulkov, V. & Babenko, A. Revisiting deep learning models for tabular data. In NIPSʼ21: Proceedings of the 35th International Conference on Neural Information Processing Systems (eds Ranzato, M. et al.) 18932–18943 (Curran Associates, 2021)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "57. Choromanski, K. et al. Rethinking attention with performers. In International Conference on Learning Representations [https://openreview.net/pdf?id=Ua6zuk0WRH](http://openreview.net/pdf?id=Ua6zuk0WRH) (2021)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "58. Snell, J., Swersky, K. & Zemel, R. Prototypical networks for few-shot learning. In NIPSʼ17: Proceedings of the 31st International Conference on Neural Information Processing Systems (eds von Luxburg, U. et al.) 4080−4090 (Curran Associates, 2017)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "59. Lundberg, S. M. & Lee, S.-I. A unified approach to interpreting model predictions. In 31st Conference on Neural Information Processing Systems (eds Guyon, I. et al.) 4765–4774 (Curran Associates, 2017)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "60. Liu, J. et al. An integrated TCGA pan-cancer clinical data resource to drive high-quality survival outcome analytics. Cell 173, 400–416 (2018)."
+    }
+  ]
+}

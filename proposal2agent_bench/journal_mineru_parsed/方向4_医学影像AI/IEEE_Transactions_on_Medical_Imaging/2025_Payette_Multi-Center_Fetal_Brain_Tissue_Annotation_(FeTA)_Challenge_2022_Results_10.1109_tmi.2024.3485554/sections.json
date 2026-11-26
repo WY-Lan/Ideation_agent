@@ -1,0 +1,179 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2025_Payette_Multi-Center_Fetal_Brain_Tissue_Annotation_(FeTA)_Challenge_2022_Results_10.1109_tmi.2024.3485554.pdf",
+  "sections": [
+    {
+      "heading": "Multi-Center Fetal Brain Tissue Annotation (FeTA) Challenge 2022 Results",
+      "level": 1,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 10
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 1,
+      "block_index": 12
+    },
+    {
+      "heading": "I. INTRODUCTION",
+      "level": 2,
+      "page": 1,
+      "block_index": 14
+    },
+    {
+      "heading": "II. METHODS",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Challenge Organization",
+      "level": 2,
+      "page": 3,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Mission of the Challenge",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "C. Challenge Dataset",
+      "level": 2,
+      "page": 4,
+      "block_index": 11
+    },
+    {
+      "heading": "D. Evaluation Metrics",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "E. Ranking",
+      "level": 2,
+      "page": 7,
+      "block_index": 11
+    },
+    {
+      "heading": "F. Topology Analysis",
+      "level": 2,
+      "page": 8,
+      "block_index": 6
+    },
+    {
+      "heading": "III. RESULTS",
+      "level": 2,
+      "page": 8,
+      "block_index": 10
+    },
+    {
+      "heading": "A. Challenge Submissions",
+      "level": 2,
+      "page": 8,
+      "block_index": 11
+    },
+    {
+      "heading": "B. In-Domain Results",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "C. Inter-Site Generalizability Assessment: Out-of-Domain Results",
+      "level": 2,
+      "page": 10,
+      "block_index": 7
+    },
+    {
+      "heading": "D. Global Ranking",
+      "level": 2,
+      "page": 11,
+      "block_index": 6
+    },
+    {
+      "heading": "E. Topological Analysis Results",
+      "level": 2,
+      "page": 11,
+      "block_index": 12
+    },
+    {
+      "heading": "IV. DISCUSSION",
+      "level": 2,
+      "page": 12,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Generalizability of Submitted Algorithms",
+      "level": 2,
+      "page": 12,
+      "block_index": 11
+    },
+    {
+      "heading": "B. Overview of Top Three Teams",
+      "level": 2,
+      "page": 13,
+      "block_index": 8
+    },
+    {
+      "heading": "1 FIT\\_1 T FIT\\_1 d  th t  Fi tl th d d t ) : eam use a ree-s ep process. rs y, ey use a a-",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    },
+    {
+      "heading": "C. Individual Labels",
+      "level": 2,
+      "page": 14,
+      "block_index": 9
+    },
+    {
+      "heading": "D. Topological Analysis",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "V. CONCLUSION",
+      "level": 2,
+      "page": 15,
+      "block_index": 9
+    },
+    {
+      "heading": "Authors",
+      "level": 2,
+      "page": 15,
+      "block_index": 13
+    },
+    {
+      "heading": "Arkadiusz Sitek [Member, IEEE],",
+      "level": 2,
+      "page": 19,
+      "block_index": 11
+    },
+    {
+      "heading": "Affiliations",
+      "level": 2,
+      "page": 21,
+      "block_index": 16
+    },
+    {
+      "heading": "ACKNOWLEDGMENT",
+      "level": 2,
+      "page": 21,
+      "block_index": 17
+    },
+    {
+      "heading": "REFERENCES",
+      "level": 2,
+      "page": 21,
+      "block_index": 20
+    }
+  ]
+}

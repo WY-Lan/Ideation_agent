@@ -1,0 +1,287 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Slattery_The_AI_risk_repository_A_meta-review,_database,_and_taxonomy_of_risks_from_artif_10.1016_j.patter.2026.101517.pdf",
+  "sections": [
+    {
+      "heading": "Patterns",
+      "level": 2,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
+      "level": 1,
+      "page": 1,
+      "block_index": 2
+    },
+    {
+      "heading": "Highlights",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "Authors",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Correspondence",
+      "level": 2,
+      "page": 1,
+      "block_index": 10
+    },
+    {
+      "heading": "In brief",
+      "level": 2,
+      "page": 1,
+      "block_index": 12
+    },
+    {
+      "heading": "The AI risk repository: A meta-review, database, and taxonomy of risks from artificial intelligence",
+      "level": 1,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "SUMMARY",
+      "level": 2,
+      "page": 2,
+      "block_index": 15
+    },
+    {
+      "heading": "INTRODUCTION",
+      "level": 2,
+      "page": 3,
+      "block_index": 2
+    },
+    {
+      "heading": "RESULTS",
+      "level": 2,
+      "page": 3,
+      "block_index": 12
+    },
+    {
+      "heading": "Systematic literature search",
+      "level": 2,
+      "page": 3,
+      "block_index": 13
+    },
+    {
+      "heading": "Ongoing expert consultation",
+      "level": 2,
+      "page": 4,
+      "block_index": 4
+    },
+    {
+      "heading": "Characteristics of included documents",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "Causal Taxonomy of AI risks",
+      "level": 2,
+      "page": 4,
+      "block_index": 12
+    },
+    {
+      "heading": "Domain Taxonomy of AI risks",
+      "level": 2,
+      "page": 4,
+      "block_index": 14
+    },
+    {
+      "heading": "Overlap between new and existing taxonomies",
+      "level": 2,
+      "page": 5,
+      "block_index": 4
+    },
+    {
+      "heading": "DISCUSSION",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "Practical implications for technology management",
+      "level": 2,
+      "page": 8,
+      "block_index": 5
+    },
+    {
+      "heading": "Limitations and future directions",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "Conclusions",
+      "level": 2,
+      "page": 9,
+      "block_index": 8
+    },
+    {
+      "heading": "METHODS",
+      "level": 2,
+      "page": 9,
+      "block_index": 12
+    },
+    {
+      "heading": "Systematic literature search",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "Search strategy",
+      "level": 2,
+      "page": 10,
+      "block_index": 10
+    },
+    {
+      "heading": "Stage 1: Searching and screening peer-reviewed and gray literature",
+      "level": 2,
+      "page": 10,
+      "block_index": 12
+    },
+    {
+      "heading": "Searching",
+      "level": 2,
+      "page": 10,
+      "block_index": 13
+    },
+    {
+      "heading": "Title/abstract and full-text screening",
+      "level": 2,
+      "page": 11,
+      "block_index": 5
+    },
+    {
+      "heading": "Stage 2: Forward and backward searching and expert consultation",
+      "level": 2,
+      "page": 11,
+      "block_index": 20
+    },
+    {
+      "heading": "Extraction into living AI Risk Database",
+      "level": 2,
+      "page": 12,
+      "block_index": 3
+    },
+    {
+      "heading": "Best-fit framework synthesis approach",
+      "level": 2,
+      "page": 12,
+      "block_index": 5
+    },
+    {
+      "heading": "Why we developed two taxonomies of AI risk",
+      "level": 2,
+      "page": 12,
+      "block_index": 10
+    },
+    {
+      "heading": "Development of Causal Taxonomy of AI risks Best-fit taxonomy: Yampolskiy, 2016",
+      "level": 2,
+      "page": 13,
+      "block_index": 4
+    },
+    {
+      "heading": "Coding and iteration process",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    },
+    {
+      "heading": "Final taxonomy",
+      "level": 2,
+      "page": 13,
+      "block_index": 12
+    },
+    {
+      "heading": "Development of Domain Taxonomy of AI risks Best-fit taxonomy: Weidinger et al., 2022",
+      "level": 2,
+      "page": 13,
+      "block_index": 15
+    },
+    {
+      "heading": "Each area of risk described several subcategories of risk.",
+      "level": 2,
+      "page": 13,
+      "block_index": 23
+    },
+    {
+      "heading": "Coding and iteration process",
+      "level": 2,
+      "page": 13,
+      "block_index": 24
+    },
+    {
+      "heading": "Final taxonomy: Domain Taxonomy of AI risks",
+      "level": 2,
+      "page": 13,
+      "block_index": 27
+    },
+    {
+      "heading": "Coding",
+      "level": 2,
+      "page": 14,
+      "block_index": 3
+    },
+    {
+      "heading": "Ongoing expert consultation and updates",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "RESOURCE AVAILABILITY",
+      "level": 2,
+      "page": 14,
+      "block_index": 8
+    },
+    {
+      "heading": "Lead contact",
+      "level": 2,
+      "page": 14,
+      "block_index": 9
+    },
+    {
+      "heading": "ACKNOWLEDGMENTS",
+      "level": 2,
+      "page": 14,
+      "block_index": 13
+    },
+    {
+      "heading": "AUTHOR CONTRIBUTIONS",
+      "level": 2,
+      "page": 14,
+      "block_index": 15
+    },
+    {
+      "heading": "DECLARATION OF INTERESTS",
+      "level": 2,
+      "page": 14,
+      "block_index": 17
+    },
+    {
+      "heading": "DECLARATION OF GENERATIVE AI AND AI-ASSISTED TECHNOLOGIES IN THE WRITING PROCESS",
+      "level": 2,
+      "page": 14,
+      "block_index": 19
+    },
+    {
+      "heading": "SUPPLEMENTAL INFORMATION",
+      "level": 2,
+      "page": 14,
+      "block_index": 21
+    },
+    {
+      "heading": "REFERENCES",
+      "level": 2,
+      "page": 14,
+      "block_index": 24
+    }
+  ]
+}

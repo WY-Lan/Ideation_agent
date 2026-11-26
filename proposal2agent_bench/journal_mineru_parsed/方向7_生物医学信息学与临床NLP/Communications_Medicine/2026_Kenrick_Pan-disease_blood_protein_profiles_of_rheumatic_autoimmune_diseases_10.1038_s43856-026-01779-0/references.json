@@ -1,0 +1,323 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Communications_Medicine/2026_Kenrick_Pan-disease_blood_protein_profiles_of_rheumatic_autoimmune_diseases_10.1038_s43856-026-01779-0.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "1. Haag, H., Liang, T., Avina-Zubieta, J. A. & De Vera, M. A. How do patients with systemic autoimmune rheumatic disease perceive the use of their medications: a systematic review and thematic synthesis of qualitative research. BMC Rheumatol. 2, 9 (2018)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "2. Borrebaeck, C. A. K., Sturfelt, G. & Wingren, C. Recombinant antibody microarray for profiling the serum proteome of SLE. In Systemic Lupus Erythematosus: Methods and Protocols (eds Eggleton, P. & Ward, F. J.) 67–78 (Springer, 2014)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "3. Carlsson, A. et al. Serum protein profiling of systemic lupus erythematosus and systemic sclerosis using recombinant antibody microarrays. Mol. Cell. Proteomics 10, M110.005033 (2011)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "4. Petersson, L. et al. Multiplexing of miniaturized planar antibody arrays for serum protein profiling—a biomarker discovery in SLE nephritis. Lab. Chip 14, 1931–1942 (2014)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "5. Rachid Zaim, S. et al. Serum proteomic signatures before the diagnosis of rheumatoid arthritis: evolving biologic pathways and specific periods of disease development. Arthritis Rheumatol. 77, 1166–1178 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "6. Álvez, M. B. et al. A human pan-disease blood atlas of the circulating proteome. Science 390, eadx2678 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "7. Ohlsson, M. et al. Proteomic data analysis for differential profiling of the autoimmune diseases SLE, RA, SS, and ANCA-associated vasculitis. J. Proteome Res. 20, 1252–1260 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "8. Bergström, G. et al. The Swedish CArdioPulmonary BioImage Study: objectives and design. J. Intern. Med. 278, 645–659 (2015)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "9. Lautenbach, M. J. et al. Systems analysis of clinical malaria reveals proteomic perturbation and innate-adaptive crosstalk linked to disease severity. Immunity 58, 2120–2136.e5 (2025)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "10. Lundberg, I. E. et al. European league against rheumatism/american college of rheumatology classification criteria for adult and juvenile idiopathic inflammatory myopathies and their major subgroups. Arthritis Rheumatol. 69, 2271–2282 (2017)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "11. Arnett, F. C. et al. The American Rheumatism Association 1987 revised criteria for the classification of rheumatoid arthritis. Arthritis Rheumatol. 31, 315–324 (1988)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "12. Aletaha, D. et al. 2010 Rheumatoid arthritis classification criteria: An American College of Rheumatology/European League Against Rheumatism collaborative initiative†. Arthritis & Rheumatism, 62, 2569–2581 (2010)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "13. Shiboski, C. H. et al. 2016 American College of Rheumatology/ European League Against Rheumatism Classification Criteria for Primary Sjögren’s Syndrome: a consensus and data-driven methodology involving three international patient cohorts. Arthritis Rheumatol. 69, 35–45 (2017)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "14. van den Hoogen, F. et al. 2013 classification criteria for systemic sclerosis: an American College of Rheumatology/European League Against Rheumatism collaborative initiative. Ann. Rheum. Dis. 72, 1747–1755 (2013)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "15. Tan, E. M. et al. The 1982 revised criteriafor the classification of systemic lupus erythematosus. Arthritis Rheum. 25, 1271–1277 (1982)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "16. Petri, M. et al. Derivation and validation of systemic lupus international collaborating clinics classification criteria for systemic lupus erythematosus. Arthritis Rheum. 64, 2677–2686 (2012)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "17. CRAN. Package OlinkAnalyze [https://cran.r-project.org/web/packages/OlinkAnalyze/index.html](https://cran.r-project.org/web/packages/OlinkAnalyze/index.html) (2026)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "18. Ritchie, M. E. et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res. 43, e47 (2015)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "19. Benjamini, Y. & Hochberg, Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. J. R. Stat. Soc. Ser. B Methodol. 57, 289–300 (1995)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "20. Greenwell, B. M. & Boehmke, B. C. Variable Importance Plots—an introduction to the VIP package. R J 12, 343–366 (2020)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "21. Pandolfi, F. et al. Interleukin-6 in rheumatoid arthritis. Int. J. Mol. Sci. 21, 5238 (2020)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "22. Snyder, H. L. et al. Two novel routes of transporter associated with antigen processing (TAP)-independent major histocompatibility complex class I antigen processing. J. Exp. Med. 186, 1087–1098 (1997)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "23. Uhlén, M. et al. Tissue-based map of the human proteome. Science 347, 1260419 (2015)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "24. Lu, Y. et al. Functions of KLK4 and MMP-20 in dental enamel formation. Biol. Chem. 389, 695–700 (2008)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "25. Wang, Z. et al. CD146, from a melanoma cell adhesion molecule to a signaling receptor. Signal Transduct. Target. Ther. 5, 148 (2020)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "26. Peng, L. et al. The emerging roles of CCN3 protein in immune-related diseases. Mediat. Inflamm. 2021, 5576059 (2021)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "27. Rekvig, O. P. & Van der Vlag, J. The pathogenesis and diagnosis of systemic lupus erythematosus: still not resolved. Semin. Immunopathol. 36, 301–311 (2014)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "28. Vira, H. et al. Role of MMP-7 in the pathogenesis of systemic lupus erythematosus (SLE). Lupus 26, 937–943 (2017)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "29. Han, C. et al. Microfibril-associated protein 5 and the regulation of skin scar formation. Sci. Rep. 13, 8728 (2023)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "30. Gheita, T. A., Bassyouni, I. H. & Bassyouni, R. H. Plasma concentrations of growth arrest specific protein 6 and the soluble form of its tyrosine kinase receptor Axl in patients with Systemic lupus erythematosus and Behçets disease. J. Clin. Immunol. 32, 1279–1286 (2012)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "31. Mok, C. C., Ding, H. H., Kharboutli, M. & Mohan, C. Axl, ferritin, insulinlike growth factor binding protein 2, and tumor necrosis factor receptor type II as biomarkers in systemic lupus erythematosus. Arthritis Care Res. 68, 1303–1309 (2016)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "32. Vordenbäumen, S. et al. Cardiovascular disease and serum defensin levels in systemic lupus erythematosus. Clin Exp Rheumatol. 30, 364–70 (2012)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "33. Vordenbäumen, S. et al. Elevated levels of human beta-defensin 2 and human neutrophil peptides in systemic lupus erythematosus. Lupus 19, 1648–1653 (2010)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "34. Palazzo, L., Lindblom, J., Mohan, C. & Parodis, I. Current insights on biomarkers in lupus nephritis: a systematic review of the literature. J. Clin. Med. 11, 5759 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "35. Kenkre, J. & Bassett, J. The bone remodelling cycle. Ann. Clin. Biochem. 55, 308–327 (2018)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "36. Dreiza, C. M. et al. The small heat shock protein, HSPB6, in muscle function and disease. Cell Stress Chaperones 15, 1–11 (2010)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "37. Nakamura, K. et al. Isopentenyl diphosphate isomerase, a cholesterol synthesizing enzyme, is localized in Lewy bodies. Neuropathology 35, 432–440 (2015)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "38. Galindo-Feria, A. S. et al. Aminoacyl-tRNA synthetases: on anti-synthetase syndrome and beyond. Front. Immunol. 13, 866087 (2022)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "39. Kirby, D. M. et al. NDUFS6 mutations are a novel cause of lethal neonatal mitochondrial complex I deficiency. J. Clin. Investig. 114, 837–845 (2004)."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "40. Notarnicola, A. et al. Autoantibodies against a subunit of mitochondrial respiratory chain complex I in inclusion body myositis. J. Autoimmun. 149, 103332 (2024)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "41. Kirkby, M., Enosi Tuipulotu, D., Feng, S., Lo Pilato, J. & Man, S. M. Guanylate-binding proteins: mechanisms of pattern recognition and antimicrobial functions. Trends Biochem. Sci. 48, 883–893 (2023)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "42. Zhang, L. et al. CD146: a potential therapeutic target for systemic sclerosis. Protein Cell 9, 1050–1054 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "43. Ito, T. et al. Elevated serum levels of soluble CD146 in patients with systemic sclerosis. Clin. Rheumatol. 36, 119–124 (2017)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "44. Nollet, M. et al. Involvement of multiple variants of soluble CD146 in systemic sclerosis: identification of a novel profibrotic factor. Arthritis Rheumatol. 74, 1027–1038 (2022)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "45. Kaspi, E. et al. Identification of CD146 as a novel molecular actor involved in systemic sclerosis. J. Allergy Clin. Immunol. 140, 1448–1451.e6 (2017)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "46. Yanaba, K. et al. Augmented production of soluble CD93 in patients with systemic sclerosis and clinical association with severity of skin sclerosis. Br. J. Dermatol. 167, 542–547 (2012)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "47. Sinnathurai, P. et al. Circulating fibroblast activation protein and dipeptidyl peptidase 4 in rheumatoid arthritis and systemic sclerosis. Int. J. Rheum. Dis. 21, 1915–1923 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "48. Xin, L. et al. Fibroblast activation protein-α as a target in the bench-to-bedside diagnosis and treatment of tumors: a narrative review. Front. Oncol. 11, 648187 (2021)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "49. Fragoulis, G. E. et al. Cancer risk in systemic sclerosis: identifying risk and managing high-risk patients. Expert Rev. Clin. Immunol. 16, 1105–1113 (2020)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "50. Casal, J. I. & Bartolomé, R. A. Beyond N-cadherin, relevance of cadherins 5, 6 and 17 in cancer progression and metastasis. Int. J. Mol. Sci. 20, 3373 (2019)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "51. Tossetta, G., Piani, F., Borghi, C. & Marzioni, D. Role of CD93 in health and disease. Cells 12, 1778 (2023)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "52. Perbal, B. The CCN3 protein and cancer. Adv. Exp. Med. Biol. 587, 23–40 (2006)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "53. Loessner, D. et al. Kallikrein-related peptidases represent attractive therapeutic targets for ovarian cancer. Expert Opin. Ther. Targets 22, 745–763 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "54. Barrera, M.-J. et al. Aberrant localization of fusion receptors involved in regulated exocytosis in salivary glands of Sjögren’s syndrome patients is linked to ectopic mucin secretion. J. Autoimmun. 39, 83–92 (2012)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "55. Lin, W.-J. et al. Crucial role for TNF receptor-associated factor 2 (TRAF2) in regulating NFκB2 signaling that contributes to autoimmunity. Proc. Natl. Acad. Sci. USA 108, 18354–18359 (2011)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "56. Woo, J. S. et al. CRACR2A-mediated TCR signaling promotes local effector Th1 and Th17 responses. J. Immunol. Baltim. MD 1950 201, 1174–1185 (2018)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "57. Gehin, J. E. et al. Rheumatoid factor and falsely elevated results in commercial immunoassays: data from an early arthritis cohort. Rheumatol. Int. 41, 1657–1665 (2021)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "58. Brancaccio, P., Lippi, G. & Maffulli, N. Biochemical markers of muscular damage. Clin. Chem. Lab. Med. 48, 757–767 (2010)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "59. Styrkarsdottir, U. et al. The CRTAC1 protein in plasma is associated with osteoarthritis and predicts progression to joint replacement: a large-scale proteomics scan in Iceland. Arthritis Rheumatol. Hoboken, NJ 73, 2025–2034 (2021)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "60. Saghafi, M. et al. Relationship between cartilage oligomeric matrix protein (COMP) and rheumatoid arthritis severity. Electron. Physician 9, 5940–5947 (2017)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "61. Ekman, C., Jönsen, A., Sturfelt, G., Bengtsson, A. A. & Dahlbäck, B. Plasma concentrations of Gas6 and sAxl correlate with disease activity in systemic lupus erythematosus. Rheumatology 50, 1064–1069 (2011)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "62. Parodis, I. et al. Serum Axl predicts histology-based response to induction therapy and long-term renal outcome in lupus nephritis. PLoS ONE 14, e0212068 (2019)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "63. Del Rosso, A. et al. Increased circulating levels of tissue kallikrein in systemic sclerosis correlate with microvascular involvement. Ann. Rheum. Dis. 64, 382–387 (2005)."
+    }
+  ]
+}

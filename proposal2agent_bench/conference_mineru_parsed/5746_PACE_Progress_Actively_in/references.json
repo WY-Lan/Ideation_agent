@@ -1,0 +1,293 @@
+{
+  "source": "5746_PACE_Progress_Actively_in.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[1] Shuai Bai, Yuxuan Cai, Ruizhe Chen, Keqin Chen, Xionghui Chen, Zesen Cheng, Lianghao Deng, Wei Ding, Chang Gao, Chunjiang Ge, et al. Qwen3-VL technical report. arXiv preprint arXiv:2511.21631, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[2] Zechen Bai, Chen Gao, and Mike Zheng Shou. EVOLVE-VLA: Test-time training from environment feedback for vision-language-action models. arXiv preprint arXiv:2512.14666, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[3] Johan Bjorck, Fernando Castañeda, Nikita Cherniadev, Xingye Da, Runyu Ding, Linxi Fan, Yu Fang, Dieter Fox, Fengyuan Hu, Spencer Huang, et al. GR00T N1: An open foundation model for generalist humanoid robots. arXiv preprint arXiv:2503.14734, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[4] Kevin Black, Mitsuhiko Nakamoto, Pranav Atreya, Homer Walke, Chelsea Finn, Aviral Kumar, and Sergey Levine. Zero-shot robotic manipulation with pre-trained image-editing diffusion models. In International Conference on Learning Representations (ICLR), 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[5] Kevin Black, Noah Brown, Danny Driess, Adnan Esmail, Michael Robert Equi, Chelsea Finn, Niccolo Fusai, Lachy Groom, Karol Hausman, Brian Ichter, et al. π0: A vision-language-action flow model for general robot control. In Robotics: Science and Systems (RSS), 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[6] Anthony Brohan, Noah Brown, Justice Carbajal, Yevgen Chebotar, Joseph Dabis, Chelsea Finn, Keerthana Gopalakrishnan, Karol Hausman, Alexander Herzog, Jasmine Hsu, et al. RT-1: Robotics transformer for real-world control at scale. In Robotics: Science and Systems (RSS), 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[7] Qingwen Bu, Yanting Yang, Jisong Cai, Shenyuan Gao, Guanghui Ren, Maoqing Yao, Ping Luo, and Hongyang Li. UniVLA: Learning to act anywhere with task-centric latent actions. In Robotics: Science and Systems (RSS), 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[8] Qianzhong Chen, Justin Yu, Mac Schwager, Pieter Abbeel, Fred Shentu, and Philipp Wu. SARM: Stageaware reward modeling for long horizon robot manipulation. In International Conference on Learning Representations (ICLR), 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[9] Shirui Chen, Cole Harrison, Ying-Chun Lee, Angela Jin Yang, Zhongzheng Ren, Lillian J Ratliff, Jiafei Duan, Dieter Fox, and Ranjay Krishna. TOPReward: Token probabilities as hidden zero-shot rewards for robotics. arXiv preprint arXiv:2602.19313, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[10] Xinyi Chen, Yilun Chen, Yanwei Fu, Ning Gao, Jiaya Jia, Weiyang Jin, Hao Li, Yao Mu, Jiangmiao Pang, Yu Qiao, Yang Tian, Bin Wang, Bolun Wang, Fangjing Wang, Hanqing Wang, Tai Wang, Ziqin Wang, Xueyuan Wei, Chao Wu, Shuai Yang, Jinhui Ye, Junqiu Yu, Jia Zeng, Jingjing Zhang, Jinyu Zhang, Shi Zhang, Feng Zheng, Bowen Zhou, and Yangkun Zhu. InternVLA-M1: A spatially guided vision-language-action framework for generalist robot policy. arXiv preprint arXiv:2510.13778, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] Xiong-Hui Chen, Junyin Ye, Hang Zhao, Yi-Chen Li, Xu-Hui Liu, Haoran Shi, Yu-Yan Xu, Zhihao Ye, Si-Hang Yang, Yang Yu, Anqi Huang, Kai Xu, and Zongzhang Zhang. Deep demonstration tracing: Learning generalizable imitator policy for runtime imitation from a single demonstration. In International Conference on Machine Learning (ICML), volume 235, pages 7586–7620. PMLR, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Mingtong Dai, Lingbo Liu, Yongjie Bai, Yang Liu, Zhouxia Wang, Rui Su, Chunjie Chen, Liang Lin, and Xinyu Wu. RoVer: Robot reward model as test-time verifier for vision-language-action model. arXiv preprint arXiv:2510.10975, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Tingjun Dai, Mingfei Han, Tingwen Du, Zhiheng Liu, Zihao Zhang, Zhihui Li, Salman Khan, Jun Yu, and Xiaojun Chang. See, plan, rewind: Progress-aware vision-language-action models for robust robotic manipulation. arXiv preprint arXiv:2603.09292, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Dibya Ghosh, Homer Rich Walke, Karl Pertsch, Kevin Black, Oier Mees, Sudeep Dasari, Joey Hejna, Tobias Kreiman, Charles Xu, Jianlan Luo, You Liang Tan, Lawrence Yunliang Chen, Quan Vuong, Ted Xiao, Pannag R. Sanketi, Dorsa Sadigh, Chelsea Finn, and Sergey Levine. Octo: An open-source generalist robot policy. In Robotics: Science and Systems (RSS), 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Yanjiang Guo, Tony Lee, Lucy Xiaoyang Shi, Jianyu Chen, Percy Liang, and Chelsea Finn. VLAW: Iterative co-improvement of vision-language-action policy and world model. In International Conference on Machine Learning (ICML), volume 306, pages 37998–38011. PMLR, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Edward J Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. LoRA: Low-rank adaptation of large language models. In International Conference on Learning Representations (ICLR), 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[17] Kuo-Han Hung, Pang-Chi Lo, Jia-Fong Yeh, Han-Yuan Hsu, Yi-Ting Chen, and Winston H. Hsu. VICtoR: Learning hierarchical vision-instruction correlation rewards for long-horizon manipulation. In International Conference on Learning Representations (ICLR), 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[18] Eric Jang, Alex Irpan, Mohi Khansari, Daniel Kappler, Frederik Ebert, Corey Lynch, Sergey Levine, and Chelsea Finn. BC-Z: Zero-shot task generalization with robotic imitation learning. In Conference on Robot Learning (CoRL), pages 991–1002. PMLR, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[19] Alexander Khazatsky, Karl Pertsch, Suraj Nair, Ashwin Balakrishna, Sudeep Dasari, Siddharth Karamcheti, Soroush Nasiriany, Mohan Kumar Srirama, Lawrence Yunliang Chen, Kirsty Ellis, et al. DROID: A large-scale in-the-wild robot manipulation dataset. In Robotics: Science and Systems (RSS), 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[20] Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, Ted Xiao, Ashwin Balakrishna, Suraj Nair, Rafael Rafailov, Ethan P. Foster, Pannag R. Sanketi, Quan Vuong, et al. OpenVLA: An open-source visionlanguage-action model. In Conference on Robot Learning (CoRL), pages 2679–2713. PMLR, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[21] Longxin Kou, Fei Ni, Yan Zheng, Jinyi Liu, Yifu Yuan, Zibin Dong, and Jianye Hao. KISA: A unified keyframe identifier and skill annotator for long-horizon robotics demonstrations. In International Conference on Machine Learning (ICML), volume 235, pages 25441–25474. PMLR, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[22] Jacky Kwok, Christopher Agia, Rohan Sinha, Matt Foutter, Shulu Li, Ion Stoica, Azalia Mirhoseini, and Marco Pavone. RoboMonkey: Scaling test-time sampling and verification for vision-language-action models. In Conference on Robot Learning (CoRL), pages 3200–3217. PMLR, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[23] Jason Lee, Jiafei Duan, Haoquan Fang, Yuquan Deng, Shuo Liu, Boyang Li, Bohan Fang, Jieyu Zhang, Yi Ru Wang, Sangho Lee, Winson Han, Wilbert Pumacay, Angelica Wu, Rose Hendrix, Karen Farley, Eli Vanderbilt, Ali Farhadi, Dieter Fox, and Ranjay Krishna. MolmoAct: Action reasoning models that can reason in space. In IEEE International Conference on Robotics and Automation (ICRA), pages 2585–2592, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[24] Tony Lee, Andrew Wagenmaker, Karl Pertsch, Percy Liang, Sergey Levine, and Chelsea Finn. RoboReward: General-purpose vision-language reward models for robotics. arXiv preprint arXiv:2601.00675, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[25] Qixiu Li, Yaobo Liang, Zeyu Wang, Lin Luo, Xi Chen, Mozheng Liao, Fangyun Wei, Yu Deng, Sicheng Xu, Yizhong Zhang, Xiaofan Wang, Bei Liu, Jianlong Fu, Jianmin Bao, Dong Chen, Yuanchun Shi, Jiaolong Yang, and Baining Guo. CogACT: A foundational vision-language-action model for synergizing cognition and action in robotic manipulation. arXiv preprint arXiv:2411.19650, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Xuanlin Li, Kyle Hsu, Jiayuan Gu, Oier Mees, Karl Pertsch, Homer Rich Walke, Chuyuan Fu, Ishikaa Lunawat, Isabel Sieh, Sean Kirmani, Sergey Levine, Jiajun Wu, Chelsea Finn, Hao Su, Quan Vuong, and Ted Xiao. Evaluating real-world robot manipulation policies in simulation. In Conference on Robot Learning (CoRL), pages 3705–3728. PMLR, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Anthony Liang, Yigit Korkmaz, Jiahui Zhang, Minyoung Hwang, Abrar Anwar, Sidhant Kaushik, Aditya Shah, Alex S Huang, Luke Zettlemoyer, Dieter Fox, et al. Robometer: Scaling general-purpose robotic reward models via trajectory comparisons. In Robotics: Science and Systems (RSS), 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Bo Liu, Yifeng Zhu, Chongkai Gao, Yihao Feng, Qiang Liu, Yuke Zhu, and Peter Stone. LIBERO: Benchmarking knowledge transfer for lifelong robot learning. In Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Yuanzhe Liu, Jingyuan Zhu, Yuchen Mo, Gen Li, Xu Cao, Jin Jin, Yifan Shen, Zhengyuan Li, Tianjiao Yu, Wenzhen Yuan, Fangqiang Ding, and Ismini Lourentzou. PALM: Progress-aware policy learning via affordance reasoning for long-horizon robotic manipulation. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 28096–28110, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Yanzuo Lu, Ronglai Zuo, and Jiankang Deng. RAVEN: Real-time autoregressive video extrapolation with consistency-model GRPO. arXiv preprint arXiv:2605.15190, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Yecheng Jason Ma, Vikash Kumar, Amy Zhang, Osbert Bastani, and Dinesh Jayaraman. LIV: Languageimage representations and rewards for robotic control. In International Conference on Machine Learning (ICML), pages 23301–23320. PMLR, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Yecheng Jason Ma, Shagun Sodhani, Dinesh Jayaraman, Osbert Bastani, Vikash Kumar, and Amy Zhang. VIP: Towards universal visual reward and representation via value-implicit pre-training. In International Conference on Learning Representations (ICLR), 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[33] Suraj Nair, Aravind Rajeswaran, Vikash Kumar, Chelsea Finn, and Abhinav Gupta. R3M: A universal visual representation for robot manipulation. In Conference on Robot Learning (CoRL), pages 892–909. PMLR, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[34] Fei Ni, Jianye Hao, Yao Mu, Yifu Yuan, Yan Zheng, Bin Wang, and Zhixuan Liang. MetaDiffuser: Diffusion model as conditional planner for offline meta-RL. In International Conference on Machine Learning (ICML), volume 202, pages 26087–26105. PMLR, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[35] Fei Ni, Jianye Hao, Shiguang Wu, Longxin Kou, Jiashun Liu, Yan Zheng, Bin Wang, and Yuzheng Zhuang. Generate subgoal images before act: Unlocking the chain-of-thought reasoning in diffusion model for robot manipulation with multimodal prompts. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 13991–14000, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[36] Fei Ni, Jianye Hao, Shiguang Wu, Longxin Kou, Yifu Yuan, Zibin Dong, Jinyi Liu, Mingzhi Li, Yuzheng Zhuang, and Yan Zheng. PERIA: Perceive, reason, imagine, act via holistic language and vision planning for manipulation. In Advances in Neural Information Processing Systems (NeurIPS), volume 37, pages 17541–17571, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[37] Fei Ni, Zhuo Chen, Yifu Yuan, Zibin Dong, Xianze Yao, Shan Luo, Jianye Hao, Jiankang Deng, and Stefanos Zafeiriou. SemanticVLA: Towards semantic reasoning over action memorization via synergistic explicit trace and latent action planning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 12237–12247, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[38] Open X-Embodiment Collaboration, Abby O’Neill, Abdul Rehman, Abhiram Maddukuri, Abhishek Gupta, Abhishek Padalkar, Abraham Lee, Acorn Pooley, Agrim Gupta, Ajay Mandlekar, et al. Open X-Embodiment: Robotic learning datasets and RT-X models. In IEEE International Conference on Robotics and Automation (ICRA), pages 6892–6903, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[39] Maxime Oquab, Timothée Darcet, Théo Moutakanni, Huy V. Vo, Marc Szafraniec, Vasil Khalidov, Pierre Fernandez, Daniel Haziza, Francisco Massa, Alaaeldin El-Nouby, et al. DINOv2: Learning robust visual features without supervision. Transactions on Machine Learning Research (TMLR), 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[40] Guanren Qiao, Sixu Lin, Ronglai Zuo, Zhizheng Wu, Kui Jia, and Guiliang Liu. SignBot: Learning humanto-humanoid sign language interaction. In IEEE International Conference on Robotics and Automation (ICRA), pages 20471–20478, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Delin Qu, Haoming Song, Qizhi Chen, Yuanqi Yao, Xinyi Ye, Jiayuan Gu, Zhigang Wang, Yan Ding, Bin Zhao, Dong Wang, and Xuelong Li. SpatialVLA: Exploring spatial representations for visual-languageaction models. In Robotics: Science and Systems (RSS), 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever. Learning transferable visual models from natural language supervision. In International Conference on Machine Learning (ICML), pages 8748–8763. PMLR, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] Mohit Shridhar, Yat Long Lo, and Stephen James. Generative image as action models. In Conference on Robot Learning (CoRL), pages 2429–2455. PMLR, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Huajie Tan, Sixiang Chen, Yijie Xu, Zixiao Wang, Yuheng Ji, Cheng Chi, Yaoxu Lyu, Zhongxia Zhao, Xiansheng Chen, Peterson Co, Shaoxuan Xie, Guocai Yao, Pengwei Wang, Zhongyuan Wang, and Shanghang Zhang. Robo-Dopamine: General process reward modeling for high-precision robotic manipulation. arXiv preprint arXiv:2512.23703, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Homer Rich Walke, Kevin Black, Tony Z. Zhao, Quan Vuong, Chongyi Zheng, Philippe Hansen-Estruch, Andre Wang He, Vivek Myers, Moo Jin Kim, Max Du, Abraham Lee, Kuan Fang, Chelsea Finn, and Sergey Levine. BridgeData V2: A dataset for robot learning at scale. In Conference on Robot Learning (CoRL), pages 1723–1736. PMLR, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Hongyu Yan, Qiwei Li, Jiaolong Yang, and Yadong Mu. ProgressVLA: Progress-guided diffusion policy for vision-language robotic manipulation. arXiv preprint arXiv:2603.27670, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Ran Yang, Zijian An, Lifeng Zhou, and Yiming Feng. SeqVLA: Sequential task execution for long-horizon manipulation with completion-aware vision-language-action model. arXiv preprint arXiv:2509.14138, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Yifan Yang, Zhixiang Duan, Tianshi Xie, Fuyu Cao, Pinxi Shen, Peili Song, Chenyang Zhao, Piaopiao Jin, Guokang Sun, Shaoqing Xu, Yangwei You, and Jingtai Liu. FPC-VLA: A vision-language-action framework with a supervisor for failure prediction and correction. Expert Systems with Applications, 316: 131742, 2026."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[49] Seonghyeon Ye, Yunhao Ge, Kaiyuan Zheng, Shenyuan Gao, Sihyun Yu, George Kurian, Suneel Indupuru, You Liang Tan, Chuning Zhu, Jiannan Xiang, et al. World action models are zero-shot policies. arXiv preprint arXiv:2602.15922, 2026."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[50] Jia-Fong Yeh, Chi-Ming Chung, Hung-Ting Su, Yi-Ting Chen, and Winston H. Hsu. Stage conscious attention network (SCAN): A demonstration-conditioned policy for few-shot imitation. In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), volume 36, pages 8866–8873, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[51] Jia-Fong Yeh, Kuo-Han Hung, Pang-Chi Lo, Chi-Ming Chung, Tsung-Han Wu, Hung-Ting Su, Yi-Ting Chen, and Winston H. Hsu. AED: Adaptable error detection for few-shot imitation policy. In Advances in Neural Information Processing Systems (NeurIPS), volume 37, pages 136805–136836, 2024."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[52] Yifu Yuan, Yaoting Huang, Xianze Yao, Yutong Li, Shuoheng Zhang, Linqi Han, Pengyi Li, Jiangeng Sun, Wenting Jia, Zhao Zhang, et al. Embodied-R1.5: Evolving physical intelligence via embodied foundation models. arXiv preprint arXiv:2606.11324, 2026."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[53] Shaopeng Zhai, Qi Zhang, Tianyi Zhang, Fuxian Huang, Haoran Zhang, Ming Zhou, Shengzhe Zhang, Litao Liu, Sixu Lin, and Jiangmiao Pang. A vision-language-action-critic model for robotic real-world reinforcement learning. arXiv preprint arXiv:2509.15937, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[54] Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, and Lucas Beyer. Sigmoid loss for language image pre-training. In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), pages 11975–11986, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[55] Yuelin Zhang, Sijie Cheng, Chen Li, Zongzhao Li, Yuxin Huang, Yang Liu, and Wenbing Huang. Recurrent reasoning with vision-language models for estimating long-horizon embodied task progress. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 41150–41159, 2026."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[56] Qingqing Zhao, Yao Lu, Moo Jin Kim, Zipeng Fu, Zhuoyang Zhang, Yecheng Wu, Zhaoshuo Li, Qianli Ma, Song Han, Chelsea Finn, et al. CoT-VLA: Visual chain-of-thought reasoning for vision-language-action models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pages 1702–1713, 2025."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[57] Ronglai Zuo, Rolandos Alexandros Potamias, Qi Sun, Evangelos Ververas, Jiankang Deng, and Stefanos Zafeiriou. MaDiS: Taming masked diffusion language models for sign language generation. arXiv preprint arXiv:2601.19577, 2026."
+    }
+  ]
+}

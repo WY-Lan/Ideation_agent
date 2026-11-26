@@ -1,0 +1,838 @@
+{
+  "source": "方向3_临床AI与数字医学/The_Lancet_Digital_Health/2023_Shaffer_Digital_health_and_telehealth_in_cancer_care_a_scoping_review_of_reviews_10.1016_s2589-7500(23)00049-3.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "1 Gupta A, Eisenhauer EA, Booth CM. The time toxicity of cancer treatment. J Clin Oncol 2022; 40: 1611–15."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "2 WHO. Global strategy on digital health 2020–2025. 2021. https://www.who.int/docs/default-source/documents/gs4dhdaa2a9f352b0445bafbc79ca799dce4d.pdf (accessed April 25, 2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "US Food and Drug Administration. What is digital health? Sept 22, 2020. https://www.fda.gov/medical-devices/digital-health-center-excellence/what-digital-health (accessed April 25, 2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "4 Office of the National Coordinator for Health Information Technology. HealthIT.gov. Oct 17, 2019. https://www.healthit.gov/faq/what-telehealth-how-telehealth-different-telemedicine (accessed April 18, 2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "5 Chan RJ, Crichton M, Crawford-Williams F, et al. The efficacy, challenges, and facilitators of telemedicine in post-treatment cancer survivorship care: an overview of systematic reviews. Ann Oncol 2021; 32: 1552–70."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "6 Centers for Medicare & Medicaid Services. Medicare telemedicine health care provider fact sheet. Mar 17, 2020. https://www.cms.gov/newsroom/fact-sheets/medicare-telemedicine-health-care-provider-fact-sheet (accessed July 25, 2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "7 Shaffer K, Turner K, Siwik C, et al. Digital health and telehealth in cancer care: a protocol for a scoping review of reviews. July 18, 2022. https://inplasy.com/inplasy-2022-7-0089/ (accessed July 18, 2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "8 Tricco AC, Lillie E, Zarin W, et al. PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation. Ann Intern Med 2018; 169: 467–73."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "9 NHS Centre for Reviews and Dissemination. Undertaking systematic reviews of research on effectiveness: CRD’s guidance for those carrying out or commissioning reviews. CRD report 4, 2nd edn. York: University of York, 2001."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "10 Ouzzani M, Hammady H, Fedorowicz Z, Elmagarmid A. Rayyan—a web and mobile app for systematic reviews. Syst Rev 2016; 5: 210."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "11 Proctor E, Silmere H, Raghavan R, et al. Outcomes for implementation research: conceptual distinctions, measurement challenges, and research agenda. Adm Policy Ment Health 2011; 38: 65–76."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "12 Acuna N, Vento I, Alzate-Duque L, Valera P. Harnessing digital videos to promote cancer prevention and education: a systematic review of the literature from 2013–2018. J Cancer Educ 2020; 35: 635–42."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "13 Ahmad M, Mohammad EB, Anshasi HA. Virtual reality technology for pain and anxiety management among patients with cancer: a systematic review. Pain Manag Nurs 2020; 21: 601–07."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "14 Bu X, Ng PH, Xu W, et al. The effectiveness of virtual reality-based interventions in rehabilitation management of breast cancer survivors: systematic review and meta-analysis. JMIR Serious Games 2022; 10: e31395."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "15 Agboola SO, Ju W, Elfiky A, Kvedar JC, Jethwani K. The effect of technology-based interventions on pain, depression, and quality of life in patients with cancer: a systematic review of randomized controlled trials. J Med Internet Res 2015; 17: e65."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "16 Chandeying N, Thongseiratch T. Online interventions to improve mental health of pediatric, adolescent, and young adult cancer survivors: a systematic review and meta-analysis. Front Psychiatry 2021; 12: 784615."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "17 Ansari N, Wilson CM, Heneghan MB, Supiano K, Mooney K. How technology can improve communication and health outcomes in patients with advanced cancer: an integrative review. Support Care Cancer 2022; 30: 6525–43."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "18 Chirico A, Lucidi F, De Laurentiis M, Milanese C, Napoli A, Giordano A. Virtual reality in health system: beyond entertainment. A mini-review on the efficacy of VR during cancer treatment. J Cell Physiol 2016; 231: 275–87."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "19 Forbes CC, Finlay A, McIntosh M, Siddiquee S, Short CE. A systematic review of the feasibility, acceptability, and efficacy of online supportive care interventions targeting men with a history of prostate cancer. J Cancer Surviv 2019; 13: 75–96."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "20 Curry J, Patterson M, Greenley S, Pearson M, Forbes CC. Feasibility, acceptability, and efficacy of online supportive care for individuals living with and beyond lung cancer: a systematic review. Support Care Cancer 2021; 29: 6995–7011."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "21 Chow H, Hon J, Chua W, Chuan A. Effect of virtual reality therapy in reducing pain and anxiety for cancer-related medical procedures: a systematic narrative review. J Pain Symptom Manage 2021; 61: 384–94."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "22 Freeman K, Dinnes J, Chuchu N, et al. Algorithm based smartphone apps to assess risk of skin cancer in adults: systematic review of diagnostic accuracy studies. BMJ 2020; 368: m127."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "23 Kane K, Kennedy F, Absolom KL, Harley C, Velikova G. Quality of life support in advanced cancer-web and technological interventions: systematic review and narrative synthesis. BMJ Support Palliat Care 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "24 Kaltenbaugh DJ, Klem ML, Hu L, Turi E, Haines AJ, Hagerty LJ. Using web-based interventions to support caregivers of patients with cancer: a systematic review. Oncol Nurs Forum 2015; 42: 156–64."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "25 Hong YA, Hossain MM, Chou WS. Digital interventions to facilitate patient-provider communication in cancer care: a systematic review. Psychooncology 2020; 29: 591–603."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "26 Hong HC, Min A, Kim YM. The effectiveness of digital self-management interventions on health outcomes among childhood cancer survivors: a systematic review and meta-analysis. J Adv Nurs 2021; 77: 4387–99."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "27 Ayyoubzadeh SM, R Niakan Kalhori S, Shirkhoda M, Mohammadzadeh N, Esmaeili M. Supporting colorectal cancer survivors using eHealth: a systematic review and framework suggestion. Support Care Cancer 2020; 28: 3543–55."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "28 Badr H, Carmack CL, Diefenbach MA. Psychosocial interventions for patients and caregivers in the age of new communication technologies: opportunities and challenges in cancer care. J Health Commun 2015; 20: 328–42."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "29 Bártolo A, Pacheco E, Rodrigues F, Pereira A, Monteiro S, Santos IM. Effectiveness of psycho-educational interventions with telecommunication technologies on emotional distress and quality of life of adult cancer patients: a systematic review. Disabil Rehabil 2019; 41: 870–78."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "30 Bender JL, Yue RYK, To MJ, Deacken L, Jadad AR. A lot of action, but not in the right direction: systematic review and content analysis of smartphone applications for the prevention, detection, and management of cancer. J Med Internet Res 2013; 15: e287."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "31 Bhochhibhoya S, Dobbs PD, Maness SB. Interventions using mHealth strategies to improve screening rates of cervical cancer: a scoping review. Prev Med 2021; 143: 106387."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "32 Blackwood J, Rybicki K. Outcomes of telehealth-delivered physical activity programs in adult cancer survivors: a systematic review. Rehabil Oncol 2021; 39: 128–36."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "33 Bouma G, Admiraal JM, de Vries EGE, Schröder CP, Walenkamp AME, Reyners AKL. Internet-based support programs to alleviate psychosocial and physical symptoms in cancer patients: a literature analysis. Crit Rev Oncol Hematol 2015; 95: 26–37."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "34 Bracke X, Roberts J, McVeigh TP. A systematic review and meta-analysis of telephone vs in-person genetic counseling in BRCA1/BRCA2 genetic testing. J Genet Couns 2021; 30: 563–73."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "35 Bruce AF, Mallow JA, Theeke LA. The use of teledermoscopy in the accurate identification of cancerous skin lesions in the adult population: a systematic review. J Telemed Telecare 2018; 24: 75–83."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "36 Kim Y, Kang SJ. Computerized programs for cancer survivors with cognitive problems: a systematic review. J Cancer Surviv 2019; 13: 911–20."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "37 Buneviciene I, Mekary RA, Smith TR, Onnela J-P, Bunevicius A. Can mHealth interventions improve quality of life of cancer patients? A systematic review and meta-analysis. Crit Rev Oncol Hematol 2021; 157: 103123."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "38 Cazeau N. Mobile health interventions: examining medication adherence outcomes among patients with cancer. Clin J Oncol Nurs 2021; 25: 431–38."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "39 Chen Y-Y, Guan B-S, Li Z-K, Li X-Y. Effect of telehealth intervention on breast cancer patients’ quality of life and psychological outcomes: a meta-analysis. J Telemed Telecare 2018; 24: 157–67."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "40 Cheng L, Liu F, Mao X, et al. The pediatric cancer survivors’ user experiences with digital health interventions: a systematic review of qualitative data. Cancer Nurs 2022; 45: E68–82."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "41 Cheng L, Duan M, Mao X, Ge Y, Wang Y, Huang H. The effect of digital health technologies on managing symptoms across pediatric cancer continuum: a systematic review. Int J Nurs Sci 2020; 8: 22–29."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "42 Cho Y, Zhang H, Harris MR, Gong Y, Smith EL, Jiang Y. Acceptance and use of home-based electronic symptom self-reporting systems in patients with cancer: systematic review. J Med Internet Res 2021; 23: e24638."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "43 Choi J, Cho Y, Woo H. mHealth approaches in managing skin cancer: systematic review of evidence-based research using integrative mapping. JMIR Mhealth Uhealth 2018; 6: e164."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "44 Kopp LM, Gastelum Z, Guerrero CH, Howe CL, Hingorani P, Hingle M. Lifestyle behavior interventions delivered using technology in childhood, adolescent, and young adult cancer survivors: a systematic review. Pediatr Blood Cancer 2017; 64: 13–17."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "45 Lim NLY, Shorey S. Effectiveness of technology-based educational interventions on the empowerment related outcomes of children and young adults with cancer: a quantitative systematic review. J Adv Nurs 2019; 75: 2072–84."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "46 Christopherson U, Wells SJ, Parker N, et al. Use of active video games with or without videoconferencing on health outcomes in adolescent and young adult cancer survivors: a systematic review. J Cancer Surviv 2022; 16: 714–27."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "47 Coughlin S, Thind H, Liu B, Champagne N, Jacobs M, Massey RI. Mobile phone apps for preventing cancer through educational and behavioral interventions: state of the art and remaining challenges. JMIR Mhealth Uhealth 2016; 4: e69."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "48 Suh SR, Lee MK. Effects of nurse-led telephone-based supportive interventions for patients with cancer: a meta-analysis. Oncol Nurs Forum 2017; 44: E168–84."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "49 Mikles SP, Griffin AC, Chung AE. Health information technology to support cancer survivorship care planning: a systematic review. J Am Med Inform Assoc 2021; 28: 2277–86."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "50 Luo X, Chen Y, Chen J, et al. Effectiveness of mobile health-based self-management interventions in breast cancer patients: a metaanalysis. Support Care Cancer 2022; 30: 2853–76."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "51 Zheng C, Chen X, Weng L, et al. Benefits of mobile apps for cancer pain management: systematic review. JMIR Mhealth Uhealth 2020; 8: e17055."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "52 Zhang H, Xu H, Zhang ZX, Zhang Q. Efficacy of virtual realitybased interventions for patients with breast cancer symptom and rehabilitation management: a systematic review and meta-analysis. BMJ Open 2022; 12: e051808."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "53 Cox A, Lucas G, Marcu A, et al. Cancer survivors’ experience with telehealth: a systematic review and thematic synthesis. J Med Internet Res 2017; 19: e11."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "54 Darley A, Coughlan B, Furlong E. People with cancer and their family caregivers’ personal experience of using supportive eHealth technology: a narrative review. Eur J Oncol Nurs 2021; 54: 102030."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "55 Albino de Queiroz D, André da Costa C, Aparecida Isquierdo Fonseca de Queiroz E, Folchini da Silveira E, da Rosa Righi R. Internet of things in active cancer treatment: a systematic review. J Biomed Inform 2021; 118: 103814."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "56 Wan SW, Chng YJD, Lim SH, Chong CS, Pikkarainen M, He H-G. A systematic review and meta-analysis on the effectiveness of web-based psychosocial interventions among patients with colorectal cancer. J Adv Nurs 2022; 78: 1883–96."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "57 Thompson HS, Shelton RC, Mitchell J, Eaton T, Valera P, Katz A. Inclusion of underserved racial and ethnic groups in cancer intervention research using new media: a systematic literature review. J Natl Cancer Inst Monogr 2013; 2013: 216–23."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "58 Lopez-Rodriguez MM, Fernández-Millan A, Ruiz-Fernández MD, Dobarrio-Sanz I, Fernández-Medina IM. New technologies to improve pain, anxiety and depression in children and adolescents with cancer: a systematic review. Int J Environ Res Public Health 2020; 17: 3563."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "59 Sezgin MG, Bektas H. The effect of web-based intervention programs on self-management and symptom management in patients with lymphoma: a systematic review of randomized controlled trials. Jpn J Nurs Sci 2022; 19: e12460."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "60 Delemere E, Maguire R. The role of Connected Health technologies in supporting families affected by paediatric cancer: a systematic review. Psychooncology 2021; 30: 3–15."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "61 Dickinson R, Hall S, Sinclair JE, Bond C, Murchie P. Using technology to deliver cancer follow-up: a systematic review. BMC Cancer 2014; 14: 311."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "62 Dorri S, Asadi F, Olfatbakhsh A, Kazemi A. A systematic review of electronic Health (eHealth) interventions to improve physical activity in patients with breast cancer. Breast Cancer 2020; 27: 25–46."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "63 Elepaño A, Fusingan AS, Yasay E, Sahagun JA. Mobile health interventions for improving colorectal cancer screening rates: a systematic review and meta-analysis. Asian Pac J Cancer Prev 2021; 22: 3093–99."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "64 Escriva Boulley G, Leroy T, Bernetière C, Paquienseguy F, Desfriches-Doria O, Préau M. Digital health interventions to help living with cancer: a systematic review of participants’ engagement and psychosocial effects. Psychooncology 2018; 27: 2677–86."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "65 Ester M, Eisele M, Wurz A, McDonough MH, McNeely M, Culos-Reed SN. Current evidence and directions for future research in eHealth physical activity interventions for adults affected by cancer: systematic review. JMIR Cancer 2021; 7: e28852."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "66 Finch L, Janda M, Loescher LJ, Hacker E. Can skin cancer prevention be improved through mobile technology interventions? A systematic review. Prev Med 2016; 90: 121–32."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "67 Finnane A, Dallest K, Janda M, Soyer HP. Teledermatology for the diagnosis and management of skin cancer: a systematic review. JAMA Dermatol 2017; 153: 319–27."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "68 Fournier DM. Comparing outcomes of genetic counseling options in breast and ovarian cancer: an integrative review. Oncol Nurs Forum 2018; 45: 96–105."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "69 Fridriksdottir N, Gunnarsdottir S, Zoëga S, Ingadottir B, Hafsteinsdottir EJG. Effects of web-based interventions on cancer patients’ symptoms: review of randomized trials. Support Care Cancer 2018; 26: 337–51."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "70 Fung JYT, Lim H, Vongsirimas N, Klainin-Yobas P. Effectiveness of eHealth mindfulness-based interventions on cancer-related symptoms among cancer patients and survivors: a systematic review and meta-analysis. J Telemed Telecare 2022; 1357633X221078490."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "71 Furness K, Sarkies MN, Huggins CE, Croagh D, Haines TP. Impact of the method of delivering electronic health behavior change interventions in survivors of cancer on engagement, health behaviors, and health outcomes: systematic review and metaanalysis. J Med Internet Res 2020; 22: e16112."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "72 Gambalunga F, Iacorossi L, Notarnicola I, Serra V, Piredda M, De Marinis MG. Mobile health in adherence to oral anticancer drugs: a scoping review. Comput Inform Nurs 2021; 39: 17–23."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "73 Goodman W, Bagnall A-M, Ashley L, et al. The extent of engagement with telehealth approaches by patients with advanced cancer: systematic review. JMIR Cancer 2022; 8: e33355."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "74 Haberlin C, O’Dwyer T, Mockler D, Moran J, O’Donnell DM, Broderick J. The use of eHealth to promote physical activity in cancer survivors: a systematic review. Support Care Cancer 2018; 26: 3323–36."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "75 Han CJ, Lee YJ, Demiris G. Interventions using social media for cancer prevention and management: a systematic review. Cancer Nurs 2018; 41: E19–31."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "76 Hernandez Silva E, Lawler S, Langbecker D. The effectiveness of mHealth for self-management in improving pain, psychological distress, fatigue, and sleep in cancer survivors: a systematic review. J Cancer Surviv 2019; 13: 97–107."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "77 Heynsbergh N, Heckel L, Botti M, Livingston PM. Feasibility, useability and acceptability of technology-based interventions for informal cancer carers: a systematic review. BMC Cancer 2018; 18: 244."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "78 Hopstaken JS, Verweij L, van Laarhoven CJHM, Blijlevens NMA, Stommel MWJ, Hermens RPMG. Effect of digital care platforms on quality of care for oncological patients and barriers and facilitators for their implementation: systematic review. J Med Internet Res 2021; 23: e28869."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "79 Houghton LC, Howland RE, McDonald JA. Mobilizing breast cancer prevention research through smartphone apps: a systematic review of the literature. Front Public Health 2019; 7: 298."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "80 Hwang N-K, Jung YJ, Park JS. Information and communications technology-based telehealth approach for occupational therapy interventions for cancer survivors: a systematic review. Healthcare 2020; 8: 355."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "81 Ibeggazene S, Turner R, Rosario D, Bourke L. Remote interventions to improve exercise behaviour in sedentary people living with and beyond cancer: a systematic review and meta-analysis. BMC Cancer 2021; 21: 308."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "82 Janssen A, Brunner M, Keep M, et al. Interdisciplinary eHealth practice in cancer care: a review of the literature. Int J Environ Res Public Health 2017; 14: 1289."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "83 Jongerius C, Russo S, Mazzocco K, Pravettoni G. Research-tested mobile apps for breast cancer care: systematic review. JMIR Mhealth Uhealth 2019; 7: e10930."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "84 Kamalumpundi V, Saeidzadeh S, Chi N-C, Nair R, Gilbertson-White S. The efficacy of web or mobile-based interventions to alleviate emotional symptoms in people with advanced cancer: a systematic review and meta-analysis. Support Care Cancer 2022; 30: 3029–42."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "85 Kang HS, Kim H-K, Park SM, Kim J-H. Online-based interventions for sexual health among individuals with cancer: a systematic review. BMC Health Serv Res 2018; 18: 167."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "86 Karim H, Choobineh H, Kheradbin N, Ravandi MH, Naserpor A, Safdari R. Mobile health applications for improving the sexual health outcomes among adults with chronic diseases: a systematic review. Digit Health 2020; 6: 2055207620906956."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "87 Keikha L, Maserat E, Mohammadzadeh Z. Telerehabilitation and monitoring physical activity in patient with breast cancer: systematic review. Iran J Nurs Midwifery Res 2022; 27: 8–17."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "88 Khoo S, Mohbin N, Ansari P, Al-Kitani M, Müller AM. mHealth interventions to address physical activity and sedentary behavior in cancer survivors: a systematic review. Int J Environ Res Public Health 2021; 18: 5798."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "89 Kiss N, Baguley BJ, Ball K, et al. Technology-supported self-guided nutrition and physical activity interventions for adults with cancer: systematic review. JMIR Mhealth Uhealth 2019; 7: e12281."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "90 Kitamura C, Zurawel-Balaura L, Wong RKS. How effective is video consultation in clinical oncology? A systematic review. Curr Oncol 2010; 17: 17–27."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "91 Koç Z, Kaplan E, Tanrıverdi D. The effectiveness of telehealth programs on the mental health of women with breast cancer: a systematic review. J Telemed Telecare 2022; 1357633X211069663."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "92 Larson JL, Rosen AB, Wilson FA. The effect of telehealth interventions on quality of life of cancer patients: a systematic review and meta-analysis. Telemed J E Health 2018; 24: 397–405."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "93 Larson JL, Rosen AB, Wilson FA. The effect of telehealth interventions on quality of life of cancer survivors: a systematic review and meta-analysis. Health Informatics J 2020; 26: 1060–78."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "94 Li J, Liu Y, Jiang J, Peng X, Hu X. Effect of telehealth interventions on quality of life in cancer survivors: a systematic review and metaanalysis of randomized controlled trials. Int J Nurs Stud 2021; 122: 103970."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "95 Li J, Zhu C, Liu C, Su Y, Peng X, Hu X. Effectiveness of eHealth interventions for cancer-related pain, fatigue, and sleep disorders in cancer survivors: a systematic review and meta-analysis of randomized controlled trials. J Nurs Scholarsh 2022; 54: 184–90."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "96 Li Y, Li J, Zhang Y, Ding Y, Hu X. The effectiveness of e-Health interventions on caregiver burden, depression, and quality of life in informal caregivers of patients with cancer: a systematic review and meta-analysis of randomized controlled trials. Int J Nurs Stud 2022; 127: 104179."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "97 Liptrott S, Bee P, Lovell K. Acceptability of telephone support as perceived by patients with cancer: a systematic review. Eur J Cancer Care 2018; 27: e12643."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "98 Magalhães B, Fernandes C, Martinez-Galiano JM, Santos C. Exploring the use of mobile applications by cancer patients undergoing chemotherapy: a scoping review. Int J Med Inform 2020; 144: 104293."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "99 Magalhães B, Fernandes C, Santos C, Martínez-Galiano JM. The use of mobile applications for managing care processes during chemotherapy treatments: a systematic review. Cancer Nurs 2021; 44: E339–60."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "100 Marthick M, McGregor D, Alison J, Cheema B, Dhillon H, Shaw T. Supportive care interventions for people with cancer assisted by digital technology: systematic review. J Med Internet Res 2021; 23: e24722."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "101 Marzorati C, Renzi C, Russell-Edu SW, Pravettoni G. Telemedicine use among caregivers of cancer patients: systematic review. J Med Internet Res 2018; 20: e223."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "102 da Mata LRF, da Silva AC, Pereira MG, de Carvalho EC. Telephone follow-up of patients after radical prostatectomy: a systematic review. Rev Lat Am Enfermagem 2014; 22: 337–45."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "103 Matis J, Svetlak M, Slezackova A, Svoboda M, Šumec R. Mindfulness-based programs for patients with cancer via eHealth and mobile health: systematic review and synthesis of quantitative research. J Med Internet Res 2020; 22: e20709."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "104 McAlpine H, Joubert L, Martin-Sanchez F, Merolli M, Drummond KJ. A systematic review of types and efficacy of online interventions for cancer patients. Patient Educ Couns 2015; 98: 283–95."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "105 McCann L, McMillan KA, Pugh G. Digital interventions to support adolescents and young adults with cancer: systematic review. JMIR Cancer 2019; 5: e12071."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "106 Mehdizadeh H, Asadi F, Mehrvar A, Nazemi E, Emami H. Smartphone apps to help children and adolescents with cancer and their families: a scoping review. Acta Oncol 2019; 58: 1003–14."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "107 Moradian S, Voelker N, Brown C, Liu G, Howell D. Effectiveness of internet-based interventions in managing chemotherapy-related symptoms in patients with cancer: a systematic literature review. Support Care Cancer 2018; 26: 361–74."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "108 Moretto IG, Contim CLV. Santo FH do E. Telephone follow-up as a nursing intervention for patients receiving outpatient chemotherapy: integrative review. Rev Gaucha Enferm 2019; 40: e20190039 (in Portuguese)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "109 Morris BB, Rossi B, Fuemmeler B. The role of digital health technology in rural cancer care delivery: a systematic review. J Rural Health 2022; 38: 493–511."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "110 Morrison KS, Paterson C, Toohey K. The feasibility of exercise interventions delivered via telehealth for people affected by cancer: a rapid review of the literature. Semin Oncol Nurs 2020; 36: 151092."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "111 Okuyama S, Jones W, Ricklefs C, Tran ZV. Psychosocial telephone interventions for patients with cancer and survivors: a systematic review. Psychooncology 2015; 24: 857–70."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "112 Öter E, Özkan S, Çinar H. The effectiveness of using telemedicine to follow-up breast cancer during the COVID-19 pandemic: a scoping review. Turk J Oncol 2022; 37: 93–99."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "113 Ownsworth T, Chan RJ, Jones S, Robertson J, Pinkham MB. Use of telehealth platforms for delivering supportive care to adults with primary brain tumors and their family caregivers: a systematic review. Psychooncology 2021; 30: 16–26."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "114 Pang L, Liu Z, Lin S, et al. The effects of telemedicine on the quality of life of patients with lung cancer: a systematic review and metaanalysis. Ther Adv Chronic Dis 2020; 11: 2040622320961597."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "115 Qan’ir Y, Song L. Systematic review of technology-based interventions to improve anxiety, depression, and health-related quality of life among patients with prostate cancer. Psychooncology 2019; 28: 1601–13."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "116 Ramsey WA, Heidelberg RE, Gilbert AM, Heneghan MB, Badawy SM, Alberts NM. eHealth and mHealth interventions in pediatric cancer: a systematic review of interventions across the cancer continuum. Psychooncology 2020; 29: 17–37."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "117 Rat C, Hild S, Rault Sérandour J, et al. Use of smartphones for early detection of melanoma: systematic review. J Med Internet Res 2018; 20: e135."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "118 Ream E, Hughes AE, Cox A, et al. Telephone interventions for symptom management in adults with cancer. Cochrane Database Syst Rev 2020; 6: CD007568."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "119 Roberts AL, Fisher A, Smith L, Heinrich M, Potts HWW. Digital health behaviour change interventions targeting physical activity and diet in cancer survivors: a systematic review and meta-analysis. J Cancer Surviv 2017; 11: 704–19."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "120 Rossman AH, Reid HW, Pieters MM, et al. Digital health strategies for cervical cancer control in low- and middle-income countries: systematic review of current implementations and gaps in research. J Med Internet Res 2021; 23: e23350."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "121 Ruco A, Dossa F, Tinmouth J, et al. Social media and mHealth technology for cancer screening: systematic review and metaanalysis. J Med Internet Res 2021; 23: e26759."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "122 Saeidzadeh S, Kamalumpundi V, Chi N-C, Nair R, Gilbertson-White S. Web and mobile-based symptom management interventions for physical symptoms of people with advanced cancer: a systematic review and meta-analysis. Palliat Med 2021; 35: 1020–38."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "123 Salmani H, Ahmadi M, Shahrokhi N. The impact of mobile health on cancer screening: a systematic review. Cancer Inform 2020; 19: 1176935120954191."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "124 Sanchez MA, Rabin BA, Gaglio B, et al. A systematic review of eHealth cancer prevention and control interventions: new technology, same methods and designs? Transl Behav Med 2013; 3: 392–401."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "125 Seiler A, Klaas V, Tröster G, Fagundes CP. eHealth and mHealth interventions in the treatment of fatigued cancer survivors: a systematic review and meta-analysis. Psychooncology 2017; 26: 1239–53."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "126 Singh S, Fletcher GG, Yao X, Sussman J. Virtual care in patients with cancer: a systematic review. Curr Oncol 2021; 28: 3488–506."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "127 Soloe C, Burrus O, Subramanian S. The effectiveness of mHealth and eHealth tools in improving provider knowledge, confidence, and behaviors related to cancer detection, treatment, and survivorship care: a systematic review. J Cancer Educ 2021; 36: 1134–46."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "128 Son H, Hertsenberg L, La S, et al. Use of health information technologies for cancer survivorship care: a comprehensive review of the literature. J Inform Nurs 2019; 4: 6–18."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "129 Sotirova MB, McCaughan EM, Ramsey L, et al. Acceptability of online exercise-based interventions after breast cancer surgery: systematic review and narrative synthesis. J Cancer Surviv 2021; 15: 281–310."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "130 Suleman A, Vijenthira A, Berlin A, Prica A, Rodin D. The use of virtual care in patients with hematologic malignancies: a scoping review. Curr Oncol 2022; 29: 892–900."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "131 Tarver WL, Haggstrom DA. The use of cancer-specific patientcentered technologies among underserved populations in the United States: systematic review. J Med Internet Res 2019; 21: e10256."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "132 Taylor S, Bellhouse S, Allsop M, Radford J, Yorke J. The role of e-Health in the delivery of care for patients with hematological cancers: a systematic literature review. Telemed J E Health 2020; 26: 1093–105."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "133 Triberti S, Savioni L, Sebri V, Pravettoni G. eHealth for improving quality of life in breast cancer patients: a systematic review. Cancer Treat Rev 2019; 74: 1–14."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "134 Uy C, Lopez J, Trinh-Shevrin C, Kwon SC, Sherman SE, Liang PS. Text messaging interventions on cancer screening rates: a systematic review. J Med Internet Res 2017; 19: e296."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "135 Ventura F, Ohlén J, Koinberg I. An integrative review of supportive e-health programs in cancer care. Eur J Oncol Nurs 2013; 17: 498–507."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "136 Viola A, Panigrahi G, Devine KA. Digital interventions for adolescent and young adult cancer survivors. Curr Opin Support Palliat Care 2020; 14: 51–59."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "137 Wang Y, Lin Y, Chen J, Wang C, Hu R, Wu Y. Effects of internetbased psycho-educational interventions on mental health and quality of life among cancer patients: a systematic review and metaanalysis. Support Care Cancer 2020; 28: 2541–52."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "138 Warrington L, Absolom K, Conner M, et al. Electronic systems for patients to report and manage side effects of cancer treatment: systematic review. J Med Internet Res 2019; 21: e10875."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "139 Wijeratne DT, Bowman M, Sharpe I, Srivastava S, Jalink M, Gyawali B. Text messaging in cancer-supportive care: a systematic review. Cancers 2021; 13: 3542."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "140 Xu A, Wang Y, Wu X. Effectiveness of e-health based self-management to improve cancer-related fatigue, self-efficacy and quality of life in cancer patients: systematic review and metaanalysis. J Adv Nurs 2019; 75: 3434–47."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "141 Yajima C, Bowe C, Barber D, Dains J. Telehealth interventions for supportive management and early recognition of treatment-related symptoms in patients with hematologic malignancies. J Adv Pract Oncol 2021; 12: 835–49."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "142 Zhang D, Advani S, Waller J, et al. Mobile technologies and cervical cancer screening in low- and middle-income countries: a systematic review. JCO Glob Oncol 2020; 6: 617–27."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "143 Zhang Q, Zhang L, Yin R, Fu T, Chen H, Shen B. Effectiveness of telephone-based interventions on health-related quality of life and prognostic outcomes in breast cancer patients and survivors-a metaanalysis. Eur J Cancer Care 2018; 27: e12632."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "144 Osborn J, Ajakaiye A, Cooksley T, Subbe CP. Do mHealth applications improve clinical outcomes of patients with cancer? A critical appraisal of the peer-reviewed literature. Support Care Cancer 2020; 28: 1469–79."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "145 Cai T, Huang Y, Zhang Y, Lu Z, Huang Q, Yuan C. Mobile health applications for the care of patients with breast cancer: a scoping review. Int J Nurs Sci 2021; 8: 470–76."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "146 Page MJ, Moher D, Bossuyt PM, et al. PRISMA 2020 explanation and elaboration: updated guidance and exemplars for reporting systematic reviews. BMJ 2021; 372: n160."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "147 American Cancer Society. Cancer facts & figures 2022. 2022. https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2022/2022-cancer-facts-and-figures.pdf (accessed June 16, 2022)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "148 Evangelista L, Steinhubl SR, Topol EJ. Digital health care for older adults. Lancet 2019; 393: 1493."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "149 Faverio M. Share of those 65 and older who are tech users has grown in the past decade. Jan 13, 2022. https://www.pewresearch.org/fact-tank/2022/01/13/share-of-those-65-and-older-who-are-tech-users-has-grown-in-the-past-decade/ (accessed June 16, 2022)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "150 Smith AS, Trevelyan E. The older population in rural America: 2012–2016. September, 2019. https://www.census.gov/content/dam/Census/library/publications/2019/acs/acs-41.pdf (accessed Aug 10, 2021)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "151 O’Brien E, Wu KB, Baer D. Older Americans in poverty: a snapshot. April, 2010. https://www.giaging.org/documents/2010-03-poverty.pdf (accessed Aug 10, 2021)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "152 Rodler S, Buchner A, Stief CG, Heinemann V, Staehler M, Casuscelli J. Patients’ perspective on digital technologies in advanced genitourinary cancers. Clin Genitourin Cancer 2021; 19: 76–82.e6."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "153 Cai J, Zhang L, Guerriere D, Fan H, Coyte PC. Where do cancer patients in receipt of home-based palliative care prefer to die and what are the determinants of a preference for a home death? Int J Environ Res Public Health 2020; 18: 235."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "154 Weaver MS, Shostrom VK, Neumann ML, Robinson JE, Hinds PS. Homestead together: pediatric palliative care telehealth support for rural children with cancer during home-based end-of-life care. Pediatr Blood Cancer 2021; 68: e28921."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "155 Dionne-Odom JN, Azuero A, Lyons KD, et al. Benefits of early versus delayed palliative care to informal family caregivers of patients with advanced cancer: outcomes from the ENABLE III randomized controlled trial. J Clin Oncol 2015; 33: 1446–52."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "156 Pearce C, Wong G, Kuhn I, Barclay S. Supporting bereavement and complicated grief in primary care: a realist review. BJGP Open 2021; 5: BJGPO.2021.0008."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "157 Laranjeira C, Moura D, Salci MA, et al. A scoping review of interventions for family bereavement care during the COVID-19 pandemic. Behav Sci 2022; 12: 155."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "158 Secinti E, Lewson AB, Wu W, Kent EE, Mosher CE. Health-related quality of life: a comparative analysis of caregivers of people with dementia, cancer, COPD/emphysema, and diabetes and noncaregivers, 2015–2018 BRFSS. Ann Behav Med 2021; 55: 1130–43."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "159 Houck JA. A comparison of grief reactions in cancer, HIV/AIDS, and suicide bereavement. J HIV AIDS Soc Serv 2007; 6: 97–112."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "160 Dillon EC, Stults CD, Deng S, et al. Women, younger clinicians’, and caregivers’ experiences of burnout and well-being during COVID-19 in a US healthcare system. J Gen Intern Med 2022; 37: 145–53."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "161 Linardon J, Cuijpers P, Carlbring P, Messer M, Fuller-Tyszkiewicz M. The efficacy of app-supported smartphone interventions for mental health problems: a meta-analysis of randomized controlled trials. World Psychiatry 2019; 18: 325–36."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "162 Schoeppe S, Alley S, Van Lippevelde W, et al. Efficacy of interventions that use apps to improve diet, physical activity and sedentary behaviour: a systematic review. Int J Behav Nutr Phys Act 2016; 13: 127."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "163 Muñoz RF. Harnessing psychology and technology to contribute to making health care a universal human right. Cogn Behav Pract 2022; 29: 4–14."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "164 Aetna. Prescription digital therapeutics. Jan 7, 2022. https://es.aetna.com/cpb/medical/data/900\\_999/0999.html (accessed June 16, 2022)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "165 Zapka JG, Taplin SH, Solberg LI, Manos MM. A framework for improving the quality of cancer care: the case of breast and cervical cancer screening. Cancer Epidemiol Biomarkers Prev 2003; 12: 4–13."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Copyright © 2023 The Author(s). Published by Elsevier Ltd. This is an Open Access article under the CC BY-NC-ND 4.0 license."
+    }
+  ]
+}

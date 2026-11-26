@@ -1,0 +1,143 @@
+{
+  "source": "方向3_临床AI与数字医学/npj_Digital_Medicine/2026_Williams_Human_evaluators_vs._LLM-as-a-Judge_toward_scalable_evaluation_of_GenAI_in_globa_10.1038_s41746-026-02992-w.pdf",
+  "sections": [
+    {
+      "heading": "Human evaluators vs. LLM-as-a-Judge: toward scalable evaluation of GenAI in global health",
+      "level": 1,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "Results",
+      "level": 2,
+      "page": 2,
+      "block_index": 4
+    },
+    {
+      "heading": "LLM-judges are more consistent with one another than human evaluators",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "No LLM-judge achieved parity over all criteria & optimal juries provide only incremental gains",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "Box 1 | Decision rule for LLM-human contrasts",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "A preference for comprehensiveness might explain evaluators’ bias towards verbose responses",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "Human Evaluators Prefer Humans Responses, While LLMs Are Less Biased",
+      "level": 2,
+      "page": 3,
+      "block_index": 13
+    },
+    {
+      "heading": "Cost vs. performance of LLM-based judges in different languages (see Fig. 5)",
+      "level": 2,
+      "page": 3,
+      "block_index": 15
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 5,
+      "block_index": 11
+    },
+    {
+      "heading": "Ethical Approval",
+      "level": 2,
+      "page": 5,
+      "block_index": 12
+    },
+    {
+      "heading": "Dataset",
+      "level": 2,
+      "page": 6,
+      "block_index": 4
+    },
+    {
+      "heading": "Human Evaluation",
+      "level": 2,
+      "page": 6,
+      "block_index": 6
+    },
+    {
+      "heading": "LLM-judge evaluation",
+      "level": 2,
+      "page": 6,
+      "block_index": 20
+    },
+    {
+      "heading": "Agreement & consistency",
+      "level": 2,
+      "page": 6,
+      "block_index": 22
+    },
+    {
+      "heading": "Judge & jury contrasts",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 7,
+      "block_index": 11
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 7,
+      "block_index": 14
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 7,
+      "block_index": 33
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 8,
+      "block_index": 5
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 8,
+      "block_index": 7
+    }
+  ]
+}

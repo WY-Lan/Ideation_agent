@@ -1,0 +1,281 @@
+{
+  "source": "7452_PACO_Partial_order_Augmen.pdf",
+  "sections": [
+    {
+      "heading": "PACO: Partial-order-Augmented Continuous Optimization for Differentiable Causal Discovery",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "2 Preliminaries",
+      "level": 2,
+      "page": 3,
+      "block_index": 6
+    },
+    {
+      "heading": "3 Methodology",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "3.1 PACO: masked reachability for partial orders",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "3.2 Zero-set characterization",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "3.3 Optimization and gradient",
+      "level": 2,
+      "page": 6,
+      "block_index": 1
+    },
+    {
+      "heading": "3.4 Relationship to path-decomposition constraints",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "3.5 Computational complexity",
+      "level": 2,
+      "page": 6,
+      "block_index": 16
+    },
+    {
+      "heading": "3.6 Scope and prior-quality assumptions",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 7
+    },
+    {
+      "heading": "4.1 Experimental setup",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "4.2 Main synthetic results",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "4.3 Real-data case study",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "5 Limitations",
+      "level": 2,
+      "page": 10,
+      "block_index": 3
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "A Related Work",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "B Illustrative Example",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "C PACO Algorithm",
+      "level": 2,
+      "page": 14,
+      "block_index": 2
+    },
+    {
+      "heading": "Computing $q _ { \\mathrm { P A C O } }$ and its Gradient",
+      "level": 2,
+      "page": 14,
+      "block_index": 6
+    },
+    {
+      "heading": "D Sensitivity to the Reachability Penalty Weight η",
+      "level": 2,
+      "page": 15,
+      "block_index": 4
+    },
+    {
+      "heading": "Results.",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "E Single-Chain Runtime Comparison",
+      "level": 2,
+      "page": 17,
+      "block_index": 4
+    },
+    {
+      "heading": "F Complete Synthetic Results",
+      "level": 2,
+      "page": 18,
+      "block_index": 3
+    },
+    {
+      "heading": "G Sensitivity to Variable Scaling",
+      "level": 2,
+      "page": 26,
+      "block_index": 0
+    },
+    {
+      "heading": "H Experiments with Incorrect Partial-Order Priors",
+      "level": 2,
+      "page": 27,
+      "block_index": 0
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 28,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 28,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 28,
+      "block_index": 9
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 28,
+      "block_index": 22
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 29,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 30,
+      "block_index": 0
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 30,
+      "block_index": 13
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 30,
+      "block_index": 21
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 31,
+      "block_index": 8
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 31,
+      "block_index": 17
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 31,
+      "block_index": 25
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 32,
+      "block_index": 1
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 32,
+      "block_index": 8
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 32,
+      "block_index": 17
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 33,
+      "block_index": 6
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 33,
+      "block_index": 15
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 33,
+      "block_index": 22
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 34,
+      "block_index": 4
+    }
+  ]
+}

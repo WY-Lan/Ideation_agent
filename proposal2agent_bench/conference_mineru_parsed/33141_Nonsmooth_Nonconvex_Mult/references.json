@@ -1,0 +1,213 @@
+{
+  "source": "33141_Nonsmooth_Nonconvex_Mult.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Gon Buzaglo and Guy Kornowski. Optimal algorithms for nonsmooth nonconvex stochastic optimization with constraints. arXiv preprint arXiv:2610.13787, 2026."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Lesi Chen, Jing Xu, and Luo Luo. Faster gradient-free algorithms for nonsmooth nonconvex stochastic optimization. In ICML, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Frank H. Clarke. Optimization and nonsmooth analysis. SIAM, 1990."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Ashok Cutkosky, Harsh Mehta, and Francesco Orabona. Optimal stochastic non-smooth non-convex optimization through online-to-non-convex conversion. In ICML, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Jean-Antoine Désidéri. Multiple-gradient descent algorithm (MGDA) for multiobjective optimization. Comptes Rendus. Mathématique, 350(5–6):313–318, 2012. doi: 10.1016/j.crma. 2012.03.014."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] John C. Duchi, Peter L. Bartlett, and Martin J. Wainwright. Randomized smoothing for stochastic optimization. SIAM Journal on Optimization, 22(2):674–701, 2012. doi: 10.1137/ 110831659."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Cong Fang, Chris Junchi Li, Zhouchen Lin, and Tong Zhang. SPIDER: Near-optimal non-convex optimization via stochastic path-integrated differential estimator. In NeurIPS, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Heshan Fernando, Lisha Chen, Songtao Lu, Pin-Yu Chen, Miao Liu, Subhajit Chaudhury, Keerthiram Murugesan, Gaowen Liu, Meng Wang, and Tianyi Chen. Variance reduction can improve trade-off in multi-objective learning. In ICASSP, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Heshan Devaka Fernando, Han Shen, Miao Liu, Subhajit Chaudhury, Keerthiram Murugesan, and Tianyi Chen. Mitigating gradient bias in multi-objective learning: A provably convergent approach. In ICLR, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Abraham D. Flaxman, Adam Tauman Kalai, and H. Brendan McMahan. Online convex optimization in the bandit setting: gradient descent without a gradient. In SODA, 2005."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[11] Jörg Fliege, A. I. F. Vaz, and Luís Nunes Vicente. Complexity of gradient descent for multiobjective optimization. Optimization Methods and Software, 34(5):949–959, 2019. doi: 10.1080/10556788.2018.1510928."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[12] A. A. Goldstein. Optimization of Lipschitz continuous functions. Mathematical Programming, 13(1):14–22, 1977. doi: 10.1007/BF01584320."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[13] Elad Hazan, Kfir Yehuda Levy, and Shai Shalev-Shwartz. On graduated optimization for stochastic non-convex problems. In ICML, 2016."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[14] Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen. LoRA: Low-rank adaptation of large language models. In ICLR, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[15] Xinyu Huang, Peng Wang, Xinjing Cheng, Dingfu Zhou, Qichuan Geng, and Ruigang Yang. The ApolloScape open dataset for autonomous driving and its application. IEEE Transactions on Pattern Analysis and Machine Intelligence, 42(10):2702–2719, 2020. doi: 10.1109/TPAMI. 2019.2926463."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[16] Guy Kornowski and Ohad Shamir. An algorithm with optimal dimension-dependence for zeroorder nonsmooth nonconvex stochastic optimization. Journal of Machine Learning Research, 25(122):1–14, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[17] Lu Li, Tianyu Zhang, Zhiqi Bu, Suyuchen Wang, Huan He, Jie Fu, Yonghui Wu, Jiang Bian, Yong Chen, and Yoshua Bengio. MAP: Low-compute model merging with amortized Pareto fronts via quadratic approximation. In ICLR, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[18] Zhize Li, Hongyan Bao, Xiangliang Zhang, and Peter Richtárik. PAGE: A simple and optimal probabilistic gradient estimator for nonconvex optimization. In ICML, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Tianyi Lin, Zeyu Zheng, and Michael I. Jordan. Gradient-free methods for deterministic and stochastic nonsmooth nonconvex optimization. In NeurIPS, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Chengchang Liu, Zongqi Wan, Haishan Ye, and John C. S. Lui. Stochastic non-smooth non-convex optimization with decision-dependent distributions. arXiv preprint arXiv:2605.06549, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Meitong Liu, Xiaoyuan Zhang, Chulin Xie, Kate Donahue, and Han Zhao. Adaptive online mirror descent for Tchebycheff scalarization in multi-objective learning. Transactions on Machine Learning Research, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Suyun Liu and Luis Nunes Vicente. The stochastic multi-gradient algorithm for multi-objective optimization and its application to supervised machine learning. Annals of Operations Research, 339(3):1119–1148, 2024. doi: 10.1007/s10479-021-04033-z."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] Weiwen Liu, Xu Huang, Xingshan Zeng, Xinlong Hao, Shuai Yu, Dexun Li, et al. ToolACE: Winning the points of LLM function calling. In ICLR, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Zhuanghua Liu, Cheng Chen, Luo Luo, and Bryan Kian Hsiang Low. Zeroth-order methods for constrained nonconvex nonsmooth stochastic optimization. In ICML, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Zhuanghua Liu, Luo Luo, and Bryan Kian Hsiang Low. Gradient-free methods for nonconvex nonsmooth stochastic compositional optimization. In NeurIPS, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] Jiaqi Ma, Zhe Zhao, Xinyang Yi, Jilin Chen, Lichan Hong, and Ed H. Chi. Modeling task relationships in multi-task learning with multi-gate mixture-of-experts. In KDD, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[27] Yurii Nesterov and Vladimir Spokoiny. Random gradient-free minimization of convex functions. Foundations of Computational Mathematics, 17(2):527–566, 2017. doi: 10.1007/ s10208-015-9296-2."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[28] Lam M. Nguyen, Jie Liu, Katya Scheinberg, and Martin Takác. SARAH: A novel method for ˇ machine learning problems using stochastic recursive gradient. In ICML, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[29] Qwen, An Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, et al. Qwen2.5 technical report. arXiv preprint arXiv:2412.15115, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[30] Varun Rao, Youran Sun, Mahendra Kumar, Tejas Mutneja, Agastya Mukherjee, and Haizhao Yang. LLMs meet finance: Fine-tuning foundation models for the open FinLLM leaderboard. In IDS, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[31] Julio Cesar Salinas Alvarado, Karin Verspoor, and Timothy Baldwin. Domain adaption of named entity recognition to support credit risk assessment. In ALTA Workshop, 2015."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[32] Harsh Satija, Philip S. Thomas, Joelle Pineau, and Romain Laroche. Multi-objective SPIBB: Seldonian offline policy improvement with safety constraints in finite MDPs. In NeurIPS, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[33] Ozan Sener and Vladlen Koltun. Multi-task learning as multi-objective optimization. In NeurIPS, 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[34] Ohad Shamir. An optimal algorithm for bandit and zero-order convex optimization with twopoint feedback. Journal of Machine Learning Research, 18(52):1–11, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[35] Simon Vandenhende, Stamatios Georgoulis, Wouter Van Gansbeke, Marc Proesmans, Dengxin Dai, and Luc Van Gool. Multi-task learning for dense prediction tasks: A survey. IEEE Transactions on Pattern Analysis and Machine Intelligence, 44(7):3614–3633, 2022. doi: 10. 1109/TPAMI.2021.3054719."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[36] Peiyao Xiao, Hao Ban, and Kaiyi Ji. Direction-oriented multi-objective learning: Simple and provable stochastic algorithms. In NeurIPS, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[37] Qianqian Xie, Weiguang Han, Zhengyu Chen, Ruoyu Xiang, Xiao Zhang, Yueru He, et al. FinBen: A holistic financial benchmark for large language models. In NeurIPS, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Junyu You, William Ampomah, and Qian Sun. Development and application of a machine learning based multi-objective optimization workflow for CO2-EOR projects. Fuel, 264: 116758, 2020. doi: 10.1016/j.fuel.2019.116758."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] Farzad Yousefian, Angelia Nedic, and Uday V. Shanbhag. On stochastic gradient and sub- ´ gradient methods with adaptive steplength sequences. Automatica, 48(1):56–67, 2012. doi: 10.1016/j.automatica.2011.09.043."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Le Yu, Bowen Yu, Haiyang Yu, Fei Huang, and Yongbin Li. Language models are Super Mario: Absorbing abilities from homologous models as a free lunch. In ICML, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] Jingzhao Zhang, Hongzhou Lin, Stefanie Jegelka, Suvrit Sra, and Ali Jadbabaie. Complexity of finding stationary points of nonsmooth nonconvex functions. In ICML, 2020."
+    }
+  ]
+}

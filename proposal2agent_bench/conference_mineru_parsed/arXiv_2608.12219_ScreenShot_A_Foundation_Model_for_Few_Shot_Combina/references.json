@@ -1,0 +1,468 @@
+{
+  "source": "arXiv_2608.12219_ScreenShot_A_Foundation_Model_for_Few_Shot_Combina.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] Katrin P Guillen, Maihi Fujita, Andrew J Butterfield, Sandra D Scherer, Matthew H Bailey, Zhengtao Chu, Yoko S DeRose, Ling Zhao, Emilio Cortes-Sanchez, Chieh-Hsiang Yang, et al. A human breast cancer-derived xenograft and organoid platform for drug discovery and precision oncology. Nature cancer, 3(2):232–250, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Gadi Lalazar, David Requena, Lavoisier Ramos-Espiritu, Denise Ng, Patrick D Bhola, Ype P De Jong, Ruisi Wang, Nicole JC Narayan, Bassem Shebl, Solomon Levin, et al. Identification of novel therapeutic targets for fibrolamellar carcinoma using patient-derived xenografts and direct-from-patient screening. Cancer Discovery, 11(10):2544–2563, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] Jin-Ku Lee, Zhaoqi Liu, Jason K. Sa, Sang Shin, Jiguang Wang, Mykola Bordyuh, Hee Jin Cho, Oliver Elliott, Timothy Chu, Seung Won Choi, et al. Pharmacogenomic landscape of patientderived tumor cells informs precision oncology therapy. Nature Genetics, 50(10):1399–1411, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] Patrik Johansson, Cecilia Krona, Soumi Kundu, Milena Doroszko, Sathishkumar Baskaran, Linnéa Schmidt, Claire Vinel, Elin Almstedt, Ramy Elgendy, Ludmila Elfineh, et al. A patientderived cell atlas informs precision targeting of glioblastoma. Cell Reports, 32(2), 2020."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] Hervé Tiriac, Pascal Belleau, Dannielle D. Engle, Dennis Plenker, Astrid Deschênes, Tim D. D. Somerville, Fieke E. M. Froeling, Richard A. Burkhart, Robert E. Denroche, Gun-Ho Jang, et al. Organoid profiling identifies common responders to chemotherapy in pancreatic cancer. Cancer Discovery, 8(9):1112–1129, 2018."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] Else Driehuis, Arne van Hoeck, Kat Moore, Sigrid Kolders, Hayley E. Francies, M. Can Gulersonmez, Edwin C. A. Stigter, Boudewijn Burgering, Veerle Geurts, Ana Gracanin, et al. Pancreatic cancer organoids recapitulate disease and allow personalized drug screening. Proceedings of the National Academy of Sciences, 116(52):26580–26590, 2019."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] Christian K. Hirt, Tijmen H. Booij, Linda Grob, Patrik Simmler, Nora C. Toussaint, David Keller, Doreen Taube, Vanessa Ludwig, Alexander Goryachkin, Chantal Pauli, et al. Drug screening and genome editing in human pancreatic cancer organoids identifies drug-gene interactions and candidates for off-label therapy. Cell Genomics, 2(2), 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] Shawn HR Lee, Wenjian Yang, Yoshihiro Gocho, August John, Lauren Rowland, Brandon Smart, Hannah Williams, Dylan Maxwell, Jeremy Hunt, Wentao Yang, et al. Pharmacotypes across the genomic landscape of pediatric acute lymphoblastic leukemia and impact on treatment response. Nature Medicine, 29(1):170–179, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Amy Burd, Ross L Levine, Amy S Ruppert, Alice S Mims, Uma Borate, Eytan M Stein, Prapti Patel, Maria R Baer, Wendy Stock, Michael Deininger, et al. Precision medicine treatment in acute myeloid leukemia using prospective genomic profiling: feasibility and preliminary efficacy of the beat aml master trial. Nature Medicine, 26(12):1852–1858, 2020."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] Jason K. Sa, Jae Ryoung Hwang, Young-Jae Cho, Ji-Yoon Ryu, Jung-Joo Choi, Soo Young Jeong, Jihye Kim, Myeong Seon Kim, E. Sun Paik, Yoo-Young Lee, et al. Pharmacogenomic analysis of patient-derived tumor cells in gynecologic cancers. Genome Biology, 20(1), 2019. ISSN 1474-760X. doi: 10.1186/s13059-019-1848-3."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[11] Filipe Correia Martins, Dominique-Laurent Couturier, Ines de Santiago, Carolin Margarethe Sauer, Maria Vias, Mihaela Angelova, Deborah Sanders, Anna Piskorz, James Hall, Karen Hosking, et al. Clonal somatic copy number altered driver events inform drug sensitivity in high-grade serous ovarian cancer. Nature Communications, 13(1), 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] Astrid Murumägi, Daniela Ungureanu, Suleiman Khan, Mariliina Arjama, Katja Välimäki, Aleksandr Ianevski, Philipp Ianevski, Rebecka Bergström, Alice Dini, Anna Kanerva, et al. Drug response profiles in patient-derived cancer cells across histological subtypes of ovarian cancer: real-time therapy tailoring for a patient with low-grade serous carcinoma. British Journal of Cancer, 128(4):678–690, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Heike Peterziel, Nora Jamaladdin, Dina ElHarouni, Xenia F. Gerloff, Sonja Herter, Petra Fiesel, Yannick Berker, Mirjam Blattner-Johnson, Kathrin Schramm, Barbara C. Jones, et al. Drug sensitivity profiling of 3D tumor tissue cultures in the pediatric precision oncology program INFORM. NPJ Precision Oncology, 6(1), 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] Loretta M S Lau, Chelsea Mayoh, Jinhan Xie, Paulette Barahona, Karen L MacKenzie, Marie Wong, Alvin Kamili, Maria Tsoli, Tim W Failes, Amit Kumar, et al. In vitro and in vivo drug screens of tumor cells identify novel therapies for high-risk child cancer. EMBO Molecular Medicine, 14(4), 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] Jennifer O’Neil, Yair Benita, Igor Feldman, Melissa Chenard, Brian Roberts, Yaping Liu, Jing Li, Astrid Kral, Serguei Lejnine, Andrey Loboda, et al. An unbiased oncology compound screen to identify novel combination strategies. Molecular Cancer Therapeutics, 15(6):1155–1162, 2016. ISSN 1538-8514. doi: 10.1158/1535-7163.mct-15-0843."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] Susan L. Holbeck, Richard Camalier, James A. Crowell, Jeevan Prasaad Govindharajulu, Melinda Hollingshead, Lawrence W. Anderson, Eric Polley, Larry Rubinstein, Apurva Srivastava, Deborah Wilsker, Jerry M. Collins, and James H. Doroshow. The National Cancer Institute ALMANAC: A comprehensive screening resource for the detection of anticancer drug pairs with enhanced therapeutic activity. Cancer Research, 77(13):3564–3576, 2017. ISSN 0008-5472."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] Patricia Jaaks, Elizabeth A Coker, Daniel J Vis, Olivia Edwards, Emma F Carpenter, Simonetta M Leto, Lisa Dwane, Francesco Sassi, Howard Lightfoot, Syd Barthorpe, et al. Effective drug combinations in breast, colon and pancreatic cancer cells. Nature, 603(7899):166–173, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] Brent M Kuenzi, Jisoo Park, Samson H Fong, Kyle S Sanchez, John Lee, Jason F Kreisberg, Jianzhu Ma, and Trey Ideker. Predicting drug response and synergy using a deep learning model of human cancer cells. Cancer cell, 38(5):672–684, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] Qiao Liu, Zhiqiang Hu, Rui Jiang, and Mu Zhou. Deepcdr: a hybrid graph convolutional network for predicting cancer drug response. Bioinformatics, 36(Supplement\\_2):i911–i918, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] Ingoo Jin and Hojung Nam. Hidra: Hierarchical network for drug response prediction with attention. Journal of Chemical Information and Modeling, 61(8):3858–3867, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] Karl Pichotta, Jessica B White, Jeffrey F Quinn, Anneliese Markus, Christopher Tosh, Antoine De Mathelin, Erin Coyne, Feiyang Huang, and Wesley Tansey. A pan-cancer ex vivo drug screen atlas for functional precision oncology. bioRxiv, pages 2026–02, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] David Arthur and Sergei Vassilvitskii. k-means++: The advantages of careful seeding. In Proceedings of the Eighteenth Annual ACM-SIAM Symposium on Discrete Algorithms (SODA), pages 1027–1035, 2007."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] Tianqi Chen and Carlos Guestrin. XGBoost: A scalable tree boosting system. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pages 785–794, 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] Noah Hollmann, Samuel Müller, Lennart Purucker, Arjun Krishnakumar, Max Körfer, Shi Bin Hoo, Robin Tibor Schirrmeister, and Frank Hutter. Accurate predictions on small data with a tabular foundation model. Nature, 637(8045):319–326, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] Jeremy Howard and Sebastian Ruder. Universal language model fine-tuning for text classification. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 328–339, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[26] Marius Mosbach, Maksym Andriushchenko, and Dietrich Klakow. On the stability of fine-tuning bert: Misconceptions, explanations, and strong baselines. In 9th International Conference on Learning Representations, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[27] Zichao Yang, Diyi Yang, Chris Dyer, Xiaodong He, Alex Smola, and Eduard Hovy. Hierarchical attention networks for document classification. In Proceedings of the 2016 conference of the North American chapter of the association for computational linguistics: human language technologies, pages 1480–1489, 2016."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] Rewon Child, Scott Gray, Alec Radford, and Ilya Sutskever. Generating long sequences with sparse transformers. arXiv preprint arXiv:1904.10509, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Manzil Zaheer, Guru Guruganesh, Kumar Avinava Dubey, Joshua Ainslie, Chris Alberti, Santiago Ontanon, Philip Pham, Anirudh Ravula, Qifan Wang, Li Yang, et al. Big bird: Transformers for longer sequences. Advances in neural information processing systems, 33: 17283–17297, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners. In Advances in Neural Information Processing Systems, volume 33, pages 1877–1901, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] Antoine de Mathelin, Christopher Tosh, and Wesley Tansey. Addressing the cold-start problem for personalized combination drug screening. In Machine Learning in Computational Biology, pages 230–239. PMLR, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] Leonard Kaufman and Peter J. Rousseeuw. Finding Groups in Data: An Introduction to Cluster Analysis. John Wiley & Sons, 1990."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] Theodore Sakellaropoulos, Konstantinos Vougas, Sonali Narang, Filippos Koinis, Athanassios Kotsinas, Alexander Polyzos, Tyler J Moss, Sarina Piha-Paul, Hua Zhou, Eleni Kardala, et al. A deep learning framework for predicting response to therapy in cancer. Cell reports, 29(11): 3367–3373, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] Pengfei Liu, Hongjian Li, Shuai Li, and Kwong-Sak Leung. Improving prediction of phenotypic drug response on cancer cell lines using deep convolutional network. BMC Bioinformatics, 20 (1):408, 2019."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] Tuan Nguyen, Giang TT Nguyen, Thin Nguyen, and Duc-Hau Le. Graph convolutional networks for drug response prediction. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 19(1):146–154, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] Kristina Preuer, Richard PI Lewis, Sepp Hochreiter, Andreas Bender, Krishna C Bulusu, and Günter Klambauer. Deepsynergy: predicting anti-cancer drug synergy with deep learning. Bioinformatics, 34(9):1538–1546, 2018."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] Jinxian Wang, Xuejun Liu, Siyuan Shen, Lei Deng, and Hui Liu. Deepdds: deep graph neural network with attention mechanism to predict synergistic drug combinations. Briefings in Bioinformatics, 23(1):bbab390, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] Fatemeh Rafiei, Hojjat Zeraati, Karim Abbasi, Jahan B Ghasemi, Mahboubeh Parsaeian, and Ali Masoudi-Nejad. Deeptrasynergy: drug combinations using multimodal deep learning with transformers. Bioinformatics, 39(8):btad438, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] Halil Ibrahim Kuru, Oznur Tastan, and A Ercument Cicek. Matchmaker: A deep learning framework for drug synergy prediction. IEEE/ACM Transactions on Computational Biology and Bioinformatics, 19(4):2334–2344, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] Mohamed Reda El Khili, Safyan Aman Memon, and Amin Emad. Marsy: a multitask deeplearning framework for prediction of drug combination synergy scores. Bioinformatics, 39(4): btad177, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[41] Heli Julkunen, Anna Cichonska, Prson Gautam, Sandor Szedmak, Jane Douat, Tapio Pahikkala, ´ Tero Aittokallio, and Juho Rousu. Leveraging multi-way interactions for systematic prediction of pre-clinical drug combination effects. Nature Communications, 11(1):6136, 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[42] Jianzhu Ma, Samson H Fong, Yunan Luo, Christopher J Bakkenist, John Paul Shen, Soufiane Mourragui, Lodewyk FA Wessels, Marc Hafner, Roded Sharan, Jian Peng, et al. Few-shot learning creates predictive models of drug response that translate from high-throughput screens to individual patients. Nature Cancer, 2(2):233–244, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[43] Casey Sederman, Tonya Di Sera, Yi Qiao, Xiaomeng Huang, Bryan E Welm, Alana L Welm, and Gabor Marth. Screendl: A transfer learning framework integrating tumor omics and functional drug screening for personalized clinical drug response prediction. Cancer Research, 84(6\\_Supplement):907–907, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[44] Soufiane MC Mourragui, Marco Loog, Daniel J Vis, Kat Moore, Anna G Manjon, Mark A van de Wiel, Marcel JT Reinders, and Lodewyk FA Wessels. Predicting patient response with models trained on cell lines and patient-derived xenografts by nonlinear transfer learning. Proceedings of the National Academy of Sciences, 118(49):e2106682118, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] Myung Jun Kim, Léo Grinsztajn, and Gaël Varoquaux. CARTE: Pretraining and transfer for tabular learning. In International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] Junwei Ma, Valentin Thomas, Rasa Hosseinzadeh, Alex Labach, Jesse C Cresswell, Keyvan Golestan, Guangwei Yu, Anthony L Caterini, and Maksims Volkovs. Tabdpt: Scaling tabular foundation models on real data. In The Thirty-ninth Annual Conference on Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Tianyu Liu, Tinyi Chu, Xiao Luo, and Hongyu Zhao. Building a unified model for drug synergy analysis powered by large language models. Nature Communications, 16(1):4537, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[48] Tianhao Li, Sandesh Shetty, Advaith Kamath, Ajay Jaiswal, Xiaoqian Jiang, Ying Ding, and Yejin Kim. Cancergpt for few shot drug pair synergy prediction using large pretrained language models. NPJ Digital Medicine, 7(1):40, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[49] Carl Edwards, Aakanksha Naik, Tushar Khot, Martin D Burke, Heng Ji, and Tom Hope. Synergpt: In-context learning for personalized drug synergy prediction and drug design. In First Conference on Language Modeling, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[50] Daniel Reker and Gisbert Schneider. Active-learning strategies in computer-assisted drug discovery. Drug discovery today, 20(4):458–465, 2015."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[51] David E Graff, Eugene I Shakhnovich, and Connor W Coley. Accelerating high-throughput virtual screening through molecular pool-based active learning. Chemical science, 12(22): 7866–7881, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[52] Ying Yang, Kun Yao, Matthew P Repasky, Karl Leswing, Robert Abel, Brian K Shoichet, and Steven V Jerome. Efficient exploration of chemical space with docking and deep learning. Journal of Chemical Theory and Computation, 17(11):7106–7119, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[53] Christopher Tosh, Mauricio Tec, Jessica B White, Jeffrey F Quinn, Glorymar Ibanez Sanchez, Paul Calder, Andrew L Kung, Filemon S Dela Cruz, and Wesley Tansey. A bayesian active learning platform for scalable combination drug screens. Nature Communications, 16(1):156, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[54] Paul Bertin, Jarrid Rector-Brooks, Deepak Sharma, Thomas Gaudelet, Andrew Anighoro, Torsten Gross, Francisco Martínez-Peña, Eileen L Tang, MS Suraj, Cristian Regep, et al. RE-COVER identifies synergistic drug combinations in vitro through sequential model optimization. Cell Reports Methods, 3(10), 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[55] Shuhui Wang, Alexandre Allauzen, Philippe Nghe, and Vaitea Opuu. A guide for active learning in synergistic drug discovery. Scientific Reports, 15(1):3484, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[56] David D Lewis. A sequential algorithm for training text classifiers: Corrigendum and additional data. In Acm Sigir Forum, volume 29, pages 13–19. ACM New York, NY, USA, 1995."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[57] Burr Settles. Active learning literature survey. 2009."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[58] Yarin Gal and Zoubin Ghahramani. Dropout as a bayesian approximation: Representing model uncertainty in deep learning. In International Conference on Machine Learning, pages 1050–1059. PMLR, 2016."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[59] Balaji Lakshminarayanan, Alexander Pritzel, and Charles Blundell. Simple and scalable predictive uncertainty estimation using deep ensembles. Advances in neural information processing systems, 30, 2017."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[60] David Rogers and Mathew Hahn. Extended-connectivity fingerprints. Journal of chemical information and modeling, 50(5):742–754, 2010."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[61] Daniel Bottomly, Nicola Long, Anna Reister Schultz, Stephen E. Kurtz, Cristina E. Tognon, Kara Johnson, Melissa Abel, Anupriya Agarwal, Sammantha Avaylon, Erik Benton, et al. Integrative analysis of drug response and clinical outcome in acute myeloid leukemia. Cancer Cell, 40(8):850–864, 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[62] Nishanth Ulhas Nair, Patricia Greninger, Xiaohu Zhang, Adam A. Friedman, Arnaud Amzallag, Eliane Cortez, Avinash Das Sahu, Joo Sang Lee, Anahita Dastur, Regina K. Egan, et al. A landscape of response to drug combinations in non-small cell lung cancer. Nature Communications, 14(1), 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[63] Johannes Betge, Niklas Rindtorff, Jan Sauer, Benedikt Rauscher, Clara Dingert, Haristi Gaitantzi, Frank Herweck, Kauthar Srour-Mhanna, Thilo Miersch, Erica Valentini, et al. The drug-induced phenotypic landscape of colorectal cancer organoids. Nature Communications, 13(1), 2022."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[64] Alejandra Bruna, Oscar M. Rueda, Wendy Greenwood, Ankita Sati Batra, Maurizio Callari, Rajbir Nath Batra, Katherine Pogrebniak, Jose Sandoval, John W. Cassidy, Ana Tufegdzic-Vidakovic, et al. A biobank of breast cancer explants with preserved intra-tumor heterogeneity to screen anticancer compounds. Cell, 167(1):260–274, 2016."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[65] Jordi Barretina, Giordano Caponigro, Nicolas Stransky, Kavitha Venkatesan, Adam A. Margolin, Sungjoon Kim, Christopher J. Wilson, Joseph Lehár, Gregory V. Kryukov, Dmitriy Sonkin, et al. The Cancer Cell Line Encyclopedia enables predictive modelling of anticancer drug sensitivity. Nature, 483(7391):603–607, 2012."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[66] Amrita Basu, Nicole E. Bodycombe, Jaime H. Cheah, Edmund V. Price, Ke Liu, Giannina I. Schaefer, Richard Y. Ebright, Michelle L. Stewart, Daisuke Ito, Stephanie Wang, et al. An interactive resource to identify cancer genetic and lineage dependencies targeted by small molecules. Cell, 154(5):1151–1161, 2013."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[67] Brinton Seashore-Ludlow, Matthew G. Rees, Jaime H. Cheah, Murat Cokol, Edmund V. Price, Matthew E. Coletti, Victor Jones, Nicole E. Bodycombe, Christian K. Soule, Joshua Gould, et al. Harnessing connectivity in a large-scale small-molecule sensitivity dataset. Cancer Discovery, 5(11):1210–1223, 2015."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[68] Chelsea Mayoh, Jie Mao, Jinhan Xie, Gábor Tax, Shu-Oi Chow, Roxanne Cadiz, Karina Pazaky, Paulette Barahona, Pamela Ajuyah, Peter Trebilcock, Angela Malquori, Kate Gunther, Anica Avila, Doo-Young Yun, Stephanie Alfred, Anjana Gopalakrishnan, Alvin Kamili, Marie Wong, Mark J. Cowley, Sophie Jessop, Loretta M S Lau, Toby N. Trahair, David S. Ziegler, Jamie I. Fletcher, Andrew J. Gifford, Maria Tsoli, Glenn M. Marshall, Michelle Haber, Vanessa Tyrrell, Tim W. Failes, Greg M Arndt, Richard B. Lock, Paul G. Ekert, and M Emmy M Dolman. High-throughput drug screening of primary tumor cells identifies therapeutic strategies for treating children with high-risk cancer. Cancer Research, 83:2716–2732, 2023."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "[69] Adam A. Friedman, Arnaud Amzallag, Iulian Pruteanu-Malinici, Subash Baniya, Zachary A. Cooper, Adriano Piris, Leeza Hargreaves, Vivien Igras, Dennie T. Frederick, Donald P. Lawrence, et al. Landscape of targeted anti-cancer drug synergies in melanoma identifies a novel BRAF-VEGFR/PDGFR combination treatment. PLOS ONE, 10(10):e0140310, 2015."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[70] Adam A. Friedman, Yun Xia, Lorenzo Trippa, Long Phi Le, Vivien Igras, Dennie T. Frederick, Jennifer A. Wargo, Kenneth K. Tanabe, Donald P. Lawrence, Donna S. Neuberg, et al. Feasibility of ultra-high-throughput functional screening of melanoma biopsies for discovery of novel cancer drug combinations. Clinical Cancer Research, 23(16):4680–4692, 2017."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[71] Wanjuan Yang, Jorge Soares, Patricia Greninger, Elena J. Edelman, Howard Lightfoot, Simon Forbes, Nidhi Bindal, Dave Beare, James A. Smith, I. Richard Thompson, et al. Genomics of Drug Sensitivity in Cancer (GDSC): A resource for therapeutic biomarker discovery in cancer cells. Nucleic Acids Research, 41(D1):D955–D961, 2013."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[72] Helen H.N. Yan, Hoi Cheong Siu, Simon Law, Siu Lun Ho, Sarah S.K. Yue, Wai Yin Tsui, Dessy Chan, April S. Chan, Stephanie Ma, Ka On Lam, et al. A comprehensive human gastric cancer organoid biobank captures tumor subtype heterogeneity and enables therapeutic screening. Cell Stem Cell, 23(6):882–897, 2018."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[73] Nora Liebers, Peter-Martin Bruch, Tobias Terzer, Miguel Hernandez-Hernandez, Nagarajan Paramasivam, Donnacha Fitzgerald, Heidi Altmann, Tobias Roider, Carolin Kolb, Mareike Knoll, et al. Ex vivo drug response profiling for response and outcome prediction in hematologic malignancies: the prospective non-interventional SMARTrial. Nature Cancer, 4:1648–1659, 2023."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[74] Ryan J. Ice, Michelle Chen, Max Sidorov, Tam Le Ho, Rinette W. L. Woo, Aida Rodriguez-Brotons, Tri Luu, Damon Jian, Kevin B. Kim, Stanley P. Leong, et al. Drug responses are conserved across patient-derived xenograft models of melanoma leading to identification of novel drug combination therapies. British Journal of Cancer, 122(5):648–657, 2019."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[75] Gustave Ronteix, Jean Bouteiller, Anna-Rose Gryspeert, Alice Boileve, Cartry Jerome, Jacques RR Mathieu, Sabrina Bedja, Michel Pierre Ducreux, and Fanny Jaulin. Cohort-level patient-derived organoid assays and prediction of clinical trial outcomes in pdac, 2025."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[76] Reid T. Powell, Abena Redwood, Xuan Liu, Lei Guo, Shirong Cai, Xinhui Zhou, Yizheng Tu, Xiaomei Zhang, Yuan Qi, Yan Jiang, et al. Pharmacologic profiling of patient-derived xenograft models of primary treatment-naïve triple-negative breast cancer. Scientific Reports, 10(1), 2020."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[77] Disha Malani, Ashwini Kumar, Oscar Brück, Mika Kontro, Bhagwan Yadav, Monica Hellesøy, Heikki Kuusanmäki, Olli Dufva, Matti Kankainen, Samuli Eldfors, et al. Implementing a functional precision medicine tumor board for acute myeloid leukemia. Cancer Discovery, 12 (2):388–401, 2021."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[78] Kohta Toshimitsu, Ai Takano, Masayuki Fujii, Kazuhiro Togasaki, Mami Matano, Sirirat Takahashi, Takanori Kanai, and Toshiro Sato. Organoid screening reveals epigenetic vulnerabilities in human colorectal cancer. Nature Chemical Biology, 18(6):605–614, 2022."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[79] Ling Li, Hildur Knutsdottir, Ken Hui, Matthew J. Weiss, Jin He, Benjamin Philosophe, Andrew M. Cameron, Christopher L. Wolfgang, Timothy M. Pawlik, Gabriel Ghiaur, et al. Human primary liver cancer organoids reveal intratumor and interpatient drug response heterogeneity. JCI Insight, 4(2), 2019."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[80] Suk Hyung Lee, Wenhuo Hu, Justin T. Matulay, Mark V. Silva, Tomasz B. Owczarek, Kwanghee Kim, Chee Wai Chua, LaMont J. Barlow, Cyriac Kandoth, Alanna B. Williams, et al. Tumor evolution and drug response in patient-derived organoid models of bladder cancer. Cell, 173(2): 515–528, 2018."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[81] Ahmad Al Shihabi, Peyton J. Tebon, Huyen Thi Lam Nguyen, Jomjit Chantharasamee, Sara Sartini, Ardalan Davarifar, Alexandra Y Jensen, Miranda Diaz-Infante, Hannah Cox, Alfredo Gonzalez, et al. The landscape of drug sensitivity and resistance in sarcoma. Cell stem cell, 31 (10):1524–1542, 2024."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "[82] Ziyue Gu, Yanli Yao, Guizhu Yang, Guopei Zhu, Zhen Tian, Rui Wang, Qi Wu, Yujue Wang, Yaping Wu, Lan Chen, et al. Pharmacogenomic landscape of head and neck squamous cell carcinoma informs precision oncology therapy. Science Translational Medicine, 14(661): eabo5987, 2022."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[83] Eric Polley, Mark Kunkel, David Evans, Thomas Silvers, Rene Delosh, Julie Laudeman, Chad Ogle, Russell Reinhart, Michael Selby, John Connelly, et al. Small cell lung cancer screen of oncology drugs, investigational agents, and gene and microRNA expression. Journal of the National Cancer Institute, 108(10), 2016."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[84] Tea Pemovska, Mika Kontro, Bhagwan Yadav, Henrik Edgren, Samuli Eldfors, Agnieszka Szwajda, Henrikki Almusa, Maxim M. Bespalov, Pekka Ellonen, Erkki Elonen, et al. Individualized systems medicine strategy to tailor treatments for patients with chemorefractory acute myeloid leukemia. Cancer Discovery, 3(12):1416–1429, 2013."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[85] Antoine de Mathelin, Nicolas Enrique Cecchi, François Deheeger, Mathilde Mougeot, and Nicolas Vayatis. OneBatchPAM: A Fast and Frugal K-Medoids Algorithm. Proceedings of the AAAI Conference on Artificial Intelligence, 39(15):16172–16180, April 2025."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[86] Fabian Pedregosa, Gaël Varoquaux, Alexandre Gramfort, Vincent Michel, Bertrand Thirion, Olivier Grisel, Mathieu Blondel, Peter Prettenhofer, Ron Weiss, Vincent Dubourg, et al. Scikitlearn: Machine learning in python. the Journal of machine Learning research, 12:2825–2830, 2011."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[87] Conghao Wang, Gaurav Asok Kumar, and Jagath C Rajapakse. Drug discovery and mechanism prediction with explainable graph neural networks. Scientific Reports, 15(1):179, 2025."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[88] Leiv Rønneberg and Vidhi Lalchand. Scalable permutation invariant multi-output gaussian processes for cancer drug response. In NeurIPS 2024 Workshop on Bayesian Decision-making and Uncertainty, 2024."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[89] Peng Zhang and Shikui Tu. Mgae-dc: Predicting the synergistic effects of drug combinations through multi-channel graph autoencoders. PLoS computational biology, 19(3):e1010951, 2023."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[90] Shiyu Yan and Ding Zheng. A deep neural network for predicting synergistic drug combinations on cancer. Interdisciplinary Sciences: Computational Life Sciences, 16(1):218–230, 2024."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[91] CA Hafsath and AS Jereesh. Perturbsynx: Deep learning framework for predicting drug combination synergy scores using drug induced gene perturbation data. Computational Biology and Chemistry, page 108736, 2025."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[92] Antoine de Mathelin, François Deheeger, Mathilde Mougeot, and Nicolas Vayatis. Discrepancybased active learning for domain adaptation. In International Conference on Learning Representations, 2022."
+    }
+  ]
+}

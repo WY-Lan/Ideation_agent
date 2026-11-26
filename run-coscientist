@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+project_dir=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+exec conda run --no-capture-output -n transformer env \
+  PYTHONPATH="$project_dir:$project_dir/.deps${PYTHONPATH:+:$PYTHONPATH}" \
+  python -m coscientist "$@"

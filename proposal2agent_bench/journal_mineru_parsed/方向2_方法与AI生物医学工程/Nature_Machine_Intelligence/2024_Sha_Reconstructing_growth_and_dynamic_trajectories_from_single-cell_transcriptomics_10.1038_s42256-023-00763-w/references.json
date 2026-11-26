@@ -1,0 +1,343 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Machine_Intelligence/2024_Sha_Reconstructing_growth_and_dynamic_trajectories_from_single-cell_transcriptomics_10.1038_s42256-023-00763-w.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "1. Klein, A. M. et al. Droplet barcoding for single-cell transcriptomics applied to embryonic stem cells. Cell 161, 1187–1201 (2015)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "2. Baron, C. S. & van Oudenaarden, A. Unravelling cellular relationships during development and regeneration using genetic lineage tracing. Nat. Rev. Mol. Cell Biol. 20, 753–765 (2019)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "3. Wagner, D. E. & Klein, A. M. Lineage tracing meets single-cell omics: opportunities and challenges. Nat. Rev. Genet. 21, 410–427 (2020)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "4. Erhard, F. et al. scSLAM-seq reveals core features of transcription dynamics in single cells. Nature 571, 419–423 (2019)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "5. Battich, N. et al. Sequencing metabolically labeled transcripts in single cells reveals mRNA turnover strategies. Science 367, 1151–1156 (2020)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "6. Qiu, Q. et al. Massively parallel and time-resolved RNA sequencing in single cells with scNT-seq. Nat. Methods 17, 991–1001 (2020)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "7. Wolf, F. A. et al. PAGA: graph abstraction reconciles clustering with trajectory inference through a topology preserving map of single cells. Genome Biol. 20, 1–9 (2019)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "8. Qiu, X. et al. Reversed graph embedding resolves complex single-cell trajectories. Nat. Methods 14, 979–982 (2017)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "9. Saelens, W. et al. A comparison of single-cell trajectory inference methods. Nat. Biotechnol. 37, 547–554 (2019)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "10. Trapnell, C. et al. The dynamics and regulators of cell fate decisions are revealed by pseudotemporal ordering of single cells. Nat. Biotechnol. 32, 381–386 (2014)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "11. Sha, Y. et al. Inference and multiscale model of epithelial-to-mesenchymal transition via single-cell transcriptomic data. Nucleic Acids Res. 48, 9505–9520 (2020)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "12. Bergen, V. et al. Generalizing RNA velocity to transient cell states through dynamical modeling. Nat. Biotechnol. 38, 1408–1414 (2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "13. Weinreb, C. et al. Fundamental limits on dynamic inference from single-cell snapshots. Proc. Natl Acad. Sci. 115, E2467–E2476 (2018)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "14. Xing, J. Reconstructing data-driven governing equations for cell phenotypic transitions: integration of data science and systems biology. Phys. Biol. 19, 061001 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "15. Schiebinger, G. Reconstructing developmental landscapes and trajectories from single-cell data. Curr. Opin. Syst. Biol. 27, 100351 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "16. Wang, S.-W. et al. CoSpar identifies early cell fate biases from single-cell transcriptomic and lineage information. Nat. Biotechnol. 40, 1066–1074 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "17. Qiu, X. et al. Mapping transcriptomic vector fields of single cells. Cell 185, 690–711.e45 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "18. Yeo, G. H. T., Saksena, S. D. & Gifford, D. K. Generative modeling of single-cell time series with PRESCIENT enables prediction of cell trajectories with interventions. Nat. Commun. 12, 3222 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "19. Zhou, P. et al. Dissecting transition cells from single-cell transcriptome data through multiscale stochastic dynamics. Nat. Commun. 12, 5609 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "20. Li, T. et al. On the mathematics of RNA velocity I: theoretical analysis. CSIAM Trans. Appl. Math. 2, 1–55 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "21. Fischer, D. S. et al. Inferring population dynamics from single-cell RNA-sequencing time series data. Nat. Biotechnol. 37, 461–468 (2019)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "22. Kantorovich, L. V. On the translocation of masses. Dokl. Akad. Nauk SSSR (NS) 37, 199–201 (1942)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "23. Schiebinger, G. et al. Optimal-transport analysis of single-cell gene expression identifies developmental trajectories in reprogramming. Cell 176, 928–943. e22 (2019)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "24. Benamou, J.-D. & Brenier, Y. A computational fluid mechanics solution to the Monge-Kantorovich mass transfer problem. Numer. Math. 84, 375–393 (2000)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "25. Tong, A. et al. TrajectoryNet: a dynamic optimal transport network for modeling cellular dynamics. In Proc. 37th International Conference on Machine Learning (eds Damue, H. & Singh, A.) 9526–9536 (PMLR, 2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "26. Huguet, G. et al. Manifold interpolating optimal-transport flows for trajectory inference. Adv. Neur. Inf. Process. Syst. 35, 29705–29718 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "27. Lavenant, H., et al., Towards a mathematical theory of trajectory inference. Preprint at [https://arxiv.org/pdf/2102.09204.pdf](https://arxiv.org/pdf/2102.09204.pdf) (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "28. Zhang, S. et al. Optimal transport analysis reveals trajectories in steady-state systems. PLoS Comput. Biol. 17, e1009466 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "29. Liberzon, A. et al. The molecular signatures database hallmark gene set collection. Cell Syst. 1, 417–425 (2015)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "30. The Gene Ontology resource: enriching a GOld mine. Nucleic Acids Res. 49, D325–D334, 2021."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "31. Chizat, L. et al. An interpolating distance between optimal transport and Fisher–Rao metrics. Found. Comput. Math. 18, 1–44 (2018)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "32. Chizat, L. et al. Unbalanced optimal transport: dynamic and Kantorovich formulations. J. Funct. Anal. 274, 3090–3123 (2018)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "33. Gangbo, W. et al. Unnormalized optimal transport. J. Comput. Phys. 399, 108940 (2019)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "34. Chen, R. T. et al. Neural ordinary differential equations. Adv. Neural Inf. Process. Syst. 31, 6571–6583 (2018)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "35. Zhuang, J. et al. Adaptive checkpoint adjoint method for gradient estimation in neural ODE. In Proc. 37th International Conference on Machine Learning (eds Damue, H. & Singh, A.) 11639–11649 (PMLR, 2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "36. Zhuang, J. et al. MALI: a memory efficient and reverse accurate integrator for neural ODEs. Preprint at [https://arxiv.org/pdf/2102.04668.pdf](https://arxiv.org/pdf/2102.04668.pdf) (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "37. Pratapa, A. et al. Benchmarking algorithms for gene regulatory network inference from single-cell transcriptomic data. Nat. Methods 17, 147–154 (2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "38. Kamimoto, K. et al. Dissecting cell identity via network inference and in silico gene perturbation. Nature 614, 742–751 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "39. Weinreb, C. et al. Lineage tracing on transcriptional landscapes links state to fate during differentiation. Science 367, eaaw3381 (2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "40. Herman, J. S. & Grün, D. FateID infers cell fate bias in multipotent progenitors from single-cell RNA-seq data. Nat. Methods 15, 379–386 (2018)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "41. Cook, D. P. & Vanderhyden, B. C. Context specificity of the EMT transcriptional response. Nat. Commun. 11, 2142 (2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "42. Bocci, F. et al. A mechanism-based computational model to capture the interconnections among epithelial-mesenchymal transition, cancer stem cells and Notch-Jagged signaling. Oncotarget 9, 29906 (2018)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "43. Lecharpentier, A. et al. Detection of circulating tumour cells with a hybrid (epithelial/mesenchymal) phenotype in patients with metastatic non-small cell lung cancer. Br. J. Cancer 105, 1338–1341 (2011)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "44. Debnath, P. et al. Epithelial–mesenchymal transition and its transcription factors. Biosci. Rep. 42, BSR20211754 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "45. UniProt: the Universal Protein knowledgebase in 2023. Nucleic Acids Res. 51, D523–D531 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "46. Jin, S. et al. Inference and analysis of cell-cell communication using CellChat. Nat. Commun. 12, 1088 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "47. Bargaje, R. et al. Cell population structure prior to bifurcation predicts efficiency of directed differentiation in human induced pluripotent cells. Proc. Natl Acad. Sci. 114, 2271–2276 (2017)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "48. Adolphe, C. et al. Patched1 functions as a gatekeeper by promoting cell cycle progression. Cancer Res. 66, 2081–2088 (2006)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "49. Wheeler, D. L. et al. Database resources of the national center for biotechnology information. Nucleic Acids Res. 35, D5–D12 (2007)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "50. Maksimowski, N. A. et al. Follistatin-Like-1 (FSTL1) is a fibroblast-derived growth factor that contributes to progression of chronic kidney disease. Int. J. Mol. Sci. 22, 9513 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "51. Pan, G. & Thomson, J. A. Nanog and transcriptional networks in embryonic stem cell pluripotency. Cell Res. 17, 42–49 (2007)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "52. Swaroop, M. et al. Yeast homolog of human SAG/ROC2/Rbx2/ Hrt2 is essential for cell growth, but not for germination: chip profiling implicates its role in cell cycle regulation. Oncogene 19, 2855–2866 (2000)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "53. Yang, L. & Karniadakis, G. E. Potential flow generator with L 2 optimal transport regularity for generative models. IEEE Trans. Neural Netw. Learn. Syst. 33, 528–538 (2020)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "54. Lee, W. et al. Generalized unnormalized optimal transport and its fast algorithms. J. Comput. Phys. 436, 110041 (2021)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "55. McInnes, L., Healy, J., Saul, N. & Großberger, L. UMAP: uniform manifold approximation and projection. J. Open Source Softw. 3, 861 (2018)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "56. Wan, W. et al. A scalable deep learning approach for solving high-dimensional dynamic optimal transport. SIAM J. Sci. Comput. 45, B544–B563 (2023)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "57. Qiu, Y., Chen, W. & Nie, Q. A hybrid method for stiff reaction– diffusion equations. Discrete Continuous Dyn. Syst. Ser. B 24, 6387–6417 (2019)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "58. Shi, J. et al. Energy landscape decomposition for cell differentiation with proliferation effect. Natl Sci. Rev. 9, nwac116 (2022)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "59. Bocci, F., Zhou, P. & Nie, Q. spliceJAC: transition genes and statespecific gene regulation from single‐cell transcriptome data. Mol. Syst. Biol. 18, e11176 (2022)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "60. Jiang, Q., Zhang, S. & Wan, L. Dynamic inference of cell developmental complex energy landscape from time series single-cell transcriptomic data. PLoS Comput. Biol. 18, e1009821 (2022)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "61. Yang, L., Daskalakis, C. & Karniadakis, G. E. Generative ensemble regression: learning particle dynamics from observations of ensembles with physics-informed deep generative models. SIAM J. Sci. Comput. 44, B80–B99 (2022)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "62. He, C., Zhou, P. & Nie, Q. exFINDER: identify external communication signals using single-cell transcriptomics data. Nucleic Acids Res. 51, e58 (2023)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "63. Paszke, A. et al. PyTorch: an imperative style, high-performance deep learning library. Adv. Neural Inf. Process. Syst. 32, 8026–8037 (2019)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "64. Stuart, T. et al. Comprehensive integration of single-cell data. Cell 177, 1888–1902.e21 (2019)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "65. Kingma, D. P. & Ba, J. Adam: a method for stochastic optimization. In Proc. 3rd International Conference on Learning Representations (ICLR, 2014)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "66. Zhang, L. et al. Noise drives sharpening of gene expression boundaries in the zebrafish hindbrain. Mol. Syst. Biol. 8, 613 (2012)."
+    },
+    {
+      "page": 15,
+      "type": "ref_text",
+      "text": "67. Sha, Y. yutongo/TIGON: TIGON v1.0.0 (v1.0.0). Zenodo [https://doi.org/10.5281/zenodo.10005456](https://doi.org/10.5281/zenodo.10005456)(2023)."
+    }
+  ]
+}

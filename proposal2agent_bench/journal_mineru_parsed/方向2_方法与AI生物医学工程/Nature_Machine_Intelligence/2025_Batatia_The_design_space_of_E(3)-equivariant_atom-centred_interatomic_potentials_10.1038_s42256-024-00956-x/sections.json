@@ -1,0 +1,137 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Machine_Intelligence/2025_Batatia_The_design_space_of_E(3)-equivariant_atom-centred_interatomic_potentials_10.1038_s42256-024-00956-x.pdf",
+  "sections": [
+    {
+      "heading": "The design space of E(3)-equivariant atom-centred interatomic potentials",
+      "level": 1,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "Multi-ACE",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "Coupling of channels",
+      "level": 2,
+      "page": 3,
+      "block_index": 19
+    },
+    {
+      "heading": "Interpreting models as Multi-ACE",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "Message passing as a chemically inspired sparsification",
+      "level": 2,
+      "page": 4,
+      "block_index": 13
+    },
+    {
+      "heading": "Choices in the equivariant interatomic potential design space",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "One-particle basis",
+      "level": 2,
+      "page": 5,
+      "block_index": 12
+    },
+    {
+      "heading": "Nonlinear activations",
+      "level": 2,
+      "page": 6,
+      "block_index": 13
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 7,
+      "block_index": 6
+    },
+    {
+      "heading": "MPNN potentials",
+      "level": 2,
+      "page": 8,
+      "block_index": 23
+    },
+    {
+      "heading": "Semi-local states",
+      "level": 2,
+      "page": 8,
+      "block_index": 27
+    },
+    {
+      "heading": "Message-passing formalism",
+      "level": 2,
+      "page": 8,
+      "block_index": 31
+    },
+    {
+      "heading": "Equivariant messages",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "Body-ordered messages",
+      "level": 2,
+      "page": 9,
+      "block_index": 17
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 9,
+      "block_index": 25
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 9,
+      "block_index": 27
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 2
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 11,
+      "block_index": 27
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 11,
+      "block_index": 29
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 11,
+      "block_index": 31
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 11,
+      "block_index": 33
+    }
+  ]
+}

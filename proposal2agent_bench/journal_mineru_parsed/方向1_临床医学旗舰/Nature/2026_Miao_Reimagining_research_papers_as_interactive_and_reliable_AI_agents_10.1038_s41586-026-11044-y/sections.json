@@ -1,0 +1,233 @@
+{
+  "source": "方向1_临床医学旗舰/Nature/2026_Miao_Reimagining_research_papers_as_interactive_and_reliable_AI_agents_10.1038_s41586-026-11044-y.pdf",
+  "sections": [
+    {
+      "heading": "Reimagining research papers as interactive and reliable AI agents",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Overview of Paper2Agent",
+      "level": 2,
+      "page": 2,
+      "block_index": 3
+    },
+    {
+      "heading": "AlphaGenome agent for genomics",
+      "level": 2,
+      "page": 2,
+      "block_index": 14
+    },
+    {
+      "heading": "Scanpy agent for single-cell analysis",
+      "level": 2,
+      "page": 5,
+      "block_index": 5
+    },
+    {
+      "heading": "Large-scale evaluation of Paper2Agent",
+      "level": 2,
+      "page": 5,
+      "block_index": 11
+    },
+    {
+      "heading": "Paper agents collaborate for discovery",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "Discussion",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "Online content",
+      "level": 2,
+      "page": 8,
+      "block_index": 6
+    },
+    {
+      "heading": "Article",
+      "level": 2,
+      "page": 9,
+      "block_index": 0
+    },
+    {
+      "heading": "Details on implementing Paper2Agent",
+      "level": 2,
+      "page": 10,
+      "block_index": 1
+    },
+    {
+      "heading": "Generation and analysis of AlphaGenome agent",
+      "level": 2,
+      "page": 10,
+      "block_index": 18
+    },
+    {
+      "heading": "Benchmarking the AlphaGenome agent against Claude + Repo and Biomni",
+      "level": 2,
+      "page": 10,
+      "block_index": 20
+    },
+    {
+      "heading": "Article",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "Generation and analysis of TISSUE agent",
+      "level": 2,
+      "page": 11,
+      "block_index": 9
+    },
+    {
+      "heading": "Generation and analysis of Scanpy agent",
+      "level": 2,
+      "page": 11,
+      "block_index": 11
+    },
+    {
+      "heading": "Large-scale evaluation of Paper2Agent",
+      "level": 2,
+      "page": 11,
+      "block_index": 16
+    },
+    {
+      "heading": "AI co-scientist analysis for causal-gene prioritization at the [rs887314](https://www.ncbi.nlm.nih.gov/snp/?term=rs887314) locus for psoriasis",
+      "level": 2,
+      "page": 12,
+      "block_index": 6
+    },
+    {
+      "heading": "Agent availability",
+      "level": 2,
+      "page": 12,
+      "block_index": 8
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 12,
+      "block_index": 10
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 12,
+      "block_index": 12
+    },
+    {
+      "heading": "Article",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 13,
+      "block_index": 2
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 13,
+      "block_index": 11
+    },
+    {
+      "heading": "A Paper2Agent automatically generates TISSUE MCP server and agent",
+      "level": 2,
+      "page": 14,
+      "block_index": 0
+    },
+    {
+      "heading": "B TISSUE agent offers Q&A support that guides researchers in applying TISSUE effectively",
+      "level": 2,
+      "page": 14,
+      "block_index": 2
+    },
+    {
+      "heading": "C TISSUE agent produces identical results to those of human researchers",
+      "level": 2,
+      "page": 14,
+      "block_index": 5
+    },
+    {
+      "heading": "D TISSUE MCP resources provide a structured format for spatial transcriptomics data used in TISSUE",
+      "level": 2,
+      "page": 14,
+      "block_index": 11
+    },
+    {
+      "heading": "Article",
+      "level": 2,
+      "page": 15,
+      "block_index": 0
+    },
+    {
+      "heading": "natureportfolio",
+      "level": 1,
+      "page": 16,
+      "block_index": 1
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 2,
+      "page": 16,
+      "block_index": 4
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 16,
+      "block_index": 6
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 17,
+      "block_index": 0
+    },
+    {
+      "heading": "Research involving human participants, their data, or biological material",
+      "level": 2,
+      "page": 17,
+      "block_index": 3
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 17,
+      "block_index": 16
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 17,
+      "block_index": 22
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 18,
+      "block_index": 1
+    },
+    {
+      "heading": "Plants",
+      "level": 2,
+      "page": 18,
+      "block_index": 4
+    }
+  ]
+}

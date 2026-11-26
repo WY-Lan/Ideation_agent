@@ -1,0 +1,443 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Journal_of_the_American_Medical_Informatics_Association/2026_Brown_Gaps_in_artificial_intelligence_research_for_rural_health_in_the_United_States_a_10.1093_jamia_ocaf206.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "1. Lyons PG, Hofford MR, Yu SC, et al. Factors associated with variability in the performance of a proprietary sepsis prediction model across 9 networked hospitals in the US. JAMA Intern Med. 2023;183:611-612."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "2. Brown KE, Malin BA, Davis SE. Rural medical centers struggle to produce well-calibrated clinical prediction models: data augmentation can help. medRxiv. 2025.06.16.25329699. 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "3. Ambulance Fee Schedule & ZIP Code Files j CMS [Internet]. [https://www.cms.gov/medicare/payment/fee-schedules/ambulance](https://www.cms.gov/medicare/payment/fee-schedules/ambulance)[accessed February 8, 2024]."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "4. Bureau UC. Census.gov. Urban and Rural. [https://www.census.gov/programs-surveys/geography/guidance/geo-areas/urban-rural.html](https://www.census.gov/programs-surveys/geography/guidance/geo-areas/urban-rural.html) [accessed July 15, 2025]."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "5. Rural-Urban Continuum Codes j Economic Research Service [Internet]. [https://www.ers.usda.gov/data-products/rural-urban-continuum-codes](https://www.ers.usda.gov/data-products/rural-urban-continuum-codes) [accessed September 23, 2025]."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "6. How We Define Rural j HRSA [Internet]. [https://www.hrsa.gov/rural-health/about-us/what-is-rural](https://www.hrsa.gov/rural-health/about-us/what-is-rural) [accessed March 11, 2025]."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "7. Newgard CD, Newgard CD, Fu R, et al. Evaluation of rural vs urban trauma patients served by 9-1-1 emergency medical services. JAMA Surg. 2017;152:11-18."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "8. Gonzales S, Mullen MT, Skolarus L, Thibault DP, Udoeyo U, Willis AW. Progressive rural–urban disparity in acute stroke care. Neurology. 2017;88:441-448."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "9. Henley SJ, Anderson RN, Thomas CC, Massetti GM, Peaker B, Richardson LC. Invasive Cancer Incidence, 2004–2013, and Deaths, 2006–2015, in Nonmetropolitan and Metropolitan Counties– United States. MMWR Surveill Summ. 2017;66:1."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "10. Goodfellow A, Ulloa JG, Dowling PT, et al. Predictors of primary care physician practice location in underserved urban or rural areas in the United States: a systematic literature review. Acad Med. 2016;91:1313-1321."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "11. Gong G, Phillips SG, Hudson C, Curti D, Philips BU. Higher US rural mortality rates linked to socioeconomic status, physician shortages, and lack of health insurance. Health Aff (Millwood). 2019;38:2003-2010."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "12. Rabinowitz HK, Rabinowitz HK, Paynter NP, Paynter NP. The rural vs urban practice decision. JAMA. 2002;287:113-113."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "13. Frohne N, Sarap M, Alseidi A, Buckingham L, Parikh PP. Why interested surgeons are not choosing rural surgery: what can we do now? J Surg Res. 2021;263:258-264."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "14. Brumbaugh B, Goldman N, Nambudiri V, LaChance AH. The resident physician shortage reduction act: an opportunity to address the rural dermatology workforce deficit. J Am Acad Dermatol. 2022;87:1461-1464."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "15. Reiter M, Wen LS, Allen BW. The emergency medicine workforce: profile and projections. J Emerg Med. 2016;50:690-693."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "16. Kaufman BG, Thomas SR, Randolph RK, et al. The rising rate of rural hospital closures. J Rural Health. 2016;32:35-43."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "17. McCarthy S, Moore D, Smedley WA, et al. Impact of rural hospital closures on health-care access. J Surg Res. 2021;258:170-178."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "18. Wishner J, Solleveld P, Rudowitz R, Paradise J, Antonisse L. A look at rural hospital closures and implications for access to care. 2016. [https://www.kff.org/medicaid/a-look-at-rural-hospital-clo-sures-and-implications-for-access-to-care/](https://www.kff.org/medicaid/a-look-at-rural-hospital-closures-and-implications-for-access-to-care/) [accessed April 26, 2024]."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "19. Malone TL, Planey AM, Bozovich LB, Thompson KW, Holmes GM. The economic effects of rural hospital closures. Health Serv Res. 2022;57:614-623."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "20. Nelb R. Additional hospital uncompensated care costs projected under proposed senate revisions to HR. Policy. 2025. [https://essen-tialhospitals.org/estimated-effects-of-h-r-1-on-hospital-uncom-pensated-care-costs-2/](https://essentialhospitals.org/estimated-effects-of-h-r-1-on-hospital-uncompensated-care-costs-2/) [accessed August 2, 2025]."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "21. Hindman DB. The rural-urban digital divide. J Mass Commun Q. 2000;77:549-560."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "22. Lee HY, Kanthawala S, Choi EY, Kim YS. Rural and non-rural digital divide persists in older adults: internet access, usage, and attitudes toward technology. Gerontechnology. 2021;20:1-9."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "23. Choi EY, Kanthawala S, Kim YS, Lee HY. Urban/rural digital divide exists in older adults: does it vary by racial/ethnic groups? J Appl Gerontol. 2022;41:1348-1356."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "24. Olson K, Phillips A, Smyth JD, Stenger R. The urban–rural digital divide in internet access and online activities during the COVID-19 pandemic. Rural Sociol. 2025;90:e70012."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "25. Greenberg AJ, Haney D, Blake KD, Moser RP, Hesse BW. Differences in access to and use of electronic personal health information between rural and urban residents in the United States. J Rural Health. 2018;34:s30-S38."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "26. Galagedarage TM, Salman A. Issues in internet adoption and rural development: theory of the diffusion of innovation. J Dev Commun. 2015;26:10."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "27. Liu NT, Salinas J. Machine learning for predicting outcomes in trauma. Shock Inj Inflamm Sepsis Lab Clin Approaches. 2017;48:504-510."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "28. Li Y, Padman R. Enhancing end-stage renal disease outcome pre-diction: a multisourced data-driven approach. J Am Med Inform Assoc. 2026;33:26-36. [https://doi.org/10.1093/jamia/ocaf118](https://doi.org/10.1093/jamia/ocaf118)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "29. Singh K, Shah NH, Vickers AJ. Assessing the net benefit of machine learning models in the presence of resource constraints. J Am Med Inform Assoc. 2023;30:668-673."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "30. Liu S, McCoy AB, Wright AP, et al. Leveraging large language models for generating responses to patient messages-a subjective analysis. J Am Med Inform Assoc. 2024;31:1367-1379."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "31. Corbin CK, Maclay R, Acharya A, et al. DEPLOYR: a technical framework for deploying custom real-time machine learning models into the electronic medical record. J Am Med Inform Assoc. 2023;30:1532-1542."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "32. Salwei ME, Davis SE, Reale C, et al. Human-centered design of an artificial intelligence monitoring system: the Vanderbilt Algorithmovigilance Monitoring and Operations System. JAMIA Open. 2025;8:ooaf136. [https://doi.org/10.1093/jamiaopen/ooaf136](https://doi.org/10.1093/jamiaopen/ooaf136)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "33. Lasko TA, Strobl EV, Stead WW. Why do probabilistic clinical models fail to transport between sites. NPJ Digit Med. 2024;7:53-58."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "34. Davis SE, Lasko TA, Chen G, Siew ED, Matheny ME. Calibration drift in regression and machine learning models for acute kidney injury. J Am Med Inform Assoc. 2017;24:1052-1061."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "35. Davis SE, Dorn C, Park DJ, Matheny ME. Emerging algorithmic bias: fairness drift as the next dimension of model maintenance and sustainability. J Am Med Inform Assoc. 2025;32:845-854."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "36. Davis SE, Greevy RA, Fonnesbeck C, Lasko TA, Walsh CG, Matheny ME. A nonparametric updating method to correct clinical prediction model drift. J Am Med Inform Assoc. 2019;26: 1448-1457."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "37. Krometis LA, Gohlke J, Kolivras K, Satterwhite E, Marmagas SW, Marr LC. Environmental health disparities in the central Appalachian region of the United States. Rev Environ Health. 2017;32: 253-266."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "38. Oakden-Rayner L, Dunnmon J, Carneiro G, Re C. Hidden stratification causes clinically meaningful failures in machine learning for medical imaging. Proceedings of the ACM Conference on Health, Inference, and Learning. ACM; 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "39. Seah J, Tang C, Buchlak QD, et al. Do comprehensive deep learning algorithms suffer from hidden stratification? A retrospective study on pneumothorax detection in chest radiography. BMJ Open. 2021;11:e053024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "40. Tricco AC, Lillie E, Zarin W, et al. PRISMA extension for scoping reviews (PRISMA-ScR): checklist and explanation. Ann Intern Med. 2018;169:467-473."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "41. Burde H. THE HITECH ACT: an overview. AMA J Ethics. 2011;13:172-175."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "42. Cecchetti A, Cecchetti A, Cecchetti AA. Why introduce machine learning to rural health care. Marshall J Med. 2018;4:3-7."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "43. Manemann SM, St Sauver JL, Liu H, et al. Longitudinal cohorts for harnessing the electronic health record for disease prediction in a US population. BMJ Open. 2021;11:e044353."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "44. Covidence Systematic Review Software [Internet]. Veritas Health Innovation; 2013. [www.covidence.org](http://www.covidence.org) [accessed March 1, 2024]."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "45. Silva DD, Alahakoon D. An artificial intelligence life cycle: from conception to production. Patterns [Internet]. 2022;3:1–11. [cited April 25, 2025] [https://www.cell.com/patterns/abstract/S2666-3899(22)00074-5](https://www.cell.com/patterns/abstract/S2666-3899%2822%2900074-5)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "46. The “All of Us” Research Program. N Engl J Med. 2019;381:668–676."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "47. Vedomske MA, Brown DE, Harrison JH. Random forests on ubiquitous data for heart failure 30-day readmissions prediction. 2013 12th International Conference on Machine Learning and Applications. IEEE; 2013:415-421."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "48. Sridhar S, Whitaker B, Mouat-Hunter A, McCrory B. Predicting length of stay using machine learning for total joint replacements performed at a rural community hospital. PLoS One. 2022;17: e0277479."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "49. Price BS, Khodaverdi M, Halasz A, et al. Predicting increases in COVID-19 incidence to identify locations for targeted testing in West Virginia: a machine learning enhanced approach. PLoS One. 2021;16:e0259538."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "50. McGarvey RG, Thorsen A, Thorsen ML, Reddy RM. Measuring efficiency of community health centers: a multi-model approach considering quality of care and heterogeneous operating environments. Health Care Manag Sci. 2019;22:489-511."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "51. Krumrei NJ, Park MS, Cotton BA, Zielinski MD. Comparison of massive blood transfusion predictive models in the rural setting. J Trauma Acute Care Surg. 2012;72:211-215."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "52. Kasturi SN, Park J, Wild D, Khan B, Haggstrom DA, Grannis S. Predicting COVID-19–related health care resource utilization across a statewide patient population: model development study. J Med Internet Res. 2021;23:e31337."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "53. Gildersleeve R, Cooper P. Development of an automated, real time surveillance tool for predicting readmissions at a community hospital. Appl Clin Inform. 2013;4:153-169."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "54. Dong W, Bensken WP, Kim U, Rose J, Berger NA, Koroukian SM. Phenotype discovery and geographic disparities of late-stage breast cancer diagnosis across US counties: a machine learning approach. Cancer Epidemiol Biomarkers Prev. 2022;31:66-76."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "55. Dong S, Feric Z, Li X, et al. A hybrid approach to identifying key factors in environmental health studies. 2018 IEEE International Conference on Big Data (Big Data). IEEE; 2018:2855-2862."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "56. Desai J, Saman D, Sperl-Hillen JM, et al. Implementing a prediabetes clinical decision support system in a large primary care system:"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "design, methods, and pre-implementation results. Contemp Clin Trials. 2022;114:106686."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "57. Abu Lekham L, Wang Y, Hey E, Khasawneh MT. Multi-label text mining to identify reasons for appointments to drive population health analytics at a primary care setting. Neural Comput & Appl. 2022;34:14971-15005."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "58. Abu Lekham L, Wang Y, Hey E, Khasawneh MT. Multi-criteria text mining model for COVID-19 testing reasons and symptoms and temporal predictive model for COVID-19 test results in rural communities. Neural Comput Appl. 2022;34:7523-7536."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "59. Abedi V, Lambert C, Chaudhary D, et al. Defining the age of young ischemic stroke using data-driven approaches. J Clin Med. 2023;12:2600."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "60. Backonja U, Park S, Kurre A, et al. Supporting rural public health practice to address local-level social determinants of health across Northwest states: development of an interactive visualization dashboard. J Biomed Inform. 2022;129:104051."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "61. Bekemeier B, Park S, Backonja U, Ornelas I, Turner AM. Data, capacity-building, and training needs to address rural health inequities in the Northwest United States: a qualitative study. J Am Med Inform Assoc. 2019;26:825-834."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "62. Cecchetti AA, Bhardwaj N, Murughiyan U, Kothakapu G, Sundaram U. Fueling clinical and translational research in appalachia: informatics platform approach. JMIR Med Inform. 2020;8:e17962."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "63. DeVoe JE, Gold R, Cottrell E, et al. The ADVANCE network: accelerating data value across a national community health center network. J Am Med Inform Assoc. 2014;21:591-595."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "64. DeVoe JE, Sears A. The OCHIN community information network: bringing together community health centers, information technology, and data to support a patient-centered medical village. J Am Board Fam Med. 2013;26:271-278."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "65. Harris DR, Harper TJ, Henderson DW, Henry KW, Talbert JC. Informatics-based challenges of building collaborative healthcare research and analysis networks from rural community health centers. 2016 IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI). IEEE; 2016:513-516."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "66. Kunjan K, Toscos T, Turkcan A, Doebbeling BN. A multidimensional data warehouse for community health centers. AMIA Annual Symposium Proceedings. 2015:1976."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "67. Langabeer JR, Champagne-Langabeer T, Smith D. Developing a rural, community-based registry for cardiovascular quality improvement. Qual Manag Health Care. 2018;27:209-214."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "68. Likumahuwa S, Song H, Singal R, et al. Building research infrastructure in community health centers: a Community Health Applied Research Network (CHARN) report. J Am Board Fam Med. 2013;26:579-587."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "69. Romero L, Carneiro PB, Riley C, et al. Building capacity of community health centers to overcome data challenges with the development of an agile COVID-19 public health registry: a multistate quality improvement effort. J Am Med Inform Assoc. 2021;29:80-88."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "70. Rose J, Dong W, Kim U, et al. An informatics infrastructure to catalyze cancer control research and practice. Cancer Causes Control. 2022;33:899-911."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "71. Smith EA, Lapinski J, Lichty-Hess J, Pier K. Using health information technology and data to improve chronic disease outcomes in federally qualified health centers in Maryland. Prev Chronic Dis. 2016;13:E178."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "72. Hauschildt J, Lyon-Scott K, Sheppler CR, et al. Adoption of shared decision-making and clinical decision support for reducing cardiovascular disease risk in community health centers. JAMIA Open. 2023;6:ooad012."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "73. Anzalone AJ, Geary CR, Dai R, Watanabe-Galloway S, McClay JC, Campbell JR. Lower electronic health record adoption and interoperability in rural versus urban physician participants: a cross-sectional analysis from the CMS quality payment program. BMC Health Serv Res. 2025;25:128."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "74. Perez K, Wisniewski D, Ari A, Lee K, Lieneck C, Ramamonjiarivelo Z. Investigation into application of AI and telemedicine in rural communities: a systematic literature review. Healthcare. MDPI; 2025:324."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "75. Hardy J, Wyche S, Veinot T. Rural HCI research: definitions, distinctions, methods, and opportunities. Proc ACM Hum-Comput Interact. 2019;3:1-33."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "76. Blockeel H, Devos L, Fr�enay B, Nanfack G, Nijssen S. Decision trees: from efficient prediction to responsible AI. Front Artif Intell. 2023;6:1124553."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "77. Van Leeuwen KG, De Rooij M, Schalekamp S, Van Ginneken B, Rutten MJCM. How does artificial intelligence in radiology improve efficiency and health outcomes? Pediatr Radiol. 2022;52: 2087-2093."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "78. Casati B, Bjugn R. Structured electronic template for histopathology reporting on colorectal carcinoma resections: five-year followup shows sustainable long-term quality improvement. Arch Pathol Lab Med. 2012;136:652-656."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "79. Nandish S, Pratibha RJ, Nandini NM. Natural language processing approaches for automated multilevel and multiclass classification of breast lesions on free-text cytopathology reports. JCO Clin Cancer Inform. 2022;6:e2200036."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "80. Eng D, Eng D, Khandwala N, et al. Artificial intelligence algorithm improves radiologist performance in skeletal age assessment: a prospective multicenter randomized controlled trial. Radiology. 2021;301:692–699."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "81. Boland GWL. The impact of teleradiology in the United States over the last decade: driving consolidation and commoditization of radiologists and radiology services. Clin Radiol. 2009;64: 457-460."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "82. Moons KGM, Kengne AP, Grobbee DE, et al. Risk prediction models: II. External validation, model updating, and impact assessment. Heart. 2012;98:691-698."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "83. Pollard TJ, Johnson AEW, Raffa JD, Celi LA, Mark RG, Badawi O. The eICU Collaborative Research Database, a freely available multi-center database for critical care research. Sci Data. 2018;5:180178."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "84. Mehrabi N, Morstatter F, Saxena N, Lerman K, Galstyan A. A survey on bias and fairness in machine learning. ACM Comput Surv. 2022;54:1-35."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "85. Liu Y, Stouffs R, Theng Y. Development of synthetic patient data to support urban planning for public health. In: Werner L, Koering D, eds. Nanyang Technological University; 2020:315-322."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "86. Xu J, Glicksberg BS, Su C, Walker P, Bian J, Wang F. Federated learning for healthcare informatics. J Healthc Inform Res. 2021;5:1-19."
+    }
+  ]
+}

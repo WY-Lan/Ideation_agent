@@ -1,0 +1,233 @@
+{
+  "source": "arXiv_2508.02833_TIC_GRPO_Provable_and_Efficient_Optimization_for_R.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Yuntao Bai, Andy Jones, Kamal Ndousse, Amanda Askell, Anna Chen, Nova DasSarma, Dawn Drain, Stanislav Fort, Deep Ganguli, Tom Henighan, et al. Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback. arXiv preprint arXiv:2204.05862, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Amrit Singh Bedi, Anjaly Parayil, Junyu Zhang, Mengdi Wang, and Alec Koppel. On the sample complexity and metastability of heavy-tailed policy search in continuous control. Journal of Machine Learning Research, 25(39):1–58, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Xiangxiang Chu, Hailang Huang, Xiao Zhang, Fei Wei, and Yong Wang. GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning. arXiv preprint arXiv:2504.02546, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Muzhi Dai, Chenxu Yang, and Qingyi Si. S-GRPO: Early Exit via Reinforcement Learning in Reasoning Models. arXiv preprint arXiv:2505.07686, 2025a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Qiming Dai, Yin Liu, Junyu Zhang, and Zaiwen Wen. Non-Asymptotic Global Convergence of PPO-Clip. arXiv preprint arXiv:2512.16565, 2025b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "DeepSeek-AI, Aixin Liu, Aoxue Mei, Bangcai Lin, Bing Xue, Bingxuan Wang, Bingzheng Xu, Bochao Wu, Bowei Zhang, Chaofan Lin, et al. DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models. arXiv preprint arXiv:2512.02556, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yuhao Ding, Junzi Zhang, and Javad Lavaei. On the Global Optimum Convergence of Momentumbased Policy Gradient. arXiv preprint arXiv:2110.10116, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ryan Greenblatt, Carson Denison, Benjamin Wright, Fabien Roger, Monte MacDiarmid, Sam Marks, Johannes Treutlein, Tim Belonax, Jack Chen, David Duvenaud, et al. Alignment faking in large language models. arXiv preprint arXiv:2412.14093, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt. Measuring Mathematical Problem Solving With the MATH Dataset. arXiv preprint arXiv:2103.03874, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zixuan Huang, Yikun Ban, Lean Fu, Xiaojie Li, Zhongxiang Dai, Jianxin Li, and Deqing Wang. Adaptive Batch-Wise Sample Scheduling for Direct Preference Optimization. arXiv preprint arXiv:2506.17252, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zixuan Huang, Xin Xia, Yuxi Ren, Jianbin Zheng, Xuanda Wang, Zhixia Zhang, Hongyan Xie, Songshi Liang, Zehao Chen, Xuefeng Xiao, Fuzhen Zhuang, Jianxin Li, Deqing Wang, and Yikun Ban. Does Your Reasoning Model Implicitly Know When to Stop Thinking? arXiv preprint arXiv:2602.08354, 2026a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zixuan Huang, Xin Xia, Yuxi Ren, Jianbin Zheng, Xuefeng Xiao, Hongyan Xie, Li Huaqiu, Songshi Liang, Zhongxiang Dai, Fuzhen Zhuang, Jianxin Li, Yikun Ban, and Deqing Wang. Real-Time Aligned Reward Model beyond Semantics. arXiv preprint arXiv:2601.22664, 2026b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Naman Jain, King Han, Alex Gu, Wen-Ding Li, Fanjia Yan, Tianjun Zhang, Sida Wang, Armando Solar-Lezama, Koushik Sen, and Ion Stoica. LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code. arXiv preprint arXiv:2403.07974, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ruinan Jin, Shuai Li, and Baoxiang Wang. On Stationary Point Convergence of PPO-Clip. In International Conference on Learning Representations, 2024a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ruinan Jin, Xiao Li, Yaoliang Yu, and Baoxiang Wang. A Comprehensive Framework for Analyzing the Convergence of Adam: Bridging the Gap with SGD. arXiv preprint arXiv:2410.04458, 2024b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ruinan Jin, Difei Cheng, Ling Chen, Jun Luo, Hao Zhou, and Youzhi Zhang. Adam under Generalized Smoothness with Second-Moment-Type Stochastic Gradients. arXiv preprint arXiv:2609.37787, 2026."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Diederik P. Kingma and Jimmy Ba. Adam: A Method for Stochastic Optimization. arXiv preprint arXiv:1412.6980, 2014."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Jia Li, Edward Beeching, Lewis Tunstall, Ben Lipkin, Roman Soletskyi, Shengyi Huang, Kashif Rasul, Longhui Yu, Albert Q. Jiang, Ziju Shen, Zihan Qin, Bin Dong, Li Zhou, Yann Fleureau, Guillaume Lample, and Stanislas Polu. NuminaMath: The Largest Public Dataset in AI4Maths with 860K Pairs of Competition Math Problems and Solutions. Technical report, Project Numina, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Long Li, Zhijian Zhou, Jiaran Hao, Jason Klein Liu, Yanting Miao, Wei Pang, Xiaoyu Tan, Wei Chu, Zhe Wang, Shirui Pan, Chao Qu, and Yuan Qi. The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward. arXiv preprint arXiv:2509.07430, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, and Karl Cobbe. Let’s Verify Step by Step. arXiv preprint arXiv:2305.20050, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zhiming Lin, Kai Zhao, Sophie Zhang, Peilai Yu, and Canran Xiao. CEC-Zero: Zero-supervision character error correction with self-generated rewards. Proceedings of the AAAI Conference on Artificial Intelligence, 40(28):23612–23620, 2026. doi: 10.1609/aaai.v40i28.39534."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zichen Liu, Changyu Chen, Wenjun Li, Penghui Qi, Tianyu Pang, Chao Du, Wee Sun Lee, and Min Lin. Understanding R1-Zero-Like Training: A Critical Perspective. arXiv preprint arXiv:2503.20783, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Mathematical Association of America. American Invitational Mathematics Examination (AIME). MAA Invitational Competitions, n.d. Accessed September 20, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal Policy Optimization Algorithms. arXiv preprint arXiv:1707.06347, 2017."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei Zhang, Mingchuan Zhang, Y. K. Li, Y. Wu, and Daya Guo. DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models. arXiv preprint arXiv:2402.03300, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Guangming Sheng, Chi Zhang, Zilingfeng Ye, Xibin Wu, Wang Zhang, Ru Zhang, Yanghua Peng, Haibin Lin, and Chuan Wu. HybridFlow: A Flexible and Efficient RLHF Framework. arXiv preprint arXiv:2409.19256, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Joe Suk and Yaqi Duan. On the optimization dynamics of RLVR: Gradient gap and step size thresholds. arXiv preprint arXiv:2510.08539, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Bohan Wang, Jingwen Fu, Huishuai Zhang, Nanning Zheng, and Wei Chen. Closing the gap between the upper bound and lower bound of Adam’s iteration complexity. In Advances in Neural Information Processing Systems, volume 36, pages 39006–39032, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Huaqing Xiong, Tengyu Xu, Yingbin Liang, and Wei Zhang. Non-asymptotic Convergence of Adamtype Reinforcement Learning Algorithms under Markovian Sampling. Proceedings of the AAAI Conference on Artificial Intelligence, 35(12):10460–10468, 2021. doi: 10.1609/aaai.v35i12.17252."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "An Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo Zheng, Bowen Yu, Chang Gao, Chengen Huang, Chenxu Lv, et al. Qwen3 Technical Report. arXiv preprint arXiv:2505.09388, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Fengkai Yang, Zherui Chen, Xiaohan Wang, Xiaodong Lu, Jiajun Chai, Guojun Yin, Wei Lin, Shuai Ma, Fuzhen Zhuang, Deqing Wang, Yaodong Yang, Jianxin Li, and Yikun Ban. Your Group-Relative Advantage Is Biased. arXiv preprint arXiv:2601.08521, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Deheng Ye, Zhao Liu, Mingfei Sun, Bei Shi, Peilin Zhao, Hao Wu, Hongsheng Yu, Shaojie Yang, Xipeng Wu, Qingwei Guo, et al. Mastering Complex Control in MOBA Games with Deep Reinforcement Learning. Proceedings of the AAAI Conference on Artificial Intelligence, 34(04): 6672–6679, 2020. doi: 10.1609/aaai.v34i04.6144."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Qiying Yu, Zheng Zhang, Ruofei Zhu, Yufeng Yuan, Xiaochen Zuo, Yu Yue, Weinan Dai, Tiantian Fan, Gaohong Liu, Lingjun Liu, et al. DAPO: An Open-Source LLM Reinforcement Learning System at Scale. arXiv preprint arXiv:2503.14476, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Rui Yuan, Robert M Gower, and Alessandro Lazaric. A general sample complexity analysis of vanilla policy gradient. In International Conference on Artificial Intelligence and Statistics, volume 151 of Proceedings of Machine Learning Research, pages 3332–3380. PMLR, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Shuang Zeng, Xinyuan Chang, Mengwei Xie, Xinran Liu, Yifan Bai, Zheng Pan, Mu Xu, Xing Wei, and Ning Guo. FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving. arXiv preprint arXiv:2505.17685, 2025a."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Shuang Zeng, Dekang Qi, Xinyuan Chang, Feng Xiong, Shichao Xie, Xiaolong Wu, Shiyi Liang, Mu Xu, Xing Wei, and Ning Guo. JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation. arXiv preprint arXiv:2509.22548, 2025b."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Kaiqing Zhang, Alec Koppel, Hao Zhu, and Tamer Basar. Global convergence of policy gradient methods to (almost) locally optimal policies. SIAM Journal on Control and Optimization, 58(6): 3586–3612, 2020. doi: 10.1137/19M1288012."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Shenao Zhang, Boyi Liu, Zhaoran Wang, and Tuo Zhao. Model-based reparameterization policy gradient methods: Theory and practical algorithms. In Advances in Neural Information Processing Systems, volume 36, pages 68391–68419, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Zhixia Zhang, Zixuan Huang, Gongxun Li, Huaiyang Wang, Chengyi Yuan, Xin Xia, Deqing Wang, Fuzhen Zhuang, Shuai Ma, Ning Ding, Yaodong Yang, Jianxin Li, and Yikun Ban. Heterogeneous Agent Collaborative Reinforcement Learning. arXiv preprint arXiv:2603.02604, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Chujie Zheng, Shixuan Liu, Mingze Li, Xiong-Hui Chen, Bowen Yu, Chang Gao, Kai Dang, Yuqiong Liu, Rui Men, An Yang, Jingren Zhou, and Junyang Lin. Group Sequence Policy Optimization. arXiv preprint arXiv:2507.18071, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yixiao Zhou, Ziyu Zhao, Dongzhou Cheng, Zhiliang Wu, Jie Gui, Yi Yang, Fei Wu, Yu Cheng, and Hehe Fan. Dropping Experts, Recombining Neurons: Retraining-Free Pruning for Sparse Mixture-of-Experts LLMs. In Christos Christodoulopoulos, Tanmoy Chakraborty, Carolyn Rose, and Violet Peng, editors, Findings of the Association for Computational Linguistics: EMNLP 2025, pages 15169–15186, Suzhou, China, November 2025. Association for Computational Linguistics. ISBN 979-8-89176-335-7. doi: 10.18653/v1/2025.findings-emnlp.820."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Yixiao Zhou, Yang Li, Dongzhou Cheng, Hehe Fan, and Yu Cheng. Look Inward to Explore Outward: Learning Temperature Policy from LLM Internal States via Hierarchical RL. arXiv preprint arXiv:2602.13035, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Banghua Zhu, Michael Jordan, and Jiantao Jiao. Principled reinforcement learning with human feedback from pairwise or k-wise comparisons. In International Conference on Machine Learning, volume 202 of Proceedings of Machine Learning Research, pages 43037–43067. PMLR, 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Chunzheng Zhu, Yangfang Lin, Shen Chen, Yijun Wang, and Jianxin Lin. MedEyes: Learning Dynamic Visual Focus for Medical Progressive Diagnosis. arXiv preprint arXiv:2511.22018, 2025a."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Chunzheng Zhu, Yangfang Lin, Jialin Shao, Jianxin Lin, and Yijun Wang. Pathology-Aware Prototype Evolution via LLM-Driven Semantic Disambiguation for Multicenter Diabetic Retinopathy Diagnosis. In Proceedings of the 33rd ACM International Conference on Multimedia, pages 9196–9205, 2025b. doi: 10.1145/3746027.3754562."
+    }
+  ]
+}

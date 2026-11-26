@@ -1,0 +1,239 @@
+{
+  "source": "arXiv_2605.12339_BSO_Safety_Alignment_Is_Density_Ratio_Matching.pdf",
+  "sections": [
+    {
+      "heading": "BSO: Safety Alignment Is Density Ratio Matching",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 10
+    },
+    {
+      "heading": "2 Background",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "2.1 Preference Alignment",
+      "level": 2,
+      "page": 2,
+      "block_index": 8
+    },
+    {
+      "heading": "2.2 Safety Alignment",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "2.3 Density Ratio Matching",
+      "level": 2,
+      "page": 3,
+      "block_index": 12
+    },
+    {
+      "heading": "3 Method",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "3.1 Problem Setup",
+      "level": 2,
+      "page": 4,
+      "block_index": 1
+    },
+    {
+      "heading": "3.2 Safety-Aware Density Ratio",
+      "level": 2,
+      "page": 4,
+      "block_index": 14
+    },
+    {
+      "heading": "3.3 Bregman Ratio Matching for Safety Alignment",
+      "level": 2,
+      "page": 5,
+      "block_index": 0
+    },
+    {
+      "heading": "3.4 Recovering SafeDPO as a Special Case",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "3.5 Practical Algorithms",
+      "level": 2,
+      "page": 5,
+      "block_index": 20
+    },
+    {
+      "heading": "3.6 Safety-Aware Bregman Generator Design",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 2
+    },
+    {
+      "heading": "4.1 Experiment setup",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "4.2 Main results",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "4.3 Effect of safety penalty C",
+      "level": 2,
+      "page": 8,
+      "block_index": 2
+    },
+    {
+      "heading": "4.4 Effect of SBA amplification parameter λ",
+      "level": 2,
+      "page": 9,
+      "block_index": 1
+    },
+    {
+      "heading": "5 Conclusion",
+      "level": 2,
+      "page": 9,
+      "block_index": 4
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "A Additional Background on Alignment Methods",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "A.1 Preference Alignment",
+      "level": 2,
+      "page": 11,
+      "block_index": 3
+    },
+    {
+      "heading": "A.2 Safety Alignment",
+      "level": 2,
+      "page": 11,
+      "block_index": 12
+    },
+    {
+      "heading": "B Mathematical proofs",
+      "level": 2,
+      "page": 12,
+      "block_index": 4
+    },
+    {
+      "heading": "B.1 Proof for Prop 1",
+      "level": 2,
+      "page": 12,
+      "block_index": 5
+    },
+    {
+      "heading": "B.2 Proof for Theorem 1",
+      "level": 2,
+      "page": 12,
+      "block_index": 17
+    },
+    {
+      "heading": "B.3 Proof for Theorem 2",
+      "level": 2,
+      "page": 13,
+      "block_index": 5
+    },
+    {
+      "heading": "C Details of Gradient Analysis",
+      "level": 2,
+      "page": 13,
+      "block_index": 20
+    },
+    {
+      "heading": "D Details of Bregman generator analysis",
+      "level": 2,
+      "page": 14,
+      "block_index": 19
+    },
+    {
+      "heading": "KLIEP. The generator is",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "E LLM-based evaluation",
+      "level": 2,
+      "page": 16,
+      "block_index": 12
+    },
+    {
+      "heading": "E.1 Training runtime",
+      "level": 2,
+      "page": 17,
+      "block_index": 3
+    },
+    {
+      "heading": "F Experimental Details",
+      "level": 2,
+      "page": 17,
+      "block_index": 5
+    },
+    {
+      "heading": "F.1 Hyperparams",
+      "level": 2,
+      "page": 17,
+      "block_index": 6
+    },
+    {
+      "heading": "F.2 Prompts used in LLM-based evaluation",
+      "level": 2,
+      "page": 17,
+      "block_index": 8
+    },
+    {
+      "heading": "Helpfulness prompt.",
+      "level": 2,
+      "page": 17,
+      "block_index": 11
+    },
+    {
+      "heading": "Safety prompt.",
+      "level": 2,
+      "page": 18,
+      "block_index": 13
+    },
+    {
+      "heading": "G Limitations and Broader Impacts",
+      "level": 2,
+      "page": 19,
+      "block_index": 0
+    }
+  ]
+}

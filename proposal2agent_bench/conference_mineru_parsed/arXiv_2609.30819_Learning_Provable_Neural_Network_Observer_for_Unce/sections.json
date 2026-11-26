@@ -1,0 +1,323 @@
+{
+  "source": "arXiv_2609.30819_Learning_Provable_Neural_Network_Observer_for_Unce.pdf",
+  "sections": [
+    {
+      "heading": "Learning Provable Neural Network Observer for Uncertain Dynamical Systems",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "2 Background and Motivation",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "3 Main Results",
+      "level": 2,
+      "page": 4,
+      "block_index": 4
+    },
+    {
+      "heading": "3.1 Method Development",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "3.2 Convergence and Stability Analysis",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "3.2.1 Point-Guided Lyapunov Optimization",
+      "level": 2,
+      "page": 6,
+      "block_index": 1
+    },
+    {
+      "heading": "3.2.2 Local Stability Radius and Probabilistic Coverage",
+      "level": 2,
+      "page": 6,
+      "block_index": 5
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "4.1 X-29 Training Efficiency and Ablation Study",
+      "level": 2,
+      "page": 7,
+      "block_index": 11
+    },
+    {
+      "heading": "4.2 Quad-UAV under Ground Effect",
+      "level": 2,
+      "page": 8,
+      "block_index": 2
+    },
+    {
+      "heading": "4.3 Disturbance Rejection in Fluid Environment",
+      "level": 2,
+      "page": 9,
+      "block_index": 5
+    },
+    {
+      "heading": "5 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 5
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "A Limitations and Future Work",
+      "level": 2,
+      "page": 14,
+      "block_index": 0
+    },
+    {
+      "heading": "B Structure of the Neural Network Observer",
+      "level": 2,
+      "page": 14,
+      "block_index": 3
+    },
+    {
+      "heading": "C Proof for Section 3",
+      "level": 2,
+      "page": 15,
+      "block_index": 2
+    },
+    {
+      "heading": "C.1 Proof of Lemma 3",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "C.2 Proof of Theorem 1",
+      "level": 2,
+      "page": 15,
+      "block_index": 10
+    },
+    {
+      "heading": "C.3 Proof of Corollary 1",
+      "level": 2,
+      "page": 16,
+      "block_index": 6
+    },
+    {
+      "heading": "C.4 Proof of Theorem 2",
+      "level": 2,
+      "page": 17,
+      "block_index": 0
+    },
+    {
+      "heading": "D Extension to LMI-Certified Neural Network Controllers",
+      "level": 2,
+      "page": 17,
+      "block_index": 21
+    },
+    {
+      "heading": "E Additional X-29 Capacity and Robustness Results",
+      "level": 2,
+      "page": 19,
+      "block_index": 3
+    },
+    {
+      "heading": "F Observer-Error Results",
+      "level": 2,
+      "page": 20,
+      "block_index": 0
+    },
+    {
+      "heading": "F.1 Quad-UAV",
+      "level": 2,
+      "page": 20,
+      "block_index": 1
+    },
+    {
+      "heading": "F.2 WaterLily",
+      "level": 2,
+      "page": 20,
+      "block_index": 4
+    },
+    {
+      "heading": "G Experimental Details",
+      "level": 2,
+      "page": 20,
+      "block_index": 7
+    },
+    {
+      "heading": "G.1 Experiment: Quad-UAV",
+      "level": 2,
+      "page": 20,
+      "block_index": 9
+    },
+    {
+      "heading": "G.2 Experiment: AUV in WaterLily",
+      "level": 2,
+      "page": 21,
+      "block_index": 4
+    },
+    {
+      "heading": "G.3 Experiment: X-29 Aircraft",
+      "level": 2,
+      "page": 21,
+      "block_index": 13
+    },
+    {
+      "heading": "G.4 Other Details",
+      "level": 2,
+      "page": 22,
+      "block_index": 10
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 23,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 23,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 23,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 23,
+      "block_index": 23
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 24,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 24,
+      "block_index": 22
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 25,
+      "block_index": 3
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 25,
+      "block_index": 12
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 25,
+      "block_index": 20
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 25,
+      "block_index": 24
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 26,
+      "block_index": 7
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 26,
+      "block_index": 16
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 26,
+      "block_index": 23
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 27,
+      "block_index": 0
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 27,
+      "block_index": 7
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 27,
+      "block_index": 16
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 28,
+      "block_index": 4
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 28,
+      "block_index": 13
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 28,
+      "block_index": 20
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 29,
+      "block_index": 3
+    }
+  ]
+}

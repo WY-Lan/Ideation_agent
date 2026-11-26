@@ -1,0 +1,223 @@
+{
+  "source": "方向1_临床医学旗舰/Nature/2026_Miao_Reimagining_research_papers_as_interactive_and_reliable_AI_agents_10.1038_s41586-026-11044-y.pdf",
+  "references_heading_detected": false,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "1. Avsec, Ž et al. Advancing regulatory variant effect prediction with AlphaGenome. Nature 649, 1206–1218 (2026)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "2. Wolf, F. A., Angerer, P. & Theis, F. J. SCANPY: large-scale single-cell gene expression data analysis. Genome Biol. 19, 15 (2018)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "3. Sun, E. D., Ma, R., Navarro Negredo, P., Brunet, A. & Zou, J. TISSUE: uncertainty-calibrated prediction of single-cell spatial transcriptomics improves downstream analyses. Nat. Methods 21, 444–454 (2024)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "4. Trisovic, A., Lau, M. K., Pasquier, T. & Crosas, M. A large-scale study on research code quality and execution. Sci. Data 9, 60 (2022)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "5. Gomes, D. G. et al. Why don’t we share data and code? Perceived barriers and benefits to public archiving practices. Proc. R. Soc. B 289, 20221113 (2022)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "6. Yao, S. et al. ReAct: synergizing reasoning and acting in language models. In Proc. 11th International Conference on Learning Representations (ICLR, 2023)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "7. Yuksekgonul, M. et al. Optimizing generative ai by backpropagating language model feedback. Nature 639, 609–616 (2025)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "8. Lu, C. et al. Towards end-to-end automation of AI research. Nature 651, 914–919 (2026)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "9. Swanson, K., Wu, W., Bulaong, N. L., Pak, J. E. & Zou, J. The virtual Lab of AI agents designs new SARS-CoV-2 nanobodies. Nature 646, 716–723 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "10. Gottweis, J. et al. Accelerating scientific discovery with Co-Scientist. Nature 655, 487–496 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "11. Ghareeb, A. E. et al. A multi-agent system for automating scientific discovery. Nature 655, 497–505 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "12. Huang, K. et al. Autonomous biomedical research with an artificial intelligence agent. Science 393, eadz4351 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "13. Alber, S. et al. Cellvoyager: AI CompBio agent generates new insights by autonomously analyzing biological data. Nat. Methods 23, 749–759 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "14. Qu, Y. et al. CRISPR-GPT for agentic automation of gene-editing experiments. Nat. Biomed. Eng. 10, 245–258 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "15. Seo, M., Baek, J., Lee, S. & Hwang, S. J. Paper2Code: automating code generation from scientific papers in machine learning. In Proc. 14th International Conference on Learning Representations 38867–38932 (ICLR, 2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "16. Movassaghi, C. S., Momenzadeh, A. & Meyer, J. G. From articles to code: on-demand generation of core algorithms from scientific publications. Bioinformatics 42, btag015 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "17. Hou, X., Zhao, Y. & Wang, H. Model context protocol (MCP): landscape, security threats, and future research directions. ACM Trans. Softw. Eng. Methodol. [https://doi.org/10.1145/3796519](https://doi.org/10.1145/3796519) (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "18. Nowakowski, P. et al. The collage authoring environment. Procedia Comput. Sci. 4, 608–617 (2011)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "19. Rule, A. et al. Ten simple rules for writing and sharing computational analyses in Jupyter Notebooks. PLoS Comput. Biol. 15, e1007007 (2019)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "20. Stojnic, R. & Taylor, R. Papers with Code is joining Facebook AI. Medium [https://medium.com/paperswithcode/papers-with-code-is-joining-facebook-ai-90b51055f694](https://medium.com/paperswithcode/papers-with-code-is-joining-facebook-ai-90b51055f694) (2019)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "21. Ragan-Kelley, B. et al. Binder 2.0-reproducible, interactive, sharable environments for science at scale. In Proc. 17th Python in Science Conference 113–120 (SciPy, 2018)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "22. Staubitz, T., Klement, H., Teusner, R., Renz, J. & Meinel, C. CodeOcean-a versatile platform for practical programming excercises in online environments. In 2016 IEEE Global Engineering Education Conference (EDUCON) 314–323 (IEEE, 2016)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "23. Anthropic. Claude Code: deep coding at terminal velocity. Anthropic [https://www.anthropic.com/claude-code](https://www.anthropic.com/claude-code) (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "24. Kjolby, M., Nielsen, M. S. & Petersen, C. M. Sortilin, encoded by the cardiovascular risk gene SORT1, and its suggested functions in cardiovascular disease. Curr. Atheroscler. Rep. 17, 18 (2015)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "25. The GTEx Consortium. The GTEx Consortium atlas of genetic regulatory effects across human tissues. Science 369, 1318–1330 (2020)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "26. Wainberg, M. et al. Opportunities and challenges for transcriptome-wide association studies. Nat. Genet. 51, 592–599 (2019)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "27. Mostafavi, H., Spence, J. P., Naqvi, S. & Pritchard, J. K. Systematic differences in discovery of genetic effects on gene expression and complex traits. Nat. Genet. 55, 1866–1875 (2023)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "28. Wager, S. & Athey, S. Estimation and inference of heterogeneous treatment effects using random forests. J. Am. Stat. Assoc. 113, 1228–1242 (2018)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "29. Bloom, J., Tigges, C., Duong, A. & Chanin, D. SAELens. GitHub [https://github.com/decoderesearch/SAELens](https://github.com/decoderesearch/SAELens) (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "30. Hans, A. et al. Spotting LLMs with binoculars: zero-shot detection of machine-generated text. In Proc. 41st International Conference on Machine Learning 17519–17537 (PMLR, 2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "31. Hollmann, N. et al. Accurate predictions on small data with a tabular foundation model. Nature 637, 319–326 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "32. Ravi, N. et al. Sam 2: segment anything in images and videos. In Proc. 13th International Conference on Learning Representations 28085–28128 (ICLR, 2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "33. Chernozhukov, V., Demirer, M., Duflo, E. & Fernández-Val, I. Fisher–Schultz lecture: generic machine learning inference on heterogeneous treatment effects in randomized experiments, with an application to immunization in India. Econometrica 93, 1121–1164 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "34. Brodersen, K. H., Gallusser, F., Koehler, J., Remy, N. & Scott, S. L. Inferring causal impact using Bayesian structural time-series models. Ann. Appl. Stat. 9, 247–274 (2015)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "35. Knight, V. & Campbell, J. Nashpy: a Python library for the computation of Nash equilibria. J. Open Source Softw. 3, 904 (2018)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "36. Foreman-Mackey, D., Hogg, D. W., Lang, D. & Goodman, J. emcee: the MCMC hammer. Publ. Astron. Soc. Pac. 125, 306–312 (2013)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "37. Jin, Y. & Candès, E. J. Model-free selective inference under covariate shift via weighted conformal p-values. Biometrika 113, asaf066 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "38. Spence, J. P. et al. Specificity, length and luck drive gene rankings in association studies. Nature 649, 918–925 (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "39. Ho, C.-H. et al. Genetic and epigenetic screens in primary human T cells link candidate causal autoimmune variants to T cell networks. Nat. Genet. 57, 2536–2545 (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "40. Zhu, R. et al. Genome-scale perturb-seq in primary human CD4+ T cells maps contextspecific regulators of T cell programs and human immune traits. Cell [https://doi.org/10.1016/j.cell.2026.08.002](https://doi.org/10.1016/j.cell.2026.08.002) (2026)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "41. Soskic, B. et al. Immune disease risk variants regulate gene expression dynamics during CD4+ T cell activation. Nat. Genet. 54, 817–826 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "42. Rendon, A. & Schäkel, K. Psoriasis pathogenesis and treatment. Int. J. Mol. Sci. 20, 1475 (2019)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "43. Van der Laan, C. M. et al. Genome-wide association meta-analysis of childhood ADHD symptoms and diagnosis identifies new loci and potential effector genes. Nat. Genet. 57, 2427–2435 (2025)."
+    }
+  ]
+}

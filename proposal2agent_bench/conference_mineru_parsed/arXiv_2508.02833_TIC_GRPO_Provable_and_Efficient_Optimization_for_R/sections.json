@@ -1,0 +1,251 @@
+{
+  "source": "arXiv_2508.02833_TIC_GRPO_Provable_and_Efficient_Optimization_for_R.pdf",
+  "sections": [
+    {
+      "heading": "TIC-GRPO: Provable and Efficient Optimization for Reinforcement Learning from Human Feedback",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 7
+    },
+    {
+      "heading": "2 Preliminaries and the GRPO surrogate",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "2.1 Reinforcement learning setup",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "2.2 Review of group relative policy optimization",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "2.3 Stochastic update structure",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "3 Trajectory-level importance-corrected GRPO (TIC-GRPO)",
+      "level": 2,
+      "page": 4,
+      "block_index": 4
+    },
+    {
+      "heading": "4 Variance analysis and martingale structure",
+      "level": 2,
+      "page": 5,
+      "block_index": 5
+    },
+    {
+      "heading": "4.1 Trajectory scores and martingale cancellation",
+      "level": 2,
+      "page": 6,
+      "block_index": 1
+    },
+    {
+      "heading": "4.2 Variance cores for GRPO, $\\mathbf{G}\\mathbf{R}\\mathbf{P}\\mathbf{O}_{2},$ and TIC-GRPO",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "4.3 Upper bounds for the three variance cores",
+      "level": 2,
+      "page": 7,
+      "block_index": 2
+    },
+    {
+      "heading": "4.4 Lower bounds and tightness of the variance scaling",
+      "level": 2,
+      "page": 7,
+      "block_index": 9
+    },
+    {
+      "heading": "4.5 Empirical update magnitudes",
+      "level": 2,
+      "page": 8,
+      "block_index": 2
+    },
+    {
+      "heading": "4.6 Comparison with GSPO",
+      "level": 2,
+      "page": 8,
+      "block_index": 5
+    },
+    {
+      "heading": "5 Convergence guarantees",
+      "level": 2,
+      "page": 8,
+      "block_index": 8
+    },
+    {
+      "heading": "5.1 Convergence with independent prompt sampling",
+      "level": 2,
+      "page": 8,
+      "block_index": 10
+    },
+    {
+      "heading": "5.2 Per-response normalization",
+      "level": 2,
+      "page": 9,
+      "block_index": 9
+    },
+    {
+      "heading": "6 Experiments",
+      "level": 2,
+      "page": 10,
+      "block_index": 1
+    },
+    {
+      "heading": "7 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 4
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 8
+    },
+    {
+      "heading": "A Experiments",
+      "level": 2,
+      "page": 14,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Experimental setup",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "A.2 Primary empirical results of TIC-GRPO",
+      "level": 2,
+      "page": 14,
+      "block_index": 7
+    },
+    {
+      "heading": "A.3 Ablation study",
+      "level": 2,
+      "page": 15,
+      "block_index": 4
+    },
+    {
+      "heading": "A.4 Update magnitudes including GSPO",
+      "level": 2,
+      "page": 16,
+      "block_index": 4
+    },
+    {
+      "heading": "B Score moments and objective geometry",
+      "level": 2,
+      "page": 17,
+      "block_index": 2
+    },
+    {
+      "heading": "C Empirical covariance and block convergence",
+      "level": 2,
+      "page": 18,
+      "block_index": 12
+    },
+    {
+      "heading": "C.1 Moments of the capped score features",
+      "level": 2,
+      "page": 19,
+      "block_index": 8
+    },
+    {
+      "heading": "C.2 The empirical baseline and the batch variance",
+      "level": 2,
+      "page": 20,
+      "block_index": 0
+    },
+    {
+      "heading": "C.3 Stability of the actual mean update",
+      "level": 2,
+      "page": 20,
+      "block_index": 11
+    },
+    {
+      "heading": "C.4 Block ascent and all inner iterates",
+      "level": 2,
+      "page": 21,
+      "block_index": 6
+    },
+    {
+      "heading": "C.5 Separate step-size optimization",
+      "level": 2,
+      "page": 22,
+      "block_index": 11
+    },
+    {
+      "heading": "D Per-response normalization and GRPO",
+      "level": 2,
+      "page": 23,
+      "block_index": 5
+    },
+    {
+      "heading": "D.1 Proof of Theorem D.1",
+      "level": 2,
+      "page": 25,
+      "block_index": 11
+    },
+    {
+      "heading": "E Conditional core moments",
+      "level": 2,
+      "page": 26,
+      "block_index": 15
+    },
+    {
+      "heading": "F Hard-instance proofs for the variance bounds",
+      "level": 2,
+      "page": 27,
+      "block_index": 9
+    },
+    {
+      "heading": "AI use statement",
+      "level": 2,
+      "page": 29,
+      "block_index": 8
+    },
+    {
+      "heading": "Ethics statement",
+      "level": 2,
+      "page": 29,
+      "block_index": 10
+    },
+    {
+      "heading": "Reproducibility statement",
+      "level": 2,
+      "page": 29,
+      "block_index": 12
+    }
+  ]
+}

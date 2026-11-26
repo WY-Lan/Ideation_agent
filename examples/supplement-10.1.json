@@ -1,0 +1,6 @@
+{
+  "research_goal": "Develop a novel hypothesis for the key factor or process which causes ALS related to phosphorylation of a Nuclear Pore Complex (NPC) nucleoporin. Explain mechanism of action in detail. Include also a feasible experiment to test the hypothesis.",
+  "preferences": ["Focus on providing a novel hypothesis, with detailed explanation of the mechanism of action."],
+  "attributes": ["Novelty", "Feasibility"],
+  "constraints": ["should be correct", "should be novel"]
+}

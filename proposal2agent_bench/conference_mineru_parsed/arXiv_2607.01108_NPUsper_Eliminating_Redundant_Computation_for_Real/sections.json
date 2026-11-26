@@ -1,0 +1,233 @@
+{
+  "source": "arXiv_2607.01108_NPUsper_Eliminating_Redundant_Computation_for_Real.pdf",
+  "sections": [
+    {
+      "heading": "NPUsper: Eliminating Redundant Computation for Real-Time Whisper on Mobile NPUs",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "2 Background and Related Work",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "2.1 Live Transcription Systems with Whisper",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "2.2 Neural Processing Units",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "3 Motivation",
+      "level": 2,
+      "page": 3,
+      "block_index": 6
+    },
+    {
+      "heading": "3.1 Computational Cost of Padding and Hallucination Risk",
+      "level": 2,
+      "page": 3,
+      "block_index": 7
+    },
+    {
+      "heading": "3.2 Dynamic Speech Processing on Static-graph NPUs",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "4 NPUsper System Design",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "4.1 Audio Buffer Management",
+      "level": 2,
+      "page": 5,
+      "block_index": 4
+    },
+    {
+      "heading": "4.2 Cross-attention Characteristics in Whisper",
+      "level": 2,
+      "page": 5,
+      "block_index": 6
+    },
+    {
+      "heading": "4.3 Hallucination Detection",
+      "level": 2,
+      "page": 6,
+      "block_index": 3
+    },
+    {
+      "heading": "4.4 Controlled Unrolling for Decoding on NPUs",
+      "level": 2,
+      "page": 6,
+      "block_index": 14
+    },
+    {
+      "heading": "5 Results",
+      "level": 2,
+      "page": 7,
+      "block_index": 5
+    },
+    {
+      "heading": "5.1 Evaluation Setup",
+      "level": 2,
+      "page": 7,
+      "block_index": 6
+    },
+    {
+      "heading": "5.2 Latency and Inference Efficiency",
+      "level": 2,
+      "page": 8,
+      "block_index": 6
+    },
+    {
+      "heading": "5.3 Energy and Decoding Efficiency",
+      "level": 2,
+      "page": 8,
+      "block_index": 10
+    },
+    {
+      "heading": "6 Conclusion and Limitations",
+      "level": 2,
+      "page": 9,
+      "block_index": 5
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 0
+    },
+    {
+      "heading": "A Hallucination Detection Analysis",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "A.1 Filtered Attention-Difference Signal",
+      "level": 2,
+      "page": 13,
+      "block_index": 1
+    },
+    {
+      "heading": "A.2 Component Ablation Study",
+      "level": 2,
+      "page": 13,
+      "block_index": 7
+    },
+    {
+      "heading": "A.3 Filter Parameter Selection",
+      "level": 2,
+      "page": 14,
+      "block_index": 1
+    },
+    {
+      "heading": "A.4 Model Selection and Generalizability",
+      "level": 2,
+      "page": 14,
+      "block_index": 4
+    },
+    {
+      "heading": "B Additional Results",
+      "level": 2,
+      "page": 15,
+      "block_index": 2
+    },
+    {
+      "heading": "B.1 Transcription Quality",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "B.2 Power Measurement",
+      "level": 2,
+      "page": 15,
+      "block_index": 6
+    },
+    {
+      "heading": "B.3 Controlled Unrolling on NPUs",
+      "level": 2,
+      "page": 16,
+      "block_index": 8
+    },
+    {
+      "heading": "B.4 Supplementary CPU-only System Comparison",
+      "level": 2,
+      "page": 16,
+      "block_index": 11
+    },
+    {
+      "heading": "C GPU Implementation Details",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    },
+    {
+      "heading": "D NPU Implementation Details",
+      "level": 2,
+      "page": 18,
+      "block_index": 2
+    },
+    {
+      "heading": "D.1 Graph Construction",
+      "level": 2,
+      "page": 18,
+      "block_index": 3
+    },
+    {
+      "heading": "D.2 Input and Model Bucketing",
+      "level": 2,
+      "page": 18,
+      "block_index": 7
+    },
+    {
+      "heading": "D.3 Controlled Unrolling Decoder Graphs",
+      "level": 2,
+      "page": 18,
+      "block_index": 11
+    },
+    {
+      "heading": "D.4 Cross-Attention Masking",
+      "level": 2,
+      "page": 19,
+      "block_index": 4
+    },
+    {
+      "heading": "D.5 Self-Attention Cache Handling",
+      "level": 2,
+      "page": 19,
+      "block_index": 8
+    },
+    {
+      "heading": "D.6 Software Stack",
+      "level": 2,
+      "page": 20,
+      "block_index": 2
+    }
+  ]
+}

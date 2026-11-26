@@ -1,0 +1,293 @@
+{
+  "source": "7746_Bridging_Sequence_and_Str.pdf",
+  "sections": [
+    {
+      "heading": "Bridging Sequence and Structure with Unified Domain Adaptation for Drug-Target Interaction Prediction",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 2
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "2 Related Work",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "3 Methods",
+      "level": 2,
+      "page": 3,
+      "block_index": 3
+    },
+    {
+      "heading": "3.1 Problem Formulation",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "3.2 Dual-View Drug–Protein Interaction Encoder",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "3.3 Dimension-Wise Routing for View Fusion",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "3.4 Calibration-Aware Cross-Domain Training",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 6,
+      "block_index": 6
+    },
+    {
+      "heading": "4.1 Experimental Setup",
+      "level": 2,
+      "page": 6,
+      "block_index": 7
+    },
+    {
+      "heading": "4.2 Comparison with State-of-the-Art Methods",
+      "level": 2,
+      "page": 6,
+      "block_index": 10
+    },
+    {
+      "heading": "4.3 Ablation Studies",
+      "level": 2,
+      "page": 8,
+      "block_index": 0
+    },
+    {
+      "heading": "4.4 The Gate Learns a Stable Subspace Partition",
+      "level": 2,
+      "page": 9,
+      "block_index": 1
+    },
+    {
+      "heading": "4.5 Case Study",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "5 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 0
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 3
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 6
+    },
+    {
+      "heading": "A Dataset Details",
+      "level": 2,
+      "page": 15,
+      "block_index": 0
+    },
+    {
+      "heading": "B Additional Implementation Details",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "C Additional Experimental Results",
+      "level": 2,
+      "page": 17,
+      "block_index": 0
+    },
+    {
+      "heading": "C.1 Complete Ablation Results",
+      "level": 2,
+      "page": 17,
+      "block_index": 1
+    },
+    {
+      "heading": "C.2 Controlled Fusion and Calibration Comparisons",
+      "level": 2,
+      "page": 17,
+      "block_index": 3
+    },
+    {
+      "heading": "C.3 Component-Level Adaptation and Calibration Ablations",
+      "level": 2,
+      "page": 17,
+      "block_index": 10
+    },
+    {
+      "heading": "C.4 Optimality of Dimension-wise Routing",
+      "level": 2,
+      "page": 18,
+      "block_index": 2
+    },
+    {
+      "heading": "C.5 Routing Gate Analysis",
+      "level": 2,
+      "page": 20,
+      "block_index": 6
+    },
+    {
+      "heading": "C.6 Subspace Knockout: How Strongly Does Each Subspace Contribute?",
+      "level": 2,
+      "page": 22,
+      "block_index": 2
+    },
+    {
+      "heading": "C.7 Per-Dataset Breakdown of Ablation Results",
+      "level": 2,
+      "page": 23,
+      "block_index": 0
+    },
+    {
+      "heading": "D Interpretability Analysis",
+      "level": 2,
+      "page": 23,
+      "block_index": 5
+    },
+    {
+      "heading": "E Baseline Descriptions",
+      "level": 2,
+      "page": 25,
+      "block_index": 5
+    },
+    {
+      "heading": "F Broader Impacts",
+      "level": 2,
+      "page": 26,
+      "block_index": 10
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 27,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 27,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 27,
+      "block_index": 5
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 27,
+      "block_index": 9
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 27,
+      "block_index": 13
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 27,
+      "block_index": 17
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 28,
+      "block_index": 1
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 28,
+      "block_index": 5
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 28,
+      "block_index": 9
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 28,
+      "block_index": 13
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 28,
+      "block_index": 17
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 29,
+      "block_index": 0
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 29,
+      "block_index": 4
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 29,
+      "block_index": 8
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 29,
+      "block_index": 12
+    },
+    {
+      "heading": "15. Institutional review board approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 29,
+      "block_index": 16
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 29,
+      "block_index": 20
+    }
+  ]
+}

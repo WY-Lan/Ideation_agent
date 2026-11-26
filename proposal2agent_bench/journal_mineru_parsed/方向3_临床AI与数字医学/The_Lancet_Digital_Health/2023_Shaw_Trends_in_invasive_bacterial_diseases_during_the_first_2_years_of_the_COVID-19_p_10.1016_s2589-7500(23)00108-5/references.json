@@ -1,0 +1,158 @@
+{
+  "source": "方向3_临床AI与数字医学/The_Lancet_Digital_Health/2023_Shaw_Trends_in_invasive_bacterial_diseases_during_the_first_2_years_of_the_COVID-19_p_10.1016_s2589-7500(23)00108-5.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "1 GBD 2019 Antimicrobial Resistance Collaborators. Global mortality associated with 33 bacterial pathogens in 2019: a systematic analysis for the Global Burden of Disease Study 2019. Lancet 2022; 400: 2221–48."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "2 Mazamay S, Guégan JF, Diallo N, et al. An overview of bacterial meningitis epidemics in Africa from 1928 to 2018 with a focus on epidemics “outside-the-belt”. BMC Infect Dis 2021; 21: 1027."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "3 Antimicrobial Resistance Collaborators. Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis. Lancet 2022; 399: 629–55."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "4 Brueggemann AB, Jansen van Rensburg MJ, Shaw D, et al. Changes in the incidence of invasive disease due to Streptococcus pneumoniae, Haemophilus influenzae, and Neisseria meningitidis during the COVID-19 pandemic in 26 countries and territories in the Invasive Respiratory Infection Surveillance Initiative: a prospective analysis of surveillance data. Lancet Digit Health 2021; 3: e360–70."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "5 Casanova C, Küffer M, Leib SL, Hilty M. Re-emergence of invasive pneumococcal disease (IPD) and increase of serotype 23B after easing of COVID-19 measures, Switzerland, 2021. Emerg Microbes Infect 2021; 10: 2202–04."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "6 Deghmane AE, Taha MK. Changes in Invasive Neisseria meningitidis and Haemophilus influenzae infections in France during the COVID-19 pandemic. Microorganisms 2022; 10: 907."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Steens A, Knol MJ, Freudenburg-de Graaf W, de Melker HE, van der Ende A, van Sorge NM. Pathogen- and type-specific changes in invasive bacterial disease epidemiology during the first year of the COVID-19 pandemic in the Netherlands. Microorganisms 2022; 10: 972."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "8 Nielsen RT, Dalby T, Emborg HD, et al. COVID-19 preventive measures coincided with a marked decline in other infectious diseases in Denmark, spring 2020. Epidemiol Infect 2022; 150: e138."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "9 Ciruela P, Soldevila N, García-Garcia JJ, et al. Effect of COVID-19 pandemic on invasive pneumococcal disease in children, Catalonia, Spain. Emerg Infect Dis 2022; 28: 2321–25."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "10 Tavares T, Pinho L, Bonifácio Andrade E. Group B streptococcal neonatal meningitis. Clin Microbiol Rev 2022; 35: e0007921."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "11 Hale T, Angrist N, Goldszmidt R, et al. A global panel database of pandemic policies (Oxford COVID-19 Government Response Tracker). Nat Hum Behav 2021; 5: 529–38."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "12 Schaffer AL, Dobbins TA, Pearson SA. Interrupted time series analysis using autoregressive integrated moving average (ARIMA) models: a guide for evaluating large-scale health interventions. BMC Med Res Methodol 2021; 21: 58."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "13 Hyndman RJ, Athanasopoulos G. Forecasting: principles and practice, 3rd edn. Melbourne, VIC: OTexts, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "14 Penfold RB, Zhang F. Use of interrupted time series analysis in evaluating health care quality improvements. Acad Pediatr 2013; 13 (suppl): S38–44."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "15 Viechtbauer W. Conducting meta-analyses in R with the metafor package. J Stat Softw 2010; 36: 1–48."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "16 Steens A, Stanoeva KR, Knol MJ, Mariman R, de Melker HE, van Sorge NM. Increase in invasive disease caused by Haemophilus influenzae b, the Netherlands, 2020 to 2021. Euro Surveill 2021; 26: 2100956."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "17 Bertran M, Amin-Chowdhury Z, Sheppard CL, et al. Increased incidence of invasive pneumococcal disease among children after COVID-19 pandemic, England. Emerg Infect Dis 2022; 28: 1669–72."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "18 Perniciaro S, van der Linden M, Weinberger DM. Reemergence of invasive pneumococcal disease in Germany during the spring and summer of 2021. Clin Infect Dis 2022; 75: 1149–53."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "19 Rocafort M, Henares D, Brotons P, et al. Impact of COVID-19 lockdown on the nasopharyngeal microbiota of children and adults self-confined at home. Viruses 2022; 14: 1521."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "20 Willen L, Ekinci E, Cuypers L, Theeten H, Desmet S. Infant pneumococcal carriage in Belgium not affected by COVID-19 containment measures. Front Cell Infect Microbiol 2022; 11: 825427."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "21 Cohen R, Ashman M, Taha MK, et al. Pediatric Infectious Disease Group (GPIP) position paper on the immune debt of the COVID-19 pandemic in childhood, how can we fill the immunity gap? Infect Dis Now 2021; 51: 418–23."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "22 Messacar K, Baker RE, Park SW, Nguyen-Tran H, Cataldi JR, Grenfell B. Preparing for uncertainty: endemic paediatric viral illnesses after COVID-19 pandemic disruption. Lancet 2022; 400: 1663–65."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "23 SeyedAlinaghi S, Karimi A, Mojdeganlou H, et al. Impact of COVID-19 pandemic on routine vaccination coverage of children and adolescents: a systematic review. Health Sci Rep 2022; 5: e00516."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "24 McQuaid F, Mulholland R, Sangpang Rai Y, et al. Uptake of infant and preschool immunisations in Scotland and England during the COVID-19 pandemic: an observational study of routinely collected data. PLoS Med 2022; 19: e1003916."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "25 Causey K, Fullman N, Sorensen RJD, et al. Estimating global and regional disruptions to routine childhood vaccine coverage during the COVID-19 pandemic in 2020: a modelling study. Lancet 2021; 398: 522–34."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "26 WHO. Immunization coverage. July 14, 2022. https://www.who.int/news-room/fact-sheets/detail/immunization-coverage (accessed Dec 1, 2022)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "27 Agha R, Avner JR. Delayed seasonal RSV surge observed during the COVID-19 pandemic. Pediatrics 2021; 148: e2021052089."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "28 Koutsakos M, Wheatley AK, Laurie K, Kent SJ, Rockman S. Influenza lineage extinction during the COVID-19 pandemic? Nat Rev Microbiol 2021; 19: 741–42."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "29 Danino D, Ben-Shimol S, van der Beek BA, et al. Decline in pneumococcal disease in young children during the coronavirus disease 2019 (COVID-19) pandemic in Israel associated with suppression of seasonal respiratory viruses, despite persistent pneumococcal carriage: a prospective cohort study. Clin Infect Dis 2022; 75: e1154–64."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "30 Rybak A, Levy C, Angoulvant F, et al. Association of nonpharmaceutical interventions during the COVID-19 pandemic with invasive pneumococcal disease, pneumococcal carriage, and respiratory viral infections among children in France. JAMA Netw Open 2022; 5: e2218959."
+    }
+  ]
+}

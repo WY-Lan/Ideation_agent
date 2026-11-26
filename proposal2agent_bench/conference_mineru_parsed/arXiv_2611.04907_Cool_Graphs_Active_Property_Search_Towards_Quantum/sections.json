@@ -1,0 +1,143 @@
+{
+  "source": "arXiv_2611.04907_Cool_Graphs_Active_Property_Search_Towards_Quantum.pdf",
+  "sections": [
+    {
+      "heading": "Cool Graphs: Active Property Search Towards Quantum Nano-Refrigerators",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 0
+    },
+    {
+      "heading": "2 The Physical System and Motivation to the Search Problem",
+      "level": 2,
+      "page": 2,
+      "block_index": 5
+    },
+    {
+      "heading": "3 Methods",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "4 Results and Discussion",
+      "level": 2,
+      "page": 6,
+      "block_index": 1
+    },
+    {
+      "heading": "5 Conclusions",
+      "level": 2,
+      "page": 8,
+      "block_index": 2
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 9,
+      "block_index": 0
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 9,
+      "block_index": 2
+    },
+    {
+      "heading": "Appendix A The Model System",
+      "level": 2,
+      "page": 12,
+      "block_index": 0
+    },
+    {
+      "heading": "Appendix B Transport",
+      "level": 2,
+      "page": 12,
+      "block_index": 16
+    },
+    {
+      "heading": "B.1 Fermionic Transition Rates",
+      "level": 2,
+      "page": 13,
+      "block_index": 4
+    },
+    {
+      "heading": "B.2 Bosonic Transition Rates",
+      "level": 2,
+      "page": 13,
+      "block_index": 12
+    },
+    {
+      "heading": "Appendix C Observables",
+      "level": 2,
+      "page": 13,
+      "block_index": 18
+    },
+    {
+      "heading": "Appendix D Positive Energy Flux in a Two-Level Model System",
+      "level": 2,
+      "page": 14,
+      "block_index": 6
+    },
+    {
+      "heading": "Appendix E Bath Connectivity",
+      "level": 2,
+      "page": 15,
+      "block_index": 1
+    },
+    {
+      "heading": "Appendix F Flux Distribution and Threshold Justification",
+      "level": 2,
+      "page": 15,
+      "block_index": 3
+    },
+    {
+      "heading": "Appendix G Hyperparameter Optimization",
+      "level": 2,
+      "page": 16,
+      "block_index": 2
+    },
+    {
+      "heading": "Appendix H Ablations",
+      "level": 2,
+      "page": 17,
+      "block_index": 1
+    },
+    {
+      "heading": "Appendix I Baseline Comparison",
+      "level": 2,
+      "page": 18,
+      "block_index": 2
+    },
+    {
+      "heading": "Appendix J Enrichment by Topology",
+      "level": 2,
+      "page": 18,
+      "block_index": 7
+    },
+    {
+      "heading": "Appendix K Computational Resources",
+      "level": 2,
+      "page": 19,
+      "block_index": 4
+    },
+    {
+      "heading": "K.1 Oracle Cost and Scaling",
+      "level": 2,
+      "page": 20,
+      "block_index": 0
+    }
+  ]
+}

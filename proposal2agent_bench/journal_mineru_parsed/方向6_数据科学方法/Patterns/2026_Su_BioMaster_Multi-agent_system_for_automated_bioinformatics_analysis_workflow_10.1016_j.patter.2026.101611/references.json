@@ -1,0 +1,303 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Su_BioMaster_Multi-agent_system_for_automated_bioinformatics_analysis_workflow_10.1016_j.patter.2026.101611.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "1. [Gilissen, C., Hehir-Kwa, J.Y., Thung, D.T., Van De Vorst, M., van Bon, B.W.M., Willemsen, M.H., Kwint, M., Janssen, I.M., Hoischen, A.,](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref1)"
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "[Schenck, A., et al. (2014). Genome sequencing identifies major causes of severe intellectual disability. Nature 511, 344–347](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref1)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "2. [Nawy, T. (2014). Single-cell sequencing. Nat. Methods 11, 18](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref2)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "3. [Belton, J.-M., McCord, R.P., Gibcus, J.H., Naumova, N., Zhan, Y., and Dekker, J. (2012). Hi–c: a comprehensive technique to capture the conformation of genomes. Methods 58, 268–276](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref3)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "4. [Rhoads, A., and Au, K.F. (2015). Pacbio sequencing and its applications. Genom. Proteom. Bioinform. 13, 278–289](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref4)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "5. [Reuter, J.A., Spacek, D.V., and Snyder, M.P. (2015). High-throughput sequencing technologies. Mol. Cell 58, 586–597](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref5)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "6. [Jain, M., Olsen, H.E., Paten, B., and Akeson, M. (2016). The oxford nanopore minion: delivery of nanopore sequencing to the genomics community. Genome Biol. 17, 239](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref6)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "7. Spielmann, M., Lupiá ñ ez, D.G., and Mundlos, S. (2018). Structural varia[tion in the 3d genome. Nat. Rev. Genet. 19, 453–467](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref7)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "8. [Fudenberg, G., Imakaev, M., Lu, C., Goloborodko, A., Abdennur, N., and Mirny, L.A. (2016). Formation of chromosomal domains by loop extrusion. Cell Rep. 15, 2038–2049](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref8)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "9. [Zhang, Y., and Blanchette, M. (2022). Reference panel guided topological structure annotation of hi-c data. Nat. Commun. 13, 7426](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref9)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "10. [Ewels, P.A., Peltzer, A., Fillinger, S., Patel, H., Alneberg, J., Wilm, A., Garcia, M.U., Di Tommaso, P., and Nahnsen, S. (2020). The nf-core framework for community-curated bioinformatics pipelines. Nat. Biotechnol. 38, 276–278](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref10)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "11. [Di Tommaso, P., Chatzou, M., Floden, E.W., Barja, P.P., Palumbo, E., and Notredame, C. (2017). Nextflow enables reproducible computational workflows. Nat. Biotechnol. 35, 316–319](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref11)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "12. Kö ster, J., and Rahmann, S. (2012). Building and documenting workflows [with python-based snakemake. In German Conference on Bioinformatics](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref12) 2012. Schloss Dagstuhl–Leibniz-Zentrum für Informatik, pp. 49–56."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "13. [Afgan, E., Baker, D., Batut, B., Van Den Beek, M., Bouvier, D., Cech, � M.,](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref13) Chilton, J., Clements, D., Coraor, N., Grü ning, B.A., et al. (2018). The gal[axy platform for accessible, reproducible and collaborative biomedical analyses: 2018 update. Nucleic Acids Res. 46, W537–W544](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref13)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "14. [Ge, S.X., Son, E.W., and Yao, R. (2018). idep: an integrated web application for differential expression and pathway analysis of rna-seq data. BMC Bioinf. 19, 534](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref14)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "15. [Jiang, A., Lehnert, K., You, L., and Snell, R.G. (2022). Icarus, an interactive web server for single cell rna-seq analysis. Nucleic Acids Res. 50, W427–W433](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref15)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "16. [Zhao, W.X., Zhou, K., Li, J., Tang, T., Dong, Z., Hou, Y., Zhang, B., Min, Y., Zhang, J., Liu, P., et al. (2023). A Survey of Large Language Models. Frontiers of Computer Science 20, 2012627](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref16)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "17. [Park, J.S., O’Brien, J., Cai, C.J., Morris, M.R., Liang, P., and Bernstein, M.S. (2023). Generative agents: Interactive simulacra of human behavior. In Proceedings of the 36th annual acm symposium on user interface software and technology, pp. 1–22](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref17)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "18. [Bran, A., M., Cox, S., Schilter, O., Baldassari, C., White, A.D., and Schwaller, P. (2024). Augmenting large language models with chemistry tools. Nat. Mach. Intell. 1–11](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref18)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "19. Yu, J., Zheng, Y., Koh, H.Y., Pan, S., Wang, T., and Wang, H. (2025). Collaborative expert llms guided multi-objective molecular optimization. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2503.03503](https://doi.org/10.48550/arXiv.2503.03503)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "20. [Ding, K., Yu, J., Huang, J., Yang, Y., Zhang, Q., and Chen, H. (2025). Scitoolagent: a knowledge-graph-driven scientific agent for multitool integration. Nat. Comput. Sci. 5, 962–972](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref20)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "21. [Zhou, J., Zhang, B., Li, G., Chen, X., Li, H., Xu, X., Chen, S., He, W., Xu, C., Liu, L., and Gao, X. (2024). An ai agent for fully automated multi-omic analyses. Adv. Sci. 11, 2407094](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref21)."
+    },
+    {
+      "page": 16,
+      "type": "ref_text",
+      "text": "22. [Xiao, Y., Liu, J., ZHENG, Y., Jiao, S., HAO, J., Xie, X., Wang, R., Ni, F., Li, Y., Wang, Z., et al. (2025). Cellagent: Llm-driven multi-agent framework for natural language-based single-cell analysis. In The Fourteenth International Conference on Learning Representations](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref22)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "23. Huang, Y., Cohen, I., Truong, V. Q.-T., Bayat, P. B., Bhatti, S. A., Paruzzo, L., Painter, M. M., Zheng, S., Oldridge, D. A., Wagenaar, J. et al. Reference-free cell-type annotation with llm agents. In: ICLR 2025 Workshop on Machine Learning for Genomics Explorations"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "24. [Qu, Y., Huang, K., Yin, M., Zhan, K., Liu, D., Yin, D., Cousins, H.C., Johnson, W.A., Wang, X., Shah, M., et al. (2025). Crispr-gpt for agentic automation of gene-editing experiments. Nat. Biomed. Eng. 10, 245–258](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref24)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "25. [Zheng, L., Chiang, W.-L., Sheng, Y., Zhuang, S., Wu, Z., Zhuang, Y., Lin, Z., Li, Z., Li, D., Xing, E., et al. (2023). Judging llm-as-a-judge with mt-bench and chatbot arena. Adv. Neural Inf. Process. Syst. 36, 46595–46623](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref25)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "26. [Bittencourt, S. (2010). Fastqc: A quality control tool for high throughput sequence data. Babraham Bioinform.](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref26)"
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "27. [Bolger, A.M., Lohse, M., and Usadel, B. (2014). Trimmomatic: a flexible trimmer for illumina sequence data. Bioinformatics 30, 2114–2120](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref27)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "28. [Kim, D., Paggi, J.M., Park, C., Bennett, C., and Salzberg, S.L. (2019). Graph-based genome alignment and genotyping with hisat2 and hisat-genotype. Nat. Biotechnol. 37, 907–915](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref28)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "29. [Li, H., Handsaker, B., Wysoker, A., Fennell, T., Ruan, J., Homer, N., Marth, G., Abecasis, G., Durbin, R., and Subgroup, G.P.D.P. (2009). The sequence alignment/map format and samtools. Bioinformatics 25, 2078–2079](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref29)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "30. [McKenna, A., Hanna, M., Banks, E., Sivachenko, A., Cibulskis, K., Kernytsky, A., Garimella, K., Altshuler, D., Gabriel, S., Daly, M., and DePristo, M.A. (2010). The genome analysis toolkit: a mapreduce framework for analyzing next-generation dna sequencing data. Genome Res. 20, 1297–1303](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref30)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "31. [McMurdie, P.J., and Holmes, S. (2013). phyloseq: an r package for reproducible interactive analysis and graphics of microbiome census data. PLoS One 8, e61217](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref31)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "32. [Quinlan, A.R., and Hall, I.M. (2010). Bedtools: a flexible suite of utilities for comparing genomic features. Bioinformatics 26, 841–842](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref32)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "33. [Li, H. (2018). Minimap2: pairwise alignment for nucleotide sequences. Bioinformatics 34, 3094–3100](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref33)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "34. [Langmead, B., and Salzberg, S.L. (2012). Fast gapped-read alignment with bowtie 2. Nat. Methods 9, 357–359](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref34)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "35. Friedlä nder, M.R., Mackowiak, S.D., Li, N., Chen, W., and Rajewsky, N. [(2012). mirdeep2 accurately identifies known and hundreds of novel microrna genes in seven animal clades. Nucleic Acids Res. 40, 37–52](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref35)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "36. [Li, H., and Durbin, R. (2009). Fast and accurate short read alignment with burrows–wheeler transform. Bioinformatics 25, 1754–1760](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref36)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "37. Krueger, F. (2015). Trim Galore. A Wrapper Tool Around Cutadapt and FastQC to Consistently Apply Quality and Adapter Trimming to FastQ Files 516, 517."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "38. [McKinney, W., et al. (2011). pandas: a foundational python library for data analysis and statistics. Python High Perform. Sci. Comput. 14, 1–9](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref38)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "39. [Wolf, F.A., Angerer, P., and Theis, F.J. (2018). Scanpy: large-scale singlecell gene expression data analysis. Genome Biol. 19, 15](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref39)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "40. [Zheng, G.X.Y., Terry, J.M., Belgrader, P., Ryvkin, P., Bent, Z.W., Wilson, R., Ziraldo, S.B., Wheeler, T.D., McDermott, G.P., Zhu, J., et al. (2017). Massively parallel digital transcriptional profiling of single cells. Nat. Commun. 8, 14049](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref40)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "41. [Harris, C.R., Millman, K.J., Van Der Walt, S.J., Gommers, R., Virtanen, P., Cournapeau, D., Wieser, E., Taylor, J., Berg, S., Smith, N.J., et al. (2020). Array programming with numpy. Nature 585, 357–362](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref41)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "42. [Virtanen, P., Gommers, R., Oliphant, T.E., Haberland, M., Reddy, T., Cournapeau, D., Burovski, E., Peterson, P., Weckesser, W., Bright, J., et al. (2020). Scipy 1.0: fundamental algorithms for scientific computing in python. Nat. Methods 17, 261–272](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref42)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "43. [Taylor, A., Macaulay, V.M., Miossec, M.J., Maurya, A.K., and Buffa, F.M. (2025). Genefeast: the pivotal, gene-centric step in functional enrichment analysis interpretation. Bioinformatics 41, btaf100](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref43)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "44. [Patsakis, M., Provatas, K., Baltoumas, F.A., Chantzi, N., Mouratidis, I., Pavlopoulos, G.A., and Georgakopoulos-Soares, I. (2025). Mafin: Motif detection in multiple alignment files. Bioinformatics 41, btaf125](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref44)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "45. [Popitsch, N., and Ameres, S.L. (2024). Rnalib: a python library for custom transcriptomics analyses. Bioinformatics 41, btae751](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref45)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "46. [Schaub, D.P., Yousefi, B., Kaiser, N., Khatri, R., Puelles, V.G., Krebs, C.F., Panzer, U., and Bonn, S. (2025). Pca-based spatial domain identification with state-of-the-art performance. Bioinformatics 41, btaf005](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref46)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "47. [Wei, W., Gui, S., Yang, J., Garrison, E., Yan, J., and Liu, H.-J. (2025). Wgatools: an ultrafast toolkit for manipulating whole genome alignments. Bioinformatics 41, btaf132](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref47)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "48. [Yang, T., Zhang, F., Yardımcı, G.G., Song, F., Hardison, R.C., Noble, W.S., Yue, F., and Li, Q. (2017). Hicrep: assessing the reproducibility of hi-c data using a stratum-adjusted correlation coefficient. Genome Res. 27, 1939–1949](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref48)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "49. [Roayaei Ardakany, A., Gezer, H.T., Lonardi, S., and Ay, F. (2020). Mustache: multi-scale detection of chromatin loops from hi-c and micro-c maps using scale-space representation. Genome Biol. 21, 256](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref49)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "50. Jaech, A., Kalai, A., Lerer, A., Richardson, A., El-Kishky, A., Low, A., Helyar, A., Madry, A., Beutel, A., Carney, A., et al. (2024). Openai O1 System Card. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2412.16720](https://doi.org/10.48550/arXiv.2412.16720)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "51. Chhikara, P., Khant, D., Aryan, S., Singh, T., and Yadav, D. (2025). Mem0: Building production-ready ai agents with scalable long-term memory. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2504.19413](https://doi.org/10.48550/arXiv.2504.19413)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "52. OpenAI (2022). New and Improved Embedding Model (OpenAI). [https://openai.com/index/new-and-improved-embedding-model/](https://openai.com/index/new-and-improved-embedding-model/)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "53. Agarwal, S., Ahmad, L., Ai, J., Altman, S., Applebaum, A., Arbus, E., Arora, R.K., Bai, Y., Baker, B., Bao, H., et al. (2025). gpt-oss-120b & gpt-oss-20b model card. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2508.10925](https://doi.org/10.48550/arXiv.2508.10925)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "54. Yang, A., Li, A., Yang, B., Zhang, B., Hui, B., Zheng, B., Yu, B., Gao, C., Huang, C., Lv, C., et al. (2025). Qwen3 technical report. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2505.09388](https://doi.org/10.48550/arXiv.2505.09388)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "55. Team, K., Bai, Y., Bao, Y., Chen, G., Chen, J., Chen, N., Chen, R., Chen, Y., Chen, Y., Chen, Y., et al. (2025). Kimi k2: Open agentic intelligence. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2507.20534](https://doi.org/10.48550/arXiv.2507.20534)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "56. [Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q., Xu, R., Zhang, R., Ma, S., Bi, X., et al. (2025). Deepseek-r1 incentivizes reasoning in llms through reinforcement learning. Nature 645, 633–638](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref56)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "57. [Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D., and Liu, Z. (2024). M3- embedding: Multi-linguality, multi-functionality, multi-granularity text embeddings through self-knowledge distillation. In Findings of the association for computational linguistics (ACL), pp. 2318–2335](http://refhub.elsevier.com/S2666-3899%2826%2900120-0/sref57)."
+    },
+    {
+      "page": 17,
+      "type": "ref_text",
+      "text": "58. Su, H., and Zhang, Y. (2026). BioMaster: Multi-Agent System for Automated Bioinformatics Analysis Workflow (Zenodo). [https://doi.org/10.5281/zenodo.20472622](https://doi.org/10.5281/zenodo.20472622)."
+    }
+  ]
+}

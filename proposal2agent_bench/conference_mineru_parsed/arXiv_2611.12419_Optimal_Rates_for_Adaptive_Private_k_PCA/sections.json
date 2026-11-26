@@ -1,0 +1,239 @@
+{
+  "source": "arXiv_2611.12419_Optimal_Rates_for_Adaptive_Private_k_PCA.pdf",
+  "sections": [
+    {
+      "heading": "Optimal Rates for Adaptive Private k-PCA",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 6
+    },
+    {
+      "heading": "2 Problem Formulation",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "2.1 Theoretical Warmup",
+      "level": 2,
+      "page": 3,
+      "block_index": 14
+    },
+    {
+      "heading": "3 Adaptive Private Oja’s",
+      "level": 2,
+      "page": 6,
+      "block_index": 0
+    },
+    {
+      "heading": "Lemma 2 (Privacy of Algorithm 2). $\\mathit { I f   } 0 < \\varepsilon \\leq 1$ then Algorithm 2 is $( \\varepsilon , \\delta ) \\text {-} D P .$",
+      "level": 2,
+      "page": 6,
+      "block_index": 5
+    },
+    {
+      "heading": "3.1 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 7
+    },
+    {
+      "heading": "4 Fine-tuning in tangent space for optimal spectral dependence",
+      "level": 2,
+      "page": 8,
+      "block_index": 4
+    },
+    {
+      "heading": "5 Related Work and Conclusion",
+      "level": 2,
+      "page": 11,
+      "block_index": 8
+    },
+    {
+      "heading": "6 Acknowledgement",
+      "level": 2,
+      "page": 12,
+      "block_index": 4
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 12,
+      "block_index": 6
+    },
+    {
+      "heading": "A Math Preliminaries",
+      "level": 2,
+      "page": 14,
+      "block_index": 0
+    },
+    {
+      "heading": "B Comparisons to Prior Work",
+      "level": 2,
+      "page": 18,
+      "block_index": 4
+    },
+    {
+      "heading": "C Proofs",
+      "level": 2,
+      "page": 20,
+      "block_index": 4
+    },
+    {
+      "heading": "C.1 Privacy of Algorithm 1",
+      "level": 2,
+      "page": 20,
+      "block_index": 5
+    },
+    {
+      "heading": "C.2 Utility of Algorithm 1",
+      "level": 2,
+      "page": 22,
+      "block_index": 4
+    },
+    {
+      "heading": "C.3 Privacy of Algorithm 2",
+      "level": 2,
+      "page": 25,
+      "block_index": 21
+    },
+    {
+      "heading": "C.4 Utility of Algorithm 2",
+      "level": 2,
+      "page": 26,
+      "block_index": 15
+    },
+    {
+      "heading": "C.5 Proofs for the tangent refinement theorem",
+      "level": 2,
+      "page": 38,
+      "block_index": 11
+    },
+    {
+      "heading": "D Results from Prior work",
+      "level": 2,
+      "page": 48,
+      "block_index": 0
+    },
+    {
+      "heading": "D.1 Existing Lower Bounds",
+      "level": 2,
+      "page": 48,
+      "block_index": 1
+    },
+    {
+      "heading": "D.2 Existing Algorithms",
+      "level": 2,
+      "page": 48,
+      "block_index": 11
+    },
+    {
+      "heading": "E A Frobenius-norm analysis of Oja’s algorithm",
+      "level": 2,
+      "page": 49,
+      "block_index": 6
+    },
+    {
+      "heading": "E.1 Setting and notation",
+      "level": 2,
+      "page": 50,
+      "block_index": 0
+    },
+    {
+      "heading": "E.2 Preliminaries",
+      "level": 2,
+      "page": 51,
+      "block_index": 9
+    },
+    {
+      "heading": "E.3 The one-step decomposition",
+      "level": 2,
+      "page": 53,
+      "block_index": 2
+    },
+    {
+      "heading": "E.4 The main recursive bound",
+      "level": 2,
+      "page": 55,
+      "block_index": 9
+    },
+    {
+      "heading": "E.5 Phase I",
+      "level": 2,
+      "page": 57,
+      "block_index": 13
+    },
+    {
+      "heading": "E.6 Phase II",
+      "level": 2,
+      "page": 62,
+      "block_index": 14
+    },
+    {
+      "heading": "E.7 From the error matrix to the subspace error",
+      "level": 2,
+      "page": 64,
+      "block_index": 5
+    },
+    {
+      "heading": "E.8 The main theorem",
+      "level": 2,
+      "page": 64,
+      "block_index": 10
+    },
+    {
+      "heading": "F Lifting from finite support to i.i.d. bounded updates",
+      "level": 2,
+      "page": 66,
+      "block_index": 0
+    },
+    {
+      "heading": "F.1 The adaptive updates and the pre-update filtration",
+      "level": 2,
+      "page": 66,
+      "block_index": 4
+    },
+    {
+      "heading": "F.2 The reduction",
+      "level": 2,
+      "page": 67,
+      "block_index": 4
+    },
+    {
+      "heading": "G Experiments",
+      "level": 2,
+      "page": 70,
+      "block_index": 12
+    },
+    {
+      "heading": "G.1 Data Generation",
+      "level": 2,
+      "page": 72,
+      "block_index": 4
+    },
+    {
+      "heading": "G.2 Hyperparameter Tuning",
+      "level": 2,
+      "page": 73,
+      "block_index": 0
+    },
+    {
+      "heading": "G.3 Error Metric",
+      "level": 2,
+      "page": 74,
+      "block_index": 8
+    }
+  ]
+}

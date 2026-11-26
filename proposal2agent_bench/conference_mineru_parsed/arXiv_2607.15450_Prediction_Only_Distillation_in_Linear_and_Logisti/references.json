@@ -1,0 +1,363 @@
+{
+  "source": "arXiv_2607.15450_Prediction_Only_Distillation_in_Linear_and_Logisti.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "Sungsoo Ahn, Shell Xu Hu, Andreas Damianou, Neil D. Lawrence, and Zhenwen Dai. Variational information distillation for knowledge transfer. In Conference on Computer Vision and Pattern Recognition, 2019. URL [https://arxiv.org/abs/1904.05835](https://arxiv.org/abs/1904.05835)."
+    },
+    {
+      "page": 20,
+      "type": "ref_text",
+      "text": "Sina Alemohammad, Josue Casco-Rodriguez, Lorenzo Luzi, Ahmed Imtiaz Humayun, Hossein Babaei, Daniel LeJeune, Ali Siahkoohi, and Richard Baraniuk. Self-consuming generative models go MAD. In International Conference on Learning Representations, 2023. URL [https://arxiv.org/abs/2307.01850](https://arxiv.org/abs/2307.01850)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Jimmy Ba and Rich Caruana. Do deep nets really need to be deep? In Advances in Neural Information Processing Systems, 2014. URL [https://arxiv.org/abs/1312.6184](https://arxiv.org/abs/1312.6184)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Soham Bakshi and Sunrit Chakraborty. From collapse to improvement: Statistical perspectives on the evolutionary dynamics of iterative training on contaminated sources. arXiv: 2602.10531, 2026. URL [https://arxiv.org/abs/2602.10531](https://arxiv.org/abs/2602.10531)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Peter L. Bartlett, Andrea Montanari, and Alexander Rakhlin. Deep learning: A statistical viewpoint. Acta Numerica, 30:87–201, 2021. URL [https://arxiv.org/abs/2103.09177](https://arxiv.org/abs/2103.09177)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Pierre C. Bellec, Jin-Hong Du, Takuya Koriyama, Pratik Patil, and Kai Tan. Corrected generalized cross-validation for finite ensembles of penalized estimators. Journal of the Royal Statistical Society Series B: Statistical Methodology, 87(2):289–318, 2025. URL [https://pratikpatil.io/papers/cgcv.pdf](https://pratikpatil.io/papers/cgcv.pdf)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Thomas F. Brooks, D. Stuart Pope, and Michael A. Marcolini. Airfoil Self-Noise. UCI Machine Learning Repository, 1989. URL [https://archive.ics.uci.edu/dataset/291/airfoil+self+noise](https://archive.ics.uci.edu/dataset/291/airfoil+self+noise)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Cristian Buciluă, Rich Caruana, and Alexandru Niculescu-Mizil. Model compression. In International Conference on Knowledge Discovery and Data Mining, 2006. URL [https://www.cs.cornell.edu/\\~caruana/compression.kdd06.pdf](https://www.cs.cornell.edu/~caruana/compression.kdd06.pdf)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Collin Burns, Pavel Izmailov, Jan Hendrik Kirchner, Bowen Baker, Leo Gao, Leopold Aschenbrenner, Yining Chen, Adrien Ecoffet, Manas Joglekar, Jan Leike, Ilya Sutskever, and Jeff Wu. Weak-to-strong generalization: Eliciting strong capabilities with weak supervision. arXiv: 2312.09390, 2023. URL [https://arxiv.org/abs/2312.09390](https://arxiv.org/abs/2312.09390)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Krisztian Buza. BlogFeedback. UCI Machine Learning Repository, 2014. URL [https://archive.ics.uci.edu/ml/datasets/BlogFeedback](https://archive.ics.uci.edu/ml/datasets/BlogFeedback)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Richard H. Byrd, Peihuang Lu, Jorge Nocedal, and Ciyou Zhu. A limited-memory algorithm for bound-constrained optimization. SIAM Journal on Scientific Computing, 16(5):1190–1208, 1995. URL [https://doi.org/10.1137/0916069](https://doi.org/10.1137/0916069)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Yair Carmon, Aditi Raghunathan, Ludwig Schmidt, John C. Duchi, and Percy S. Liang. Unlabeled data improves adversarial robustness. In Advances in Neural Information Processing Systems, 2019. URL [https://arxiv.org/abs/1905.13736](https://arxiv.org/abs/1905.13736)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Defang Chen, Jian-Ping Mei, Hailin Zhang, Can Wang, Yan Feng, and Chun Chen. Knowledge distillation with the reused teacher classifier. In Conference on Computer Vision and Pattern Recognition, 2022. URL [https://arxiv.org/abs/2203.14001](https://arxiv.org/abs/2203.14001)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Guobin Chen, Wongun Choi, Xiang Yu, Tony Han, and Manmohan Chandraker. Learning efficient object detection models with knowledge distillation. In Advances in Neural Information Processing Systems, 2017. URL [https://proceedings.neurips.cc/paper\\_files/paper/2017/file/e1e32e235eee1f970470a3a6658dfdd5-Paper.pdf](https://proceedings.neurips.cc/paper_files/paper/2017/file/e1e32e235eee1f970470a3a6658dfdd5-Paper.pdf)."
+    },
+    {
+      "page": 21,
+      "type": "ref_text",
+      "text": "Hien Dang, Pratik Patil, and Alessandro Rinaldo. Optimal unconstrained self-distillation in ridge regression: Strict improvements, precise asymptotics, and one-shot tuning. In International Conference on Machine Learning, 2026. URL [https://pratikpatil.io/papers/sd-ridge.pdf](https://pratikpatil.io/papers/sd-ridge.pdf)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Rudrajit Das and Sujay Sanghavi. Understanding self-distillation in the presence of label noise. In International Conference on Machine Learning, 2023. URL [https://arxiv.org/abs/2301.13304](https://arxiv.org/abs/2301.13304)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Rudrajit Das, Inderjit S. Dhillon, Alessandro Epasto, Adel Javanmard, Jieming Mao, Vahab Mirrokni, Sujay Sanghavi, and Peilin Zhong. Retraining with predicted hard labels provably increases model accuracy. In International Conference on Machine Learning, 2025. URL [https://arxiv.org/abs/2406.11206](https://arxiv.org/abs/2406.11206)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Elvis Dohmatob, Yunzhen Feng, and Julia Kempe. Model collapse demystified: The case of regression. In Advances in Neural Information Processing Systems, 2024. URL [https://arxiv.org/abs/2402.07712](https://arxiv.org/abs/2402.07712)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Elvis Dohmatob, Yunzhen Feng, Arjun Subramonian, and Julia Kempe. Strong model collapse. In International Conference on Learning Representations, 2025. URL [https://arxiv.org/abs/2410.04840](https://arxiv.org/abs/2410.04840)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Riccardo Fogliato, Pratik Patil, Mathew Monfort, and Pietro Perona. A framework for efficient model evaluation through stratification, sampling, and estimation. In European Conference on Computer Vision, 2024. URL [https://pratikpatil.io/papers/efficient-model-evaluation.pdf](https://pratikpatil.io/papers/efficient-model-evaluation.pdf)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Tommaso Furlanello, Zachary Lipton, Michael Tschannen, Laurent Itti, and Anima Anandkumar. Born again neural networks. In International Conference on Machine Learning, 2018. URL [https://arxiv.org/abs/1805.04770](https://arxiv.org/abs/1805.04770)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Anvit Garg, Sohom Bhattacharya, and Pragya Sur. Preventing model collapse under overparametrization: Optimal mixing ratios for interpolation learning and ridge regression. In International Conference on Learning Representations, 2026. URL [https://arxiv.org/abs/2509.22341](https://arxiv.org/abs/2509.22341)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Matthias Gerstgrasser, Rylan Schaeffer, Apratim Dey, Rafael Rafailov, Tomasz Korbak, Henry Sleight, Rajashree Agrawal, John Hughes, Dhruv Bhandarkar Pai, Andrey Gromov, Daniel A. Roberts, Diyi Yang, David L. Donoho, and Sanmi Koyejo. Is model collapse inevitable? Breaking the curse of recursion by accumulating real and synthetic data. In Conference on Language Modeling, 2024. URL [https://arxiv.org/abs/2404.01413](https://arxiv.org/abs/2404.01413)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Jianping Gou, Baosheng Yu, Stephen J. Maybank, and Dacheng Tao. Knowledge distillation: A survey. International Journal of Computer Vision, 129(6):1789–1819, 2021. URL [https://doi.org/10.1007/s11263-021-01453-z](https://doi.org/10.1007/s11263-021-01453-z)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Gregory Griffin, Alex Holub, and Pietro Perona. Caltech-256 object category dataset. CaltechDATA, 2007. URL [https://doi.org/10.22002/D1.20087](https://doi.org/10.22002/D1.20087)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Trevor Hastie, Andrea Montanari, Saharon Rosset, and Ryan J. Tibshirani. Surprises in highdimensional ridgeless least squares interpolation. Annals of Statistics, 50(2):949–986, 2022. URL [https://arxiv.org/abs/1903.08560](https://arxiv.org/abs/1903.08560)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Hengzhi He, Shirong Xu, and Guang Cheng. Recursive learning without collapse: A weighting-based stabilization framework. Journal of the Royal Statistical Society Series B: Statistical Methodology, page qkag099, 2026. URL [https://arxiv.org/abs/2502.18049](https://arxiv.org/abs/2502.18049)."
+    },
+    {
+      "page": 22,
+      "type": "ref_text",
+      "text": "Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for image"
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "recognition. In Conference on Computer Vision and Pattern Recognition, 2016. URL [https://arxiv.org/abs/1512.03385](https://arxiv.org/abs/1512.03385)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Geoffrey Hinton, Oriol Vinyals, and Jeff Dean. Distilling the knowledge in a neural network. arXiv: 1503.02531, 2015. URL [https://arxiv.org/abs/1503.02531](https://arxiv.org/abs/1503.02531)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "M. Emrullah Ildiz, Halil Alperen Gozeten, Ege Onur Taga, Marco Mondelli, and Samet Oymak. High-dimensional analysis of knowledge distillation: Weak-to-strong generalization and scaling laws. In International Conference on Learning Representations, 2025. URL [https://arxiv.org/abs/2410.18837](https://arxiv.org/abs/2410.18837)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Adel Javanmard, Rudrajit Das, Alessandro Epasto, and Vahab Mirrokni. Self-boost via optimal retraining: An analysis via approximate message passing. In Advances in Neural Information Processing Systems, 2025. URL [https://arxiv.org/abs/2505.15195](https://arxiv.org/abs/2505.15195)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Hyeonsu Jeong and Hye Won Chung. Rethinking self-distillation: Label averaging and enhanced soft label refinement with partial labels. In International Conference on Learning Representations, 2025. URL [https://arxiv.org/abs/2402.10482](https://arxiv.org/abs/2402.10482)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Sham M. Kakade, Karthik Sridharan, and Ambuj Tewari. On the complexity of linear prediction: Risk bounds, margin bounds, and regularization. In Advances in Neural Information Processing Systems, 2008. URL [https://dl.acm.org/doi/10.5555/2981780.2981879](https://dl.acm.org/doi/10.5555/2981780.2981879)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Antti Knowles and Jun Yin. Anisotropic local laws for random matrices. Probability Theory and Related Fields, 169(1–2):257–352, 2017. URL [https://arxiv.org/abs/1410.3516](https://arxiv.org/abs/1410.3516)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Dmitry Kobak, Jonathan Lomond, and Benoit Sanchez. The optimal ridge penalty for real-world high-dimensional data can be zero or negative due to the implicit ridge regularization. Journal of Machine Learning Research, 21(169):1–16, 2020. URL [https://jmlr.org/papers/v21/19-844.html](https://jmlr.org/papers/v21/19-844.html)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Vladimir Koltchinskii and Dmitry Panchenko. Empirical margin distributions and bounding the generalization error of combined classifiers. Annals of Statistics, 30(1):1–50, 2002. URL [https://arxiv.org/abs/math/0405343](https://arxiv.org/abs/math/0405343)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Takuya Koriyama, Pratik Patil, Jin-Hong Du, Kai Tan, and Pierre C. Bellec. Precise asymptotics of bagging regularized M-estimators. Annals of Statistics, 54(2):796–833, 2026. URL [https://pratikpatil.io/papers/subagging-asymptotics.pdf](https://pratikpatil.io/papers/subagging-asymptotics.pdf)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Alex Krizhevsky. Learning multiple layers of features from tiny images. Technical report, University of Toronto, 2009. URL [https://www.cs.toronto.edu/\\~kriz/learning-features-2009-TR.pdf](https://www.cs.toronto.edu/~kriz/learning-features-2009-TR.pdf)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Radu Lecoiu, Debarghya Mukherjee, and Pragya Sur. Self-distillation is optimal among spectral shrinkage estimators in spiked covariance models. arXiv: 2605.17778, 2026. URL [https://arxiv.org/abs/2605.17778](https://arxiv.org/abs/2605.17778)."
+    },
+    {
+      "page": 23,
+      "type": "ref_text",
+      "text": "Jian Liang, Dapeng Hu, Jiashi Feng, and Ran He. DINE: Domain adaptation from single and multiple black-box predictors. In Conference on Computer Vision and Pattern Recognition, 2022. URL [https://openaccess.thecvf.com/content/CVPR2022/html/Liang\\_DINE\\_Domain\\_Adaptation\\_From\\_Single\\_and\\_Multiple\\_Black-Box\\_Predictors\\_CVPR\\_2022\\_paper.html](https://openaccess.thecvf.com/content/CVPR2022/html/Liang_DINE_Domain_Adaptation_From_Single_and_Multiple_Black-Box_Predictors_CVPR_2022_paper.html)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "David Lopez-Paz, Léon Bottou, Bernhard Schölkopf, and Vladimir Vapnik. Unifying distillation and privileged information. arXiv: 1511.03643, 2015. URL [https://arxiv.org/abs/1511.03643](https://arxiv.org/abs/1511.03643)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Neil Rohit Mallinar, Austin Zane, Spencer Frei, and Bin Yu. Minimum-norm interpolation under covariate shift. In International Conference on Machine Learning, 2024. URL [https://arxiv.org/abs/2404.00522](https://arxiv.org/abs/2404.00522)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Hossein Mobahi, Mehrdad Farajtabar, and Peter L. Bartlett. Self-distillation amplifies regularization in Hilbert space. In Advances in Neural Information Processing Systems, 2020. URL [https://arxiv.org/abs/2002.05715](https://arxiv.org/abs/2002.05715)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Behrad Moniri and Hamed Hassani. On the mechanisms of weak-to-strong generalization: A theoretical perspective. In Advances in Neural Information Processing Systems, 2025. URL [https://arxiv.org/abs/2505.18346](https://arxiv.org/abs/2505.18346)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Gaurav Kumar Nayak, Konda Reddy Mopuri, Vaisakh Shaj, Venkatesh Babu Radhakrishnan, and Anirban Chakraborty. Zero-shot knowledge distillation in deep networks. In International Conference on Machine Learning, 2019. URL [https://proceedings.mlr.press/v97/nayak19a.html](https://proceedings.mlr.press/v97/nayak19a.html)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Divyansh Pareek, Simon S. Du, and Sewoong Oh. Understanding the gains from repeated self-distillation. In Advances in Neural Information Processing Systems, 2024. URL [https://arxiv.org/abs/2407.04600](https://arxiv.org/abs/2407.04600)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Pratik Patil and Jin-Hong Du. Generalized equivalences between subsampling and ridge regularization. In Advances in Neural Information Processing Systems, 2023. URL [https://pratikpatil.io/papers/generalized-equivalences.pdf](https://pratikpatil.io/papers/generalized-equivalences.pdf)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Pratik Patil, Yuting Wei, Alessandro Rinaldo, and Ryan J. Tibshirani. Uniform consistency of cross-validation estimators for high-dimensional ridge regression. In International Conference on Artificial Intelligence and Statistics, 2021. URL [https://pratikpatil.io/papers/ridgecv-combined.pdf](https://pratikpatil.io/papers/ridgecv-combined.pdf)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Pratik Patil, Arun Kumar Kuchibhotla, Yuting Wei, and Alessandro Rinaldo. Mitigating multiple descents: A model-agnostic framework for risk monotonization. arXiv: 2205.12937, 2022a. URL [https://pratikpatil.io/papers/risk-monotonization.pdf](https://pratikpatil.io/papers/risk-monotonization.pdf)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Pratik Patil, Alessandro Rinaldo, and Ryan J. Tibshirani. Estimating functionals of the outof-sample error distribution in high-dimensional ridge regression. In International Conference on Artificial Intelligence and Statistics, 2022b. URL [https://pratikpatil.io/papers/functionals-combined.pdf](https://pratikpatil.io/papers/functionals-combined.pdf)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Pratik Patil, Jin-Hong Du, and Arun Kumar Kuchibhotla. Bagging in overparameterized learning: Risk characterization and risk monotonization. Journal of Machine Learning Research, 24(319): 1–113, 2023. URL [https://pratikpatil.io/papers/bagging.pdf](https://pratikpatil.io/papers/bagging.pdf)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Pratik Patil, Jin-Hong Du, and Ryan J. Tibshirani. Optimal ridge regularization for out-of-distribution prediction. In International Conference on Machine Learning, 2024. URL [https://pratikpatil.io/papers/ridge-ood.pdf](https://pratikpatil.io/papers/ridge-ood.pdf)."
+    },
+    {
+      "page": 24,
+      "type": "ref_text",
+      "text": "Hieu Pham, Zihang Dai, Qizhe Xie, and Quoc V. Le. Meta pseudo labels. In Conference on"
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Computer Vision and Pattern Recognition, 2021. URL [https://arxiv.org/abs/2003.10580](https://arxiv.org/abs/2003.10580)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Kamiar Rahnama Rad and Arian Maleki. A scalable estimate of the out-of-sample prediction error via approximate leave-one-out cross-validation. Journal of the Royal Statistical Society Series B: Statistical Methodology, 82(4):965–996, 2020. URL [https://academic.oup.com/jrsssb/article/82/4/965/7056054](https://academic.oup.com/jrsssb/article/82/4/965/7056054)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Michael Redmond. Communities and Crime. UCI Machine Learning Repository, 2002. URL [https://archive.ics.uci.edu/ml/datasets/Communities+and+Crime](https://archive.ics.uci.edu/ml/datasets/Communities+and+Crime)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Parham Rezaei, Filip Kovačević, Francesco Locatello, and Marco Mondelli. High-dimensional analysis of synthetic data selection. In International Conference on Learning Representations, 2025. URL [https://arxiv.org/abs/2510.08123](https://arxiv.org/abs/2510.08123)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Francisco Rubio and Xavier Mestre. Spectral convergence for a general class of random matrices. Statistics and Probability Letters, 81(5):592–602, 2011. URL [https://www.sciencedirect.com/science/article/abs/pii/S0167715211000113](https://www.sciencedirect.com/science/article/abs/pii/S0167715211000113)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Luca Saglietti and Lenka Zdeborová. Solvable model for inheriting the regularization through knowledge distillation. In Mathematical and Scientific Machine Learning Conference, 2022. URL [https://arxiv.org/abs/2012.00194](https://arxiv.org/abs/2012.00194)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Rylan Schaeffer, Joshua Kazdan, Alvan Caleb Arulandu, and Sanmi Koyejo. Position: Model collapse does not mean what you think. arXiv: 2503.03150, 2025. URL [https://arxiv.org/abs/2503.03150](https://arxiv.org/abs/2503.03150)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson, and Yarin Gal. AI models collapse when trained on recursively generated data. Nature, 631(8022):755–759, 2024. URL [https://www.nature.com/articles/s41586-024-07566-y](https://www.nature.com/articles/s41586-024-07566-y)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Yanke Song, Sohom Bhattacharya, and Pragya Sur. Generalization error of min-norm interpolators in transfer learning. arXiv: 2406.13944, 2024. URL [https://arxiv.org/abs/2406.13944](https://arxiv.org/abs/2406.13944)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Will Stephenson, Zachary Frangella, Madeleine Udell, and Tamara Broderick. Can we globally optimize cross-validation loss? Quasiconvexity in ridge regression. In Advances in Neural Information Processing Systems, 2021. URL [https://arxiv.org/abs/2107.09194](https://arxiv.org/abs/2107.09194)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Kaito Takanami, Takashi Takahashi, and Ayaka Sakata. The effect of optimal self-distillation in noisy Gaussian mixture model. In Advances in Neural Information Processing Systems, 2025. URL [https://arxiv.org/abs/2501.16226](https://arxiv.org/abs/2501.16226)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Alexander Wei, Wei Hu, and Jacob Steinhardt. More than a toy: Random matrix models predict how real-world neural representations generalize. In International Conference on Machine Learning, 2022. URL [https://arxiv.org/abs/2203.06176](https://arxiv.org/abs/2203.06176)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Denny Wu and Ji Xu. On the optimal weighted ℓ<sub>2</sub> regularization in overparameterized linear regression. In Advances in Neural Information Processing Systems, 2020. URL [https://proceedings.neurips.cc/paper/2020/hash/72e6d3238361fe70f22fb0ac624a7072-Abstract.html](https://proceedings.neurips.cc/paper/2020/hash/72e6d3238361fe70f22fb0ac624a7072-Abstract.html)."
+    },
+    {
+      "page": 25,
+      "type": "ref_text",
+      "text": "Diyuan Wu, Lehan Chen, Theodor Misiakiewicz, and Marco Mondelli. Improved scaling laws via weak-to-strong generalization in random feature ridge regression. In International Conference on"
+    },
+    {
+      "page": 26,
+      "type": "ref_text",
+      "text": "Machine Learning, 2026. URL [https://arxiv.org/abs/2603.05691](https://arxiv.org/abs/2603.05691)."
+    },
+    {
+      "page": 26,
+      "type": "ref_text",
+      "text": "Qizhe Xie, Minh-Thang Luong, Eduard Hovy, and Quoc V. Le. Self-training with Noisy Student improves ImageNet classification. In Conference on Computer Vision and Pattern Recognition, 2020. URL [https://arxiv.org/abs/1911.04252](https://arxiv.org/abs/1911.04252)."
+    },
+    {
+      "page": 26,
+      "type": "ref_text",
+      "text": "Linfeng Zhang, Chenglong Bao, and Kaisheng Ma. Self-distillation: Towards efficient and compact neural networks. IEEE Transactions on Pattern Analysis and Machine Intelligence, 44(8): 4388–4403, 2022. URL [https://ieeexplore.ieee.org/document/9381661](https://ieeexplore.ieee.org/document/9381661)."
+    }
+  ]
+}

@@ -1,0 +1,1342 @@
+{
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.08,
+            0.053,
+            0.209
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.292,
+            0.052,
+            0.423
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.506,
+            0.053,
+            0.636
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.72,
+            0.053,
+            0.849
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.089,
+            0.023,
+            0.183,
+            0.094
+          ],
+          "content": "U"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.212,
+            0.025,
+            0.547,
+            0.053
+          ],
+          "content": "HHS Public Access"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.209,
+            0.055,
+            0.776,
+            0.093
+          ],
+          "content": "Author manuscript Lancet Digit Health. Author manuscript; available in PMC 2025 February 15."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.142,
+            0.097,
+            0.743,
+            0.131
+          ],
+          "content": "Published in final edited form as: Lancet Digit Health. 2024 June ; 6(6): e379–e381. doi:10.1016/S2589-7500(24)00060-8."
+        },
+        {
+          "type": "doc_title",
+          "bbox": [
+            0.141,
+            0.16,
+            0.849,
+            0.21
+          ],
+          "level": 1,
+          "content": "The effect of using a large language model to respond to patient messages"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.225,
+            0.24,
+            0.242
+          ],
+          "level": 2,
+          "content": "Shan Chen,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.242,
+            0.856,
+            0.315
+          ],
+          "content": "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA; Computational Health Informatics Program, Boston Children’s Hospital, Harvard Medical School, Boston, MA, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.322,
+            0.272,
+            0.338
+          ],
+          "level": 2,
+          "content": "Marco Guevara,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.338,
+            0.856,
+            0.393
+          ],
+          "content": "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.4,
+            0.275,
+            0.417
+          ],
+          "level": 2,
+          "content": "Shalini Moningi,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.417,
+            0.825,
+            0.453
+          ],
+          "content": "Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.461,
+            0.268,
+            0.478
+          ],
+          "level": 2,
+          "content": "Frank Hoebers,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.478,
+            0.856,
+            0.55
+          ],
+          "content": "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA; Department of Radiation Oncology, GROW School for Oncology and Reproduction, Maastricht University, Maastricht, Netherlands"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.556,
+            0.307,
+            0.574
+          ],
+          "level": 2,
+          "content": "Hesham Elhalawani,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.574,
+            0.824,
+            0.61
+          ],
+          "content": "Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.617,
+            0.29,
+            0.635
+          ],
+          "level": 2,
+          "content": "Benjamin H Kann,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.635,
+            0.856,
+            0.69
+          ],
+          "content": "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.142,
+            0.696,
+            0.291,
+            0.714
+          ],
+          "content": "**Fallon E Chipidza**,"
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.142,
+            0.768,
+            0.465,
+            0.783
+          ],
+          "content": "This is an Open Access article under the CC BY 4.0 license."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.142,
+            0.783,
+            0.313,
+            0.797
+          ],
+          "content": "dbitterman@bwh.harvard.edu ."
+        },
+        {
+          "type": "page_footnote",
+          "bbox": [
+            0.14,
+            0.793,
+            0.855,
+            0.912
+          ],
+          "content": "SC: conceptualisation, data curation, formal analysis, investigation, methodology, visualisation, and writing (original draft, review, and editing). MG: conceptualisation, data curation, and formal analysis. SM, FH EH, BHK, FEC, JL: data curation, investigation, and methodology. RHM: data curation, investigation, methodology, and writing (review and editing). HJWLA: investigation, methodology, resources, and writing (review and editing). JG: formal analysis, investigation, methodology, visualisation, and writing (review and editing). TM and GKS: formal analysis, investigation, methodology, and writing (review and editing). ML data curation, formal analysis, investigation, and methodology. LAC formal analysis, investigation, supervision, and writing (review and editing). MA: conceptualisation, data curation, formal analysis, investigation, methodology, supervision, and writing (review and editing). DSB: conceptualisation, data curation, formal analysis, investigation, methodology, supervision, visualisation, resources, and writing (original draft, review, and editing). SC and DSB directly accessed and verified the underlying data reported in the manuscript. All authors have full access to all the data in the study and accept responsibility to submit for publication."
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.091,
+            0.052,
+            0.22
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.304,
+            0.052,
+            0.434
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.518,
+            0.052,
+            0.647
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.731,
+            0.052,
+            0.861
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.123,
+            0.045,
+            0.185,
+            0.06
+          ],
+          "content": "Chen et al."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.814,
+            0.046,
+            0.856,
+            0.06
+          ],
+          "content": "Page 2"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.075,
+            0.824,
+            0.112
+          ],
+          "content": "Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.12,
+            0.294,
+            0.136
+          ],
+          "level": 2,
+          "content": "Jonathan Leeman,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.137,
+            0.824,
+            0.172
+          ],
+          "content": "Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.18,
+            0.292,
+            0.197
+          ],
+          "level": 2,
+          "content": "Hugo J W L Aerts,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.197,
+            0.855,
+            0.27
+          ],
+          "content": "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA; Radiology and Nuclear Medicine, GROW and Cardiovascular Research Institute Maastricht, Maastricht University, Maastricht, Netherlands"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.276,
+            0.266,
+            0.293
+          ],
+          "level": 2,
+          "content": "Timothy Miller,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.293,
+            0.847,
+            0.33
+          ],
+          "content": "Computational Health Informatics Program, Boston Children’s Hospital, Harvard Medical School, Boston, MA, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.337,
+            0.308,
+            0.354
+          ],
+          "level": 2,
+          "content": "Guergana K Savova,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.354,
+            0.846,
+            0.39
+          ],
+          "content": "Computational Health Informatics Program, Boston Children’s Hospital, Harvard Medical School, Boston, MA, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.397,
+            0.261,
+            0.414
+          ],
+          "level": 2,
+          "content": "Jack Gallifant,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.415,
+            0.853,
+            0.45
+          ],
+          "content": "Laboratory for Computational Physiology, Massachusetts Institute of Technology, Cambridge, MA, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.458,
+            0.235,
+            0.475
+          ],
+          "level": 2,
+          "content": "Leo A Celi,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.475,
+            0.853,
+            0.547
+          ],
+          "content": "Laboratory for Computational Physiology, Massachusetts Institute of Technology, Cambridge, MA, USA; Division of Pulmonary, Critical Care and Sleep Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA; Department of Biostatistics, Harvard T H Chan School of Public Health, Boston, MA, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.555,
+            0.282,
+            0.572
+          ],
+          "level": 2,
+          "content": "Raymond H Mak,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.571,
+            0.856,
+            0.626
+          ],
+          "content": "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.633,
+            0.29,
+            0.65
+          ],
+          "level": 2,
+          "content": "Maryam Lustberg,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.65,
+            0.735,
+            0.67
+          ],
+          "content": "Department of Medical Oncology, Yale School of Medicine, New Haven, CT, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.676,
+            0.253,
+            0.693
+          ],
+          "level": 2,
+          "content": "Majid Afshar,"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.141,
+            0.693,
+            0.852,
+            0.729
+          ],
+          "content": "Department of Medicine, University of Wisconsin School of Medicine and Public Health, Madison, WI, USA"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.142,
+            0.737,
+            0.311,
+            0.754
+          ],
+          "level": 2,
+          "content": "Danielle S Bitterman"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.14,
+            0.754,
+            0.856,
+            0.827
+          ],
+          "content": "Artificial Intelligence in Medicine Program, Mass General Brigham, Harvard Medical School, Boston, MA, USA; Department of Radiation Oncology, Brigham and Women’s Hospital and Dana-Farber Cancer Institute, Boston, MA 02115, USA; Computational Health Informatics Program, Boston Children’s Hospital, Harvard Medical School, Boston, MA, USA"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.249,
+            0.9,
+            0.662,
+            0.915
+          ],
+          "content": "Lancet Digit Health. Author manuscript; available in PMC 2025 February 15."
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.091,
+            0.052,
+            0.22
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.304,
+            0.052,
+            0.434
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.518,
+            0.052,
+            0.647
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.731,
+            0.052,
+            0.86
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.123,
+            0.045,
+            0.185,
+            0.06
+          ],
+          "content": "Chen et al."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.814,
+            0.046,
+            0.856,
+            0.06
+          ],
+          "content": "Page 3"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.076,
+            0.843,
+            0.219
+          ],
+          "content": "The relentless increase in administrative responsibilities, amplified by electronic health record (EHR) systems, has diverted clinician attention from direct patient care, fuelling burnout.<sup>1</sup> In response, large language models (LLMs) are being adopted to streamline clinical and administrative tasks. Notably, Epic is currently leveraging OpenAI’s ChatGPT models, including GPT-4, for electronic messaging via online portals.  The volume of patient portal messaging has escalated in the past 5–10 years,  and general-purpose LLMs are being deployed to manage this burden. Their use in drafting responses to patient messages is one of the earliest applications of LLMs in EHRs.<sup>2</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.23,
+            0.848,
+            0.373
+          ],
+          "content": "Previous works have evaluated the quality of LLMs responses to biomedical and clinical knowledge questions.<sup>4-6</sup> However, the ability of LLMs to improve efficiency and reduce cognitive burden has not been established, and the effect of LLMs on clinical decision making is unknown. To begin to bridge this knowledge gap, we carried out a proof-of-concept end-user study assessing the effect and safety of LLM-assisted patient messaging. This study serves as a call to action for a measured approach to implementing LLMs within EHRs, including evaluations that reflect how they will actually be used in clinical settings and considerations of human factors.<sup>7</sup>"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.385,
+            0.855,
+            0.474
+          ],
+          "content": "In this two-stage observational study was conducted in 2023 at Brigham and Women’s Hospital, Boston, MA, USA, we sought to understand how LLM assistance for electronic patient portal messaging in EHRs (ie, using an LLM to draft a response for a clinician to edit) might impact subjective efficiency, clinical recommendations, and potential harms. The overall study schema is in the appendix (p 1)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.486,
+            0.855,
+            0.575
+          ],
+          "content": "GPT-4 was prompted with few-shot exemplars to generate 100 scenario and symptom question pairs for patients with cancer. This content was manually reviewed and edited by an oncologist (DSB) to ensure that they reflected a realistic clinical picture. Separately, GPT-4 was prompted to generate a response to the patient’s question. The prompting approaches are in the appendix (p 2)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.586,
+            0.854,
+            0.765
+          ],
+          "content": "Six board-certified attending radiation oncologists (SM, FH, HE, BHK, FEC, and JL) were first asked to respond to the patient messages as they normally would in clinical practice (manual responses; stage 1), and then asked to edit the GPT-4 responses (LLM drafts) so that they were clinically acceptable responses to send a patient (LLM-assisted responses; stage 2). The effect of LLM assistance on patient messaging was evaluated by surveys evaluating quality, safety, and helpfulness, and content analysis of responses. Each physician evaluated 26 scenario and message pairs in both stages, yielding 56 dual-annotated cases and 44 single-annotated cases. The physicians were masked to the source of the messages. Examples of how the scenarios and surveys were presented along with instructions and real responses are in the appendix (pp 3-7)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.776,
+            0.852,
+            0.848
+          ],
+          "content": "To evaluate differences in the content of responses generated in stage 1 and stage 2 (manual, LLM draft, and LLM-assisted responses), guidelines were created to annotate ten content categories (appendix p 8). 50 responses were dual-annotated by content-based categorical evaluation by two physicians who did not participate in stage 1 or stage 2 of the study (DSB"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.249,
+            0.9,
+            0.662,
+            0.915
+          ],
+          "content": "Lancet Digit Health. Author manuscript; available in PMC 2025 February 15."
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.091,
+            0.052,
+            0.22
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.304,
+            0.052,
+            0.434
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.518,
+            0.052,
+            0.647
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.731,
+            0.052,
+            0.86
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.123,
+            0.045,
+            0.185,
+            0.06
+          ],
+          "content": "Chen et al."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.814,
+            0.046,
+            0.856,
+            0.06
+          ],
+          "content": "Page 4"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.076,
+            0.854,
+            0.112
+          ],
+          "continues_prev": true,
+          "content": "and MA); Cohen’s kappa was 0·75 or more for all categories. The remaining responses were single annotated by DSB."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.124,
+            0.845,
+            0.214
+          ],
+          "content": "Statistical analyses were carried out using the statistical Python package in SciPy v1.10.1. All pairwise comparisons were done using the Mann–Whitney U test. p of less than 0·05 were considered statistically significant. All OpenAI application programming interface settings for responses were set to temperature=0 and Top\\_p=0. This study was approved by the Dana-Farber/Harvard Cancer Center Institutional Review Board."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.225,
+            0.848,
+            0.368
+          ],
+          "content": "The mean manual response (34 words) was shorter than the LLM draft (169 words) and LLM-assisted responses (160 words; p<0·0001 for all comparisons). The full stage 1 and 2 survey results are in the appendix (p 12). It was felt by the assessing physicians that the LLM drafts posed a risk of severe harm in 11 (7·1%) of 156 survey responses, and death in one (0·6%) survey response. The majority of harmful responses were due to incorrectly determining or conveying the acuity of the scenario and recommended action (appendix p 19). The assessing physicians reported that the LLM draft improved subjective efficiency in 120 (76·9%) of 156 cases."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.38,
+            0.851,
+            0.416
+          ],
+          "content": "Interphysician agreement in the clinical content of responses was poor for manual responses (mean Cohen’s kappa 0·10) but improved with LLM-assistance (mean Cohen’s kappa 0·52)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.427,
+            0.851,
+            0.535
+          ],
+          "content": "The content of the LLM-assisted responses were more similar to the LLM drafts (p=0·81) than to manual responses (p<0·0001; figure). Compared with manual responses, LLM drafts were less likely to include content on direct clinical action, including instructing patients to present urgently or non-urgently for evaluation, and to describe an action the clinician will take in response to the question (p<0·0001 for all); but more likely to provide extensive education, self-management recommendations, and a contingency plan (p<0·0001 for all)."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.546,
+            0.853,
+            0.635
+          ],
+          "content": "Our findings show how LLM assistance might offer a so-called best of both worlds scenario, simultaneously reducing physician workload, improving consistency across physician responses, and enhancing the informativeness and educational value of responses. The quality of the additional LLM-generated content is noteworthy, because LLM drafts were generally acceptable and posed minimal risk of harm."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.238,
+            0.648,
+            0.844,
+            0.878
+          ],
+          "content": "Yet, we also showed that existing evaluations are insufficient to understand clinical utility and risks because LLMs might unexpectedly alter clinical decision making, and that physicians might use LLMs’ assessments instead of using LLM responses to facilitate the communication of their own assessments. LLMs might affect clinical decision making in ways that need to be monitored and mitigated when used in a human and machine collaborative framework. The content of physician responses changed when using LLM assistance, suggesting an automation bias and anchoring, which could have a downstream effect on patient outcomes. The improved interphysician agreement and similarity of response content between LLM drafts and LLM-assisted responses suggest that physicians might not simply use LLMs to better phrase their own assessment, but instead adopt the assessment by the LLM. This finding raises the question of the extent to which LLM assistance is decision support versus LLM-based decision making. Additionally, a minority of LLM drafts, if left unedited, could lead to severe harm or death. Thus, there is a need"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.248,
+            0.9,
+            0.662,
+            0.915
+          ],
+          "content": "Lancet Digit Health. Author manuscript; available in PMC 2025 February 15."
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.029,
+            0.091,
+            0.052,
+            0.22
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.304,
+            0.052,
+            0.434
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.518,
+            0.052,
+            0.647
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.731,
+            0.052,
+            0.86
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.124,
+            0.045,
+            0.185,
+            0.06
+          ],
+          "content": "Chen et al."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.815,
+            0.047,
+            0.855,
+            0.06
+          ],
+          "content": "Page 5"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.077,
+            0.851,
+            0.2
+          ],
+          "content": "for new approaches for evaluation and monitoring, especially as trust in LLMs builds and clinicians become less vigilant and more reliant on $\\mathrm { L L M s . ^ { 8 } }$ In our study, harmful content was often associated with inadequate recognition or communication of the scenario’s acuity, rather than errors in biomedical knowledge. Assessments of encoded general biomedical knowledge, such as performance on medical board exams, are a first step toward clinical applications,  but should not be used as surrogates for the clinical expertise and acumen needed to care for patients."
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.213,
+            0.849,
+            0.443
+          ],
+          "content": "We showed that existing evaluations are insufficient to understand clinical utility and risks because LLMs might unexpectedly alter clinical decision making, and that physicians might use LLMs’ assessments instead of using LLM responses to facilitate the communication of their own assessments. Despite being a simulation study, these early findings provide a safety signal indicated a need to thoroughly evaluate LLMs in their intended clinical contexts, reflecting the precise task and level of human oversight.  Moving forward, more transparency from EHR vendors and institutions about prompting methods are urgently needed for evaluations. LLM assistance is a promising avenue to reduce clinician workload but has implications that could have downstream effect on patient outcomes. This situation necessitates treating LLMs with the same rigor in evaluation as any other software as a medical device.<sup>10</sup> Physicians and institutions must exercise caution as the health-care industry embraces these advanced technologies, because it is imperative to balance their innovative potential with a commitment to patient safety and care quality."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.144,
+            0.461,
+            0.372,
+            0.48
+          ],
+          "level": 2,
+          "content": "Supplementary Material"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.241,
+            0.489,
+            0.656,
+            0.505
+          ],
+          "content": "Refer to Web version on PubMed Central for supplementary material."
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.143,
+            0.526,
+            0.322,
+            0.544
+          ],
+          "level": 2,
+          "content": "Acknowledgments"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.552,
+            0.851,
+            0.747
+          ],
+          "content": "DSB reports being an Associate Editor of Radiation Oncology at [HemOnc.org](http://HemOnc.org) (no financial compensation, unrelated to this work, and recieving funding from American Association for Cancer Research, unrelated to this work. HJWLA reports advising and consulting for Onc.AI, Love Health, Sphera, Editas, AstraZeneca, and Bristol Myers Squibb, unrelated to this work. RHM reports being on an Advisory Board for ViewRay and AstraZeneca; Consulting for Varian Medical Systems and Sio Capital Management; and honorarium from Novartis and Springer Nature. JL reports research funding from Viewray, NH Theraguix, and Varian. ML reports advisory and consulting for Pfizer, Gilead, Novartis, and AstraZeneca, unrelated to this work. BHK reports research funding from Botha-Chan Low Grade Glioma Consortium (National institutes of Health [NIH]-USA K08DE030216-01). All other authors declare no competing interests. The authors acknowledge financial support from the Woods Foundation (DSB, RHM, BHK, and HJWLA) NIH (NIH-USA U54CA274516-01A1 (SC, MG, BHK, HJWLA, GKS, and DSB), NIH-USA U24CA194354 (HJWLA), NIH-USA U01CA190234 (HJWLA), NIH-USA U01CA209414 (HJWLA), and NIH-USA R35CA22052 (HJWLA), NIH-NIDA R01DA051464 (MA), R01GM114355 (GKS), NIH-USA R01LM012973 (TM and MA), NIH-USA R01MH126977 (TM), NIH-USA U54 TW012043-01 (JG and LAC), NIH-USA OT2OD032701 (JG and LAC), NIH-USA R01EB017205 (LAC), and the EU European Research Council (HJWLA 866504), all outside of the submitted work. All data collected and generated in this study, after de-identification, are available at [https://github.com/AIM-Harvard/OncQA](https://github.com/AIM-Harvard/OncQA)"
+        },
+        {
+          "type": "paragraph_title",
+          "bbox": [
+            0.144,
+            0.765,
+            0.256,
+            0.781
+          ],
+          "level": 2,
+          "content": "References"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.244,
+            0.79,
+            0.852,
+            0.846
+          ],
+          "content": "1. Adler-Milstein J, Zhao W, Willard-Grace R, Knox M, Grumbach K. Electronic health records and burnout: time spent on the electronic health record after hours and message volume associated with exhaustion but not with cynicism among primary care clinicians. J Am Med Inform Assoc 2020; 27: 531–38. [PubMed: 32016375]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.242,
+            0.848,
+            0.821,
+            0.878
+          ],
+          "content": "2. Epic. Epic and Microsoft bring GPT-4 to EHRs. May 5, 2023. [https://www.epic.com/epic/post/epic-and-microsoft-bring-gpt-4-to-ehrs](https://www.epic.com/epic/post/epic-and-microsoft-bring-gpt-4-to-ehrs) (accessed March 1, 2024)."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.249,
+            0.9,
+            0.661,
+            0.915
+          ],
+          "content": "Lancet Digit Health. Author manuscript; available in PMC 2025 February 15."
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.091,
+            0.052,
+            0.22
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.305,
+            0.052,
+            0.434
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.518,
+            0.052,
+            0.647
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.731,
+            0.053,
+            0.86
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.124,
+            0.046,
+            0.185,
+            0.06
+          ],
+          "content": "Chen et al."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.815,
+            0.047,
+            0.856,
+            0.06
+          ],
+          "content": "Page 6"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.242,
+            0.075,
+            0.839,
+            0.119
+          ],
+          "content": "3. Nath B, Williams B, Jeffery MM, et al. Trends in electronic health record inbox messaging during the COVID-19 pandemic in an ambulatory practice network in New England. JAMA Netw Open 2021; 4: e2131490. [PubMed: 34636917]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.242,
+            0.12,
+            0.815,
+            0.149
+          ],
+          "content": "4. Chen S, Kann BH, Foote MB, et al. Use of artificial intelligence chatbots for cancer treatment information. JAMA Oncol 2023; 9: 1459–62. [PubMed: 37615976]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.242,
+            0.15,
+            0.828,
+            0.179
+          ],
+          "content": "5. Singhal K, Azizi S, Tu T, et al. Large language models encode clinical knowledge. Nature 2023; 620: 172–80. [PubMed: 37438534]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.243,
+            0.18,
+            0.846,
+            0.223
+          ],
+          "content": "6. Ayers JW, Poliak A, Dredze M, et al. Comparing physician and artificial intelligence chatbot responses to patient questions posted to a public social media forum. JAMA Intern Med 2023; 183: 589–96. [PubMed: 37115527]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.243,
+            0.225,
+            0.799,
+            0.254
+          ],
+          "content": "7. Sujan M, Furniss D, Grundy K, et al. Human factors challenges for the safe use of artificial intelligence in patient care. BMJ Health Care Inform 2019; 26: e100081."
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.242,
+            0.255,
+            0.815,
+            0.284
+          ],
+          "content": "8. Cabitza F, Rasoini R, Gensini GF. Unintended consequences of machine learning in medicine. JAMA 2017; 318: 517–18. [PubMed: 28727867]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.242,
+            0.285,
+            0.823,
+            0.314
+          ],
+          "content": "9. Bitterman DS, Aerts HJWL, Mak RH. Approaching autonomy in medical artificial intelligence. Lancet Digit Health 2020; 2: e447–49. [PubMed: 33328110]"
+        },
+        {
+          "type": "ref_text",
+          "bbox": [
+            0.244,
+            0.315,
+            0.795,
+            0.345
+          ],
+          "content": "10. Meskó B, Topol EJ. The imperative for regulatory oversight of large language models (or generative AI) in healthcare. NPJ Digit Med 2023; 6: 120. [PubMed: 37414860]"
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.25,
+            0.9,
+            0.661,
+            0.915
+          ],
+          "content": "Lancet Digit Health. Author manuscript; available in PMC 2025 February 15."
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.091,
+            0.052,
+            0.22
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.304,
+            0.052,
+            0.434
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.518,
+            0.052,
+            0.647
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "aside_text",
+          "bbox": [
+            0.028,
+            0.731,
+            0.053,
+            0.86
+          ],
+          "content": "Author Manuscript"
+        },
+        {
+          "type": "header",
+          "bbox": [
+            0.124,
+            0.045,
+            0.185,
+            0.06
+          ],
+          "content": "Chen et al."
+        },
+        {
+          "type": "page_number",
+          "bbox": [
+            0.815,
+            0.046,
+            0.856,
+            0.06
+          ],
+          "content": "Page 7"
+        },
+        {
+          "type": "chart",
+          "bbox": [
+            0.251,
+            0.078,
+            0.846,
+            0.332
+          ],
+          "content": "",
+          "captions": [
+            {
+              "bbox": [
+                0.241,
+                0.347,
+                0.491,
+                0.362
+              ],
+              "content": "Figure: Response content comparisons"
+            }
+          ],
+          "footnotes": [],
+          "image_source": "images/page_6_chart_6.jpg"
+        },
+        {
+          "type": "text",
+          "bbox": [
+            0.239,
+            0.361,
+            0.845,
+            0.451
+          ],
+          "content": "Total number of responses that included each content category for manual, LLM draft, and LLM-assisted responses. (A) The overall distribution of content categories present in each response type. Pairwise comparisons of the overall distributions according to response type were done using Mann–Whitney U tests. (B) Visualisation of the total count of each category for the three response types. LLM=large language model."
+        },
+        {
+          "type": "footer",
+          "bbox": [
+            0.249,
+            0.9,
+            0.661,
+            0.915
+          ],
+          "content": "Lancet Digit Health. Author manuscript; available in PMC 2025 February 15."
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "The effect of using a large language model to respond to patient messages",
+      "authors": [
+        "Shan Chen, Marco Guevara, Shalini Moningi, Frank Hoebers, Hesham Elhalawani, Benjamin H Kann, Fallon E Chipidza, Jonathan Leeman, Hugo J W L Aerts, Timothy Miller, Guergana K Savova, Jack Gallifant, Leo A Celi, Raymond H Mak, Maryam Lustberg, Majid Afshar, Danielle S Bitterman"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "created_at": "2025-02-15T09:11:09-05:00",
+      "modified_at": "2025-02-15T09:11:09-05:00",
+      "creator_application": "Antenna House Formatter V7.3 MR1 Linux : 7.3.2.60453 (2023-03-06T13:41+09)",
+      "producer_application": "Antenna House PDF Output Library 7.3.1863",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "is_full_document": true
+}

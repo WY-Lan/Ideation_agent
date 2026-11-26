@@ -1,0 +1,125 @@
+{
+  "source": "方向4_医学影像AI/IEEE_Transactions_on_Medical_Imaging/2024_Zheng_Graph_Attention-Based_Fusion_of_Pathology_Images_and_Gene_Expression_for_Predict_10.1109_tmi.2024.3386108.pdf",
+  "sections": [
+    {
+      "heading": "Graph attention-based fusion of pathology images and gene expression for prediction of cancer survival",
+      "level": 1,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 16
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "I. Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 9
+    },
+    {
+      "heading": "A. Contributions",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "II. Materials and methods",
+      "level": 2,
+      "page": 4,
+      "block_index": 6
+    },
+    {
+      "heading": "A. Study population",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "B. Modeling framework",
+      "level": 2,
+      "page": 4,
+      "block_index": 10
+    },
+    {
+      "heading": "4) Genomic and image fusion: We leveraged a Query-Key-Value (QKV)",
+      "level": 2,
+      "page": 6,
+      "block_index": 11
+    },
+    {
+      "heading": "C. Model interpretability",
+      "level": 2,
+      "page": 8,
+      "block_index": 12
+    },
+    {
+      "heading": "III. Experiments",
+      "level": 2,
+      "page": 9,
+      "block_index": 10
+    },
+    {
+      "heading": "A. Expert annotations",
+      "level": 2,
+      "page": 9,
+      "block_index": 12
+    },
+    {
+      "heading": "B. Performance metrics",
+      "level": 2,
+      "page": 10,
+      "block_index": 7
+    },
+    {
+      "heading": "C. Comparison with prior work and ablation studies",
+      "level": 2,
+      "page": 10,
+      "block_index": 9
+    },
+    {
+      "heading": "1) Model comparison with state-of-the-art approaches: We rigorously",
+      "level": 2,
+      "page": 10,
+      "block_index": 10
+    },
+    {
+      "heading": "D. Data and code availability",
+      "level": 2,
+      "page": 11,
+      "block_index": 8
+    },
+    {
+      "heading": "IV. Results",
+      "level": 2,
+      "page": 11,
+      "block_index": 10
+    },
+    {
+      "heading": "V. Discussion",
+      "level": 2,
+      "page": 14,
+      "block_index": 6
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 15,
+      "block_index": 7
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 15,
+      "block_index": 9
+    }
+  ]
+}

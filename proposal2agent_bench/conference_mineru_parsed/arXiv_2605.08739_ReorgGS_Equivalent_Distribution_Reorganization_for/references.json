@@ -1,0 +1,143 @@
+{
+  "source": "arXiv_2605.08739_ReorgGS_Equivalent_Distribution_Reorganization_for.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Jonathan T Barron, Ben Mildenhall, Dor Verbin, Pratul P Srinivasan, and Peter Hedman. Mip-nerf 360: Unbounded anti-aliased neural radiance fields. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 5470–5479, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Youyu Chen, Junjun Jiang, Kui Jiang, Xiao Tang, Zhihao Li, Xianming Liu, and Yinyu Nie. Dashgaussian: Optimizing 3d gaussian splatting in 200 seconds. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 11146–11155, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Kai Cheng, Xiaoxiao Long, Kaizhi Yang, Yao Yao, Wei Yin, Yuexin Ma, Wenping Wang, and Xuejin Chen. Gaussianpro: 3d gaussian splatting with progressive propagation. In Forty-first International Conference on Machine Learning, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Zhenqi Dai, Ting Liu, and Yanning Zhang. Efficient decoupled feature 3d gaussian splatting via hierarchical compression. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 11156–11166, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Zhiwen Fan, Kevin Wang, Kairun Wen, Zehao Zhu, Dejia Xu, and Zhangyang Wang. Lightgaussian: Unbounded 3d gaussian compression with 15x reduction and 200+ fps. Advances in neural information processing systems, 37:140138–140158, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Guangchi Fang and Bing Wang. Mini-splatting: Representing scenes with a constrained number of gaussians. In European conference on computer vision, pages 165–181. Springer, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Sharath Girish, Kamal Gupta, and Abhinav Shrivastava. Eagles: Efficient accelerated 3d gaussians with lightweight encodings. In European Conference on Computer Vision, pages 54–71. Springer, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Binbin Huang, Zehao Yu, Anpei Chen, Andreas Geiger, and Shenghua Gao. 2d gaussian splatting for geometrically accurate radiance fields. In ACM SIGGRAPH 2024 conference papers, pages 1–11, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler, and George Drettakis. 3d gaussian splatting for real-time radiance field rendering. ACM Trans. Graph., 42(4):139–1, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Shakiba Kheradmand, Daniel Rebain, Gopal Sharma, Weiwei Sun, Yang-Che Tseng, Hossam Isack, Abhishek Kar, Andrea Tagliasacchi, and Kwang Moo Yi. 3d gaussian splatting as markov chain monte carlo. Advances in Neural Information Processing Systems, 37:80965–80986, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Arno Knapitsch, Jaesik Park, Qian-Yi Zhou, and Vladlen Koltun. Tanks and temples: Benchmarking large-scale scene reconstruction. ACM Transactions on Graphics (ToG), 36(4):1–13, 2017."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Joo Chan Lee, Daniel Rho, Xiangyu Sun, Jong Hwan Ko, and Eunbyung Park. Compact 3d gaussian representation for radiance field. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 21719–21728, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Soonbin Lee, Fangwen Shu, Yago Sanchez, Thomas Schierl, and Cornelius Hellge. Compression of 3d gaussian splatting with optimized feature planes and standard video codecs. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 25496–25505, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Kaimin Liao, Hua Wang, Zhi Chen, Luchao Wang, and Yaohua Tang. Litegs: A high-performance framework to train 3dgs in subminutes via system and algorithm codesign. arXiv preprint arXiv:2503.01199, 2025."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Tao Lu, Mulin Yu, Linning Xu, Yuanbo Xiangli, Limin Wang, Dahua Lin, and Bo Dai. Scaffold-gs: Structured 3d gaussians for view-adaptive rendering. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 20654–20664, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "Saswat Subhajyoti Mallick, Rahul Goel, Bernhard Kerbl, Markus Steinberger, Francisco Vicente Carrasco, and Fernando De La Torre. Taming 3dgs: High-quality radiance fields with limited resources. In SIGGRAPH Asia 2024 Conference Papers, pages 1–11, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Ben Mildenhall, Pratul P Srinivasan, Matthew Tancik, Jonathan T Barron, Ravi Ramamoorthi, and Ren Ng. Nerf: Representing scenes as neural radiance fields for view synthesis. Communications of the ACM, 65(1):99–106, 2021."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Simon Niedermayr, Josef Stumpfegger, and Rüdiger Westermann. Compressed 3d gaussian splatting for accelerated novel view synthesis. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 10349–10358, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Luchao Wang, Qian Ren, Kaimin Liao, Hua Wang, Zhi Chen, and Yaohua Tang. Stablegs: A floater-free framework for 3d gaussian splatting. arXiv preprint arXiv:2503.18458, 2025a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Peihao Wang, Yuehao Wang, Dilin Wang, Sreyas Mohan, Zhiwen Fan, Lemeng Wu, Ruisi Cai, Yu-Ying Yeh, Zhangyang Wang, Qiang Liu, et al. Steepest descent density control for compact 3d gaussian splatting. In Proceedings of the Computer Vision and Pattern Recognition Conference, pages 26663–26672, 2025b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yufei Wang, Zhihao Li, Lanqing Guo, Wenhan Yang, Alex C Kot, and Bihan Wen. Contextgs: Compact 3d gaussian splatting with anchor level context model. Advances in neural information processing systems, 37:51532–51551, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Haosen Yang, Chenhao Zhang, Wenqing Wang, Marco Volino, Adrian Hilton, Li Zhang, and Xiatian Zhu. Gaussian splatting with localized points management. arXiv preprint arXiv:2406.04251, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zongxin Ye, Wenyu Li, Sidun Liu, Peng Qiao, and Yong Dou. Absgs: Recovering fine details in 3d gaussian splatting. In Proceedings of the 32nd ACM International Conference on Multimedia, pages 1053–1061, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zehao Yu, Anpei Chen, Binbin Huang, Torsten Sattler, and Andreas Geiger. Mip-splatting: Alias-free 3d gaussian splatting. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 19447–19456, 2024a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zehao Yu, Torsten Sattler, and Andreas Geiger. Gaussian opacity fields: Efficient adaptive surface reconstruction in unbounded scenes. ACM Transactions on Graphics (TOG), 43(6):1–13, 2024b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Richard Zhang, Phillip Isola, Alexei A Efros, Eli Shechtman, and Oliver Wang. The unreasonable effectiveness of deep features as a perceptual metric. In IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2018."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Zheng Zhang, Wenbo Hu, Yixing Lao, Tong He, and Hengshuang Zhao. Pixel-gs: Density control with pixel-aware gradient for 3d gaussian splatting. In European Conference on Computer Vision, pages 326–342. Springer, 2024."
+    }
+  ]
+}

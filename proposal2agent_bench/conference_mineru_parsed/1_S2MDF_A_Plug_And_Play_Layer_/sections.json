@@ -1,0 +1,353 @@
+{
+  "source": "1_S2MDF_A_Plug_And_Play_Layer_.pdf",
+  "sections": [
+    {
+      "heading": "S2MDF: A Plug-And-Play Layer for Intersection-Free Multi-Object Signed Distance Fields",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 2
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 4
+    },
+    {
+      "heading": "2 Related work",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "3 Method",
+      "level": 2,
+      "page": 3,
+      "block_index": 1
+    },
+    {
+      "heading": "3.1 Multi-Object Signed Distance Fields",
+      "level": 2,
+      "page": 3,
+      "block_index": 5
+    },
+    {
+      "heading": "3.2 Enforcing the MDF Constraint",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "3.2.1 Quadratic Programming",
+      "level": 2,
+      "page": 4,
+      "block_index": 9
+    },
+    {
+      "heading": "3.2.2 Analytical Solution",
+      "level": 2,
+      "page": 5,
+      "block_index": 1
+    },
+    {
+      "heading": "3.3 Meshing",
+      "level": 2,
+      "page": 5,
+      "block_index": 6
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 5,
+      "block_index": 9
+    },
+    {
+      "heading": "4.1 Target Methods",
+      "level": 2,
+      "page": 6,
+      "block_index": 3
+    },
+    {
+      "heading": "4.2 Experimental Protocol",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "4.3 Evaluation Metrics",
+      "level": 2,
+      "page": 8,
+      "block_index": 3
+    },
+    {
+      "heading": "4.4 Comparative Results",
+      "level": 2,
+      "page": 9,
+      "block_index": 7
+    },
+    {
+      "heading": "5 Limitations",
+      "level": 2,
+      "page": 10,
+      "block_index": 3
+    },
+    {
+      "heading": "6 Conclusion",
+      "level": 2,
+      "page": 10,
+      "block_index": 5
+    },
+    {
+      "heading": "Acknowledgments and Disclosure of Funding",
+      "level": 2,
+      "page": 10,
+      "block_index": 7
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 11,
+      "block_index": 0
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 16,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 16,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 16,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 16,
+      "block_index": 23
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 17,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 17,
+      "block_index": 22
+    },
+    {
+      "heading": "Answer: [No]",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 18,
+      "block_index": 2
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 18,
+      "block_index": 11
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 18,
+      "block_index": 19
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 19,
+      "block_index": 5
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 19,
+      "block_index": 14
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 19,
+      "block_index": 22
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 20,
+      "block_index": 3
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 20,
+      "block_index": 12
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 21,
+      "block_index": 1
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 21,
+      "block_index": 10
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 21,
+      "block_index": 18
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 21,
+      "block_index": 27
+    },
+    {
+      "heading": "A.1 Additional Results",
+      "level": 2,
+      "page": 23,
+      "block_index": 1
+    },
+    {
+      "heading": "A.1.1 An alternative solution",
+      "level": 2,
+      "page": 23,
+      "block_index": 3
+    },
+    {
+      "heading": "A.1.2 Additional results on PartSDF",
+      "level": 2,
+      "page": 23,
+      "block_index": 8
+    },
+    {
+      "heading": "A.1.2.1 Inference-time optimization with S2MDF",
+      "level": 2,
+      "page": 23,
+      "block_index": 9
+    },
+    {
+      "heading": "A.1.2.2 Artifacts introduced by S2MDF",
+      "level": 2,
+      "page": 23,
+      "block_index": 11
+    },
+    {
+      "heading": "A.1.2.3 Ablating the non-intersection loss",
+      "level": 2,
+      "page": 24,
+      "block_index": 3
+    },
+    {
+      "heading": "128 256 512 128 256 512 Vanilla PartSDF S2MDF (Shift-All) - Train",
+      "level": 1,
+      "page": 25,
+      "block_index": 1
+    },
+    {
+      "heading": "A.2 Proofs",
+      "level": 2,
+      "page": 25,
+      "block_index": 4
+    },
+    {
+      "heading": "A.2.1 Theorem 1 (Constraint Equivalence for SDFs)",
+      "level": 2,
+      "page": 25,
+      "block_index": 5
+    },
+    {
+      "heading": "A.2.2 Sum of two mins is equivalent to pairwise sums",
+      "level": 2,
+      "page": 26,
+      "block_index": 1
+    },
+    {
+      "heading": "A.2.3 Theorem 2: Linear Interpolation under MDF constraint",
+      "level": 2,
+      "page": 26,
+      "block_index": 8
+    },
+    {
+      "heading": "A.2.4 Constraint 2 does not allow linear MDF interpolation",
+      "level": 2,
+      "page": 26,
+      "block_index": 13
+    },
+    {
+      "heading": "A.2.5 Line Crossing",
+      "level": 2,
+      "page": 27,
+      "block_index": 2
+    },
+    {
+      "heading": "A.2.6 QP analytical solution for the two-object case",
+      "level": 2,
+      "page": 29,
+      "block_index": 2
+    },
+    {
+      "heading": "A.2.7 Solution to the modified QP problem",
+      "level": 2,
+      "page": 30,
+      "block_index": 13
+    },
+    {
+      "heading": "A.2.8 Proof for trilinearity",
+      "level": 2,
+      "page": 31,
+      "block_index": 2
+    },
+    {
+      "heading": "A.3 Additional Analyses",
+      "level": 2,
+      "page": 31,
+      "block_index": 13
+    },
+    {
+      "heading": "A.3.1 Compatibility with learning-based isosurface extraction methods",
+      "level": 2,
+      "page": 31,
+      "block_index": 14
+    },
+    {
+      "heading": "A.3.2 Marching Tetrahedra and Marching Cubes",
+      "level": 2,
+      "page": 32,
+      "block_index": 2
+    },
+    {
+      "heading": "A.3.3 Surface analysis for Shift-All",
+      "level": 2,
+      "page": 32,
+      "block_index": 8
+    }
+  ]
+}

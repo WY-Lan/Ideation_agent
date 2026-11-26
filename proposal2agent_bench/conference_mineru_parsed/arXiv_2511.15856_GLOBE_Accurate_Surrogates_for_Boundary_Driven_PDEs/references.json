@@ -1,0 +1,248 @@
+{
+  "source": "arXiv_2511.15856_GLOBE_Accurate_Surrogates_for_Boundary_Driven_PDEs.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Eytan J Adler, Alasdair Christison Gray, and Joaquim R.R.A. Martins. To CFD or not to CFD? Comparing RANS and viscous panel methods for airfoil shape optimization. In Congress of the International Council of the Aeronautical Sciences (ICAS 2022), Stockholm, Sweden, September 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Neil Ashton, Charles Mockett, Marian Fuchs, Louis Fliessbach, Hendrik Hetmann, Thilo Knacke, Norbert Schonwald, Vangelis Skaperdas, Grigoris Fotiadis, Astrid Walle, Burkhard Hupertz, and Danielle Maddix. DrivAerML: High-Fidelity Computational Fluid Dynamics Dataset for Road-Car External Aerodynamics, August 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Simon Batzner, Albert Musaelian, Lixin Sun, Mario Geiger, Jonathan P. Mailoa, Mordechai Kornbluth, Nicola Molinari, Tess E. Smidt, and Boris Kozinsky. E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials. Nature Communications, 13(1): 2453, May 2022. ISSN 2041-1723. doi: 10.1038/s41467-022-29939-5."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Florent Bonnet, Ahmed Jocelyn Mazari, Paola Cinnella, and Patrick Gallinari. AirfRANS: High Fidelity Computational Fluid Dynamics Dataset for Approximating Reynolds-Averaged Navier-Stokes Solutions, June 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Albert Bou, Matteo Bettini, Sebastian Dittert, Vikash Kumar, Shagun Sodhani, Xiaomeng Yang, Gianni De Fabritiis, and Vincent Moens. TorchRL: A data-driven decision-making library for PyTorch, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Johannes Brandstetter, Max Welling, and Daniel E. Worrall. Lie point symmetry data augmentation for neural PDE solvers. In International Conference on Machine Learning, pages 2241–2256. PMLR, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Giovanni Catalani, Michael Bauerheim, Frédéric Tost, Xavier Bertrand, and Joseph Morlier. Geometry aware inference of steady state PDEs using Equivariant Neural Fields representations, September 2025a."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Giovanni Catalani, Jean Fesquet, Xavier Bertrand, Frédéric Tost, Michael Bauerheim, and Joseph Morlier. Towards scalable surrogate models based on Neural Fields for large scale aerodynamic simulations, May 2025b."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "James G. Coder and Mark D. Maughmer. Comparisons of Theoretical Methods for Predicting Airfoil Aerodynamic Characteristics. Journal of Aircraft, 51(1):183–191, January 2014. ISSN 0021-8669, 1533-3868. doi: 10.2514/1.C032232."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "P. Curie. Sur la symétrie dans les phénomènes physiques, symétrie d’un champ électrique et d’un champ magnétique. Journal de Physique Théorique et Appliquée, 3(1):393–415, 1894. ISSN 0368-3893. doi: 10.1051/jphystap:018940030039300."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Mark Drela. XFOIL: An Analysis and Design System for Low Reynolds Number Airfoils. In C. A. Brebbia, S. A. Orszag, and Thomas J. Mueller, editors, Low Reynolds Number Aerodynamics, volume 54, pages 1–12, Indiana, USA, 1989. Springer. ISBN 978-3-540-51884-6 978-3-642-84010-4. doi: 10.1007/978-3-642-84010-4\\_1."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Mark Drela. A User’s Guide to MSES 3.05. July 2007."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Mark Drela. Flight Vehicle Aerodynamics. page 270, 2013a. ISSN 978-0262526449."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Mark Drela. Three-Dimensional Integral Boundary Layer Formulation for General Configurations. In 21st AIAA Computational Fluid Dynamics Conference, San Diego, CA, June 2013b. American Institute of Aeronautics and Astronautics. doi: 10.2514/6.2013-2437."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Mark Drela. Aerodynamics of Viscous Fluids. Massachusetts Institute of Technology, Cambridge, Massachusetts, pre-publication draft edition, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Nicole Feng and Keenan Crane. A Heat Method for Generalized Signed Distance. ACM Transactions on Graphics, 43(4):1–19, July 2024. ISSN 0730-0301, 1557-7368. doi: 10.1145/ 3658220."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Emilio McAllister Fognini, Marta M. Betcke, and Ben T. Cox. Learning Green’s operators through hierarchical neural networks inspired by the fast multipole method, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Fabian B Fuchs, Daniel E Worrall, Volker Fischer, and Max Welling. SE(3)-Transformers: 3D Roto-Translation Equivariant Attention Networks. NeurIPS 2020, 2020."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Mario Geiger. cuEquivariance. GitHub repository, 2025. URL [https://github.com/NVIDIA/cuEquivariance](https://github.com/NVIDIA/cuEquivariance). Version 0.7.0, accessed 2025-10-14."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Mario Geiger and Tess Smidt. E3nn: Euclidean Neural Networks, July 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Jacob Helwig, Xuan Zhang, Cong Fu, Jerry Kurtin, Stephan Wojtowytsch, and Shuiwang Ji. Group equivariant Fourier neural operators for partial differential equations. In International Conference on Machine Learning, volume 202, pages 12907–12930. PMLR, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Yunfei Huang and David S. Greenberg. Geometric and physical constraints synergistically enhance neural PDE surrogates. In International Conference on Machine Learning, volume 267, pages 25265–25310. PMLR, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Keller Jordan, Yuchen Jin, Vlado Boza, Jiacheng You, Franz Cesista, Laker Newhouse, and Jeremy Bernstein. Muon: An optimizer for hidden layers in neural networks, 2024. URL [https://kellerjordan.github.io/posts/muon/](https://kellerjordan.github.io/posts/muon/)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger, Kathryn Tunyasuvunakool, Russ Bates, Augustin Žídek, Anna Potapenko, Alex Bridgland, Clemens Meyer, Simon A. A. Kohl, Andrew J. Ballard, Andrew Cowie, Bernardino Romera-Paredes, Stanislav Nikolov, Rishub Jain, Jonas Adler, Trevor Back, Stig Petersen, David Reiman, Ellen Clancy, Michal Zielinski, Martin Steinegger, Michalina Pacholska, Tamas Berghammer, Sebastian Bodenstein, David Silver, Oriol Vinyals, Andrew W. Senior, Koray Kavukcuoglu, Pushmeet Kohli, and Demis Hassabis. Highly accurate protein structure prediction with AlphaFold. Nature, 596(7873):583–589, August 2021. ISSN 0028-0836, 1476-4687. doi: 10.1038/s41586-021-03819-2."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Tero Karras. Maximizing parallelism in the construction of BVHs, octrees, and k-d trees. In Proceedings of the Fourth ACM SIGGRAPH / Eurographics Conference on High-Performance Graphics (HPG ’12), pages 33–37. Eurographics Association, 2012."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Joseph Katz and Allen Plotkin. Low-Speed Aerodynamics, Second Edition. Journal of Fluids Engineering, 126(2):293–294, March 2004. ISSN 0098-2202, 1528-901X. doi: 10.1115/1. 1669432."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Alex Krizhevsky, Ilya Sutskever, and Geoffrey E. Hinton. ImageNet classification with deep convolutional neural networks. Communications of the ACM, 60(6):84–90, May 2017. ISSN 0001-0782, 1557-7317. doi: 10.1145/3065386."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zongyi Li, Nikola Borislavov Kovachki, Chris Choy, Boyi Li, Jean Kossaifi, Shourya Prakash Otta, Mohammad Amin Nabian, Maximilian Stadler, Christian Hundt, Kamyar Azizzadenesheli, and Anima Anandkumar. Geometry-Informed Neural Operator for Large-Scale 3D PDEs, September 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Guochang Lin, Fukai Chen, Pipi Hu, Xiang Chen, Junqing Chen, Jun Wang, and Zuoqiang Shi. BI-GreenNet: Learning Green’s functions by boundary integral network. Communications in Mathematics and Statistics, 11(1):103–129, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Liyuan Liu, Haoming Jiang, Pengcheng He, Weizhu Chen, Xiaodong Liu, Jianfeng Gao, and Jiawei Han. On the Variance of the Adaptive Learning Rate and Beyond, October 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Rémi Marsal and Stéphanie Chaillat. PIBNet: a physics-inspired boundary network for multiple scattering simulations, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Per-Gunnar Martinsson. Fast Direct Solvers for Elliptic PDEs. Number 96 in CBMS-NSF Regional Conference Series in Applied Mathematics. Society for Industrial and Applied Mathematics, Philadelphia, PA, 2020. ISBN 978-1-61197-603-8."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Nick McGreivy and Ammar Hakim. Weak baselines and reporting biases lead to overoptimism in machine learning for fluid-related partial differential equations. Nature Machine Intelligence, 6 (10):1256–1269, September 2024. ISSN 2522-5839. doi: 10.1038/s42256-024-00897-5."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Bin Meng, Yutong Lu, and Ying Jiang. Solving partial differential equations in different domains by operator learning method based on boundary integral equations, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "J. Morgado, R. Vizinho, M.A.R. Silvestre, and J.C. Páscoa. XFOIL vs CFD performance predictions for high lift low Reynolds number airfoils. Aerospace Science and Technology, 52:207–214, May 2016. ISSN 12709638. doi: 10.1016/j.ast.2016.02.031."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Tobias Pfaff, Meire Fortunato, Alvaro Sanchez-Gonzalez, and Peter W. Battaglia. Learning Mesh-Based Simulation with Graph Networks, June 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Louis Serrano, Lise Le Boudec, Armand Kassaï Koupaï, Thomas X. Wang, Yuan Yin, Jean-Noël Vittaut, and Patrick Gallinari. Operator Learning with Neural Fields: Tackling PDEs on General Geometries, November 2023."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Peter Sharpe and R. John Hansman. NeuralFoil: An Airfoil Aerodynamics Analysis Tool Using Physics-Informed Machine Learning, March 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Peter Sharpe, Rishikesh Ranade, Kaustubh Tangsali, Mohammad Amin Nabian, Ram Cherukuri, and Sanjay Choudhry. Accelerating Transient CFD through Machine Learning-Based Flow Initialization, June 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Tess E Smidt. Euclidean Symmetry and Equivariance in Machine Learning. September 2020."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Nathaniel Thomas, Tess Smidt, Steven Kearnes, Lusann Yang, Li Li, Kai Kohlhoff, and Patrick Riley. Tensor field networks: Rotation- and translation-equivariant neural networks for 3D point clouds, May 2018."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Haixin Wang, Jiaxin Li, Anubhav Dwivedi, Kentaro Hara, and Tailin Wu. BENO: Boundaryembedded neural operators for elliptic PDEs. In International Conference on Learning Representations, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Rui Wang, Robin Walters, and Rose Yu. Incorporating symmetry into deep dynamics models for improved generalization. In International Conference on Learning Representations, 2021."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes, and R. P. Hudson. Experimental Test of Parity Conservation in Beta Decay. Physical Review, 105(4):1413–1415, February 1957. ISSN 0031-899X. doi: 10.1103/PhysRev.105.1413."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Haixu Wu, Huakun Luo, Haowen Wang, Jianmin Wang, and Mingsheng Long. Transolver: A Fast Transformer Solver for PDEs on General Geometries, June 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Zhengyu Wu, Jun Liu, and Wei Wang. A boundary integral-based neural operator for mesh deformation, 2026."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Seungwoo Yoo, Kyeongmin Yeo, Jisung Hwang, and Minhyuk Sung. Neural Green’s functions. In Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Shun Zhang. Three-Dimensional Integral Boundary Layer Method for Viscous Aerodynamic Analysis. PhD thesis, Massachusetts Institute of Technology, Cambridge, Massachusetts, 2022."
+    }
+  ]
+}

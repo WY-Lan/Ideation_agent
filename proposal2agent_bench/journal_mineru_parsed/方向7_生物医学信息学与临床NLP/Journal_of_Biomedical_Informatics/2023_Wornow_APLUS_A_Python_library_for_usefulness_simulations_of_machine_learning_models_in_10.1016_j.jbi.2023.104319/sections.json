@@ -1,0 +1,137 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/Journal_of_Biomedical_Informatics/2023_Wornow_APLUS_A_Python_library_for_usefulness_simulations_of_machine_learning_models_in_10.1016_j.jbi.2023.104319.pdf",
+  "sections": [
+    {
+      "heading": "APLUS: A Python library for usefulness simulations of machine learning models in healthcare",
+      "level": 1,
+      "page": 1,
+      "block_index": 9
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 16
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 1,
+      "block_index": 18
+    },
+    {
+      "heading": "1. Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "2. Methods",
+      "level": 2,
+      "page": 3,
+      "block_index": 8
+    },
+    {
+      "heading": "2.1. Simulation engine",
+      "level": 2,
+      "page": 3,
+      "block_index": 10
+    },
+    {
+      "heading": "2.2. Workflow specification language",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "2.3. Utility analyses",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "3. Application of APLUS to risk models for PAD screening",
+      "level": 2,
+      "page": 7,
+      "block_index": 8
+    },
+    {
+      "heading": "3.1. Clinical background of PAD",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "3.2. Previously developed ML models for PAD screening",
+      "level": 2,
+      "page": 8,
+      "block_index": 7
+    },
+    {
+      "heading": "3.3. Specification of the PAD screening workflows",
+      "level": 2,
+      "page": 8,
+      "block_index": 9
+    },
+    {
+      "heading": "3.4. Simulation parameters for the PAD workflows",
+      "level": 2,
+      "page": 9,
+      "block_index": 11
+    },
+    {
+      "heading": "3.5. Usefulness assessment of the PAD workflows",
+      "level": 2,
+      "page": 11,
+      "block_index": 6
+    },
+    {
+      "heading": "4. Results",
+      "level": 2,
+      "page": 11,
+      "block_index": 8
+    },
+    {
+      "heading": "4.1. Simulating unlimited downstream specialist capacity",
+      "level": 2,
+      "page": 11,
+      "block_index": 10
+    },
+    {
+      "heading": "4.2. Simulating finite downstream specialist capacity",
+      "level": 2,
+      "page": 13,
+      "block_index": 7
+    },
+    {
+      "heading": "4.3. Comparing the two proposed integration pathways",
+      "level": 2,
+      "page": 14,
+      "block_index": 7
+    },
+    {
+      "heading": "5. Discussion",
+      "level": 2,
+      "page": 14,
+      "block_index": 10
+    },
+    {
+      "heading": "6. Conclusion",
+      "level": 2,
+      "page": 17,
+      "block_index": 9
+    },
+    {
+      "heading": "Acknowledgments",
+      "level": 2,
+      "page": 17,
+      "block_index": 11
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 18,
+      "block_index": 8
+    }
+  ]
+}

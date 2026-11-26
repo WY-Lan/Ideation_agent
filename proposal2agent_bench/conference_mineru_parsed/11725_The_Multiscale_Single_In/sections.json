@@ -1,0 +1,377 @@
+{
+  "source": "11725_The_Multiscale_Single_In.pdf",
+  "sections": [
+    {
+      "heading": "The Multiscale Single-Index Model: An MSE Analysis of Online SGD Dynamics",
+      "level": 1,
+      "page": 1,
+      "block_index": 0
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "2 The Multiscale Single-Index Model",
+      "level": 2,
+      "page": 3,
+      "block_index": 2
+    },
+    {
+      "heading": "3 Main Result",
+      "level": 2,
+      "page": 4,
+      "block_index": 0
+    },
+    {
+      "heading": "3.1 Setup",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "3.2 Main Elements of the Proof",
+      "level": 2,
+      "page": 5,
+      "block_index": 5
+    },
+    {
+      "heading": "3.2.1 Weak Recovery",
+      "level": 2,
+      "page": 5,
+      "block_index": 7
+    },
+    {
+      "heading": "3.2.2 Strong Recovery",
+      "level": 2,
+      "page": 6,
+      "block_index": 2
+    },
+    {
+      "heading": "4 Conclusions and Future Directions",
+      "level": 2,
+      "page": 7,
+      "block_index": 3
+    },
+    {
+      "heading": "5 Acknowledgments",
+      "level": 2,
+      "page": 7,
+      "block_index": 10
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 8,
+      "block_index": 0
+    },
+    {
+      "heading": "Appendix",
+      "level": 2,
+      "page": 10,
+      "block_index": 0
+    },
+    {
+      "heading": "A Numerical Experiments",
+      "level": 2,
+      "page": 10,
+      "block_index": 2
+    },
+    {
+      "heading": "B Formalized Assumptions",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "C Proof of Continuous-Time Population Dynamics",
+      "level": 2,
+      "page": 13,
+      "block_index": 11
+    },
+    {
+      "heading": "C.1 Initialization Event",
+      "level": 2,
+      "page": 13,
+      "block_index": 12
+    },
+    {
+      "heading": "C.2 General Results on Dynamics",
+      "level": 2,
+      "page": 14,
+      "block_index": 13
+    },
+    {
+      "heading": "C.3 Weak Recovery",
+      "level": 2,
+      "page": 20,
+      "block_index": 0
+    },
+    {
+      "heading": "C.4 Strong Recovery",
+      "level": 2,
+      "page": 32,
+      "block_index": 0
+    },
+    {
+      "heading": "D Proof of Discrete-Time Online SGD Dynamics",
+      "level": 2,
+      "page": 46,
+      "block_index": 23
+    },
+    {
+      "heading": "D.1 Weak Recovery Setups",
+      "level": 2,
+      "page": 46,
+      "block_index": 25
+    },
+    {
+      "heading": "D.1.1 Taylor Expansion Error Control",
+      "level": 2,
+      "page": 48,
+      "block_index": 0
+    },
+    {
+      "heading": "D.1.2 Martingale and Discretization Error Control for $Z _ { t }$",
+      "level": 2,
+      "page": 48,
+      "block_index": 20
+    },
+    {
+      "heading": "D.1.3 Martingale and Discretization Error Control for $\\eta _ { t }$",
+      "level": 2,
+      "page": 52,
+      "block_index": 0
+    },
+    {
+      "heading": "D.1.4 Martingale and Discretization Error Control for $\\Omega _ { t }$ and $\\omega _ { t }$",
+      "level": 2,
+      "page": 58,
+      "block_index": 0
+    },
+    {
+      "heading": "D.2 Weak Recovery Dynamics",
+      "level": 2,
+      "page": 60,
+      "block_index": 16
+    },
+    {
+      "heading": "D.2.1 Phase I Dynamics, Weak Recovery",
+      "level": 2,
+      "page": 60,
+      "block_index": 20
+    },
+    {
+      "heading": "D.2.2 Phase II Dynamics, Weak Recovery",
+      "level": 2,
+      "page": 68,
+      "block_index": 12
+    },
+    {
+      "heading": "D.2.3 Weak Recovery Theorem",
+      "level": 2,
+      "page": 73,
+      "block_index": 22
+    },
+    {
+      "heading": "D.3 Strong Recovery Setups",
+      "level": 2,
+      "page": 75,
+      "block_index": 7
+    },
+    {
+      "heading": "Step 1: overlap-noise control.",
+      "level": 2,
+      "page": 76,
+      "block_index": 13
+    },
+    {
+      "heading": "Step 2: η<sub>t</sub>-control on the entry window.",
+      "level": 2,
+      "page": 77,
+      "block_index": 11
+    },
+    {
+      "heading": "Step 1: the overlaps stay above the lower barrier.",
+      "level": 2,
+      "page": 82,
+      "block_index": 19
+    },
+    {
+      "heading": "Step 2: each overlap reaches the buffer level $s _ { + }$",
+      "level": 2,
+      "page": 82,
+      "block_index": 32
+    },
+    {
+      "heading": "D.4 Strong Recovery Dynamics",
+      "level": 2,
+      "page": 89,
+      "block_index": 12
+    },
+    {
+      "heading": "Step 1: stopped multiplicative recursion.",
+      "level": 2,
+      "page": 89,
+      "block_index": 28
+    },
+    {
+      "heading": "Step 3: weighted martingale control.",
+      "level": 2,
+      "page": 91,
+      "block_index": 8
+    },
+    {
+      "heading": "E Auxiliary Lemmas",
+      "level": 2,
+      "page": 97,
+      "block_index": 0
+    },
+    {
+      "heading": "E.1 Stein Bounds",
+      "level": 2,
+      "page": 97,
+      "block_index": 1
+    },
+    {
+      "heading": "Stein Bound for θ-Hessian",
+      "level": 2,
+      "page": 97,
+      "block_index": 5
+    },
+    {
+      "heading": "E.2 Gradient Bounds",
+      "level": 2,
+      "page": 101,
+      "block_index": 13
+    },
+    {
+      "heading": "E.3 Summation by Parts",
+      "level": 2,
+      "page": 104,
+      "block_index": 22
+    },
+    {
+      "heading": "NeurIPS Paper Checklist",
+      "level": 2,
+      "page": 107,
+      "block_index": 0
+    },
+    {
+      "heading": "1. Claims",
+      "level": 2,
+      "page": 107,
+      "block_index": 1
+    },
+    {
+      "heading": "2. Limitations",
+      "level": 2,
+      "page": 107,
+      "block_index": 10
+    },
+    {
+      "heading": "3. Theory assumptions and proofs",
+      "level": 2,
+      "page": 107,
+      "block_index": 23
+    },
+    {
+      "heading": "4. Experimental result reproducibility",
+      "level": 2,
+      "page": 108,
+      "block_index": 8
+    },
+    {
+      "heading": "5. Open access to data and code",
+      "level": 2,
+      "page": 108,
+      "block_index": 22
+    },
+    {
+      "heading": "Answer: [Yes]",
+      "level": 2,
+      "page": 109,
+      "block_index": 0
+    },
+    {
+      "heading": "Guidelines:",
+      "level": 2,
+      "page": 109,
+      "block_index": 2
+    },
+    {
+      "heading": "6. Experimental setting/details",
+      "level": 2,
+      "page": 109,
+      "block_index": 11
+    },
+    {
+      "heading": "7. Experiment statistical significance",
+      "level": 2,
+      "page": 109,
+      "block_index": 19
+    },
+    {
+      "heading": "8. Experiments compute resources",
+      "level": 2,
+      "page": 110,
+      "block_index": 3
+    },
+    {
+      "heading": "9. Code of ethics",
+      "level": 2,
+      "page": 110,
+      "block_index": 12
+    },
+    {
+      "heading": "10. Broader impacts",
+      "level": 2,
+      "page": 110,
+      "block_index": 20
+    },
+    {
+      "heading": "11. Safeguards",
+      "level": 2,
+      "page": 111,
+      "block_index": 3
+    },
+    {
+      "heading": "12. Licenses for existing assets",
+      "level": 2,
+      "page": 111,
+      "block_index": 12
+    },
+    {
+      "heading": "13. New assets",
+      "level": 2,
+      "page": 112,
+      "block_index": 1
+    },
+    {
+      "heading": "14. Crowdsourcing and research with human subjects",
+      "level": 2,
+      "page": 112,
+      "block_index": 10
+    },
+    {
+      "heading": "15. Institutional review board (IRB) approvals or equivalent for research with human subjects",
+      "level": 2,
+      "page": 112,
+      "block_index": 18
+    },
+    {
+      "heading": "16. Declaration of LLM usage",
+      "level": 2,
+      "page": 112,
+      "block_index": 27
+    }
+  ]
+}

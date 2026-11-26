@@ -1,0 +1,533 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Methods/2025_Marks_CellSAM_a_foundation_model_for_cell_segmentation_10.1038_s41592-025-02879-w.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "1. Palla, G. et al. Spatial components of molecular tissue biology. Nat. Biotechnol. 40, 308–318 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "2. Moffitt, J. R. et al. The emerging landscape of spatial profiling technologies. Nat. Rev. Genet. 23, 741–758 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "3. Moses, L. & Pachter, L. Museum of spatial transcriptomics. Nat. Methods 19, 534–546 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "4. Hickey, J. W. et al. Spatial mapping of protein composition and tissue organization: a primer for multiplexed antibody-based imaging. Nat. Methods 19, 284–295 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "Mantri, M. et al. Spatiotemporal single-cell RNA sequencing of developing chicken hearts identifies interplay between cellulardifferentiation and morphogenesis. Nat. Commun. 12, 1771 (2021)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "Wang, S., Furchtgott, L., Huang, K. C. & Shaevitz, J. W. Helical insertion of peptidoglycan produces chiral ordering of the bacterial cell wall. Proc. Natl Acad. Sci. USA 109, E595–E604 (2012)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "7. Rojas, E. R. et al. Response of Escherichia coli growth rate to osmotic shock. Proc. Natl Acad. Sci. USA 115, 7866–7871 (2018)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "8. Hansen, A. S. & O’Shea, E. K. Limits on information transduction through amplitude and frequency regulation of transcription factor activity. eLife 4, e06559 (2015)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "9. Hansen, A. S. & O’Shea, E. K. Promoter decoding of transcription factor dynamics involves a trade-off between noise and control of gene expression. Mol. Syst. Biol. 9, 704 (2013)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "10. Tay, S. et al. Single-cell NF-κB dynamics reveal digital activation and analogue information processing. Nature 466, 267–271 (2010)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "11. Regot, S. et al. High-sensitivity measurements of multiple kinase activities in live single cells. Cell 157, 1724–1734 (2014)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "12. Selimkhanov, J. et al. Accurate information transmission through dynamic biochemical signaling networks. Science 346, 1370–1373 (2014)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "13. Purvis, J. E. et al. p53 dynamics control cell fate. Science 336, 1440–1444 (2013)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "14. Alieva, M., Wezenaar, A. K. L., Wehrens, E. J. & Rios, A. C. Bridging live-cell imaging and next-generation cancer treatment. Nat. Rev. Cancer 23, 747–760 (2023)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "15. Cao, J. et al. Establishment of morphological atlas of Caenorhabditis elegans embryogenesis with cellular resolution. Proc. Natl Acad. Sci. USA 117, 26138–26147 (2020)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "16. Schmitt, E. R. et al. Study of mammary gland development through single-cell RNA sequencing. Development 149, dev200167 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "17. Earle, K. A. et al. Quantitative imaging of bacterial infection at the single-cell level. Infect. Immun. 83, 2984–2993 (2015)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "18. Peters, J. M. et al. A comprehensive, CRISPR-based functional analysis of essential genes in bacteria. Cell 165, 1493–1506 (2016)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "19. Jun, S., Si, F., Pugatch, R. & Scott, M. Fundamental principles in bacterial physiology—history, recent progress, and the future with focus on cell size control: a review. Rep. Prog. Phys. 81, 056601 (2018)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "20. Wang, P. et al. Robust growth of Escherichia coli. Curr. Biol. 20, 1099–1103 (2010)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "21. Huh, W.-K. et al. Global analysis of protein localization in budding yeast. Nature 425, 686–691 (2003)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "22. Hao, N., Budnik, B. A., Gunawardena, J. & O’Shea, E. K. Tunable signal processing in synthetic MAP kinase cascades. Nature 503, 393–396 (2013)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "23. Hao, N. & O’Shea, E. K. Signal-dependent dynamics of transcription factor translocation controls gene expression. Nat. Struct. Mol. Biol. 19, 31–39 (2012)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "24. Schwartz, I. et al. Scaling deep learning for cell image segmentation through omics and generative foundation models. Nat. Methods 20.7, 956–957 (2023)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "25. Stringer, C., Wang, T., Michaelos, M. & Pachitariu, M. Cellpose: a generalist algorithm for cellular segmentation. Nat. Methods 18, 100–106 (2021)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "26. Pachitariu, M. & Stringer, C. Cellpose 2.0: how to train your own model. Nat. Methods 19, 1634–1641 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "27. Schmidt, U., Weigert, M., Broaddus, C. & Myers, G. Cell detection with star-convex polygons. In Medical Image Computing and Computer Assisted Intervention—MICCAI 2018. Lecture Notes in Computer Science (eds Frangi, A. et al.) 265–273 (Springer, 2018); [https://doi.org/10.1007/978-3-030-00934-2\\_30](https://doi.org/10.1007/978-3-030-00934-2_30)"
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "28. Greenwald, N. F. et al. Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning. Nat. Biotechnol. 40, 555–565 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "29. Hollandi, R. et al. nucleAIzer: a parameter-free deep learning framework for nucleus segmentation using image style transfer. Cell Syst. 10, 453–458 (2020)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "30. Graham, S. et al. Hover-net: simultaneous segmentation and classification of nuclei in multi-tissue histology images. Med. Image Anal. 58, 101563 (2019)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "31. Wang, W. et al. Learn to segment single cells with deep distance estimator and deep cell detector. Comput. Biol. Med. 108, 133–141 (2019)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "32. Stringer, C. & Pachitariu, M. Cellpose3: one-click image restoration for improved cellular segmentation. Nat. Methods 22.3, 592–599 (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "33. Van Valen, D. A. et al. Deep learning for cellular image analysis. Nat. Methods 13, 747–756 (2016)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "34. Schwartz, M. S. et al. Caliban: accurate cell tracking and lineage construction in live-cell imaging experiments with deep learning. Preprint at bioRxiv [https://www.biorxiv.org/content/10.1101/803205v5](https://www.biorxiv.org/content/10.1101/803205v5) (2019)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "35. Vaswani, A. et al. Attention is all you need. In Advances in Neural Information Processing Systems 30 (eds Guyon, I. et al.) 1–11 (Curran Associates, Inc., 2017)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "36. Bommasani, R. et al. On the opportunities and risks of foundation models. Preprint at [https://arxiv.org/abs/2108.07258](https://arxiv.org/abs/2108.07258) (2021)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "37. Brown, T. et al. Language models are few-shot learners. In NIPS'20: Proc. 34th International Conference on Neural Information Processing Systems 1877–1901 (Curran Associates, 2020); [https://dl.acm.org/doi/abs/10.5555/3495724.3495883](https://dl.acm.org/doi/abs/10.5555/3495724.3495883)"
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "38. OpenAI et al. GPT-4 technical report. Preprint at [https://arxiv.org/abs/2303.08774](https://arxiv.org/abs/2303.08774) (2023)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "39. Lin, Z. et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science 379, 1123–1130 (2023)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "40. Brandes, N., Ofer, D., Peleg, Y., Rappoport, N. & Linial, M. ProteinBERT: a universal deep-learning model of protein sequence and function. Bioinformatics 38, 2102–2110 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "41. Elnaggar, A. et al. ProtTrans: toward understanding the language of life through self-supervised learning. IEEE Trans. Pattern Anal. Mach. Intell. 44, 7112–7127 (2022)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "42. Madani, A. et al. ProGen: language modeling for protein generation. Preprint at [https://arxiv.org/abs/2004.03497](https://arxiv.org/abs/2004.03497) (2020)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "43. Beal, J. et al. An end-to-end workflow for engineering of biological networks from high-level specifications. ACS Synth. Biol. 1, 317–331 (2012)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "44. Dosovitskiy, A. et al. An image is worth 16×16 words: transformers for image recognition at scale. In Proc. InternationalConference on Learning Representations (ICLR, 2021); [https://openreview.net/forum?id=YicbFdNTTy](https://openreview.net/forum?id=YicbFdNTTy)"
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "45. Caron, M. et al. Emerging properties in self-supervised vision transformers. In Proc. IEEE/CVF International Conference on Computer Vision (ICCV) 9650–9660 (IEEE, 2021)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "46. Oquab, M. et al. DINOv2: learning robust visual features without supervision. Transact. Mach. Learn. Res. [https://openreview.net/forum?id=a68SUt6zFt](https://openreview.net/forum?id=a68SUt6zFt) (2024)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "47. Fang, Y. et al. EVA: exploring the limits of masked visual representation learning at scale. In Proc. 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) (IEEE, 2023); [https://doi.org/10.1109/CVPR52729.2023.01855](https://doi.org/10.1109/CVPR52729.2023.01855)"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "48. Radford, A. et al. Learning transferable visual models from natural language supervision. In Proc. 38th International Conference on Machine Learning (eds Meila, M. & Zhang, T.) 8748–8763 (PMLR, 2021)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "49. Alayrac, J.-B. et al. Flamingo: a visual language model for few-shot learning. In NIPS'22: Proceedings of the 36th International Conference on Neural Information Processing Systems 23716–23736 (Curran Associates, 2022); [https://dl.acm.org/doi/10.5555/3600270.3601993](https://dl.acm.org/doi/10.5555/3600270.3601993)"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "50. Henighan, T. et al. Scaling laws for autoregressive generative modeling. Preprint at [https://arxiv.org/abs/2010.14701](https://arxiv.org/abs/2010.14701) (2021)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "51. Zhai, X., Kolesnikov, A., Houlsby, N. & Beyer, L. Scaling vision transformers. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 12104–12113 (IEEE, 2022); [https://openaccess.thecvf.com/content/CVPR2022/html/Zhai\\_Scaling\\_Vision\\_Transformers\\_CVPR\\_2022\\_paper](https://openaccess.thecvf.com/content/CVPR2022/html/Zhai_Scaling_Vision_Transformers_CVPR_2022_paper)"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "52. Kirillov, A. et al. Segment anything. In Proc. 2023 IEEE/CVF International Conference on Computer Vision (ICCV) (IEEE,2023); [https://doi.org/10.1109/ICCV51070.2023.00371](https://doi.org/10.1109/ICCV51070.2023.00371)"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "53. Huang, M. A. et al. Segment anything model for medical image analysis: an experimental study. Med. Image Anal. 89, 102918 (2024)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "54. Zhang, Y. et al. Input augmentation with SAM: boosting medical image segmentation with segmentation foundation model. In Proc. International Conference on Medical Image Computing and Computer-Assisted Intervention (eds Celebi, M. E. et al.) 129–139 (Springer, 2023)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "55. Lei, W., Xu, W., Li, K., Zhang, X. & Zhang, S. MedLSAM: localize and segment anything model for 3D CT images. Med. Image Anal. 99, 103370 (2025)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "56. Ma, J. et al. Segment anything in medical images. Nat. Commun. 15, 654 (2024)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "57. Chen, T., Li, L., Saxena, S., Hinton, G. & Fleet, D. J. A generalist framework for panoptic segmentation of images and videos. In Proc. IEEE/CVF International Conference on Computer Vision 909–919 (IEEE, 2023)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "58. Hu, M., Li, Y. & Yang, X. SkinSAM: empowering skin cancer segmentation with Segment Anything Model. Preprint at [https://arxiv.org/abs/2304.13973](https://arxiv.org/abs/2304.13973) (2023)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "59. Deng, R. et al. Segment Anything Model (SAM) for digital pathology: assess zero-shot segmentation on whole slide imaging. Electron. Imaging 37, 132-1–132-4 (2025)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "60. Hörst, F. et al. CellViT: vision transformers for precise cell segmentation and classification. Med. Image Anal. 94, 103143 (2023)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "61. Archit, A. et al. Segment anything for microscopy. Nat. Methods 22, 579–591 (2025)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "62. Wang, Y., Zhang, X., Yang, T. & Sun, J. Anchor DETR: query design for transformer-based detector. In Proc. AAAI Conferenceon Artificial Intelligence 36, 2567–2575 (AAAI Press, 2022); [https://doi.org/10.1609/aaai.v36i3.20158](https://doi.org/10.1609/aaai.v36i3.20158)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "63. Edlund, C. et al. LIVECell—a large-scale dataset for label-free live cell segmentation. Nat. Methods 18, 1038–1045 (2021)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "64. Spahn, C. et al. DeepBacs for multi-task bacterial image analysis using open-source deep learning approaches. Commun. Biol. 5, 688 (2022)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "65. Gendarme, M., Lambert, A. M. & El Debs, B. BriFiSeg: a deep learning-based method for semantic and instance segmentation of nuclei in brightfield images. Preprint at [https://arxiv.org/abs/2211.03072](https://arxiv.org/abs/2211.03072) (2022)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "66. Cutler, K. Omnipose: a high-precision morphology-independent solution for bacterial cell segmentation. Nat. Methods 18, 1386–1394 (2021)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "67. Cutler, K. J., Stringer, C., Wiggins, P. A. & Mougous, J. D. Omnipose: a high-precision morphology-independent solution for bacterial cell segmentation. Nat. Methods 19, 1438–1448 (2022)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "68. Salem, D. et al. YeastNet: deep-learning-enabled accurate segmentation of budding yeast cells in bright-field microscopy. Appl. Sci. 11, 2692 (2021)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "69. Dietler, N. et al. A convolutional neural network segments yeast microscopy images with high accuracy. Nat. Commun. 11, 5723 (2020)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "70. Caicedo, J. C. et al. Nucleus segmentation across imaging experiments: the 2018 Data Science Bowl. Nat. Methods 16, 1247–1253 (2019)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "71. Kumar, N. et al. A dataset and a technique for generalized nuclear segmentation for computational pathology. IEEE Trans. Med. Imaging 36, 1550–1560 (2017)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "72. Mahbod, A. et al. CryoNuSeg: a dataset for nuclei instance segmentation of cryosectioned H&E-stained histological images. Comput. Biol. Med. 132, 104349 (2021)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "73. Mahbod, A. et al. NuInsSeg: a fully annotated dataset for nuclei instance segmentation in H&E-stained histological images. Sci. Data 11, 295 (2024)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "74. Naylor, P., Laé, M., Reyal, F. & Walter, T. Segmentation of nuclei in histopathology images by deep regression of the distance map. IEEE Trans. Med. Imaging 38, 448–459 (2018)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "75. Kumar, N. et al. A multi-organ nucleus segmentation challenge. IEEE Trans. Med. Imaging 39, 1380–1391 (2019)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "76. Vu, Q. D. et al. Methods for segmentation and classification of digital microscopy tissue images. Front. Bioeng. Biotechnol. 7, 53 (2019)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "77. Verma, R. et al. MoNuSAC2020: a multi-organ nuclei segmentation and classification challenge. IEEE Trans. Med. Imaging 40, 3413–3423 (2021)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "78. Li, Y., Mao, H., Girshick, R. & He, K. Exploring plain vision transformer backbones for object detection. In Proc. European Conference on Computer Vision (eds Avidan, S. et al.) 280–296 (Springer, 2022)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "79. Lin, T.-Y. et al. Microsoft COCO: common objects in context. In Computer Vision—ECCV 2014. ECCV 2014. Lecture Notes in Computer Science (eds Fleet, D. et al.) 740–755 (Springer, 2014); [https://doi.org/10.1007/978-3-319-10602-1\\_48](https://doi.org/10.1007/978-3-319-10602-1_48)"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "80. Girshick, R., Donahue, J., Darrell, T. & Malik, J. Rich feature hierarchies for accurate object detection and semantic segmentation. In 2014 IEEE Conference on Computer Vision and Pattern Recognition 580–587 (IEEE, 2014); [https://doi.org/10.1109/CVPR.2014.81](https://doi.org/10.1109/CVPR.2014.81)"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "81. Ren, S., He, K., Girshick, R. & Sun, J. Faster R-CNN: towards real-time object detection with region proposal networks. In Advances in Neural Information Processing Systems (eds Cortes, C. et al.) 1–9 (Curran Associates, Inc., 2015); [https://proceedings.neurips.cc/paper\\_files/paper/2015/file/14bfa6bb14875e45bba028a21ed38046-Paper.pdf](https://proceedings.neurips.cc/paper_files/paper/2015/file/14bfa6bb14875e45bba028a21ed38046-Paper.pdf)"
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "82. Ma, J. et al. The multimodality cell segmentation challenge: toward universal solutions. Nat. Methods 21, 1103–1113 (2024)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "83. Chen, K. H., Boettiger, A. N., Moffitt, J. R., Wang, S. & Zhuang, X. Spatially resolved, highly multiplexed RNA profiling in single cells. Science 348, aaa6090 (2015)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "84. Eng, C.-H. L. et al. Transcriptome-scale super-resolved imaging in tissues by RNA seqFISH+. Nature 568, 235–239 (2019)."
+    },
+    {
+      "page": 8,
+      "type": "ref_text",
+      "text": "85. Laubscher, E. et al. Accurate single-molecule spot detection for image-based spatial transcriptomics with weakly supervised deep learning. Cell Syst. 15, 475–482.e6 (2024)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "86. Petukhov, V. et al. Cell segmentation in imaging-based spatial transcriptomics. Nat. Biotechnol. 40, 345–354 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "87. Bochinski, E., Eiselein, V. & Sikora, T. High-speed tracking-by-detection without using image information. In 2017 14th IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS) (IEEE, 2017); [https://doi.org/10.1109/AVSS.2017.8078516](https://doi.org/10.1109/AVSS.2017.8078516)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "88. Schmitt, D. L. et al. Spatial regulation of AMPK signaling revealed by a sensitive kinase activity reporter. Nat. Commun. 13, 3856 (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "89. Zhou, F. Y. et al. Universal consensus 3D segmentation of cells from 2D segmented stacks. Preprint at bioRxiv [https://doi.org/10.1101/2024.05.03.592249](https://doi.org/10.1101/2024.05.03.592249) (2025)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "90. Wang, Y. et al. EASI-FISH for thick tissue defines lateral hypothalamus spatio-molecular organization. Cell 184, 6361–6377.e24 (2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "91. NeurIPS Challenge Organizers. NeurIPS 2022 Cell Segmentation Challenge [https://neurips22-cellseg.grand-challenge.org/](https://neurips22-cellseg.grand-challenge.org/) (2022)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "92. Shah, S., Lubeck, E., Zhou, W. & Cai, L. In situ transcription profiling of single cells reveals spatial organization of cells in the mouse hippocampus. Neuron 92, 342–357 (2016)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "93. Dar, D., Dar, N., Cai, L. & Newman, D. K. Spatial transcriptomics of planktonic and sessile bacterial populations at single-cell resolution. Science 373, eabi4882 (2021)."
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "94. Nguyen, E. et al. HyenaDNA: long-range genomic sequence modeling at single nucleotide resolution. In NIPS '23: Proc. 37th International Conference on Neural Information Processing Systems 43177–43201 (Curran Associates, 2023); [https://dl.acm.org/doi/10.5555/3666122.3667994](https://dl.acm.org/doi/10.5555/3666122.3667994)"
+    },
+    {
+      "page": 9,
+      "type": "ref_text",
+      "text": "95. Feldman, D. et al. Optical pooled screens in human cells. Cell 179, 787–799.e17 (2019)."
+    },
+    {
+      "page": 9,
+      "type": "text",
+      "text": "**Publisher’s note** Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations."
+    },
+    {
+      "page": 9,
+      "type": "text",
+      "text": "**Open Access** This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit [http://creativecommons.org/licenses/by/4.0/](http://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "page": 9,
+      "type": "text",
+      "text": "© The Author(s) 2025"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "96. Pizer, S. M. et al. Adaptive histogram equalization and its variations. Computer Vision, Graphics, and Image Processing 39, 355–368 (1987)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "97. Hosang, J., Benenson, R. & Schiele, B. Learning non-maximum suppression. In Proc. 2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR) (IEEE, 2017); [https://doi.org/10.1109/CVPR.2017.685](https://doi.org/10.1109/CVPR.2017.685)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "98. He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. In Proc. 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR) (IEEE, 2016); [https://doi.org/10.1109/CVPR.2016.90](https://doi.org/10.1109/CVPR.2016.90)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "99. Carion, N. et al. End-to-end object detection with transformers. In Proc. Computer Vision—ECCV 2020: 16th European Conference, Proceedings, Part I (Springer, 2020); [https://doi.org/10.1007/978-3-030-58452-8\\_13](https://doi.org/10.1007/978-3-030-58452-8_13)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "100. Loshchilov, I. & Hutter, F. Decoupled weight decay regularization. In Proc. International Conference on Learning Representations (ICLR, 2019)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "101. Paszke, A. et al. PyTorch: an imperative style, high-performance deep learning library. In Proc. 33rd International Conference on Neural Information Processing Systems (Curran Associates, 2019); [https://dl.acm.org/doi/10.5555/3454287.3455008](https://dl.acm.org/doi/10.5555/3454287.3455008)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "102. Falcon, W. A. et al. pytorch-lightning. GitHub [https://github.com/Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) (2019)."
+    }
+  ]
+}

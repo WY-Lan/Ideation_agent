@@ -1,0 +1,248 @@
+{
+  "source": "25545_The_Pok_emon_Theorem_Fai.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Alekh Agarwal, Alina Beygelzimer, Miroslav Dudík, John Langford, and Hanna Wallach. A reductions approach to fair classification. In Proceedings of the 35th International Conference on Machine Learning (ICML 2018), volume 80 of Proceedings of Machine Learning Research, pages 60–69. PMLR, 2018. URL [https://proceedings.mlr.press/v80/agarwal18a.html.](https://proceedings.mlr.press/v80/agarwal18a.html)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Julia Angwin, Jeff Larson, Surya Mattu, and Lauren Kirchner. Machine bias. ProPublica, May 2016. URL [https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing.](https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "N. Aronszajn. Theory of reproducing kernels. Transactions of the American Mathematical Society, 68(3):337–404, 1950. doi: 10.1090/S0002-9947-1950-0051437-7."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Solon Barocas, Moritz Hardt, and Arvind Narayanan. Fairness and Machine Learning: Limitations and Opportunities. MIT Press, 2023. URL [https://fairmlbook.org/](https://fairmlbook.org/)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Rachel K. E. Bellamy, Kuntal Dey, Michael Hind, Samuel C. Hoffman, Stephanie Houde, Kalapriya Kannan, Pranay Lohia, Jacquelyn Martino, Sameep Mehta, Aleksandra Mojsilovic, Seema Nagar, ´ Karthikeyan Natesan Ramamurthy, John Richards, Diptikalyan Saha, Prasanna Sattigeri, Moninder Singh, Kush R. Varshney, and Yunfeng Zhang. AI Fairness 360: An extensible toolkit for detecting and mitigating algorithmic bias. IBM Journal of Research and Development, 63(4/5):4:1–4:15, 2019. doi: 10.1147/JRD.2019.2942287."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Yoav Benjamini and Yosef Hochberg. Controlling the false discovery rate: A practical and powerful approach to multiple testing. Journal of the Royal Statistical Society, Series B (Methodological), 57(1):289–300, 1995. doi: 10.1111/j.2517-6161.1995.tb02031.x."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Andrea Caponnetto and Ernesto De Vito. Optimal rates for the regularized least-squares algorithm. Foundations of Computational Mathematics, 7(3):331–368, 2007. doi: 10.1007/ s10208-006-0196-8."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Tianqi Chen and Carlos Guestrin. XGBoost: A scalable tree boosting system. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2016), pages 785–794. ACM, 2016. doi: 10.1145/2939672.2939785."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Alexandra Chouldechova. Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. Big Data, 5(2):153–163, 2017. doi: 10.1089/big.2016.0047."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Nancy S. Cole. Bias in selection. Journal of Educational Measurement, 10(4):237–255, 1973. doi: 10.1111/j.1745-3984.1973.tb00802.x."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Richard B. Darlington. Another look at “cultural fairness”. Journal of Educational Measurement, 8 (2):71–82, 1971. doi: 10.1111/j.1745-3984.1971.tb00908.x."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Namrata Deka and Danica J. Sutherland. MMD-B-Fair: Learning fair representations with statistical testing. In Proceedings of the 26th International Conference on Artificial Intelligence and Statistics (AISTATS), volume 206 of Proceedings of Machine Learning Research, pages 9564–9576, 2023. URL [https://proceedings.mlr.press/v206/deka23a.html.](https://proceedings.mlr.press/v206/deka23a.html)"
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "William Dieterich, Christina Mendoza, and Tim Brennan. COMPAS risk scales: Demonstrating accuracy equity and predictive parity. Technical report, Northpointe Inc., July 2016."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "Frances Ding, Moritz Hardt, John Miller, and Ludwig Schmidt. Retiring adult: New datasets for fair machine learning. In Advances in Neural Information Processing Systems 34 (NeurIPS 2021), pages 6478–6490, 2021. URL [https://proceedings.neurips.cc/paper\\_files/paper/2021/file/32e54441e6382a7fbacbbbaf3c450059-Paper.pdf.](https://proceedings.neurips.cc/paper_files/paper/2021/file/32e54441e6382a7fbacbbbaf3c450059-Paper.pdf)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Michele Donini, Luca Oneto, Shai Ben-David, John S. Shawe-Taylor, and Massimiliano Pontil. Empirical risk minimization under fairness constraints. In Advances in Neural Information Processing Systems 31 (NeurIPS 2018), pages 2796–2806, 2018. URL [https://papers.neurips.cc/paper/7544-empirical-risk-minimization-under-fairness-constraints.](https://papers.neurips.cc/paper/7544-empirical-risk-minimization-under-fairness-constraints)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Cynthia Dwork, Moritz Hardt, Toniann Pitassi, Omer Reingold, and Richard Zemel. Fairness through awareness. In Proceedings of the 3rd Innovations in Theoretical Computer Science Conference (ITCS ’12), pages 214–226. ACM, 2012. doi: 10.1145/2090236.2090255."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Harrison Edwards and Amos Storkey. Censoring representations with an adversary. In International Conference on Learning Representations (ICLR 2016), 2016. URL [https://openreview.net/forum?id=ByuP8yZRb](https://openreview.net/forum?id=ByuP8yZRb)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Luisa Turrin Fernholz. von Mises Calculus for Statistical Functionals, volume 19 of Lecture Notes in Statistics. Springer, 1983. doi: 10.1007/978-1-4612-5604-5."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Arthur Gretton, Karsten M. Borgwardt, Malte J. Rasch, Bernhard Schölkopf, and Alexander Smola. A kernel two-sample test. Journal of Machine Learning Research, 13(25):723–773, 2012. URL [https://jmlr.org/papers/v13/gretton12a.html.](https://jmlr.org/papers/v13/gretton12a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Zaïd Harchaoui, Francis Bach, and Éric Moulines. Testing for homogeneity with kernel Fisher discriminant analysis. In Advances in Neural Information Processing Systems 20, pages 609–616, 2008."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Moritz Hardt, Eric Price, and Nati Srebro. Equality of opportunity in supervised learning. In Advances in Neural Information Processing Systems 29 (NIPS 2016), pages 3315–3323, 2016. URL [https://papers.neurips.cc/paper/6374-equality-of-opportunity-in-supervised-learning.](https://papers.neurips.cc/paper/6374-equality-of-opportunity-in-supervised-learning)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Ben Hutchinson and Margaret Mitchell. 50 years of test (un)fairness: Lessons for machine learning. In Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\\* 2019), pages 49–58, 2019. doi: 10.1145/3287560.3287600."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Nikola Jovanovic, Mislav Balunovi ´ c, Dimitar Iliev Dimitrov, and Martin Vechev. FARE: Provably ´ fair representation learning with practical certificates. In Proceedings of the 40th International Conference on Machine Learning (ICML 2023), volume 202 of PMLR, pages 15401–15420, 2023. URL [https://proceedings.mlr.press/v202/jovanovic23a.html.](https://proceedings.mlr.press/v202/jovanovic23a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Faisal Kamiran and Toon Calders. Data preprocessing techniques for classification without discrimination. Knowledge and Information Systems, 33(1):1–33, 2012. doi: 10.1007/s10115-011-0463-8."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Michael Kearns, Seth Neel, Aaron Roth, and Zhiwei Steven Wu. Preventing fairness gerrymandering: Auditing and learning for subgroup fairness. In Proceedings of the 35th International Conference on Machine Learning (ICML), volume 80 of Proceedings of Machine Learning Research, pages 2564–2572, 2018. URL [https://proceedings.mlr.press/v80/kearns18a.html.](https://proceedings.mlr.press/v80/kearns18a.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Jon Kleinberg, Sendhil Mullainathan, and Manish Raghavan. Inherent trade-offs in the fair determination of risk scores. In 8th Innovations in Theoretical Computer Science Conference (ITCS 2017), volume 67 of LIPIcs, pages 43:1–43:23. Schloss Dagstuhl–Leibniz-Zentrum für Informatik, 2017. doi: 10.4230/LIPIcs.ITCS.2017.43."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Tosca Lechner, Shai Ben-David, Sushant Agarwal, and Nivasini Ananthakrishnan. Impossibility results for fair representations. arXiv preprint arXiv:2107.03483, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "Christos Louizos, Kevin Swersky, Yujia Li, Max Welling, and Richard Zemel. The variational fair autoencoder. In International Conference on Learning Representations (ICLR 2016), 2016. URL [https://iclr.cc/archive/www/2016.html.](https://iclr.cc/archive/www/2016.html)"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "David Madras, Elliot Creager, Toniann Pitassi, and Richard Zemel. Learning adversarially fair and transferable representations. In Proceedings of the 35th International Conference on Machine Learning (ICML 2018), volume 80 of PMLR, pages 3384–3393, 2018. URL [https://proceedings.mlr.press/v80/madras18a.html.](https://proceedings.mlr.press/v80/madras18a.html)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Aditya Krishna Menon and Robert C. Williamson. The cost of fairness in binary classification. In Proceedings of the 1st Conference on Fairness, Accountability and Transparency (FAT\\* 2018), volume 81 of Proceedings of Machine Learning Research, pages 107–118. PMLR, 2018. URL [https://proceedings.mlr.press/v81/menon18a.html.](https://proceedings.mlr.press/v81/menon18a.html)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Adam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, Alban Desmaison, Andreas Köpf, Edward Yang, Zachary DeVito, Martin Raison, Alykhan Tejani, Sasank Chilamkurthy, Benoit Steiner, Lu Fang, Junjie Bai, and Soumith Chintala. PyTorch: An imperative style, high-performance deep learning library. In Advances in Neural Information Processing Systems 32 (NeurIPS 2019), pages 8024–8035, 2019. URL [https://papers.nips.cc/paper/9015-pytorch-an-imperative-style-high-performance-deep-learning-library.](https://papers.nips.cc/paper/9015-pytorch-an-imperative-style-high-performance-deep-learning-library)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Fabian Pedregosa, Gaël Varoquaux, Alexandre Gramfort, Vincent Michel, Bertrand Thirion, Olivier Grisel, Mathieu Blondel, Peter Prettenhofer, Ron Weiss, Vincent Dubourg, Jake Vanderplas, Alexandre Passos, David Cournapeau, Matthieu Brucher, Matthieu Perrot, and Édouard Duchesnay. Scikit-learn: Machine learning in Python. Journal of Machine Learning Research, 12(85):2825–2830, 2011. URL [https://jmlr.org/papers/v12/pedregosa11a.html.](https://jmlr.org/papers/v12/pedregosa11a.html)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Adrián Pérez-Suay, Valero Laparra, Gonzalo Mateo-García, Jordi Muñoz-Marí, Luis Gómez-Chova, and Gustau Camps-Valls. Fair kernel learning. In Machine Learning and Knowledge Discovery in Databases (ECML-PKDD 2017), Part I, volume 10534 of Lecture Notes in Computer Science, pages 339–355. Springer, 2017. doi: 10.1007/978-3-319-71249-9\\_21."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Adrián Pérez-Suay, Paula Gordaliza, Jean-Michel Loubes, Dino Sejdinovic, and Gustau Camps-Valls. Fair kernel regression through cross-covariance operators. Transactions on Machine Learning Research, 2023. URL [https://openreview.net/forum?id=MyQ1e1VQQ3.](https://openreview.net/forum?id=MyQ1e1VQQ3)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Nancy S. Petersen and Melvin R. Novick. An evaluation of some models for culture-fair selection. Journal of Educational Measurement, 13(1):3–29, 1976. doi: 10.1111/j.1745-3984.1976.tb00178. x."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Allan Pinkus. n-Widths in Approximation Theory, volume 7 of Ergebnisse der Mathematik und ihrer Grenzgebiete, 3. Folge. Springer-Verlag, Berlin, 1985. doi: 10.1007/978-3-642-69894-1."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "John C. Platt. Probabilities for SV machines. In Alexander J. Smola, Peter L. Bartlett, Bernhard Schölkopf, and Dale Schuurmans, editors, Advances in Large-Margin Classifiers, pages 61–74. MIT Press, Cambridge, MA, 2000. doi: 10.7551/mitpress/1113.003.0008."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Geoff Pleiss, Manish Raghavan, Felix Wu, Jon Kleinberg, and Kilian Q. Weinberger. On fairness and calibration. In Advances in Neural Information Processing Systems 30 (NIPS 2017), pages 5680–5689, 2017. URL [https://papers.neurips.cc/paper/7151-on-fairness-and-calibration.](https://papers.neurips.cc/paper/7151-on-fairness-and-calibration)"
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Bernhard Schölkopf and Alexander J. Smola. Learning with Kernels: Support Vector Machines, Regularization, Optimization, and Beyond. MIT Press, Cambridge, MA, 2001. ISBN 9780262194754. doi: 10.7551/mitpress/4175.001.0001. URL [https://mitpress.mit.edu/9780262194754/learning-with-kernels/](https://mitpress.mit.edu/9780262194754/learning-with-kernels/)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Bharath K. Sriperumbudur, Arthur Gretton, Kenji Fukumizu, Bernhard Schölkopf, and Gert R. G. Lanckriet. Hilbert space embeddings and metrics on probability measures. Journal of Machine Learning Research, 11(50):1517–1561, 2010. URL [https://jmlr.org/papers/v11/sriperumbudur10a.html](https://jmlr.org/papers/v11/sriperumbudur10a.html)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Ingo Steinwart. On the influence of the kernel on the consistency of support vector machines. Journal of Machine Learning Research, 2:67–93, 2001. URL [https://jmlr.org/papers/v2/steinwart01a.html](https://jmlr.org/papers/v2/steinwart01a.html)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Rush T. Stewart, Benjamin Eva, Shanna Slank, and Reuben Stern. An impossibility theorem for base rate tracking and equalized odds. Analysis, 84(4):778–787, 2024. doi: 10.1093/analys/anae039."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "Robert L. Thorndike. Concepts of culture-fairness. Journal of Educational Measurement, 8(2):63–70, 1971. doi: 10.1111/j.1745-3984.1971.tb00907.x."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Hilde Weerts, Miroslav Dudík, Richard Edgar, Adrin Jalali, Roman Lutz, and Michael Madaio. Fairlearn: Assessing and improving fairness of AI systems. Journal of Machine Learning Research, 24(257):1–8, 2023. URL [https://www.jmlr.org/papers/v24/23-0389.html.](https://www.jmlr.org/papers/v24/23-0389.html)"
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Shaokui Wei, Jiayin Liu, Bing Li, and Hongyuan Zha. Mean parity fair regression in RKHS. In Proceedings of the 26th International Conference on Artificial Intelligence and Statistics (AISTATS 2023), volume 206 of PMLR, pages 4602–4628, 2023. URL [https://proceedings.mlr.press/v206/wei23a.html](https://proceedings.mlr.press/v206/wei23a.html)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Susan Wei and Marc Niethammer. The fairness–accuracy Pareto front. Statistical Analysis and Data Mining: The ASA Data Science Journal, 15(3):287–302, 2022. doi: 10.1002/sam.11560."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Richard Zemel, Yu Wu, Kevin Swersky, Toniann Pitassi, and Cynthia Dwork. Learning fair representations. In Proceedings of the 30th International Conference on Machine Learning (ICML 2013), volume 28 of PMLR, pages 325–333, 2013. URL [https://proceedings.mlr.press/v28/zemel13.html](https://proceedings.mlr.press/v28/zemel13.html)."
+    },
+    {
+      "page": 14,
+      "type": "ref_text",
+      "text": "Han Zhao and Geoffrey J. Gordon. Inherent tradeoffs in learning fair representations. Journal of Machine Learning Research, 23(57):1–26, 2022. URL [https://www.jmlr.org/papers/v23/21-1427.html](https://www.jmlr.org/papers/v23/21-1427.html)."
+    }
+  ]
+}

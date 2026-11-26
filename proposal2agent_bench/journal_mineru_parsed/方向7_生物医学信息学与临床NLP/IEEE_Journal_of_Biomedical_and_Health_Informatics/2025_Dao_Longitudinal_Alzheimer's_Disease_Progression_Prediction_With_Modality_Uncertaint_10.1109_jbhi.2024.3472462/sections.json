@@ -1,0 +1,149 @@
+{
+  "source": "方向7_生物医学信息学与临床NLP/IEEE_Journal_of_Biomedical_and_Health_Informatics/2025_Dao_Longitudinal_Alzheimer's_Disease_Progression_Prediction_With_Modality_Uncertaint_10.1109_jbhi.2024.3472462.pdf",
+  "sections": [
+    {
+      "heading": "Longitudinal Alzheimer’s Disease Progression Prediction With Modality Uncertainty and Optimization of Information Flow",
+      "level": 1,
+      "page": 1,
+      "block_index": 8
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 14
+    },
+    {
+      "heading": "Keywords",
+      "level": 2,
+      "page": 2,
+      "block_index": 6
+    },
+    {
+      "heading": "I. Introduction",
+      "level": 2,
+      "page": 2,
+      "block_index": 8
+    },
+    {
+      "heading": "II. Related Work",
+      "level": 2,
+      "page": 3,
+      "block_index": 12
+    },
+    {
+      "heading": "III. Proposed Methods",
+      "level": 2,
+      "page": 5,
+      "block_index": 8
+    },
+    {
+      "heading": "A. Notations",
+      "level": 2,
+      "page": 5,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Modality Uncertainty",
+      "level": 2,
+      "page": 6,
+      "block_index": 11
+    },
+    {
+      "heading": "C. Optimization of Information Flow",
+      "level": 2,
+      "page": 9,
+      "block_index": 6
+    },
+    {
+      "heading": "IV. Experimental Results and Analysis",
+      "level": 2,
+      "page": 12,
+      "block_index": 8
+    },
+    {
+      "heading": "A. Materials and Settings",
+      "level": 2,
+      "page": 12,
+      "block_index": 9
+    },
+    {
+      "heading": "B. Uncertainty Performance",
+      "level": 2,
+      "page": 13,
+      "block_index": 12
+    },
+    {
+      "heading": "C. Effect of Auxiliary Function on Information Flow",
+      "level": 2,
+      "page": 14,
+      "block_index": 8
+    },
+    {
+      "heading": "D. Comparison of Disease Progression Predictions",
+      "level": 2,
+      "page": 14,
+      "block_index": 10
+    },
+    {
+      "heading": "V. Visualization, Analysis, and Discussion",
+      "level": 2,
+      "page": 15,
+      "block_index": 8
+    },
+    {
+      "heading": "A. Effects Following the Incorporation of Past-Visit Information",
+      "level": 2,
+      "page": 15,
+      "block_index": 10
+    },
+    {
+      "heading": "B. Effects of Using Diagnosis At the Current Visit",
+      "level": 2,
+      "page": 15,
+      "block_index": 12
+    },
+    {
+      "heading": "C. Comparison Between Unimodal and Multimodal Neuroimaging Data in AD Progression Predictions",
+      "level": 2,
+      "page": 15,
+      "block_index": 14
+    },
+    {
+      "heading": "D. Experiments on Different Hidden State Sizes",
+      "level": 2,
+      "page": 16,
+      "block_index": 7
+    },
+    {
+      "heading": "E. Visualization of the Predicted Biomarkers",
+      "level": 2,
+      "page": 16,
+      "block_index": 9
+    },
+    {
+      "heading": "F. Visualization of the Disease Progression in the Followup Years",
+      "level": 2,
+      "page": 16,
+      "block_index": 11
+    },
+    {
+      "heading": "VI. Conclusion",
+      "level": 2,
+      "page": 16,
+      "block_index": 13
+    },
+    {
+      "heading": "Acknowledgment",
+      "level": 2,
+      "page": 17,
+      "block_index": 8
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 17,
+      "block_index": 12
+    }
+  ]
+}

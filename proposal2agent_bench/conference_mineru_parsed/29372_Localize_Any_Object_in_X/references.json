@@ -1,0 +1,243 @@
+{
+  "source": "29372_Localize_Any_Object_in_X.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[1] E. Benedykciuk, M. Denkowski, and K. Dmitruk. Material classification in x-ray images based on multi-scale cnn. Signal, Image and Video Processing, 15(6):1285–1293, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[2] Z. Cai and N. Vasconcelos. Cascade r-cnn: High quality object detection and instance segmentation. IEEE Transactions on Pattern Analysis and Machine Intelligence, 43(5):1483–1498, 2019."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[3] S. Cao, J. Gu, J. Kuen, H. Tan, R. Zhang, H. Zhao, A. Nenkova, L. Gui, T. Sun, and Y.-X. Wang. Sohes: Self-supervised open-world hierarchical entity segmentation. In International Conference on Learning Representations, volume 2024, pages 16717–16738, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[4] N. Carion, L. Gustafson, Y.-T. Hu, S. Debnath, R. Hu, D. Suris Coll-Vinent, C. Ryali, K. V. Alwala, H. Khedr, A. Huang, et al. Sam 3: Segment anything with concepts. In International Conference on Learning Representations, volume 2026, pages 138846–138923, 2026."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[5] M. Caron, H. Touvron, I. Misra, H. Jégou, J. Mairal, P. Bojanowski, and A. Joulin. Emerging properties in self-supervised vision transformers. In IEEE/CVF International Conference on Computer Vision, pages 9650–9660, 2021."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[6] A. Chang, Y. Zhang, S. Zhang, L. Zhong, and L. Zhang. Detecting prohibited objects with physical size constraint from cluttered x-ray baggage images. Knowledge-Based Systems, 237: 107916, 2022."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[7] K. Chen, C. Liu, H. Chen, H. Zhang, W. Li, Z. Zou, and Z. Shi. Rsprompter: Learning to prompt for remote sensing instance segmentation based on visual foundation model. IEEE Transactions on Geoscience and Remote Sensing, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[8] T. Chen, L. Zhu, C. Deng, R. Cao, Y. Wang, S. Zhang, Z. Li, L. Sun, Y. Zang, and P. Mao. Samadapter: Adapting segment anything in underperformed scenes. In IEEE/CVF International Conference on Computer Vision, pages 3367–3375, 2023."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[9] Q. Dai and S. Yang. Curriculum point prompting for weakly-supervised referring image segmentation. In IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 13711–13722, 2024."
+    },
+    {
+      "page": 10,
+      "type": "ref_text",
+      "text": "[10] A. Dosovitskiy, L. Beyer, A. Kolesnikov, D. Weissenborn, X. Zhai, T. Unterthiner, M. Dehghani, M. Minderer, G. Heigold, S. Gelly, et al. An image is worth 16x16 words: Transformers for image recognition at scale. arXiv preprint arXiv:2010.11929, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[11] M. Fey. 3D printing and international security: risks and challenges of an emerging technology, volume 144. DEU, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[12] P. Garcia-Fernandez, L. Vaquero, M. Liu, F. Xue, D. Cores, N. Sebe, M. Mucientes, and E. Ricci. Superpowering open-vocabulary object detectors for x-ray vision. In IEEE/CVF International Conference on Computer Vision, pages 20770–20779, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[13] Y. F. A. Gaus, N. Bhowmik, B. K. Isaac-Medina, and T. P. Breckon. Performance evaluation of segment anything model with variational prompting for application to non-visible spectrum imagery. In IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops, pages 3142–3152, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[14] L. Griffin, M. Caldwell, and J. Andrews. Compass-xp dataset. Computational Security Science Group, UCL, pages 4700–4708, 2019."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[15] E. J. Hu, Y. Shen, P. Wallis, Z. Allen-Zhu, Y. Li, S. Wang, L. Wang, W. Chen, et al. Lora: Low-rank adaptation of large language models. International Conference on Learning Representations, 1(2):3, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[16] S. U. Khan, I. U. Khan, I. Ullah, N. Saif, and I. Ullah. A review of airport dual energy x-ray baggage inspection techniques: Image enhancement and noise reduction. Journal of X-ray Science and Technology, 28(3):481–505, 2020."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[17] A. Kirillov, E. Mintun, N. Ravi, H. Mao, C. Rolland, L. Gustafson, T. Xiao, S. Whitehead, A. C. Berg, W.-Y. Lo, et al. Segment anything. In IEEE/CVF International Conference on Computer Vision, pages 4015–4026, 2023."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[18] A. Kusupati, G. Bhatt, A. Rege, M. Wallingford, A. Sinha, V. Ramanujan, W. Howard-Snyder, K. Chen, S. Kakade, P. Jain, et al. Matryoshka representation learning. Advances in Neural Information Processing Systems, 35:30233–30249, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[19] F. Li, H. Zhang, P. Sun, X. Zou, S. Liu, C. Li, J. Yang, L. Zhang, and J. Gao. Segment and recognize anything at any granularity. In European Conference on Computer Vision, pages 467–484. Springer, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[20] M. Li, T. Jia, H. Wang, B. Ma, H. Lu, S. Lin, D. Cai, and D. Chen. Ao-detr: Anti-overlapping detr for x-ray prohibited items detection. IEEE Transactions on Neural Networks and Learning Systems, 36(7):12076–12090, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[21] X. Li, Z. Huang, F. Xue, and Y. Zhou. Musc: Zero-shot industrial anomaly classification and segmentation with mutual scoring of the unlabeled images. In International Conference on Learning Representations, volume 2024, pages 2172–2197, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[22] Y. Li, M. Hu, and X. Yang. Polyp-sam: Transfer sam for polyp segmentation. In Medical Imaging 2024: Computer-Aided Diagnosis, volume 12927, pages 759–765. SPIE, 2024."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[23] S. Lin, T. Jia, H. Wang, B. Ma, M. Li, and D. Chen. Detection of novel prohibited item categories for real-world security inspection. Engineering Applications of Artificial Intelligence, 144:110110, 2025."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[24] T.-Y. Lin, M. Maire, S. Belongie, J. Hays, P. Perona, D. Ramanan, P. Dollár, and C. L. Zitnick. Microsoft coco: Common objects in context. In European Conference on Computer Vision, pages 740–755. Springer, 2014."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[25] I. Loshchilov and F. Hutter. Decoupled weight decay regularization. arXiv preprint arXiv:1711.05101, 2017."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[26] B. Ma, T. Jia, M. Su, X. Jia, D. Chen, and Y. Zhang. Automated segmentation of prohibited items in x-ray baggage images using dense de-overlap attention snake. IEEE Transactions on Multimedia, 25:4374–4386, 2022."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "[27] B. Ma, T. Jia, M. Li, S. Wu, H. Wang, and D. Chen. Toward dual-view x-ray baggage inspection: A large-scale benchmark and adaptive hierarchical cross refinement for prohibited item discovery. IEEE Transactions on Information Forensics and Security, 19:3866–3878, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[28] R. D. Macdonald. Design and implementation of a dual-energy x-ray imaging system for organic material detection in an airport security application. In Machine Vision Applications in Industrial Inspection IX, volume 4301, pages 31–41. SPIE, 2001."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[29] Y. Michael, M. Alansari, A. Ahmed, N. Werghi, and A. Henschel. X-ssl: Self-supervised x-ray threat detection with zero-shot and multi-modal learning. Information Processing & Management, 63(1):104339, 2026."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[30] M. Oquab, T. Darcet, T. Moutakanni, H. Vo, M. Szafraniec, V. Khalidov, P. Fernandez, D. Haziza, F. Massa, A. El-Nouby, et al. Dinov2: Learning robust visual features without supervision. arXiv preprint arXiv:2304.07193, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[31] A. Radford, J. W. Kim, C. Hallacy, A. Ramesh, G. Goh, S. Agarwal, G. Sastry, A. Askell, P. Mishkin, J. Clark, et al. Learning transferable visual models from natural language supervision. In International Conference on Machine Learning, pages 8748–8763. PmLR, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[32] N. Ravi, V. Gabeur, Y.-T. Hu, R. Hu, C. Ryali, T. Ma, H. Khedr, R. Rädle, C. Rolland, L. Gustafson, et al. Sam 2: Segment anything in images and videos. In International Conference on Learning Representations, volume 2025, pages 28085–28128, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[33] V. Rebuffel and J.-M. Dinten. Dual-energy x-ray imaging: benefits and limits. Insight-non-destructive testing and condition monitoring, 49(10):589–594, 2007."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[34] J. Shi and J. Malik. Normalized cuts and image segmentation. IEEE Transactions on Pattern Analysis and Machine Intelligence, 22(8):888–905, 2000."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[35] H. Sima, B. Chen, C. Tang, Y. Zhang, and J. Sun. Multi-scale feature attention-detection transformer: Multi-scale feature attention for security check object detection. IET Computer Vision, 18(5):613–625, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[36] O. Siméoni, H. V. Vo, M. Seitzer, F. Baldassarre, M. Oquab, C. Jose, V. Khalidov, M. Szafraniec, S. Yi, M. Ramamonjisoa, et al. Dinov3. arXiv preprint arXiv:2508.10104, 2025."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[37] A. Singh and Dhiraj. Advancements in machine learning techniques for threat item detection in x-ray images: a comprehensive survey. International Journal of Multimedia Information Retrieval, 13(4):40, 2024."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[38] D. F. Swinehart. The beer-lambert law. Journal of chemical education, 39(7):333, 1962."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[39] R. Tao, Y. Wei, X. Jiang, H. Li, H. Qin, J. Wang, Y. Ma, L. Zhang, and X. Liu. Towards real-world x-ray security inspection: A high-quality benchmark and lateral inhibition module for prohibited items detection. In IEEE/CVF International Conference on Computer Vision, pages 10923–10932, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[40] R. Tao, H. Li, T. Wang, Y. Wei, Y. Ding, B. Jin, H. Zhi, X. Liu, and A. Liu. Exploring endogenous shift for cross-domain detection: A large-scale benchmark and perturbation suppression network. In IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 21157–21167. IEEE, 2022."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[41] B. Wang, L. Zhang, L. Wen, X. Liu, and Y. Wu. Towards real-world prohibited item detection: A large-scale x-ray benchmark. In IEEE/CVF International Conference on Computer Vision, pages 5412–5421, 2021."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[42] R. Wang, Y. Shi, and M. Cai. Optimization and research of suspicious object detection algorithm in x-ray image. In 2023 IEEE 6th Information Technology, Networking, Electronic and Automation Control Conference (ITNEC), volume 6, pages 1357–1361. IEEE, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[43] X. Wang, R. Girdhar, S. X. Yu, and I. Misra. Cut and learn for unsupervised object detection and instance segmentation. In IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 3124–3134, 2023."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "[44] X. Wang, J. Yang, and T. Darrell. Segment anything without supervision. Advances in Neural Information Processing Systems, 37:138731–138755, 2024."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[45] J. Yu, T. Darrell, and X. Wang. Unsamv2: Self-supervised learning enables segment anything at any granularity. arXiv preprint arXiv:2511.13714, 2025."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[46] C. Zhao, L. Zhu, S. Dou, W. Deng, and L. Wang. Detecting overlapped objects in x-ray security imagery by a label-aware mechanism. IEEE Transactions on Information Forensics and Security, 17:998–1009, 2022."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "[47] Y. Zhao, K. Li, Z. Cheng, P. Qiao, X. Zheng, R. Ji, C. Liu, L. Yuan, and J. Chen. Graco: Granularity-controllable interactive segmentation. In IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 3501–3510, 2024."
+    }
+  ]
+}

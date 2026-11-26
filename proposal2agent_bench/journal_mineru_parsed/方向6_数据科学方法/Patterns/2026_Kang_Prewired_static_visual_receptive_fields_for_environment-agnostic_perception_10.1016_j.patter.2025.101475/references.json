@@ -1,0 +1,363 @@
+{
+  "source": "方向6_数据科学方法/Patterns/2026_Kang_Prewired_static_visual_receptive_fields_for_environment-agnostic_perception_10.1016_j.patter.2025.101475.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "1. Kudithipudi, D., Aguilar-Simon, M., Babb, J., Bazhenov, M., Blackiston, D., Bongard, J., Brna, A.P., Chakravarthi Raja, S., Cheney, N., Clune, J., et al. (2022). Biological underpinnings for lifelong learning machines. Nat. Mach. Intell. 4, 196–210. [https://doi.org/10.1038/s42256-022-00452-0](https://doi.org/10.1038/s42256-022-00452-0)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "2. Flesch, T., Balaguer, J., Dekker, R., Nili, H., and Summerfield, C. (2018). Comparing continual task learning in minds and machines. Proc. Natl. Acad. Sci. USA 115, E10313–E10322. [https://doi.org/10.1073/pnas.1800755115](https://doi.org/10.1073/pnas.1800755115)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "3. Pisupati, S., and Niv, Y. (2022). The challenges of lifelong learning in biological and artificial systems. Trends Cogn. Sci. 26, 1051–1053. [https://doi.org/10.1016/j.tics.2022.09.022](https://doi.org/10.1016/j.tics.2022.09.022)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "4. Placyk, J.S., and Graves, B. (2001). Foraging behavior of the red-backed salamander (Plethodon cinereus) under various lighting conditions. J. Herpetol. 35, 521–524. [https://doi.org/10.2307/1565976](https://doi.org/10.2307/1565976)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "5. McCloskey, M., and Cohen, N.J. (1989). Catastrophic interference in connectionist networks: The sequential learning problem. In Psychology of Learning and Motivation, G.H. Bower, ed. (Academic Press), pp. 109–165. [https://doi.org/10.1016/s0079-7421(08)60536-8](https://doi.org/10.1016/s0079-7421%2808%2960536-8)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "6. van de Ven, G.M., Tuytelaars, T., and Tolias, A.S. (2022). Three types of incremental learning. Nat. Mach. Intell. 4, 1185–1197. [https://doi.org/10.1038/s42256-022-00568-3](https://doi.org/10.1038/s42256-022-00568-3)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "7. French, R.M. (1999). Catastrophic forgetting in connectionist networks. Trends Cogn. Sci. 3, 128–135. [https://doi.org/10.1016/s1364-6613(99)01294-2](https://doi.org/10.1016/s1364-6613%2899%2901294-2)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "8. Robins, A. (1995). Catastrophic forgetting, rehearsal and pseudorehearsal. Conn. Sci. 7, 123–146. [https://doi.org/10.1080/09540099550039318](https://doi.org/10.1080/09540099550039318)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "9. Mirza, M.J., Masana, M., Possegger, H., and Bischof, H. (2022). An efficient Domain-Incremental learning approach to drive in all weather conditions. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 3001–3011. [https://doi.org/10.1109/CVPRW56347.2022.00339](https://doi.org/10.1109/CVPRW56347.2022.00339)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "10. [Lomonaco, V., and Maltoni, D. (2017). CORe50: A new dataset and benchmark for continuous object recognition. In Proceedings of the Conference on Robot Learning (CoRL), pp. 17–26](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref10)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "11. Ko, H., Cossell, L., Baragli, C., Antolik, J., Clopath, C., Hofer, S.B., and Mrsic-Flogel, T.D. (2013). The emergence of functional microcircuits in visual cortex. Nature 496, 96–100. [https://doi.org/10.1038/nature12015](https://doi.org/10.1038/nature12015)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "12. Bonin, V., Histed, M.H., Yurgenson, S., and Reid, R.C. (2011). Local diversity and fine-scale organization of receptive fields in mouse visual cortex. J. Neurosci. 31, 18506–18521. [https://doi.org/10.1523/JNEUROSCI.2974-11.2011](https://doi.org/10.1523/JNEUROSCI.2974-11.2011)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "13. Ringach, D.L. (2002). Spatial structure and symmetry of simple-cell receptive fields in macaque primary visual cortex. J. Neurophysiol. 88, 455–463. [https://doi.org/10.1152/jn.2002.88.1.455](https://doi.org/10.1152/jn.2002.88.1.455)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "14. Lecun, Y., Bottou, L., Bengio, Y., and Haffner, P. (1998). Gradient-based learning applied to document recognition. Proc. IEEE 86, 2278–2324. [https://doi.org/10.1109/5.726791](https://doi.org/10.1109/5.726791)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "15. He, K., Zhang, X., Ren, S., and Sun, J. (2015). Delving deep into rectifiers: Surpassing human-level performance on imagenet classification. In Proceedings of the IEEE International Conference on Computer Vision (ICCV), pp. 1026–1034. [https://doi.org/10.1109/ICCV.2015.123](https://doi.org/10.1109/ICCV.2015.123)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "16. [Krizhevsky, A., Sutskever, I., and Hinton, G.E. (2012). ImageNet classification with deep convolutional neural networks. Adv. Neural Inf. Process. Syst. 25, 1097–1105](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref13)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "17. Niell, C.M., and Stryker, M.P. (2008). Highly selective receptive fields in mouse visual cortex. J. Neurosci. 28, 7520–7536. [https://doi.org/10.1523/JNEUROSCI.0623-08.2008](https://doi.org/10.1523/JNEUROSCI.0623-08.2008)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "18. Gö decke, I., and Bonhoeffer, T. (1996). Development of identical orientation maps for two eyes without common visual experience. Nature 379, 251–254. [https://doi.org/10.1038/379251a0](https://doi.org/10.1038/379251a0)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "19. Kourtzi, Z., Betts, L.R., Sarkheil, P., and Welchman, A.E. (2005). Distributed neural plasticity for shape learning in the human visual cortex. PLoS Biol. 3, e204. [https://doi.org/10.1371/journal.pbio.0030204](https://doi.org/10.1371/journal.pbio.0030204)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "20. Hubel, D.H., and Wiesel, T.N. (1963). Receptive fields of cells in striate cortex of very young, visually inexperienced kittens. J. Neurophysiol. 26, 994–1002. [https://doi.org/10.1152/jn.1963.26.6.994](https://doi.org/10.1152/jn.1963.26.6.994)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "21. Crair, M.C., Gillespie, D.C., and Stryker, M.P. (1998). The role of visual experience in the development of columns in cat visual cortex. Science 279, 566–570. [https://doi.org/10.1126/science.279.5350.566](https://doi.org/10.1126/science.279.5350.566)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "22. Chapman, B., Stryker, M.P., and Bonhoeffer, T. (1996). Development of orientation preference maps in ferret primary visual cortex. J. Neurosci. 16, 6443–6453. [https://doi.org/10.1523/jneurosci.16-20-06443.1996](https://doi.org/10.1523/jneurosci.16-20-06443.1996)."
+    },
+    {
+      "page": 11,
+      "type": "ref_text",
+      "text": "23. Hubel, D.H., and Wiesel, T.N. (1974). Sequence regularity and geometry of orientation columns in the monkey striate cortex. J. Comp. Neurol. 158, 267–293. [https://doi.org/10.1002/cne.901580304](https://doi.org/10.1002/cne.901580304)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "24. Paik, S.-B., and Ringach, D.L. (2011). Retinal origin of orientation maps in visual cortex. Nat. Neurosci. 14, 919–925. [https://doi.org/10.1038/nn.2824](https://doi.org/10.1038/nn.2824)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "25. Song, M., Jang, J., Kim, G., and Paik, S.-B. (2021). Projection of orthogonal tiling from the retina to the visual cortex. Cell Rep. 34, 108581. [https://doi.org/10.1016/j.celrep.2020.108581](https://doi.org/10.1016/j.celrep.2020.108581)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "26. Kim, G., Jang, J., and Paik, S.-B. (2021). Periodic clustering of simple and complex cells in visual cortex. Neural Netw. 143, 148–160. [https://doi.org/10.1016/j.neunet.2021.06.002](https://doi.org/10.1016/j.neunet.2021.06.002)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "27. Hubel, D.H., Wiesel, T.N., and LeVay, S. (1977). Plasticity of ocular dominance columns in monkey striate cortex. Philos. Trans. R. Soc. Lond. B Biol. Sci. 278, 377–409. [https://doi.org/10.1098/rstb.1977.0050](https://doi.org/10.1098/rstb.1977.0050)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "28. Hirsch, H.V., and Spinelli, D.N. (1970). Visual experience modifies distribution of horizontally and vertically oriented receptive fields in cats. Science 168, 869–871. [https://doi.org/10.1126/science.168.3933.869](https://doi.org/10.1126/science.168.3933.869)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "29. Crist, R.E., Li, W., and Gilbert, C.D. (2001). Learning to see: experience and attention in primary visual cortex. Nat. Neurosci. 4, 519–525. [https://doi.org/10.1038/87470](https://doi.org/10.1038/87470)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "30. [Dapello, J., Marques, T., Schrimpf, M., Geiger, F., Cox, D.D., and DiCarlo, J.J. (2020). Simulating a primary visual cortex at the front of CNNs improves robustness to image perturbations. Adv. Neural Inf. Process. Syst. 33, 13073–13087](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref30)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "31. De Valois, R.L., Yund, E.W., and Hepler, N. (1982). The orientation and direction selectivity of cells in macaque visual cortex. Vision Res. 22, 531–544. [https://doi.org/10.1016/0042-6989(82)90112-2](https://doi.org/10.1016/0042-6989%2882%2990112-2)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "32. De Valois, R.L., Albrecht, D.G., and Thorell, L.G. (1982). Spatial frequency selectivity of cells in macaque visual cortex. Vision Res. 22, 545–559. [https://doi.org/10.1016/0042-6989(82)90113-4](https://doi.org/10.1016/0042-6989%2882%2990113-4)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "33. Li, D., Yang, Y., Song, Y.-Z., and Hospedales, T.M. (2017). Deeper, broader and artier domain generalization. In Proceedings of the IEEE International Conference on Computer Vision (ICCV), pp. 5543–5551. [https://doi.org/10.1109/ICCV.2017.591](https://doi.org/10.1109/ICCV.2017.591)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "34. Kullback, S., and Leibler, R.A. (1951). On information and sufficiency. Ann. Math. Statist. 22, 79–86. [https://doi.org/10.1214/aoms/1177729694](https://doi.org/10.1214/aoms/1177729694)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "35. Wang, Q., Kulkarni, S.R., and Verdu, S. (2009). Divergence estimation for multidimensional densities via k-nearest-neighbor distances. IEEE Trans. Inf. Theory 55, 2392–2405. [https://doi.org/10.1109/tit.2009.2016060](https://doi.org/10.1109/tit.2009.2016060)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "36. Bao, P., She, L., McGill, M., and Tsao, D.Y. (2020). A map of object space in primate inferotemporal cortex. Nature 583, 103–108. [https://doi.org/10.1038/s41586-020-2350-5](https://doi.org/10.1038/s41586-020-2350-5)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "37. [Kaufman, L., and Rousseeuw, P.J. (2009). Finding Groups in Data: An Introduction to Cluster Analysis (John Wiley & Sons)](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref37)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "38. Baek, S., Song, M., Jang, J., Kim, G., and Paik, S.-B. (2021). Face detection in untrained deep neural networks. Nat. Commun. 12, 7328. [https://doi.org/10.1038/s41467-021-27606-9](https://doi.org/10.1038/s41467-021-27606-9)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "39. Natekar, P., and Sharma, M. (2020). Representation based complexity measures for predicting generalization in deep learning. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2012.02775](https://doi.org/10.48550/arXiv.2012.02775)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "40. Cheon, J., Baek, S., and Paik, S.-B. (2022). Invariance of object detection in untrained deep neural networks. Front. Comput. Neurosci. 16, 1030707. [https://doi.org/10.3389/fncom.2022.1030707](https://doi.org/10.3389/fncom.2022.1030707)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "41. Sigala, N., and Logothetis, N.K. (2002). Visual categorization shapes feature selectivity in the primate temporal cortex. Nature 415, 318–320. [https://doi.org/10.1038/415318a](https://doi.org/10.1038/415318a)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "42. [Geirhos, R., Rubisch, P., Michaelis, C., Bethge, M., Wichmann, F.A., and Brendel, W. (2019). ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness. In Proceedings of the International Conference on Learning Representations (ICLR)](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref42)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "43. Geirhos, R., Jacobsen, J.-H., Michaelis, C., Zemel, R., Brendel, W., Bethge, M., and Wichmann, F.A. (2020). Shortcut learning in deep neural networks. Nat. Mach. Intell. 2, 665–673. [https://doi.org/10.1038/s42256-020-00257-z](https://doi.org/10.1038/s42256-020-00257-z)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "44. Frangi, A.F., Niessen, W.J., Vincken, K.L., and Viergever, M.A. (1998). Multiscale vessel enhancement filtering. In Medical Image Computing"
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "and Computer-Assisted Intervention – MICCAI’98. Lect. Notes Comput. Sci. 1496, 130–137. [https://doi.org/10.1007/BFb0056195](https://doi.org/10.1007/BFb0056195)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "45. [Zhang, T., and Zhu, Z. (2019). Interpreting adversarially trained convolutional neural networks. In Proceedings of the International Conference on Machine Learning (ICML), pp. 7502–7511](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref45)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "46. Tavazoie, S.F., and Reid, R.C. (2000). Diverse receptive fields in the lateral geniculate nucleus during thalamocortical development. Nat. Neurosci. 3, 608–616. [https://doi.org/10.1038/75786](https://doi.org/10.1038/75786)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "47. Ringach, D.L. (2004). Haphazard wiring of simple receptive fields and orientation columns in visual cortex. J. Neurophysiol. 92, 468–476. [https://doi.org/10.1152/jn.01202.2003](https://doi.org/10.1152/jn.01202.2003)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "48. Jang, J., and Paik, S.-B. (2017). Interlayer repulsion of retinal ganglion cell mosaics regulates spatial organization of functional maps in the visual cortex. J. Neurosci. 37, 12141–12152. [https://doi.org/10.1523/JNEUROSCI.1873-17.2017](https://doi.org/10.1523/JNEUROSCI.1873-17.2017)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "49. Sengpiel, F., Gö decke, I., Stawinski, P., Hü bener, M., Lö wel, S., and Bonhoeffer, T. (1998). Intrinsic and environmental factors in the development of functional maps in cat visual cortex. Neuropharmacology 37, 607–621. [https://doi.org/10.1016/s0028-3908(98)00034-3](https://doi.org/10.1016/s0028-3908%2898%2900034-3)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "50. Chen, C., and Regehr, W.G. (2000). Developmental remodeling of the retinogeniculate synapse. Neuron 28, 955–966. [https://doi.org/10.1016/s0896-6273(00)00166-5](https://doi.org/10.1016/s0896-6273%2800%2900166-5)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "51. Jin, J., Wang, Y., Swadlow, H.A., and Alonso, J.M. (2011). Population receptive fields of ON and OFF thalamic inputs to an orientation column in visual cortex. Nat. Neurosci. 14, 232–238. [https://doi.org/10.1038/nn.2729](https://doi.org/10.1038/nn.2729)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "52. Tsao, D.Y., Freiwald, W.A., Knutsen, T.A., Mandeville, J.B., and Tootell, R.B.H. (2003). Faces and objects in macaque cerebral cortex. Nat. Neurosci. 6, 989–995. [https://doi.org/10.1038/nn1111](https://doi.org/10.1038/nn1111)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "53. Singer, J.J.D., Cichy, R.M., and Hebart, M.N. (2023). The spatiotemporal neural dynamics of object recognition for natural images and line drawings. J. Neurosci. 43, 484–500. [https://doi.org/10.1523/JNEUROSCI.1546-22.2022](https://doi.org/10.1523/JNEUROSCI.1546-22.2022)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "54. Elder, J.H., and Velisavljevic, � L. (2009). Cue dynamics underlying rapid detection of animals in natural scenes. J. Vis. 9, 7. [https://doi.org/10.1167/9.7.7](https://doi.org/10.1167/9.7.7)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "55. Needham, A. (1999). The role of shape in 4-month-old infants’ object segregation. Infant Behav. Dev. 22, 161–178. [https://doi.org/10.1016/s0163-6383(99)00008-9](https://doi.org/10.1016/s0163-6383%2899%2900008-9)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "56. Quinn, P.C., Eimas, P.D., and Tarr, M.J. (2001). Perceptual categorization of cat and dog silhouettes by 3- to 4-month-old infants. J. Exp. Child Psychol. 79, 78–94. [https://doi.org/10.1006/jecp.2000.2609](https://doi.org/10.1006/jecp.2000.2609)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "57. Lee, S., Hwang, I., Kang, G.-C., and Zhang, B.-T. (2022). Improving robustness to texture bias via shape-focused augmentation. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW), pp. 4322–4330. [https://doi.org/10.1109/cvprw56347.2022.00478](https://doi.org/10.1109/cvprw56347.2022.00478)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "58. Serre, T., Wolf, L., Bileschi, S., Riesenhuber, M., and Poggio, T. (2007). Robust object recognition with cortex-like mechanisms. IEEE Trans. Pattern Anal. Mach. Intell. 29, 411–426. [https://doi.org/10.1109/TPAMI.2007.56](https://doi.org/10.1109/TPAMI.2007.56)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "59. [Kubilius, J., Schrimpf, M., Hong, H., Majaj, N., Rajalingham, R., Issa, E.B., Kar, K., Bashivan, P., Prescott-Roy, J., Schmidt, K., et al. (2019). Brain-like object recognition with high-performing shallow recurrent ANNs. Adv. Neural Inf. Process. Syst. 32, 12785–12796](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref59)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "60. Evans, B.D., Malhotra, G., and Bowers, J.S. (2022). Biological convolutions improve DNN robustness to noise and generalisation. Neural Netw. 148, 96–110. [https://doi.org/10.1016/j.neunet.2021.12.005](https://doi.org/10.1016/j.neunet.2021.12.005)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "61. Weiss, K., Khoshgoftaar, T.M., and Wang, D. (2016). A survey of transfer learning. J. Big Data 3, 9. [https://doi.org/10.1186/s40537-016-0043-6](https://doi.org/10.1186/s40537-016-0043-6)."
+    },
+    {
+      "page": 12,
+      "type": "ref_text",
+      "text": "62. Deng, J., Dong, W., Socher, R., Li, L.-J., Li, K., and Fei-Fei, L. (2009). ImageNet: A large-scale hierarchical image database. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pp. 248–255. [https://doi.org/10.1109/cvpr.2009.5206848](https://doi.org/10.1109/cvpr.2009.5206848)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "63. Farahani, A., Voghoei, S., Rasheed, K., and Arabnia, H.R. (2020). A Brief Review of Domain Adaptation. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2010.03978](https://doi.org/10.48550/arXiv.2010.03978)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "64. [Yaroslav Ganin, V.L. (2015). Unsupervised domain adaptation by backpropagation. In Proceedings of the International Conference on Machine Learning (ICML), pp. 1180–1189](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref64)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "65. Lao, Q., Jiang, X., Havaei, M., and Bengio, Y. (2020). Continuous domain adaptation with variational domain-agnostic feature replay. Preprint at arXiv. [https://doi.org/10.48550/arXiv.2003.04382](https://doi.org/10.48550/arXiv.2003.04382)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "66. Hoffman, J., Darrell, T., and Saenko, K. (2014). Continuous manifold based adaptation for evolving visual domains. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pp. 867–874. [https://doi.org/10.1109/cvpr.2014.116](https://doi.org/10.1109/cvpr.2014.116)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "67. [Rolnick, D., Ahuja, A., Schwarz, J., Lillicrap, T.P., and Wayne, G. (2019). Experience replay for continual learning. Advances in Neural Information Processing Systems, 32 (NeurIPS). paper 8458](http://refhub.elsevier.com/S2666-3899%2825%2900323-X/sref67)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "68. van de Ven, G.M., Siegelmann, H.T., and Tolias, A.S. (2020). Brain-inspired replay for continual learning with artificial neural networks. Nat. Commun. 11, 4069. [https://doi.org/10.1038/s41467-020-17866-2](https://doi.org/10.1038/s41467-020-17866-2)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "69. Kirkpatrick, J., Pascanu, R., Rabinowitz, N., Veness, J., Desjardins, G., Rusu, A.A., Milan, K., Quan, J., Ramalho, T., Grabska-Barwinska, A., et al. (2017). Overcoming catastrophic forgetting in neural networks. Proc. Natl. Acad. Sci. USA 114, 3521–3526. [https://doi.org/10.1073/pnas.1611835114](https://doi.org/10.1073/pnas.1611835114)."
+    },
+    {
+      "page": 13,
+      "type": "ref_text",
+      "text": "70. Kang, M. (2025). Source Code for Paper: Prewired static visual receptive fields for environment-agnostic perception. Zenodo. [https://doi.org/10.5281/zenodo.17573577](https://doi.org/10.5281/zenodo.17573577)."
+    }
+  ]
+}

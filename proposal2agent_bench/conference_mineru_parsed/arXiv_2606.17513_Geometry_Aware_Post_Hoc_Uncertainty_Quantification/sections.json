@@ -1,0 +1,233 @@
+{
+  "source": "arXiv_2606.17513_Geometry_Aware_Post_Hoc_Uncertainty_Quantification.pdf",
+  "sections": [
+    {
+      "heading": "Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning",
+      "level": 1,
+      "page": 1,
+      "block_index": 1
+    },
+    {
+      "heading": "Abstract",
+      "level": 2,
+      "page": 1,
+      "block_index": 3
+    },
+    {
+      "heading": "1 Introduction",
+      "level": 2,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "2 Background and Related Work",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "2.1 Geometry-Aware Operator Learning",
+      "level": 2,
+      "page": 2,
+      "block_index": 8
+    },
+    {
+      "heading": "2.2 Gaussian Processes",
+      "level": 2,
+      "page": 3,
+      "block_index": 2
+    },
+    {
+      "heading": "2.3 Scalable Uncertainty Quantification for Neural Operators",
+      "level": 2,
+      "page": 4,
+      "block_index": 2
+    },
+    {
+      "heading": "3 Method: REEF-GP",
+      "level": 2,
+      "page": 4,
+      "block_index": 7
+    },
+    {
+      "heading": "3.1 Probabilistic Discrepancy Modeling",
+      "level": 2,
+      "page": 5,
+      "block_index": 9
+    },
+    {
+      "heading": "3.2 Kernel Design for Infinite-dimensional Inference",
+      "level": 2,
+      "page": 6,
+      "block_index": 0
+    },
+    {
+      "heading": "3.3 Scalable Training",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "3.4 Inference via Generalized Product of Experts",
+      "level": 2,
+      "page": 6,
+      "block_index": 13
+    },
+    {
+      "heading": "4 Experiments",
+      "level": 2,
+      "page": 7,
+      "block_index": 0
+    },
+    {
+      "heading": "4.1 Results",
+      "level": 2,
+      "page": 7,
+      "block_index": 4
+    },
+    {
+      "heading": "4.2 Ablation Studies",
+      "level": 2,
+      "page": 9,
+      "block_index": 1
+    },
+    {
+      "heading": "4.3 Geometric Out-Of-Distribution (OOD) Robustness",
+      "level": 2,
+      "page": 9,
+      "block_index": 3
+    },
+    {
+      "heading": "5 Conclusions",
+      "level": 2,
+      "page": 9,
+      "block_index": 5
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 10,
+      "block_index": 1
+    },
+    {
+      "heading": "A Operator Learning with Gaussian Processes",
+      "level": 2,
+      "page": 14,
+      "block_index": 0
+    },
+    {
+      "heading": "B Implementation Details of REEF-GP",
+      "level": 2,
+      "page": 14,
+      "block_index": 9
+    },
+    {
+      "heading": "B.1 Layer Selection",
+      "level": 2,
+      "page": 14,
+      "block_index": 11
+    },
+    {
+      "heading": "B.2 Deep Kernel Design",
+      "level": 2,
+      "page": 15,
+      "block_index": 4
+    },
+    {
+      "heading": "B.3 Heteroscedastic Noise Likelihood",
+      "level": 2,
+      "page": 16,
+      "block_index": 6
+    },
+    {
+      "heading": "B.4 Training",
+      "level": 2,
+      "page": 16,
+      "block_index": 11
+    },
+    {
+      "heading": "B.5 Inference",
+      "level": 2,
+      "page": 17,
+      "block_index": 6
+    },
+    {
+      "heading": "C Deformation Flow of the Geometry",
+      "level": 2,
+      "page": 18,
+      "block_index": 0
+    },
+    {
+      "heading": "D Ablation Studies",
+      "level": 2,
+      "page": 20,
+      "block_index": 3
+    },
+    {
+      "heading": "D.1 Layer Selection",
+      "level": 2,
+      "page": 20,
+      "block_index": 5
+    },
+    {
+      "heading": "D.2 Number of Training Samples",
+      "level": 2,
+      "page": 20,
+      "block_index": 7
+    },
+    {
+      "heading": "D.3 Stochastic Training Subset Size",
+      "level": 2,
+      "page": 21,
+      "block_index": 2
+    },
+    {
+      "heading": "D.4 Number of Experts",
+      "level": 2,
+      "page": 21,
+      "block_index": 4
+    },
+    {
+      "heading": "D.5 Heteroscedastic vs. Homoscedastic Noise",
+      "level": 2,
+      "page": 23,
+      "block_index": 3
+    },
+    {
+      "heading": "E Base Neural Operator Configuration",
+      "level": 2,
+      "page": 25,
+      "block_index": 0
+    },
+    {
+      "heading": "F Benchmarks",
+      "level": 2,
+      "page": 25,
+      "block_index": 6
+    },
+    {
+      "heading": "G UQ Baselines Configuration",
+      "level": 2,
+      "page": 26,
+      "block_index": 3
+    },
+    {
+      "heading": "H Metrics",
+      "level": 2,
+      "page": 27,
+      "block_index": 2
+    },
+    {
+      "heading": "I Additional Results",
+      "level": 2,
+      "page": 28,
+      "block_index": 3
+    },
+    {
+      "heading": "J Geometric OOD",
+      "level": 2,
+      "page": 31,
+      "block_index": 0
+    }
+  ]
+}

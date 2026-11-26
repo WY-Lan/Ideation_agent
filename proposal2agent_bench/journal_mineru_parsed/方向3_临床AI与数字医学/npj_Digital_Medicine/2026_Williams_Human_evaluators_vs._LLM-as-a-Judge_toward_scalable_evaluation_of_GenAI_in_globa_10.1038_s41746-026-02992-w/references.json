@@ -1,0 +1,98 @@
+{
+  "source": "方向3_临床AI与数字医学/npj_Digital_Medicine/2026_Williams_Human_evaluators_vs._LLM-as-a-Judge_toward_scalable_evaluation_of_GenAI_in_globa_10.1038_s41746-026-02992-w.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "1. Rutunda, S. et al. How good are large language models at supporting frontline healthcare workers in low-resource settings–A benchmarking study & dataset. medRxiv (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "2. Heinz, M. V. et al. Randomized trial of a generative AI chatbot for mental health treatment. NEJM AI 2, AIoa2400802 (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "3. Stade, E. C. et al. Large language models could change the future of behavioral healthcare: a proposal for responsible development and evaluation. NPJ Ment. Health Res. 3, 12 (2024)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "4. Bedi, S. et al. Holistic evaluation of large language models for medical tasks with MedHELM. Nat. Med. 32, 943–951 (2026)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "5. Elmore, J. G. et al. Diagnostic concordance among pathologists interpreting breast biopsy specimens. JAMA 313, 1122–1132 (2015)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "6. Sax, D. R. et al. Evaluation of Version 4 of the emergency severity index in US emergency departments for the rate of mistriage. JAMA Netw. Open 6, e233404 (2023)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "7. Converse, L., Barrett, K., Rich, E. & Reschovsky, J. Methods of observing variations in physicians’ decisions: the opportunities of clinical vignettes. J. Gen. Intern. Med. 30, 586–594 (2015)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "8. Arora, R. K. et al. Healthbench: Evaluating large language models towards improved human health. arXiv preprint [https://doi.org/10.48550/arXiv.2505.08775](https://doi.org/10.48550/arXiv.2505.08775) (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "9. Zheng, L. et al. Judging llm-as-a-judge with mt-bench and chatbot arena. Adv. Neural Inf. Process. Syst. 36, 46595–46623 (2023)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "10. Bender, E. M., Gebru, T., McMillan-Major, A. & Shmitchell, S. On the dangers of stochastic parrots. In Proc. 2021 ACM Conference on Fairness, Accountability, and Transparency 610–623. [https://doi.org/10.1145/3442188.3445922](https://doi.org/10.1145/3442188.3445922) (2021)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "11. Bommasani, R., Liang, P. & Lee, T. Holistic evaluation of Language models. Ann. N. Y. Acad. Sci. 1525, 140–146 (2023)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "12. Omar, M. et al. Evaluating and addressing demographic disparities in medical large language models: a systematic review. Int. J. Equity Health 24, 57 (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "13. Cross, J. L., Choma, M. A. & Onofrey, J. A. Bias in medical AI: Implications for clinical decision-making. PLOS Digit. Health 3, e0000651 (2024)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "14. Singhal, K. et al. Toward expert-level medical question answering with large language models. Nat. Med. 31, 943–950 (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "15. Moore, J. et al. Expressing stigma and inappropriate responses prevents LLMs from safely replacing mental health providers. In Proc. 2025 ACM Conference on Fairness, Accountability, and Transparency 599–627 (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "16. Noori, A. et al. A global log for medical AI. arXiv preprint [https://doi.org/10.48550/arXiv.2510.04033](https://doi.org/10.48550/arXiv.2510.04033) (2025)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "17. Steinberg, E., Greenfield, S., Wolman, D. M., Mancher, M. & Graham, R. (eds.). Clinical Practice Guidelines We Can Trust (National Academies Press, 2011)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "18. Brouwers, M. C. et al. AGREE II: advancing guideline development, reporting and evaluation in health care. Cmaj 182, E839–E842 (2010)."
+    }
+  ]
+}

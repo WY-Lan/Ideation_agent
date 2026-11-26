@@ -1,0 +1,178 @@
+{
+  "source": "方向5_跨学科与临床转化/Cell_Reports_Medicine/2026_Aartsma-Rus_Individualized_antisense_oligonucleotide_treatment_eligibility_of_patients_livin_10.1016_j.xcrm.2026.102989.pdf",
+  "references_heading_detected": true,
+  "mineru_reference_blocks_detected": true,
+  "bibliographic_footnotes_detected": false,
+  "entries": [
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "1. Aartsma-Rus, A., Dooms, M., and Le Cam, Y. (2021). Orphan Medicine Incentives: How to Address the Unmet Needs of Rare Disease Patients by Optimizing the European Orphan Medicinal Product Landscape Guiding Principles and Policy Proposals by the European Expert Group for Orphan Drug Incentives (OD Expert Group). Front. Pharmacol. 12, 744532. [https://doi.org/10.3389/fphar.2021.744532](https://doi.org/10.3389/fphar.2021.744532)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "2. Matesanz, S.E., and Finkel, R.S. (2026). Real-world evidence on nusinersen treatment of persons with SMA: a focused review. J. Neuromuscul. Dis. 13, 190–206. [https://doi.org/10.1177/22143602251385045](https://doi.org/10.1177/22143602251385045)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "3. Crooke, S.T. (2025). Addressing the Needs of Nano-Rare Patients. Nucleic Acid Ther. 35, 51–54. [https://doi.org/10.1089/nat.2024.0091](https://doi.org/10.1089/nat.2024.0091)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "4. Belgrad, J., McConnell, E., Leonard, S., Nolen, N., Lauffer, M.C., Watts, J.K., Yu, T., Yan, W.X., and Aartsma-Rus, A. (2025). The N=1 Collaborative: advancing customized nucleic acid therapies through collaboration and data sharing. Nucleic Acids Res. 53, gkaf346. [https://doi.org/10.1093/nar/gkaf346](https://doi.org/10.1093/nar/gkaf346)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "5. Schü le, R., Graessner, H., Aartsma-Rus, A., van Roon-Mom, W.M.C., and N=1 Collaborative N1C; 1 Mutation 1 Medicine Consortium 1M1M; and Synofzik, M. (2025). Tailored antisense oligonucleotides for ultrarare CNS diseases: An experience-based best practice framework for individual patient evaluation. Mol. Ther. Nucleic Acids 36, 102615. [https://doi.org/10.1016/j.omtn.2025.102615](https://doi.org/10.1016/j.omtn.2025.102615)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "6. Aartsma-Rus, A., Collin, R.W.J., Elgersma, Y., Lauffer, M.C., and van Roon-Mom, W. (2024). Joining forces to develop individualized antisense oligonucleotides for patients with brain or eye diseases: the example of the Dutch Center for RNA Therapeutics. Ther. Adv. Rare Dis. 5, 26330040241273465. [https://doi.org/10.1177/26330040241273465](https://doi.org/10.1177/26330040241273465)."
+    },
+    {
+      "page": 6,
+      "type": "ref_text",
+      "text": "7. Synofzik, M., van Roon-Mom, W.M.C., Marckmann, G., van Duyvenvoorde, H.A., Graessner, H., Schü le, R., and Aartsma-Rus, A. (2022). Pre-paring n-of-1 Antisense Oligonucleotide Treatments for Rare Neurological"
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "Diseases in Europe: Genetic, Regulatory, and Ethical Perspectives. Nucleic Acid Ther. 32, 83–94. [https://doi.org/10.1089/nat.2021.0039](https://doi.org/10.1089/nat.2021.0039)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "8. Crooke, S.T., Glass, S., Gleeson, J.G., Mignon, L., Skourti-Stathaki, K., Douville, J., Knutsen, M., Pu, H., Bain, J.M., Berry-Kravis, E., et al. (2026). Addressing the needs of nano-rare patients: the n-Lorem experience. Nucleic Acids Res. 54, gkag504. [https://doi.org/10.1093/nar/gkag504](https://doi.org/10.1093/nar/gkag504)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "9. Kim, J., Hu, C., Moufawad El Achkar, C., Black, L.E., Douville, J., Larson, A., Pendergast, M.K., Goldkind, S.F., Lee, E.A., Kuniholm, A., et al. (2019). Patient-Customized Oligonucleotide Therapy for a Rare Genetic Disease. N. Engl. J. Med. 381, 1644–1652. [https://doi.org/10.1056/NEJMoa1813279](https://doi.org/10.1056/NEJMoa1813279)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "10. Musunuru, K., Grandinette, S.A., Wang, X., Hudson, T.R., Briseno, K., Berry, A.M., Hacker, J.L., Hsu, A., Silverstein, R.A., Hille, L.T., et al. (2025). Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease. N. Engl. J. Med. 392, 2235–2243. [https://doi.org/10.1056/NEJMoa2504747](https://doi.org/10.1056/NEJMoa2504747)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "11. Dowling, J.J., Pirovolakis, T., Devakandan, K., Stosic, A., Pidsadny, M., Nigro, E., Sahin, M., Ebrahimi-Fakhari, D., Messahel, S., Varadarajan, G., et al. (2024). AAV gene therapy for hereditary spastic paraplegia type 50: a phase 1 trial in a single patient. Nat. Med. 30, 1882–1887. [https://doi.org/10.1038/s41591-024-03078-4](https://doi.org/10.1038/s41591-024-03078-4)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "12. Jonker, A.H., Tataru, E.A., Graessner, H., Dimmock, D., Jaffe, A., Baynam, G., Davies, J., Mitkus, S., Iliach, O., Horgan, R., et al. (2025). The state-of-the-art of N-of-1 therapies and the IRDiRC N-of-1 development roadmap. Nat. Rev. Drug Discov. 24, 40–56. [https://doi.org/10.1038/s41573-024-01059-3](https://doi.org/10.1038/s41573-024-01059-3)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "13. Cheerie, D., Meserve, M.M., Beijer, D., Kaiwar, C., Newton, L., Taylor Tavares, A.L., Verran, A.S., Sherrill, E., Leonard, S., Sanders, S.J., et al. (2025). Consensus guidelines for assessing eligibility of pathogenic DNA variants for antisense oligonucleotide treatments. Am. J. Hum. Genet. 112, 975–983. [https://doi.org/10.1016/j.ajhg.2025.02.017](https://doi.org/10.1016/j.ajhg.2025.02.017)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "14. Silva-Santos, S., van Woerden, G.M., Bruinsma, C.F., Mientjes, E., Jolfaei, M.A., Distel, B., Kushner, S.A., and Elgersma, Y. (2015). Ube3a reinstatement identifies distinct developmental windows in a murine Angelman syndrome model. J. Clin. Investig. 125, 2069–2076. [https://doi.org/10.1172/jci80554](https://doi.org/10.1172/jci80554)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "15. Hipp, J.F., Bacino, C.A., Bird, L.M., Bruenig-Traebert, I., Chan, D., de Wit, M.C., Fontoura, P., Hooper, G., Jagasia, R., Krishnan, M.L., et al. (2025). The UBE3A-ATS antisense oligonucleotide rugonersen in children with Angelman syndrome: a phase 1 trial. Nat. Med. 31, 2936–2945. [https://doi.org/10.1038/s41591-025-03784-7](https://doi.org/10.1038/s41591-025-03784-7)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "16. Han, Z., Chen, C., Christiansen, A., Ji, S., Lin, Q., Anumonwo, C., Liu, C., Leiser, S.C., Meena, Aznarez, I., et al. (2020). Antisense oligonucleotides increase Scn1a expression and reduce seizures and SUDEP incidence in a mouse model of Dravet syndrome. Sci. Transl. Med. 12, eaaz6100. [https://doi.org/10.1126/scitranslmed.aaz6100](https://doi.org/10.1126/scitranslmed.aaz6100)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "17. Laux, L., Sullivan, J., Perry, M.S., Brunklaus, A., Desurkar, A., Schreiber, J.M., Roberts, C.M., Knupp, K.G., Wheless, J.W., Wirrell, E.C., et al. (2026). Zorevunersen in Children and Adolescents with Dravet Syndrome. N. Engl. J. Med. 394, 969–982. [https://doi.org/10.1056/NEJMoa2506295](https://doi.org/10.1056/NEJMoa2506295)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "18. Guo, W., Rioux, M., Shaffo, F., Hu, Y., Yu, Z., Xing, C., and Gray, S.J. (2024). AAV9/SLC6A1 gene therapy rescues abnormal EEG patterns and cognitive behavioral deficiencies in Slc6a1-/- mice. J. Clin. Investig. 135, e182235. [https://doi.org/10.1172/jci182235](https://doi.org/10.1172/jci182235)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "19. Sztainberg, Y., Chen, H.M., Swann, J.W., Hao, S., Tang, B., Wu, Z., Tang, J., Wan, Y.W., Liu, Z., Rigo, F., and Zoghbi, H.Y. (2015). Reversal of phenotypes in MECP2 duplication mice using genetic rescue or antisense oligonucleotides. Nature 528, 123–126. [https://doi.org/10.1038/nature16159](https://doi.org/10.1038/nature16159)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "20. Bajikar, S.S., Sztainberg, Y., Trostle, A.J., Tirumala, H.P., Wan, Y.W., Harrop, C.L., Bengtsson, J.D., Carvalho, C.M.B., Pehlivan, D., Suter, B., et al. (2024). Modeling antisense oligonucleotide therapy in MECP2 duplication"
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "syndrome human iPSC-derived neurons reveals gene expression programs responsive to MeCP2 levels. Hum. Mol. Genet. 33, 1986–2001. [https://doi.org/10.1093/hmg/ddae135](https://doi.org/10.1093/hmg/ddae135)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "21. Lenk, G.M., Jafar-Nejad, P., Hill, S.F., Huffman, L.D., Smolen, C.E., Wagnon, J.L., Petit, H., Yu, W., Ziobro, J., Bhatia, K., et al. (2020). Scn8a Antisense Oligonucleotide Is Protective in Mouse Models of SCN8A Encephalopathy and Dravet Syndrome. Ann. Neurol. 87, 339–346. [https://doi.org/10.1002/ana.25676](https://doi.org/10.1002/ana.25676)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "22. Hill, S.F., Yu, W., Ziobro, J., Chalasani, S., Reger, F., and Meisler, M.H. (2024). Long-Term Downregulation of the Sodium Channel Gene Scn8a Is Therapeutic in Mouse Models of SCN8A Epilepsy. Ann. Neurol. 95, 754–759. [https://doi.org/10.1002/ana.26861](https://doi.org/10.1002/ana.26861)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "23. Nakayama, T., El Achkar, C.M., Burbano, L.E., Quraishi, I.H., Wu, J., Li, M., Asami, Y., Golinski, S.R., Sherrill, E., Goodlett, B.D., et al. (2026). Anti-sense oligonucleotide-mediated knockdown therapy in two infants with severe KCNT1 epileptic encephalopathy. Nat. Med. 32, 1411–1420. [https://doi.org/10.1038/s41591-026-04314-9](https://doi.org/10.1038/s41591-026-04314-9)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "24. [Kaner, S. (2014). Facilitator’s Guide to Participatory Decision-Making, Third Edition (Jossey-Bass)](http://refhub.elsevier.com/S2666-3791%2826%2900406-4/sref24)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "25. Wagner, M., Berecki, G., Fazeli, W., Nussbaum, C., Flemmer, A.W., Frizzo, S., Heer, F., Heinen, F., Horton, R., Jacotin, H., et al. (2025). Antisense oligonucleotide treatment in a preterm infant with early-onset SCN2A developmental and epileptic encephalopathy. Nat. Med. 31, 2174–2178. [https://doi.org/10.1038/s41591-025-03656-0](https://doi.org/10.1038/s41591-025-03656-0)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "26. Miller, T.M., Cudkowicz, M.E., Genge, A., Shaw, P.J., Sobue, G., Bucelli, R.C., Chiò , A., Van Damme, P., Ludolph, A.C., Glass, J.D., et al. (2022). Trial of Antisense Oligonucleotide Tofersen for SOD1 ALS. N. Engl. J. Med. 387, 1099–1110. [https://doi.org/10.1056/NEJMoa2204705](https://doi.org/10.1056/NEJMoa2204705)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "27. Shneider, N.A., Harms, M.B., Korobeynikov, V.A., Rifai, O.M., Hoover, B.N., Harrington, E.A., Aziz-Zaman, S., Singleton, J., Jamil, A., Madan, V.R., et al. (2025). Antisense oligonucleotide jacifusen for FUS-ALS: an investigator-initiated, multicentre, open-label case series. Lancet 405, 2075–2086. [https://doi.org/10.1016/s0140-6736(25)00513-6](https://doi.org/10.1016/s0140-6736%2825%2900513-6)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "28. van Roon-Mom, W., Ferguson, C., and Aartsma-Rus, A. (2023). From Failure to Meet the Clinical Endpoint to U.S. Food and Drug Administration Approval: 15th Antisense Oligonucleotide Therapy Approved Qalsody (Tofersen) for Treatment of SOD1 Mutated Amyotrophic Lateral Sclerosis. Nucleic Acid Ther. 33, 234–237. [https://doi.org/10.1089/nat.2023.0027](https://doi.org/10.1089/nat.2023.0027)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "29. Lang, M., Wither, R.G., Colic, S., Wu, C., Monnier, P.P., Bardakjian, B.L., Zhang, L., and Eubanks, J.H. (2014). Rescue of behavioral and EEG deficits in male and female Mecp2-deficient mice by delayed Mecp2 gene reactivation. Hum. Mol. Genet. 23, 303–318. [https://doi.org/10.1093/hmg/ddt421](https://doi.org/10.1093/hmg/ddt421)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "30. Tirumala, H.P., Wang, L., Li, Y., Bajikar, S.S., Anderson, A.G., Wang, W., Trostle, A.J., Zahabiyon, M., Bajic, A., Kim, J.J., et al. (2026). Modulating alternative splicing of MECP2 is a potential therapeutic strategy for Rett syndrome. Sci. Transl. Med. 18, eadq4529. [https://doi.org/10.1126/sci-translmed.adq4529](https://doi.org/10.1126/scitranslmed.adq4529)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "31. Cardoso, C., Leventer, R.J., Dowling, J.J., Ward, H.L., Chung, J., Petras, K.S., Roseberry, J.A., Weiss, A.M., Das, S., Martin, C.L., et al. (2002). Clinical and molecular basis of classical lissencephaly: Mutations in the LIS1 gene (PAFAH1B1). Hum. Mutat. 19, 4–15. [https://doi.org/10.1002/humu.10028](https://doi.org/10.1002/humu.10028)."
+    },
+    {
+      "page": 7,
+      "type": "ref_text",
+      "text": "32. Lo Nigro, C., Chong, C.S., Smith, A.C., Dobyns, W.B., Carrozzo, R., and Ledbetter, D.H. (1997). Point mutations and an intragenic deletion in LIS1, the lissencephaly causative gene in isolated lissencephaly sequence and Miller-Dieker syndrome. Hum. Mol. Genet. 6, 157–164. [https://doi.org/10.1093/hmg/6.2.157](https://doi.org/10.1093/hmg/6.2.157)."
+    }
+  ]
+}

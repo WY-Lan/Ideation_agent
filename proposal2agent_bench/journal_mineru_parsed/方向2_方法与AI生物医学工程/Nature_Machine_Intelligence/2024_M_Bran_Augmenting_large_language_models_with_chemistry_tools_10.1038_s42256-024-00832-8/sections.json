@@ -1,0 +1,191 @@
+{
+  "source": "方向2_方法与AI生物医学工程/Nature_Machine_Intelligence/2024_M_Bran_Augmenting_large_language_models_with_chemistry_tools_10.1038_s42256-024-00832-8.pdf",
+  "sections": [
+    {
+      "heading": "Augmenting large language models with chemistry tools",
+      "level": 1,
+      "page": 1,
+      "block_index": 5
+    },
+    {
+      "heading": "Results and discussion",
+      "level": 2,
+      "page": 2,
+      "block_index": 7
+    },
+    {
+      "heading": "Autonomous chemical synthesis",
+      "level": 2,
+      "page": 2,
+      "block_index": 8
+    },
+    {
+      "heading": "d ChemCrow workflows with experimental validation",
+      "level": 2,
+      "page": 3,
+      "block_index": 4
+    },
+    {
+      "heading": "Human–AI collaboration",
+      "level": 2,
+      "page": 3,
+      "block_index": 7
+    },
+    {
+      "heading": "Evaluation across diverse chemical use cases",
+      "level": 2,
+      "page": 3,
+      "block_index": 9
+    },
+    {
+      "heading": "Risk-mitigation strategies",
+      "level": 2,
+      "page": 4,
+      "block_index": 5
+    },
+    {
+      "heading": "Unintended risks",
+      "level": 2,
+      "page": 4,
+      "block_index": 8
+    },
+    {
+      "heading": "Conclusion",
+      "level": 2,
+      "page": 5,
+      "block_index": 11
+    },
+    {
+      "heading": "Methods",
+      "level": 2,
+      "page": 6,
+      "block_index": 5
+    },
+    {
+      "heading": "LLMs",
+      "level": 2,
+      "page": 6,
+      "block_index": 6
+    },
+    {
+      "heading": "LLMs application framework, LangChain",
+      "level": 2,
+      "page": 6,
+      "block_index": 8
+    },
+    {
+      "heading": "Tools",
+      "level": 2,
+      "page": 6,
+      "block_index": 10
+    },
+    {
+      "heading": "Reporting summary",
+      "level": 2,
+      "page": 8,
+      "block_index": 9
+    },
+    {
+      "heading": "Data availability",
+      "level": 2,
+      "page": 8,
+      "block_index": 11
+    },
+    {
+      "heading": "Code availability",
+      "level": 2,
+      "page": 8,
+      "block_index": 13
+    },
+    {
+      "heading": "References",
+      "level": 2,
+      "page": 8,
+      "block_index": 15
+    },
+    {
+      "heading": "Acknowledgements",
+      "level": 2,
+      "page": 10,
+      "block_index": 48
+    },
+    {
+      "heading": "Author contributions",
+      "level": 2,
+      "page": 11,
+      "block_index": 2
+    },
+    {
+      "heading": "Funding",
+      "level": 2,
+      "page": 11,
+      "block_index": 4
+    },
+    {
+      "heading": "Competing interests",
+      "level": 2,
+      "page": 11,
+      "block_index": 6
+    },
+    {
+      "heading": "Additional information",
+      "level": 2,
+      "page": 11,
+      "block_index": 8
+    },
+    {
+      "heading": "natureportfolio",
+      "level": 1,
+      "page": 12,
+      "block_index": 0
+    },
+    {
+      "heading": "Reporting Summary",
+      "level": 2,
+      "page": 12,
+      "block_index": 3
+    },
+    {
+      "heading": "Statistics",
+      "level": 2,
+      "page": 12,
+      "block_index": 5
+    },
+    {
+      "heading": "Software and code",
+      "level": 2,
+      "page": 12,
+      "block_index": 19
+    },
+    {
+      "heading": "Data",
+      "level": 2,
+      "page": 12,
+      "block_index": 26
+    },
+    {
+      "heading": "Human research participants",
+      "level": 2,
+      "page": 13,
+      "block_index": 0
+    },
+    {
+      "heading": "Field-specific reporting",
+      "level": 2,
+      "page": 13,
+      "block_index": 3
+    },
+    {
+      "heading": "Life sciences study design",
+      "level": 2,
+      "page": 13,
+      "block_index": 7
+    },
+    {
+      "heading": "Reporting for specific materials, systems and methods",
+      "level": 2,
+      "page": 13,
+      "block_index": 10
+    }
+  ]
+}
