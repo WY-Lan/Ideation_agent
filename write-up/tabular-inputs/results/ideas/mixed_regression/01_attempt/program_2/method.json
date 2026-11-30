@@ -1,0 +1,31 @@
+{
+  "task": "mixed_regression",
+  "variant_id": "xgboost",
+  "backend": "XGBoost",
+  "estimator": "xgboost.XGBRegressor",
+  "library_class": "xgboost.XGBRegressor",
+  "project_dependency_pins": {
+    "xgboost": "1.5.2"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d02",
+    "candidate_id": 83,
+    "configuration_type": "random",
+    "logged_model_parameters": {
+      "n_estimators": 1000,
+      "max_depth": 11,
+      "colsample_bylevel": 0.7830360426161097,
+      "colsample_bytree": 0.7258465675134802,
+      "gamma": 7.928849423734774e-08,
+      "learning_rate": 0.0023495894831043,
+      "min_child_weight": 18,
+      "reg_alpha": 33.62724255007102,
+      "reg_lambda": 1.455666663092213,
+      "subsample": 0.5967362558147262,
+      "use_label_encoder": false
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

@@ -1,0 +1,36 @@
+{
+  "task": "numeric_regression",
+  "variant_id": "saint",
+  "backend": "PyTorch",
+  "estimator": "TabSurvey SAINT",
+  "architecture": "saint.pretrainmodel.SAINT",
+  "definition_file": "implementations/saint/pretrainmodel.py",
+  "project_dependency_pins": {
+    "torch": "1.10.1",
+    "einops": "0.6.0"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d01",
+    "candidate_id": 536,
+    "configuration_type": "default",
+    "logged_model_parameters": {
+      "args__batch_size": 128,
+      "args__data_parallel": false,
+      "args__early_stopping_rounds": 10,
+      "args__epochs": 300,
+      "args__lr": 3e-05,
+      "args__model_name": "saint",
+      "args__num_classes": 1,
+      "args__objective": "regression",
+      "args__use_gpu": true,
+      "args__val_batch_size": 128,
+      "params__depth": 3,
+      "params__dim": 128,
+      "params__dropout": 0.1,
+      "params__heads": 4
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

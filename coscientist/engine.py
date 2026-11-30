@@ -4,8 +4,11 @@ from collections import Counter
 from itertools import combinations
 
 from .agents import EVOLUTION, GENERATION, Agents
-from .models import Hypothesis, Job, Match, State
+from .literature import merge_source
+from .models import BackendName, Budget, GroundedIdeaDraft, Hypothesis, Idea, IdeaDraft, IdeaRound, Job, Match, ResearchInput, State, SurveySearch
 from .storage import RunStore
+from .survey import reading_sources
+from .survey_export import write_survey
 
 REVIEW_SEQUENCE = ("deep_verification", "observation", "simulation")
 DUPLICATE_SIMILARITY = 0.97
@@ -34,8 +37,25 @@ class Supervisor:
         self.store = store
         self.progress = progress
 
+    async def start_ideation(
+        self, research: ResearchInput, budget: Budget, backend: BackendName, model: str | None,
+        *, review_each_round: bool = False,
+    ) -> State:
+        literature = self.agents.literature
+        plan = await self.agents.plan(research, literature.documents)
+        if not plan.scope_supported:
+            raise ValueError(f"Research goal outside supported scope: {plan.scope_reason}")
+        state = State(
+            input=research, documents=literature.documents, plan=plan, budget=budget,
+            literature_mode=literature.mode, backend=backend, backend_model=model,
+            workflow="idea", review_each_round=review_each_round,
+        )
+        self.begin(state, include_survey=True)
+        self.store.save(state)
+        return state
+
     async def run(self, state: State) -> None:
-        while state.stage != "complete":
+        while state.stage not in {"awaiting_selection", "complete"}:
             if not state.pending:
                 self.advance(state)
                 self.store.save(state)
@@ -59,8 +79,18 @@ class Supervisor:
 
     async def execute(self, state: State, job: Job):
         ideas = [state.hypotheses[ref] for ref in job.ids]
+        if job.agent == "Survey":
+            if job.action == "scope":
+                return await self.agents.survey.scope(state)
+            if job.action == "search":
+                return await self.agents.survey.search(state, job.payload)
+            if job.action == "read":
+                return await self.agents.survey.read_source(state, job.payload)
+            return await self.agents.survey.synthesize(state)
         if job.agent == "Generation":
             return await self.agents.generate(state, job.action, job.payload)
+        if job.agent == "Proposal":
+            return await self.agents.propose(state, ideas[0])
         if job.agent == "Reflection":
             return await self.agents.review(state, ideas[0], job.action)
         if job.agent == "Ranking":
@@ -74,21 +104,48 @@ class Supervisor:
         return await self.agents.overview(state, ideas)
 
     def commit(self, state: State, job: Job, result) -> None:
-        if job.agent in {"Generation", "Evolution"}:
-            proposal, sources, transcript = result
+        if job.agent == "Survey":
+            if job.action == "scope":
+                state.survey_scope = result
+            elif job.action == "search":
+                for source in result:
+                    old_source = state.sources.get(source.id)
+                    state.sources[source.id] = merge_source(old_source, source) if old_source else source
+                state.survey_searches[job.payload] = SurveySearch(
+                    source_ids=[source.id for source in result],
+                    status="corpus" if state.literature_mode == "corpus" else "searched",
+                )
+            elif job.action == "read":
+                state.survey_readings[job.payload] = result
+            else:
+                state.survey_report = result
+                state.survey_venue_screened = True
+        elif job.agent in {"Generation", "Evolution"}:
+            content, sources, transcript = result
+            is_idea = isinstance(content, IdeaDraft)
             identity = f"H{len(state.hypotheses) + 1:03d}"
             state.hypotheses[identity] = Hypothesis(
                 id=identity,
-                proposal=proposal,
+                idea=Idea.model_validate(content.model_dump(include=set(Idea.model_fields))) if is_idea else None,
+                proposal=None if is_idea else content,
                 strategy=f"{job.agent}/{job.action}",
                 created_round=state.round,
                 parent_ids=job.ids,
-                source_ids=proposal.source_ids.copy(),
+                source_ids=content.source_ids.copy(),
+                survey_gap_id=content.survey_gap_id if isinstance(content, GroundedIdeaDraft) else "",
+                falsification=content.falsification if isinstance(content, GroundedIdeaDraft) else "",
                 generation_debate=transcript,
             )
             for source in sources:
                 state.sources[source.id] = source
             state.pending.append(Job(agent="Reflection", action="initial", ids=[identity]))
+        elif job.agent == "Proposal":
+            proposal, sources = result
+            idea = state.hypotheses[job.ids[0]]
+            idea.proposal = proposal
+            idea.source_ids = list(dict.fromkeys(idea.source_ids + proposal.source_ids))
+            for source in sources:
+                state.sources[source.id] = source
         elif job.agent == "Reflection":
             review, sources = result
             idea = state.hypotheses[job.ids[0]]
@@ -98,7 +155,7 @@ class Supervisor:
             idea.source_ids = list(dict.fromkeys(idea.source_ids + review.source_ids))
             if job.action == "initial" and review.verdict != "reject":
                 state.pending.append(Job(agent="Reflection", action="full", ids=job.ids))
-            if job.action == "full" and review.verdict != "reject":
+            if state.workflow == "proposal" and job.action == "full" and review.verdict != "reject":
                 state.pending.extend(Job(agent="Reflection", action=mode, ids=job.ids) for mode in REVIEW_SEQUENCE)
         elif job.agent == "Proximity":
             state.proximity[candidate_pair(job.ids)] = result
@@ -133,7 +190,28 @@ class Supervisor:
             state.overview = result
 
     def advance(self, state: State) -> None:
-        if state.stage == "candidates":
+        if state.stage == "survey":
+            if state.survey_scope is None:
+                state.pending.append(Job(agent="Survey", action="scope"))
+                return
+            remaining = [str(index) for index in range(len(state.survey_scope.topics))
+                         if str(index) not in state.survey_searches]
+            if remaining:
+                state.pending.extend(Job(agent="Survey", action="search", payload=index) for index in remaining)
+            else:
+                unread = [ref for ref in reading_sources(state, local_only=self.agents.survey.literature.mode == "corpus")
+                          if ref not in state.survey_readings or
+                          (state.survey_readings[ref].notes and state.survey_readings[ref].paper is None)]
+                if unread:
+                    state.survey_report = None
+                    state.pending.extend(Job(agent="Survey", action="read", payload=ref) for ref in unread[:state.budget.workers])
+                elif state.survey_report is None:
+                    state.pending.append(Job(agent="Survey", action="synthesize"))
+                else:
+                    write_survey(state, self.store)
+                    state.stage = "candidates"
+                    self.begin(state)
+        elif state.stage == "candidates":
             state.stage = "proximity"
             eligible = self.eligible(state)
             state.pending.extend(
@@ -164,21 +242,102 @@ class Supervisor:
                 "best_elo": top[0].elo if top else None,
                 "top_ten_average_elo": sum(idea.elo for idea in top[:10]) / len(top[:10]) if top else None,
             })
-            if self.finished(state):
-                state.stage = "overview"
-                if top:
-                    state.pending.append(Job(
-                        agent="Meta-review", action="overview",
-                        ids=[idea.id for idea in top[:state.budget.overview_top]],
-                    ))
+            if state.workflow == "idea" and not state.review_each_round:
+                state.idea_rounds.append(IdeaRound(
+                    round=state.round,
+                    ideas={
+                        candidate.id: candidate.idea.model_copy(deep=True)
+                        for candidate in state.hypotheses.values()
+                        if candidate.created_round == state.round and candidate.idea is not None
+                    },
+                    selected={},
+                    elo={candidate.id: candidate.elo for candidate in top},
+                ))
+            if state.review_each_round or self.finished(state):
+                if state.workflow == "idea":
+                    state.stage = "awaiting_selection"
+                else:
+                    self.schedule_overview(state, [idea.id for idea in top[:state.budget.overview_top]])
             else:
                 self.schedule_round(state)
-        else:
+        elif state.stage == "proposals":
+            self.schedule_overview(state, list(state.approved_ideas))
+        elif state.stage == "overview":
             state.stage = "complete"
 
     @staticmethod
+    def schedule_overview(state: State, ids: list[str]) -> None:
+        state.stage = "overview"
+        if ids:
+            state.pending.append(Job(agent="Meta-review", action="overview", ids=ids))
+
+    @staticmethod
+    def selected_ideas(state: State, selected: list[str], edits: dict[str, Idea]) -> tuple[dict[str, Idea], dict[str, Idea]]:
+        if state.stage != "awaiting_selection":
+            raise ValueError("This run is not awaiting idea selection.")
+        available = {candidate.id: candidate.idea for candidate in ranked(state) if candidate.idea is not None}
+        unknown = set(selected) - available.keys()
+        if unknown:
+            raise ValueError(f"Select IDs from ideas.md. Unavailable IDs: {', '.join(sorted(unknown))}.")
+        unselected = edits.keys() - set(selected)
+        if unselected:
+            raise ValueError(f"Edits require selection of these IDs: {', '.join(sorted(unselected))}.")
+        confirmed = {
+            ref: edits.get(ref, available[ref]).model_copy(deep=True) for ref in dict.fromkeys(selected)
+        }
+        return available, confirmed
+
+    @classmethod
+    def approve(cls, state: State, selected: list[str], edits: dict[str, Idea]) -> None:
+        if not selected:
+            raise ValueError("Select at least one idea ID.")
+        available, state.approved_ideas = cls.selected_ideas(state, selected, edits)
+        if state.review_each_round:
+            state.idea_rounds.append(IdeaRound(round=state.round, ideas=available, selected=state.approved_ideas))
+        state.stage = "proposals"
+        state.pending = [Job(agent="Proposal", action="expand", ids=[ref]) for ref in state.approved_ideas]
+
+    @classmethod
+    def continue_ideation(cls, state: State, selected: list[str], edits: dict[str, Idea], feedback: str) -> None:
+        if not state.review_each_round:
+            raise ValueError("This run does not use per-round review.")
+        available, confirmed = cls.selected_ideas(state, selected, edits)
+        if available and not confirmed:
+            raise ValueError("Select at least one idea to carry into the next round.")
+        state.idea_rounds.append(IdeaRound(round=state.round, ideas=available, selected=confirmed))
+        state.round += 1
+        state.stage = "candidates"
+        if feedback:
+            state.input.scientist_feedback.append(feedback)
+
+        revised = {ref for ref, idea in confirmed.items() if idea != available[ref]}
+        for ref in revised:
+            candidate = state.hypotheses[ref]
+            candidate.idea = confirmed[ref]
+            candidate.elo = None
+            candidate.matches = 0
+            candidate.reviews.clear()
+            candidate.source_ids.clear()
+            candidate.survey_gap_id = ""
+            candidate.falsification = ""
+        state.proximity = {
+            pair: score for pair, score in state.proximity.items() if revised.isdisjoint(pair.split("|"))
+        }
+        new_jobs = [Job(agent="Evolution", action="grounding", ids=[ref]) for ref in confirmed]
+        new_jobs.append(Job(agent="Generation", action="research_expansion"))
+        if not confirmed:
+            new_jobs.extend(Job(agent="Generation", action=kind) for kind in GENERATION if kind != "research_expansion")
+        state.pending = [
+            Job(agent="Reflection", action="initial", ids=[ref]) for ref in confirmed if ref in revised
+        ] + new_jobs
+        state.budget.max_rounds = state.round
+        state.budget.max_ideas = len(state.hypotheses) + len(new_jobs)
+
+    @staticmethod
     def eligible(state: State) -> list[Hypothesis]:
-        required = {"initial", "full", *REVIEW_SEQUENCE}
+        required = {"initial", "full"}
+        if state.workflow == "proposal":
+            required.update(REVIEW_SEQUENCE)
         return [
             idea for idea in state.hypotheses.values()
             if required <= idea.reviews.keys()
@@ -251,7 +410,13 @@ class Supervisor:
         )
 
     @staticmethod
-    def begin(state: State) -> None:
+    def begin(state: State, include_survey: bool = False) -> None:
+        if include_survey:
+            state.survey_goal = state.input.research_goal
+            state.survey_comparison_only = True
+            state.stage = "survey"
+            state.pending = [Job(agent="Survey", action="scope")]
+            return
         jobs = [
             Job(agent="Generation", action="scientist", payload=idea)
             for idea in state.input.scientist_hypotheses
@@ -283,4 +448,6 @@ class Supervisor:
         if not top or not stagnated:
             jobs.insert(2, Job(agent="Generation", action="assumptions"))
         slots = state.budget.max_ideas - len(state.hypotheses)
+        if state.budget.new_ideas_per_round is not None:
+            slots = min(slots, state.budget.new_ideas_per_round)
         state.pending.extend(jobs[:slots])

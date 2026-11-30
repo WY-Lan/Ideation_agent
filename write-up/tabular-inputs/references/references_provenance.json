@@ -1,0 +1,548 @@
+{
+  "generated_at": "2026-11-25",
+  "mode": "frozen",
+  "queries": [],
+  "count": 54,
+  "references": [
+    {
+      "id": "ref.catalog.abutbul2020dnf",
+      "paper_id": "https://arxiv.org/abs/2006.06465v1",
+      "citation_key": "abutbul2020dnf",
+      "title": "DNF-Net: A Neural Architecture for Tabular Data",
+      "year": 2020,
+      "venue": "arXiv preprint arXiv:2006.06465v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2006.06465v1"
+    },
+    {
+      "id": "ref.catalog.agarwal2021additive",
+      "paper_id": "https://arxiv.org/abs/2004.13912v2",
+      "citation_key": "agarwal2021additive",
+      "title": "Neural Additive Models: Interpretable Machine Learning with Neural Nets",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2004.13912v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2004.13912v2"
+    },
+    {
+      "id": "ref.catalog.arik2019tabnet",
+      "paper_id": "https://arxiv.org/abs/1908.07442v3",
+      "citation_key": "arik2019tabnet",
+      "title": "TabNet: Attentive Interpretable Tabular Learning",
+      "year": 2019,
+      "venue": "arXiv preprint arXiv:1908.07442v3",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1908.07442v3"
+    },
+    {
+      "id": "ref.catalog.bergstra2013modelsearch",
+      "paper_id": "https://proceedings.mlr.press/v28/bergstra13.html",
+      "citation_key": "bergstra2013modelsearch",
+      "title": "Making a Science of Model Search: Hyperparameter Optimization in Hundreds of Dimensions for Vision Architectures",
+      "year": 2013,
+      "venue": "Proceedings of the 30th International Conference on Machine Learning",
+      "query": "",
+      "source_url": "https://proceedings.mlr.press/v28/bergstra13.html"
+    },
+    {
+      "id": "ref.catalog.biewald2020tracking",
+      "paper_id": "https://wandb.ai/site/research/",
+      "citation_key": "biewald2020tracking",
+      "title": "Experiment Tracking with Weights and Biases",
+      "year": 2020,
+      "venue": null,
+      "query": "",
+      "source_url": "https://wandb.ai/site/research/"
+    },
+    {
+      "id": "ref.catalog.bischl2021openml",
+      "paper_id": "https://arxiv.org/abs/1708.03731v3",
+      "citation_key": "bischl2021openml",
+      "title": "OpenML Benchmarking Suites",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:1708.03731v3",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1708.03731v3"
+    },
+    {
+      "id": "ref.catalog.borisov2021survey",
+      "paper_id": "https://arxiv.org/abs/2110.01889v1",
+      "citation_key": "borisov2021survey",
+      "title": "Deep Neural Networks and Tabular Data: A Survey",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2110.01889v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2110.01889v1"
+    },
+    {
+      "id": "ref.catalog.borisov2022survey",
+      "paper_id": "https://arxiv.org/abs/2110.01889v2",
+      "citation_key": "borisov2022survey",
+      "title": "Deep Neural Networks and Tabular Data: A Survey",
+      "year": 2022,
+      "venue": "arXiv preprint arXiv:2110.01889v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2110.01889v2"
+    },
+    {
+      "id": "ref.catalog.bouthillier2021variance",
+      "paper_id": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/0184b0cd3cfb185989f858a1d9f5c1eb-Abstract.html",
+      "citation_key": "bouthillier2021variance",
+      "title": "Accounting for Variance in Machine Learning Benchmarks",
+      "year": 2021,
+      "venue": "Proceedings of Machine Learning and Systems",
+      "query": "",
+      "source_url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/0184b0cd3cfb185989f858a1d9f5c1eb-Abstract.html"
+    },
+    {
+      "id": "ref.catalog.caruana2006comparison",
+      "paper_id": "https://doi.org/10.1145/1143844.1143865",
+      "citation_key": "caruana2006comparison",
+      "title": "An Empirical Comparison of Supervised Learning Algorithms",
+      "year": 2006,
+      "venue": "Proceedings of the 23rd International Conference on Machine Learning",
+      "query": "",
+      "source_url": "https://doi.org/10.1145/1143844.1143865"
+    },
+    {
+      "id": "ref.catalog.cerda2018similarity",
+      "paper_id": "https://doi.org/10.1007/s10994-018-5724-2",
+      "citation_key": "cerda2018similarity",
+      "title": "Similarity encoding for learning with dirty categorical variables",
+      "year": 2018,
+      "venue": "Machine Learning",
+      "query": "",
+      "source_url": "https://doi.org/10.1007/s10994-018-5724-2"
+    },
+    {
+      "id": "ref.catalog.cerda2020encoding",
+      "paper_id": "https://doi.org/10.1109/TKDE.2020.2992529",
+      "citation_key": "cerda2020encoding",
+      "title": "Encoding high-cardinality string categorical variables",
+      "year": 2020,
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "query": "",
+      "source_url": "https://doi.org/10.1109/TKDE.2020.2992529"
+    },
+    {
+      "id": "ref.catalog.chen2016xgboost",
+      "paper_id": "https://doi.org/10.1145/2939672.2939785",
+      "citation_key": "chen2016xgboost",
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "year": 2016,
+      "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "query": "",
+      "source_url": "https://doi.org/10.1145/2939672.2939785"
+    },
+    {
+      "id": "ref.catalog.chen2020attention",
+      "paper_id": "https://arxiv.org/abs/2010.02921v1",
+      "citation_key": "chen2020attention",
+      "title": "Attention Augmented Differentiable Forest for Tabular Data",
+      "year": 2020,
+      "venue": "arXiv preprint arXiv:2010.02921v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2010.02921v1"
+    },
+    {
+      "id": "ref.catalog.deng2009imagenet",
+      "paper_id": "https://ieeexplore.ieee.org/document/5206848",
+      "citation_key": "deng2009imagenet",
+      "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+      "year": 2009,
+      "venue": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+      "query": "",
+      "source_url": "https://ieeexplore.ieee.org/document/5206848"
+    },
+    {
+      "id": "ref.catalog.fernandezdelgado2014classifiers",
+      "paper_id": "https://www.jmlr.org/papers/v15/delgado14a.html",
+      "citation_key": "fernandezdelgado2014classifiers",
+      "title": "Do We Need Hundreds of Classifiers to Solve Real World Classification Problems?",
+      "year": 2014,
+      "venue": "Journal of Machine Learning Research",
+      "query": "",
+      "source_url": "https://www.jmlr.org/papers/v15/delgado14a.html"
+    },
+    {
+      "id": "ref.catalog.feurer2021autosklearn",
+      "paper_id": "https://arxiv.org/abs/2007.04074v2",
+      "citation_key": "feurer2021autosklearn",
+      "title": "Auto-Sklearn 2.0: Hands-free AutoML via Meta-Learning",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2007.04074v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2007.04074v2"
+    },
+    {
+      "id": "ref.catalog.fiedler2021modifications",
+      "paper_id": "https://arxiv.org/abs/2108.03214v2",
+      "citation_key": "fiedler2021modifications",
+      "title": "Simple Modifications to Improve Tabular Neural Networks",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2108.03214v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2108.03214v2"
+    },
+    {
+      "id": "ref.catalog.gijsbers2019automl",
+      "paper_id": "https://arxiv.org/abs/1907.00909v1",
+      "citation_key": "gijsbers2019automl",
+      "title": "An Open Source AutoML Benchmark",
+      "year": 2019,
+      "venue": "arXiv preprint arXiv:1907.00909v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1907.00909v1"
+    },
+    {
+      "id": "ref.catalog.gorishniy2021revisiting",
+      "paper_id": "https://arxiv.org/abs/2106.11959v1",
+      "citation_key": "gorishniy2021revisiting",
+      "title": "Revisiting Deep Learning Models for Tabular Data",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2106.11959v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.11959v1"
+    },
+    {
+      "id": "ref.catalog.gorishniy2022embeddings",
+      "paper_id": "https://arxiv.org/abs/2203.05556v2",
+      "citation_key": "gorishniy2022embeddings",
+      "title": "On Embeddings for Numerical Features in Tabular Deep Learning",
+      "year": 2022,
+      "venue": "arXiv preprint arXiv:2203.05556v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2203.05556v2"
+    },
+    {
+      "id": "ref.catalog.guo2017deepfm",
+      "paper_id": "https://arxiv.org/abs/1703.04247v1",
+      "citation_key": "guo2017deepfm",
+      "title": "DeepFM: A Factorization-Machine Based Neural Network for CTR Prediction",
+      "year": 2017,
+      "venue": "arXiv preprint arXiv:1703.04247v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1703.04247v1"
+    },
+    {
+      "id": "ref.catalog.hancock2020categorical",
+      "paper_id": "https://doi.org/10.1186/s40537-020-00305-w",
+      "citation_key": "hancock2020categorical",
+      "title": "Survey on Categorical Data for Neural Networks",
+      "year": 2020,
+      "venue": "Journal of Big Data",
+      "query": "",
+      "source_url": "https://doi.org/10.1186/s40537-020-00305-w"
+    },
+    {
+      "id": "ref.catalog.hehn2019trees",
+      "paper_id": "https://doi.org/10.1007/s11263-019-01237-6",
+      "citation_key": "hehn2019trees",
+      "title": "End-to-End Learning of Decision Trees and Forests",
+      "year": 2019,
+      "venue": "International Journal of Computer Vision",
+      "query": "",
+      "source_url": "https://doi.org/10.1007/s11263-019-01237-6"
+    },
+    {
+      "id": "ref.catalog.huang2020tabtransformer",
+      "paper_id": "https://arxiv.org/abs/2012.06678v1",
+      "citation_key": "huang2020tabtransformer",
+      "title": "TabTransformer: Tabular Data Modeling Using Contextual Embeddings",
+      "year": 2020,
+      "venue": "arXiv preprint arXiv:2012.06678v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2012.06678v1"
+    },
+    {
+      "id": "ref.catalog.kadra2021regularization",
+      "paper_id": "https://arxiv.org/abs/2106.11189v1",
+      "citation_key": "kadra2021regularization",
+      "title": "Regularization Is All You Need: Simple Neural Nets Can Excel on Tabular Data",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2106.11189v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.11189v1"
+    },
+    {
+      "id": "ref.catalog.kadra2021welltuned",
+      "paper_id": "https://arxiv.org/abs/2106.11189v2",
+      "citation_key": "kadra2021welltuned",
+      "title": "Well-Tuned Simple Nets Excel on Tabular Datasets",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2106.11189v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.11189v2"
+    },
+    {
+      "id": "ref.catalog.kaggle2021survey",
+      "paper_id": "https://www.kaggle.com/kaggle-survey-2021",
+      "citation_key": "kaggle2021survey",
+      "title": "State of Data Science and Machine Learning 2021",
+      "year": 2021,
+      "venue": null,
+      "query": "",
+      "source_url": "https://www.kaggle.com/kaggle-survey-2021"
+    },
+    {
+      "id": "ref.catalog.klambauer2017selfnormalizing",
+      "paper_id": "https://arxiv.org/abs/1706.02515v5",
+      "citation_key": "klambauer2017selfnormalizing",
+      "title": "Self-Normalizing Neural Networks",
+      "year": 2017,
+      "venue": "arXiv preprint arXiv:1706.02515v5",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1706.02515v5"
+    },
+    {
+      "id": "ref.catalog.komer2014hyperopt",
+      "paper_id": "https://doi.org/10.25080/Majora-14bd3278-006",
+      "citation_key": "komer2014hyperopt",
+      "title": "Hyperopt-Sklearn: Automatic Hyperparameter Configuration for Scikit-Learn",
+      "year": 2014,
+      "venue": "Python in Science Conference",
+      "query": "",
+      "source_url": "https://doi.org/10.25080/Majora-14bd3278-006"
+    },
+    {
+      "id": "ref.catalog.kontschieder2015forests",
+      "paper_id": "https://doi.org/10.1109/ICCV.2015.172",
+      "citation_key": "kontschieder2015forests",
+      "title": "Deep Neural Decision Forests",
+      "year": 2015,
+      "venue": "2015 IEEE International Conference on Computer Vision (ICCV)",
+      "query": "",
+      "source_url": "https://doi.org/10.1109/ICCV.2015.172"
+    },
+    {
+      "id": "ref.catalog.korotcov2017comparison",
+      "paper_id": "https://doi.org/10.1021/acs.molpharmaceut.7b00578",
+      "citation_key": "korotcov2017comparison",
+      "title": "Comparison of Deep Learning With Multiple Machine Learning Methods and Metrics Using Diverse Drug Discovery Data Sets",
+      "year": 2017,
+      "venue": "Molecular Pharmaceutics",
+      "query": "",
+      "source_url": "https://doi.org/10.1021/acs.molpharmaceut.7b00578"
+    },
+    {
+      "id": "ref.catalog.kossen2021selfattention",
+      "paper_id": "https://arxiv.org/abs/2106.02584v1",
+      "citation_key": "kossen2021selfattention",
+      "title": "Self-Attention Between Datapoints: Going Beyond Individual Input-Output Pairs in Deep Learning",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2106.02584v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.02584v1"
+    },
+    {
+      "id": "ref.catalog.kossen2022selfattention",
+      "paper_id": "https://arxiv.org/abs/2106.02584v2",
+      "citation_key": "kossen2022selfattention",
+      "title": "Self-Attention Between Datapoints: Going Beyond Individual Input-Output Pairs in Deep Learning",
+      "year": 2022,
+      "venue": "arXiv preprint arXiv:2106.02584v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.02584v2"
+    },
+    {
+      "id": "ref.catalog.lay2018hinge",
+      "paper_id": "https://arxiv.org/abs/1802.03882v2",
+      "citation_key": "lay2018hinge",
+      "title": "Random Hinge Forest for Differentiable Learning",
+      "year": 2018,
+      "venue": "arXiv preprint arXiv:1802.03882v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1802.03882v2"
+    },
+    {
+      "id": "ref.catalog.lipton2019trends",
+      "paper_id": "https://doi.org/10.1145/3317287.3328534",
+      "citation_key": "lipton2019trends",
+      "title": "Troubling Trends in Machine Learning Scholarship: Some ML Papers Suffer from Flaws That Could Mislead the Public and Stymie Future Research.",
+      "year": 2019,
+      "venue": "Queue",
+      "query": "",
+      "source_url": "https://doi.org/10.1145/3317287.3328534"
+    },
+    {
+      "id": "ref.catalog.lounici2021muddling",
+      "paper_id": "https://arxiv.org/abs/2106.04462v2",
+      "citation_key": "lounici2021muddling",
+      "title": "Muddling Label Regularization: Deep Learning for Tabular Datasets",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2106.04462v2",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.04462v2"
+    },
+    {
+      "id": "ref.catalog.ng2004selection",
+      "paper_id": "https://doi.org/10.1145/1015330.1015435",
+      "citation_key": "ng2004selection",
+      "title": "Feature Selection, L1 vs. L2 Regularization, and Rotational Invariance",
+      "year": 2004,
+      "venue": "Twenty-First International Conference on Machine Learning - ICML '04",
+      "query": "",
+      "source_url": "https://doi.org/10.1145/1015330.1015435"
+    },
+    {
+      "id": "ref.catalog.oshiro2012trees",
+      "paper_id": "https://doi.org/10.1007/978-3-642-31537-4_13",
+      "citation_key": "oshiro2012trees",
+      "title": "How Many Trees in a Random Forest?",
+      "year": 2012,
+      "venue": "Machine Learning and Data Mining in Pattern Recognition",
+      "query": "",
+      "source_url": "https://doi.org/10.1007/978-3-642-31537-4_13"
+    },
+    {
+      "id": "ref.catalog.perezlebel2022missing",
+      "paper_id": "https://doi.org/10.1093/gigascience/giac013",
+      "citation_key": "perezlebel2022missing",
+      "title": "Benchmarking Missing-Values Approaches for Predictive Models on Health Databases",
+      "year": 2022,
+      "venue": "GigaScience",
+      "query": "",
+      "source_url": "https://doi.org/10.1093/gigascience/giac013"
+    },
+    {
+      "id": "ref.catalog.popov2020node",
+      "paper_id": "https://openreview.net/forum?id=r1eiu2VtwH",
+      "citation_key": "popov2020node",
+      "title": "Neural Oblivious Decision Ensembles for Deep Learning on Tabular Data",
+      "year": 2020,
+      "venue": "International Conference on Learning Representations",
+      "query": "",
+      "source_url": "https://openreview.net/forum?id=r1eiu2VtwH"
+    },
+    {
+      "id": "ref.catalog.rahaman2019spectral",
+      "paper_id": "https://arxiv.org/abs/1806.08734v3",
+      "citation_key": "rahaman2019spectral",
+      "title": "On the Spectral Bias of Neural Networks",
+      "year": 2019,
+      "venue": "arXiv preprint arXiv:1806.08734v3",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1806.08734v3"
+    },
+    {
+      "id": "ref.catalog.rodriguez2019interpretable",
+      "paper_id": "https://arxiv.org/abs/1903.09338v1",
+      "citation_key": "rodriguez2019interpretable",
+      "title": "Interpretable Reinforcement Learning via Differentiable Decision Trees",
+      "year": 2019,
+      "venue": "arXiv preprint arXiv:1903.09338v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1903.09338v1"
+    },
+    {
+      "id": "ref.catalog.sakr2017mortality",
+      "paper_id": "https://doi.org/10.1186/s12911-017-0566-6",
+      "citation_key": "sakr2017mortality",
+      "title": "Comparison of Machine Learning Techniques to Predict All-Cause Mortality Using Fitness Data: The Henry Ford exercIse Testing (FIT) Project",
+      "year": 2017,
+      "venue": "BMC Medical Informatics and Decision Making",
+      "query": "",
+      "source_url": "https://doi.org/10.1186/s12911-017-0566-6"
+    },
+    {
+      "id": "ref.catalog.shavitt2018regularization",
+      "paper_id": "https://arxiv.org/abs/1805.06440v3",
+      "citation_key": "shavitt2018regularization",
+      "title": "Regularization Learning Networks: Deep Learning for Tabular Datasets",
+      "year": 2018,
+      "venue": "arXiv preprint arXiv:1805.06440v3",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1805.06440v3"
+    },
+    {
+      "id": "ref.catalog.shwartzziv2021tabular",
+      "paper_id": "https://arxiv.org/abs/2106.03253v1",
+      "citation_key": "shwartzziv2021tabular",
+      "title": "Tabular Data: Deep Learning Is Not All You Need",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2106.03253v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.03253v1"
+    },
+    {
+      "id": "ref.catalog.somepalli2021saint",
+      "paper_id": "https://arxiv.org/abs/2106.01342v1",
+      "citation_key": "somepalli2021saint",
+      "title": "SAINT: Improved Neural Networks for Tabular Data via Row Attention and Contrastive Pre-Training",
+      "year": 2021,
+      "venue": "arXiv preprint arXiv:2106.01342v1",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/2106.01342v1"
+    },
+    {
+      "id": "ref.catalog.tanno2019adaptive",
+      "paper_id": "https://proceedings.mlr.press/v97/tanno19a.html",
+      "citation_key": "tanno2019adaptive",
+      "title": "Adaptive Neural Trees",
+      "year": 2019,
+      "venue": "Proceedings of the 36th International Conference on Machine Learning",
+      "query": "",
+      "source_url": "https://proceedings.mlr.press/v97/tanno19a.html"
+    },
+    {
+      "id": "ref.catalog.uddin2019prediction",
+      "paper_id": "https://doi.org/10.1186/s12911-019-1004-8",
+      "citation_key": "uddin2019prediction",
+      "title": "Comparing Different Supervised Machine Learning Algorithms for Disease Prediction",
+      "year": 2019,
+      "venue": "BMC Medical Informatics and Decision Making",
+      "query": "",
+      "source_url": "https://doi.org/10.1186/s12911-019-1004-8"
+    },
+    {
+      "id": "ref.catalog.vanschoren2014openml",
+      "paper_id": "https://doi.org/10.1145/2641190.2641198",
+      "citation_key": "vanschoren2014openml",
+      "title": "OpenML: Networked Science in Machine Learning",
+      "year": 2014,
+      "venue": "ACM SIGKDD Explorations Newsletter",
+      "query": "",
+      "source_url": "https://doi.org/10.1145/2641190.2641198"
+    },
+    {
+      "id": "ref.catalog.virtanen2020scipy",
+      "paper_id": "https://doi.org/10.1038/s41592-019-0686-2",
+      "citation_key": "virtanen2020scipy",
+      "title": "SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python",
+      "year": 2020,
+      "venue": "Nature Methods",
+      "query": "",
+      "source_url": "https://doi.org/10.1038/s41592-019-0686-2"
+    },
+    {
+      "id": "ref.catalog.wang2020superglue",
+      "paper_id": "https://arxiv.org/abs/1905.00537v3",
+      "citation_key": "wang2020superglue",
+      "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
+      "year": 2020,
+      "venue": "arXiv preprint arXiv:1905.00537v3",
+      "query": "",
+      "source_url": "https://arxiv.org/abs/1905.00537v3"
+    },
+    {
+      "id": "ref.catalog.wistuba2015initializations",
+      "paper_id": "https://doi.org/10.1109/DSAA.2015.7344817",
+      "citation_key": "wistuba2015initializations",
+      "title": "Learning Hyperparameter Optimization Initializations",
+      "year": 2015,
+      "venue": "2015 IEEE International Conference on Data Science and Advanced Analytics (DSAA)",
+      "query": "",
+      "source_url": "https://doi.org/10.1109/DSAA.2015.7344817"
+    },
+    {
+      "id": "ref.catalog.yoon2020vime",
+      "paper_id": "https://papers.nips.cc/paper/2020/hash/7d97667a3e056acab9aaf653807b4a03-Abstract.html",
+      "citation_key": "yoon2020vime",
+      "title": "VIME: Extending the Success of Self- and Semi-supervised Learning to Tabular Domain",
+      "year": 2020,
+      "venue": "Advances in Neural Information Processing Systems",
+      "query": "",
+      "source_url": "https://papers.nips.cc/paper/2020/hash/7d97667a3e056acab9aaf653807b4a03-Abstract.html"
+    }
+  ]
+}

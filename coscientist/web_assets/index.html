@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Co-Scientist · 研究工作台</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="/" aria-label="Co-Scientist 首页"><span class="brand-mark" aria-hidden="true"></span>Co-Scientist</a>
+      <nav class="masthead-actions" aria-label="工作台导航">
+        <a id="past-runs-link" class="text-link" href="/#task-history" hidden>历史探索</a>
+        <button id="new-run" class="secondary" type="button" hidden>新建研究</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="start-view">
+      <div class="intro">
+        <h1>研究构想工作台</h1>
+        <p>输入研究目标，逐轮审阅和修改 Idea，直到有值得展开的方向。</p>
+      </div>
+      <div class="home-grid">
+        <form id="start-form" class="surface composer">
+          <label for="prompt">研究 Prompt</label>
+          <textarea id="prompt" rows="7" maxlength="30000" required placeholder="例如：如何判断一个临床预测模型真的利用了多模态信息？"></textarea>
+          <div class="form-footer">
+            <div class="backend-control">
+              <label for="backend">推理后端</label>
+              <select id="backend">
+                <option value="">项目默认</option>
+                <option value="claude">Claude</option>
+                <option value="codex">Codex</option>
+                <option value="deepseek">DeepSeek Harness</option>
+              </select>
+            </div>
+            <button id="start-button" class="primary" type="submit">开始第一轮</button>
+          </div>
+        </form>
+        <section id="task-history" class="surface task-history" aria-labelledby="task-history-title">
+          <h2 id="task-history-title">历史探索</h2>
+          <p id="task-history-message" role="status">正在读取历史任务…</p>
+          <button id="task-history-retry" class="secondary" type="button" hidden>重试</button>
+          <ul id="task-list" class="task-list" aria-label="历史探索任务"></ul>
+        </section>
+      </div>
+    </section>
+
+    <p id="error" class="notice error" role="alert" hidden></p>
+    <section id="run-view" hidden>
+      <div class="intro run-intro">
+        <div>
+          <p id="round-label" class="round-label"></p>
+          <h1 id="research-title">正在规划研究</h1>
+        </div>
+        <span id="status" class="status" role="status"></span>
+      </div>
+      <details class="surface research-prompt">
+        <summary>研究 Prompt</summary>
+        <p id="run-prompt"></p>
+      </details>
+      <section id="survey-files" class="surface survey-files" aria-label="综合调研" hidden>
+        <h2>综合调研</h2>
+        <div>
+          <a id="survey-workbook-link" class="text-link" download="research_survey.xlsx">下载 Excel 对比表</a>
+        </div>
+      </section>
+      <div class="run-grid">
+        <section aria-label="本轮工作">
+          <p id="progress" class="notice" role="status" hidden></p>
+          <button id="retry" class="secondary retry" type="button" hidden>从检查点继续</button>
+          <div id="ideas-view" hidden>
+            <div class="section-heading">
+              <div>
+                <h2>候选 Idea</h2>
+                <p id="idea-instruction"></p>
+              </div>
+              <span id="idea-count"></span>
+            </div>
+            <div id="ideas" class="ideas"></div>
+          </div>
+          <section id="decision" class="surface decision" hidden>
+            <label for="feedback">给下一轮的反馈 <span>选填</span></label>
+            <textarea id="feedback" rows="3" maxlength="2000" placeholder="例如：优先考虑可以用现有数据验证的方案。"></textarea>
+            <div class="decision-footer">
+              <span id="selection-count" aria-live="polite">已选 0 条</span>
+              <button id="proposal-button" class="secondary" type="button">生成 Proposal</button>
+              <button id="next-button" class="primary" type="button">确认并开始下一轮</button>
+            </div>
+          </section>
+          <section id="proposal-view" hidden>
+            <div class="section-heading">
+              <div><h2>研究 Proposal</h2></div>
+              <a id="report-link" class="text-link" target="_blank" rel="noopener">查看完整报告</a>
+            </div>
+            <div id="proposals" class="ideas"></div>
+          </section>
+        </section>
+        <aside id="history-view" class="surface history" aria-label="轮次记录" hidden>
+          <h2>轮次记录</h2>
+          <div id="history"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <template id="task-template">
+    <li>
+      <a class="task-link">
+        <div class="task-heading">
+          <span class="task-title"></span>
+          <span class="task-status"></span>
+        </div>
+        <p class="task-preview"></p>
+        <div class="task-meta"><span></span><time></time></div>
+      </a>
+    </li>
+  </template>
+
+  <template id="idea-template">
+    <article class="surface idea">
+      <label class="choose"><input type="checkbox"> <span>保留这条 Idea</span></label>
+      <p class="idea-meta"></p>
+      <label class="idea-field">Title <textarea data-field="title" rows="1" maxlength="120" required></textarea></label>
+      <label class="idea-field">Motivation <textarea data-field="motivation" rows="2" maxlength="350" required></textarea></label>
+      <label class="idea-field">Main Idea <textarea data-field="main_idea" rows="3" maxlength="600" required></textarea></label>
+    </article>
+  </template>
+</body>
+</html>

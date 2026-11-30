@@ -1,0 +1,3 @@
+Shared writing inputs for gpt-6.2-sol (tabular-write.Ru4Sg7XS) and deepseek-v4.1-flash-1017 (tabular-write.XOjFQAWg).
+The 235 case files were verified by SHA-256 against both staged runs. Verify after extraction with: sha256sum -c input_files.sha256
+Use task/ as --task-dir, results/ as --results-dir, results/posthoc/ as --posthoc-dir, references/ as --frozen-references-dir and run-config/contributions.md as --contributions-file. Both runs used --standalone-paper --paper-format neurips2022 --paper-min-refs 8 --paper-max-refs 54 --paper-review-rounds 1 --no-final-evaluation. run-config/VENUE.md records the rendered venue instructions.

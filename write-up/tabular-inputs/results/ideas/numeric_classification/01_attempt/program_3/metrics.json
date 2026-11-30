@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.6244974796396701,
+  "task": "numeric_classification",
+  "estimator": "mlp",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.7758502440257948,
+  "search_budget": 30,
+  "matched_datasets": 16,
+  "search_orders": 15
+}

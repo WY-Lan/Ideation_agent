@@ -1,0 +1,31 @@
+{
+  "task": "numeric_regression",
+  "variant_id": "gradientboostingtree",
+  "backend": "scikit-learn",
+  "estimator": "sklearn.ensemble.GradientBoostingRegressor",
+  "library_class": "sklearn.ensemble.GradientBoostingRegressor",
+  "project_dependency_pins": {
+    "scikit-learn": "1.1.2"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d01",
+    "candidate_id": 104,
+    "configuration_type": "random",
+    "logged_model_parameters": {
+      "n_estimators": 1000,
+      "n_iter_no_change": 20,
+      "validation_fraction": 0.2,
+      "criterion": "squared_error",
+      "min_impurity_decrease": 0,
+      "min_samples_leaf": 4,
+      "min_samples_split": 2,
+      "max_depth": 4,
+      "learning_rate": 0.06500368301503075,
+      "subsample": 0.656558208064909,
+      "loss": "squared_error"
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

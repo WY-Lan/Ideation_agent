@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.839301839178544,
+  "task": "numeric_regression",
+  "estimator": "xgboost",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.7201089304840758,
+  "search_budget": 30,
+  "matched_datasets": 18,
+  "search_orders": 15
+}

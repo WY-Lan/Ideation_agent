@@ -1,0 +1,16 @@
+{
+  "scope": "Archived-candidate evaluation replay",
+  "task": "numeric_regression",
+  "estimator": "ft_transformer",
+  "candidates_checked": 11500,
+  "checked_search_orders": 285,
+  "checked_selections": 1605,
+  "checked_dataset_budget_means": 107,
+  "checks": [
+    "candidate coverage and finite scores",
+    "default-first unique configuration order",
+    "validation-selected candidate identifier and tie handling",
+    "normalized and raw dataset means",
+    "common eligible datasets at every budget"
+  ]
+}

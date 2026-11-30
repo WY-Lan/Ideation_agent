@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.6956261118333551,
+  "task": "numeric_regression",
+  "estimator": "saint",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.6927674435728692,
+  "search_budget": 30,
+  "matched_datasets": 18,
+  "search_orders": 15
+}

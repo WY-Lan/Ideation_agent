@@ -1,0 +1,33 @@
+{
+  "task": "numeric_classification",
+  "variant_id": "mlp",
+  "backend": "PyTorch",
+  "estimator": "skorch supervised neural estimator",
+  "architecture": "rtdl.mlp.MLP",
+  "definition_file": "implementations/rtdl/mlp.py",
+  "project_dependency_pins": {
+    "torch": "1.10.1",
+    "skorch": "0.10.0"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d01",
+    "candidate_id": 578,
+    "configuration_type": "default",
+    "logged_model_parameters": {
+      "batch_size": 512,
+      "device": "cuda",
+      "lr": 0.001,
+      "lr_scheduler": true,
+      "max_epochs": 300,
+      "module__d_embedding": 128,
+      "module__n_layers": 4,
+      "optimizer": "adamw",
+      "use_checkpoints": true,
+      "module__d_layers": 256,
+      "module__dropout": 0
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

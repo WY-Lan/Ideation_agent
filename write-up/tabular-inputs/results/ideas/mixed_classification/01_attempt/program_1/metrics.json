@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.7958974826200937,
+  "task": "mixed_classification",
+  "estimator": "gradientboostingtree",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.7363645742254502,
+  "search_budget": 30,
+  "matched_datasets": 7,
+  "search_orders": 15
+}

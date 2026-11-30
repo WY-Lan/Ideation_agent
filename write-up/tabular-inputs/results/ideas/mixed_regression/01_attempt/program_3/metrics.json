@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.6947923667661355,
+  "task": "mixed_regression",
+  "estimator": "mlp",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.6278157552116795,
+  "search_budget": 30,
+  "matched_datasets": 14,
+  "search_orders": 15
+}

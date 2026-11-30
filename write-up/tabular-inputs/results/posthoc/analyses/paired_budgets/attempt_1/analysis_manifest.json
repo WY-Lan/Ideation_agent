@@ -1,0 +1,18 @@
+{
+  "analysis_id": "paired_budgets",
+  "attempt_id": "attempt_1",
+  "summary": "Within-dataset budget contrast",
+  "claim": "The difference column records the paired change in normalized test score.",
+  "grounded": true,
+  "reran_evaluator": false,
+  "checkpoint_paths": [],
+  "evidence_paths": [
+    "paired_scores.csv"
+  ],
+  "outputs": {
+    "data_files": [
+      "paired_scores.csv"
+    ],
+    "figures": []
+  }
+}

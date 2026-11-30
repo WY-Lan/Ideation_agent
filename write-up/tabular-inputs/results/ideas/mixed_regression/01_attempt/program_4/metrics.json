@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.6987137518614264,
+  "task": "mixed_regression",
+  "estimator": "resnet",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.6292728727237181,
+  "search_budget": 30,
+  "matched_datasets": 14,
+  "search_orders": 15
+}

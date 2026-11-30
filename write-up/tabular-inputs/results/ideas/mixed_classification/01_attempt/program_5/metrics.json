@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.7201190089692701,
+  "task": "mixed_classification",
+  "estimator": "ft_transformer",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.7271353500170462,
+  "search_budget": 30,
+  "matched_datasets": 7,
+  "search_orders": 15
+}

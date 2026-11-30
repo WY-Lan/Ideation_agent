@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.7805933662449545,
+  "task": "mixed_regression",
+  "estimator": "randomforest",
+  "primary_metric": "mean_normalized_test",
+  "mean_raw_test": 0.6399676998484727,
+  "search_budget": 30,
+  "matched_datasets": 14,
+  "search_orders": 15
+}

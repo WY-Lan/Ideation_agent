@@ -1,0 +1,9 @@
+term,estimate,std_error,statistic,p_rounded
+(Intercept),0.824,0.007,115.073,0
+model_nameGradientBoostingTree,0.142,0.007,19.535,0
+model_nameRandomForest,0.089,0.007,12.27,0
+model_nameResnet,-0.094,0.007,-12.991,0
+prop_removed,-0.681,0.01,-70.716,0
+model_nameGradientBoostingTree:prop_removed,-0.101,0.014,-7.426,0
+model_nameRandomForest:prop_removed,-0.047,0.014,-3.474,0.001
+model_nameResnet:prop_removed,0.113,0.014,8.327,0

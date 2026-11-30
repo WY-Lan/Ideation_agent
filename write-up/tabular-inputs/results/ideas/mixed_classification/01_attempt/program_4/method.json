@@ -1,0 +1,38 @@
+{
+  "task": "mixed_classification",
+  "variant_id": "resnet",
+  "backend": "PyTorch",
+  "estimator": "skorch supervised neural estimator",
+  "architecture": "rtdl.resnet.ResNet",
+  "definition_file": "implementations/rtdl/resnet.py",
+  "project_dependency_pins": {
+    "torch": "1.10.1",
+    "skorch": "0.10.0"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d01",
+    "candidate_id": 544,
+    "configuration_type": "default",
+    "logged_model_parameters": {
+      "batch_size": 512,
+      "device": "cuda",
+      "lr": 0.001,
+      "lr_scheduler": true,
+      "max_epochs": 300,
+      "module__activation": "reglu",
+      "module__d": 256,
+      "module__d_embedding": 128,
+      "module__d_hidden_factor": 2,
+      "module__hidden_dropout": 0.2,
+      "module__n_layers": 8,
+      "module__normalization": "batchnorm",
+      "module__residual_dropout": 0.2,
+      "optimizer": "adamw",
+      "optimizer__weight_decay": 1e-07,
+      "use_checkpoints": true
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

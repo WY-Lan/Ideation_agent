@@ -1,0 +1,43 @@
+{
+  "task": "mixed_regression",
+  "variant_id": "ft_transformer",
+  "backend": "PyTorch",
+  "estimator": "skorch supervised neural estimator",
+  "architecture": "rtdl.ft_transformer.Transformer",
+  "definition_file": "implementations/rtdl/ft_transformer.py",
+  "project_dependency_pins": {
+    "torch": "1.10.1",
+    "skorch": "0.10.0"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d02",
+    "candidate_id": 559,
+    "configuration_type": "default",
+    "logged_model_parameters": {
+      "batch_size": 512,
+      "device": "cuda",
+      "lr": 0.0001,
+      "lr_scheduler": false,
+      "max_epochs": 300,
+      "module__activation": "reglu",
+      "module__n_layers": 3,
+      "module__residual_dropout": 0,
+      "optimizer": "adamw",
+      "optimizer__weight_decay": 1e-05,
+      "use_checkpoints": true,
+      "module__attention_dropout": 0.2,
+      "module__d_ffn_factor": 1.3333333333333333,
+      "module__d_token": 192,
+      "module__ffn_dropout": 0.1,
+      "module__initialization": "kaiming",
+      "module__kv_compression": 1,
+      "module__kv_compression_sharing": "headwise",
+      "module__n_heads": 8,
+      "module__prenormalization": true,
+      "module__token_bias": true
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

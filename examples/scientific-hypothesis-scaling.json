@@ -1,0 +1,3 @@
+{
+  "research_goal": "Current large language models demonstrate strong capabilities in scientific literature understanding and knowledge synthesis. However, their ability to generate original, scientifically plausible, and experimentally testable hypotheses for complex and open-ended research problems remains limited.\n\nDevelop a novel framework to overcome these limitations and investigate whether scaling inference-time computation can improve the quality of scientific hypothesis generation.\n\nThe proposed framework should support human–AI collaboration and be evaluated on real-world scientific research problems."
+}

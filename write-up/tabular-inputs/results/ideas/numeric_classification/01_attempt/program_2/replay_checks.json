@@ -1,0 +1,16 @@
+{
+  "scope": "Archived-candidate evaluation replay",
+  "task": "numeric_classification",
+  "estimator": "xgboost",
+  "candidates_checked": 16013,
+  "checked_search_orders": 240,
+  "checked_selections": 1440,
+  "checked_dataset_budget_means": 96,
+  "checks": [
+    "candidate coverage and finite scores",
+    "default-first unique configuration order",
+    "validation-selected candidate identifier and tie handling",
+    "normalized and raw dataset means",
+    "common eligible datasets at every budget"
+  ]
+}

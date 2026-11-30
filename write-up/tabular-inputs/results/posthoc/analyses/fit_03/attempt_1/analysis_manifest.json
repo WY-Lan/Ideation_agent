@@ -1,0 +1,18 @@
+{
+  "analysis_id": "fit_03",
+  "attempt_id": "attempt_1",
+  "summary": "Training response transformation",
+  "claim": "A coefficient and its standard error are supplied for each listed term.",
+  "grounded": true,
+  "reran_evaluator": false,
+  "checkpoint_paths": [],
+  "evidence_paths": [
+    "coefficients.csv"
+  ],
+  "outputs": {
+    "data_files": [
+      "coefficients.csv"
+    ],
+    "figures": []
+  }
+}

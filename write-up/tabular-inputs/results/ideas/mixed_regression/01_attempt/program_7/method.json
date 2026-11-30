@@ -1,0 +1,29 @@
+{
+  "task": "mixed_regression",
+  "variant_id": "histgradientboostingtree",
+  "backend": "scikit-learn",
+  "estimator": "sklearn.ensemble.HistGradientBoostingRegressor",
+  "library_class": "sklearn.ensemble.HistGradientBoostingRegressor",
+  "project_dependency_pins": {
+    "scikit-learn": "1.1.2"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d02",
+    "candidate_id": 43,
+    "configuration_type": "random",
+    "logged_model_parameters": {
+      "n_iter_no_change": 20,
+      "validation_fraction": 0.2,
+      "min_samples_leaf": 22,
+      "max_depth": 3,
+      "learning_rate": 0.0057682146613967,
+      "loss": "squared_error",
+      "max_leaf_nodes": 32,
+      "early_stopping": true,
+      "max_iter": 1000
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

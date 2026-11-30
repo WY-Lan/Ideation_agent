@@ -1,0 +1,27 @@
+{
+  "task": "mixed_classification",
+  "variant_id": "randomforest",
+  "backend": "scikit-learn",
+  "estimator": "sklearn.ensemble.RandomForestClassifier",
+  "library_class": "sklearn.ensemble.RandomForestClassifier",
+  "project_dependency_pins": {
+    "scikit-learn": "1.1.2"
+  },
+  "model_entrypoint": "model.py:create_model",
+  "metric_entrypoint": "evaluate.py",
+  "example_candidate": {
+    "dataset_id": "d01",
+    "candidate_id": 134,
+    "configuration_type": "random",
+    "logged_model_parameters": {
+      "n_estimators": 250,
+      "bootstrap": false,
+      "criterion": "gini",
+      "min_impurity_decrease": 0,
+      "min_samples_leaf": 3,
+      "min_samples_split": 3,
+      "max_features": 0.7
+    }
+  },
+  "scope": "An example parameterization of the original supervised estimator family. The reported metrics aggregate archived fitted candidates. The local constructor returns a fresh instance. Dataset-specific preprocessing, training, stopping and fitted weights are separate from this constructor."
+}

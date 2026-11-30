@@ -1,0 +1,37 @@
+{
+  "delegated_to_paper_agent": true,
+  "selected_analysis_id": null,
+  "valid": [
+    {
+      "analysis_id": "fit_01",
+      "title": "Additional columns",
+      "family": "conditional_response",
+      "selected_attempt": "attempt_1"
+    },
+    {
+      "analysis_id": "fit_02",
+      "title": "Coordinate transformation",
+      "family": "conditional_response",
+      "selected_attempt": "attempt_1"
+    },
+    {
+      "analysis_id": "fit_03",
+      "title": "Training response transformation",
+      "family": "conditional_response",
+      "selected_attempt": "attempt_1"
+    },
+    {
+      "analysis_id": "fit_04",
+      "title": "Column subsets",
+      "family": "conditional_response",
+      "selected_attempt": "attempt_1"
+    },
+    {
+      "analysis_id": "paired_budgets",
+      "selected_attempt": "attempt_1",
+      "title": "Within-dataset budget contrast",
+      "family": "paired_comparison"
+    }
+  ],
+  "rejected": []
+}
